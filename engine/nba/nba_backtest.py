@@ -168,7 +168,7 @@ R["edge>=5 by stat"] = s.groupby("stat").agg(bets=("won", "size"), win=("won", "
 R["edge>=5 by side"] = s.groupby("side").agg(bets=("won", "size"), win=("won", "mean"), roi=("profit", "mean")).round(3).to_dict("index")
 R["always under ROI%"] = round(100 * float(np.where(B.over == 0, B.under_bet - 1, -1).mean()), 1)
 R["always over ROI%"] = round(100 * float(np.where(B.over == 1, B.over_bet - 1, -1).mean()), 1)
-suf = "_naive" if NAIVE else ""
+suf = ("_naive" if NAIVE else "") + os.environ.get("SUFFIX", "")
 B.to_csv(f"/home/claude/nba/nba_backtest_graded{suf}.csv", index=False)
 json.dump(R, open(f"/home/claude/nba/nba_backtest_results{suf}.json", "w"), indent=1)
 print(json.dumps(R, indent=1))

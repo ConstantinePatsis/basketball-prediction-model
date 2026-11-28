@@ -1,110 +1,110 @@
 {
  "rows": {
-  "train": 208924,
-  "valid": 28198,
-  "test": 34591
+  "train": 237122,
+  "valid": 28576,
+  "test": 6015
  },
  "minutes": {
   "baseline last-5 average": {
-   "MAE": 5.628,
-   "within_3min": 0.38
+   "MAE": 5.593,
+   "within_3min": 0.376
   },
   "model without schedule": {
-   "MAE": 4.619,
-   "within_3min": 0.43
+   "MAE": 4.479,
+   "within_3min": 0.434
   },
   "model with schedule": {
-   "MAE": 4.617,
-   "within_3min": 0.43
+   "MAE": 4.478,
+   "within_3min": 0.436
   },
   "chosen": "without schedule",
-  "10-90 coverage": 0.792
+  "10-90 coverage": 0.787
  },
  "minutes_segments": {
   "back-to-back": {
-   "n": 7577,
-   "MAE without": 4.832,
-   "MAE with": 4.824
+   "n": 1055,
+   "MAE without": 5.037,
+   "MAE with": 5.051
   },
   "3+ games in 4 days... (g_last4>=2)": {
-   "n": 22429,
-   "MAE without": 4.589,
-   "MAE with": 4.586
+   "n": 3737,
+   "MAE without": 4.471,
+   "MAE with": 4.472
   },
   "travel > 2000 km": {
-   "n": 3294,
-   "MAE without": 4.606,
-   "MAE with": 4.622
+   "n": 486,
+   "MAE without": 4.18,
+   "MAE with": 4.154
   },
   "big expected margin (>10)": {
-   "n": 13541,
-   "MAE without": 4.558,
-   "MAE with": 4.555
+   "n": 2841,
+   "MAE without": 4.494,
+   "MAE with": 4.486
   },
   "teammates missing >= 25 min": {
-   "n": 8581,
-   "MAE without": 5.105,
-   "MAE with": 5.097
+   "n": 1560,
+   "MAE without": 4.972,
+   "MAE with": 4.972
   }
  },
  "stat_given_minutes": {
   "Points": {
-   "MAE model": 3.662,
-   "MAE naive": 3.743
+   "MAE model": 3.636,
+   "MAE naive": 3.719
   },
   "Rebounds": {
-   "MAE model": 1.58,
-   "MAE naive": 1.592
+   "MAE model": 1.562,
+   "MAE naive": 1.574
   },
   "Assists": {
-   "MAE model": 1.195,
-   "MAE naive": 1.21
+   "MAE model": 1.184,
+   "MAE naive": 1.193
   },
   "3-pointers made": {
-   "MAE model": 0.808,
-   "MAE naive": 0.809
+   "MAE model": 0.806,
+   "MAE naive": 0.806
   }
  },
  "dispersion_k": {
-  "Points": 11.48,
-  "Rebounds": 60.85,
-  "Assists": 50.32,
-  "3-pointers made": 36.02
+  "Points": 11.69,
+  "Rebounds": 60.71,
+  "Assists": 41.49,
+  "3-pointers made": 35.83
  },
  "probabilities": {
   "Points": {
-   "n": 34591,
-   "Brier model": 0.2321,
-   "Brier naive": 0.2583
+   "n": 6015,
+   "Brier model": 0.2374,
+   "Brier naive": 0.2603
   },
   "Rebounds": {
-   "n": 34591,
-   "Brier model": 0.2325,
-   "Brier naive": 0.2569
+   "n": 6015,
+   "Brier model": 0.2358,
+   "Brier naive": 0.2622
   },
   "Assists": {
-   "n": 34591,
-   "Brier model": 0.2314,
-   "Brier naive": 0.2514
+   "n": 6015,
+   "Brier model": 0.2359,
+   "Brier naive": 0.253
   },
   "3-pointers made": {
-   "n": 34591,
-   "Brier model": 0.2069,
-   "Brier naive": 0.2182
+   "n": 6015,
+   "Brier model": 0.2064,
+   "Brier naive": 0.2175
   }
  },
  "minutes_top_features": {
-  "teammate_min_share": 0.504,
-  "min_avg10": 0.103,
-  "season_min_avg": 0.095,
-  "min_last1": 0.064,
-  "min_avg5": 0.052,
-  "min_std5": 0.023,
-  "min_avg3": 0.023,
-  "team_min_available": 0.021,
+  "teammate_min_share": 0.5,
+  "season_min_avg": 0.089,
+  "min_avg10": 0.086,
+  "min_avg5": 0.071,
+  "min_last1": 0.063,
+  "min_std5": 0.024,
+  "team_min_available": 0.023,
+  "prev_season_min": 0.017,
+  "min_avg3": 0.017,
   "last_start": 0.016,
-  "prev_season_min": 0.016,
   "missing_min": 0.012,
-  "net10": 0.01
+  "net10": 0.012
  }
 }

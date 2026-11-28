@@ -55,6 +55,20 @@ def simulate(d, N=8000, rng=None, minutes_override=None):
     return sims
 
 
+def blend(p_model, p_book):
+    """Final probability: logistic blend of the model and Stoiximan's no-vig price, fitted on real Stoiximan lines.
+    Fixes the model's overconfidence (it said 75%+ on picks that won ~60%)."""
+    import json as _j
+    if "blend" not in _M:
+        _M["blend"] = _j.load(open(D + "nba_blend.json")) if os.path.exists(D + "nba_blend.json") else None
+    c = _M["blend"]
+    if c is None:
+        return p_model
+    lg = lambda p: np.log(np.clip(p, .01, .99) / (1 - np.clip(p, .01, .99)))
+    z = c["intercept"] + c["w_model"] * lg(p_model) + c["w_book"] * lg(p_book)
+    return float(1 / (1 + np.exp(-z)))
+
+
 def p_over(sims, stat, i, line, raw=False):
     M = models()
     p = float((sims[stat][i] > line).mean())

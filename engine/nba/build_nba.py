@@ -88,6 +88,18 @@ b = b.merge(tg[["event_id", "team"] + TF], on=["event_id", "team"], how="left").
 b["exp_margin"] = b.net10 - b.opp_net10 + np.where(b.is_home == 1, 2.5, -2.5)
 b["abs_exp_margin"] = b.exp_margin.abs()
 b["exp_pace"] = (b.pace10 + b.opp_pace10) / 2
+# market view of the game (ESPN pickcenter spread/total): team's expected margin, game total, team's implied points
+gl = pd.read_sql("SELECT event_id, home_spread, total FROM game_lines", con) if \
+    con.execute("SELECT name FROM sqlite_master WHERE name='game_lines'").fetchone() else pd.DataFrame(columns=["event_id", "home_spread", "total"])
+if FUT and os.path.exists(FUT.replace(".parquet", "_lines.parquet")):
+    gl = pd.concat([gl[~gl.event_id.isin(pd.read_parquet(FUT.replace(".parquet", "_lines.parquet")).event_id)],
+                    pd.read_parquet(FUT.replace(".parquet", "_lines.parquet"))])
+b = b.merge(gl, on="event_id", how="left")
+b["mkt_margin"] = np.where(b.is_home == 1, -b.home_spread, b.home_spread)
+b["mkt_abs_margin"] = b.mkt_margin.abs()
+b["mkt_total"] = b.total
+b["mkt_team_pts"] = b.total / 2 + b.mkt_margin / 2
+b = b.drop(columns=["home_spread", "total"])
 
 # ---------------- player history (shifted: only earlier games)
 b = b.sort_values(["athlete_id", "date"]).reset_index(drop=True)

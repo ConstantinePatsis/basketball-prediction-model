@@ -6,236 +6,236 @@
  "bookmaker margin %": 8.5,
  "accuracy (Brier, lower=better)": {
   "model": 0.2512,
-  "Stoiximan at bet time": 0.2505,
-  "blend 55/45": 0.2481,
+  "Stoiximan at bet time": 0.2506,
+  "blend 55/45": 0.248,
   "coin flip": 0.25
  },
  "strategies": {
   "Top 10 per game (the paper strategy)": {
    "bets": 2524,
-   "win %": 57.8,
+   "win %": 58.8,
    "break-even win %": 50.3,
-   "ROI %": 16.5,
+   "ROI %": 18.2,
    "ROI 95% range %": [
-    11.7,
-    21.3
+    13.2,
+    23.1
    ],
-   "avg CLV (pts)": 0.52
+   "avg CLV (pts)": 0.57
   },
   "Gap of 5+ points": {
-   "bets": 15181,
-   "win %": 54.1,
-   "break-even win %": 53.0,
-   "ROI %": 2.8,
+   "bets": 15094,
+   "win %": 54.6,
+   "break-even win %": 52.9,
+   "ROI %": 3.8,
    "ROI 95% range %": [
-    0.5,
-    5.1
+    1.6,
+    6.2
    ],
-   "avg CLV (pts)": 0.36
+   "avg CLV (pts)": 0.38
   },
   "Gap of 10+ points": {
-   "bets": 7498,
-   "win %": 55.9,
-   "break-even win %": 52.1,
-   "ROI %": 8.3,
+   "bets": 7957,
+   "win %": 56.0,
+   "break-even win %": 52.2,
+   "ROI %": 8.2,
    "ROI 95% range %": [
-    5.4,
-    11.6
+    5.1,
+    11.5
    ],
-   "avg CLV (pts)": 0.52
+   "avg CLV (pts)": 0.5
   },
   "Gap of 15+ points": {
-   "bets": 3563,
-   "win %": 57.2,
+   "bets": 3475,
+   "win %": 57.5,
    "break-even win %": 51.0,
-   "ROI %": 13.7,
+   "ROI %": 14.2,
    "ROI 95% range %": [
     9.7,
-    18.0
+    18.7
    ],
-   "avg CLV (pts)": 0.56
+   "avg CLV (pts)": 0.6
   }
  },
  "by stat (gap 5+)": {
   "Assists": {
-   "bets": 2078,
-   "win %": 56.2,
+   "bets": 2075,
+   "win %": 56.7,
    "break-even win %": 50.7,
-   "ROI %": 12.6,
+   "ROI %": 13.4,
    "ROI 95% range %": [
-    7.9,
-    17.2
+    8.8,
+    17.9
    ],
-   "avg CLV (pts)": 0.46
+   "avg CLV (pts)": 0.41
   },
   "Points": {
-   "bets": 1793,
-   "win %": 52.9,
-   "break-even win %": 53.9,
-   "ROI %": -1.8,
+   "bets": 2031,
+   "win %": 53.0,
+   "break-even win %": 53.8,
+   "ROI %": -1.5,
    "ROI 95% range %": [
-    -6.5,
+    -5.7,
     2.7
    ],
-   "avg CLV (pts)": 0.19
+   "avg CLV (pts)": 0.24
   },
   "Pts+Ast": {
-   "bets": 1821,
-   "win %": 51.7,
-   "break-even win %": 54.1,
-   "ROI %": -4.4,
+   "bets": 1656,
+   "win %": 52.4,
+   "break-even win %": 54.0,
+   "ROI %": -3.0,
    "ROI 95% range %": [
-    -8.3,
-    -0.4
+    -7.2,
+    1.3
    ],
-   "avg CLV (pts)": 0.01
+   "avg CLV (pts)": 0.06
   },
   "Pts+Reb": {
-   "bets": 1945,
-   "win %": 53.6,
+   "bets": 1766,
+   "win %": 54.8,
    "break-even win %": 53.9,
-   "ROI %": -0.5,
+   "ROI %": 1.8,
    "ROI 95% range %": [
-    -4.4,
-    3.2
+    -2.5,
+    5.9
    ],
-   "avg CLV (pts)": 0.16
+   "avg CLV (pts)": 0.11
   },
   "Pts+Reb+Ast": {
-   "bets": 1755,
-   "win %": 52.2,
-   "break-even win %": 54.3,
-   "ROI %": -3.7,
+   "bets": 1760,
+   "win %": 53.1,
+   "break-even win %": 54.2,
+   "ROI %": -2.0,
    "ROI 95% range %": [
-    -8.0,
-    0.6
+    -6.4,
+    2.5
    ],
-   "avg CLV (pts)": 0.0
+   "avg CLV (pts)": 0.04
   },
   "Reb+Ast": {
-   "bets": 1970,
-   "win %": 54.2,
-   "break-even win %": 52.4,
-   "ROI %": 3.8,
+   "bets": 2162,
+   "win %": 55.0,
+   "break-even win %": 52.7,
+   "ROI %": 4.8,
    "ROI 95% range %": [
-    -0.6,
-    8.2
+    0.6,
+    8.9
    ],
-   "avg CLV (pts)": 0.25
+   "avg CLV (pts)": 0.17
   },
   "Rebounds": {
-   "bets": 2087,
-   "win %": 55.7,
-   "break-even win %": 52.2,
-   "ROI %": 7.6,
+   "bets": 1910,
+   "win %": 55.5,
+   "break-even win %": 51.6,
+   "ROI %": 8.3,
    "ROI 95% range %": [
-    3.2,
-    11.8
+    3.7,
+    12.9
    ],
-   "avg CLV (pts)": 0.38
+   "avg CLV (pts)": 0.55
   },
   "Threes": {
-   "bets": 1732,
+   "bets": 1734,
    "win %": 56.1,
-   "break-even win %": 53.2,
-   "ROI %": 6.7,
+   "break-even win %": 53.0,
+   "ROI %": 7.0,
    "ROI 95% range %": [
-    2.2,
-    11.4
+    2.8,
+    11.5
    ],
-   "avg CLV (pts)": 0.63
+   "avg CLV (pts)": 0.6
   }
  },
  "by side (gap 5+)": {
   "Over": {
-   "bets": 6638,
-   "win %": 52.2,
-   "break-even win %": 53.0,
-   "ROI %": -1.0,
+   "bets": 5838,
+   "win %": 52.7,
+   "break-even win %": 52.7,
+   "ROI %": 0.5,
    "ROI 95% range %": [
-    -4.6,
-    2.6
+    -3.2,
+    4.1
    ],
-   "avg CLV (pts)": 0.39
+   "avg CLV (pts)": 0.46
   },
   "Under": {
-   "bets": 8543,
-   "win %": 55.7,
-   "break-even win %": 53.0,
-   "ROI %": 5.8,
+   "bets": 9256,
+   "win %": 55.9,
+   "break-even win %": 53.1,
+   "ROI %": 6.0,
    "ROI 95% range %": [
-    2.5,
-    9.0
+    2.9,
+    9.1
    ],
-   "avg CLV (pts)": 0.33
+   "avg CLV (pts)": 0.34
   }
  },
  "by week (top 10 per game)": {
   "2026-10-19/2026-10-25": {
    "bets": 430,
-   "win %": 59.8,
-   "break-even win %": 50.6,
-   "ROI %": 20.0,
+   "win %": 58.1,
+   "break-even win %": 50.9,
+   "ROI %": 16.1,
    "ROI 95% range %": [
-    6.9,
-    32.1
+    2.8,
+    28.8
    ],
-   "avg CLV (pts)": 0.55
+   "avg CLV (pts)": 0.62
   },
   "2026-10-26/2026-11-01": {
    "bets": 490,
-   "win %": 54.1,
-   "break-even win %": 50.7,
-   "ROI %": 7.8,
+   "win %": 54.7,
+   "break-even win %": 50.6,
+   "ROI %": 8.4,
    "ROI 95% range %": [
-    -3.9,
-    19.2
+    -3.7,
+    21.1
    ],
-   "avg CLV (pts)": 0.56
+   "avg CLV (pts)": 0.59
   },
   "2026-11-02/2026-11-08": {
    "bets": 394,
-   "win %": 56.9,
-   "break-even win %": 50.7,
-   "ROI %": 13.9,
+   "win %": 60.2,
+   "break-even win %": 50.4,
+   "ROI %": 20.5,
    "ROI 95% range %": [
-    2.1,
-    26.3
+    9.1,
+    31.7
    ],
-   "avg CLV (pts)": 0.57
+   "avg CLV (pts)": 0.82
   },
   "2026-11-09/2026-11-15": {
    "bets": 480,
-   "win %": 57.7,
+   "win %": 59.8,
    "break-even win %": 50.4,
-   "ROI %": 15.9,
+   "ROI %": 19.8,
    "ROI 95% range %": [
-    6.3,
-    25.3
+    9.4,
+    29.5
    ],
-   "avg CLV (pts)": 0.27
+   "avg CLV (pts)": 0.36
   },
   "2026-11-16/2026-11-22": {
    "bets": 510,
-   "win %": 59.8,
-   "break-even win %": 49.8,
-   "ROI %": 22.4,
+   "win %": 61.2,
+   "break-even win %": 49.7,
+   "ROI %": 24.7,
    "ROI 95% range %": [
-    12.4,
-    32.9
+    16.2,
+    33.3
    ],
-   "avg CLV (pts)": 0.68
+   "avg CLV (pts)": 0.55
   },
   "2026-11-23/2026-11-29": {
    "bets": 220,
    "win %": 59.1,
-   "break-even win %": 49.4,
-   "ROI %": 21.1,
+   "break-even win %": 49.3,
+   "ROI %": 21.2,
    "ROI 95% range %": [
-    5.2,
-    36.5
+    -0.5,
+    42.1
    ],
-   "avg CLV (pts)": 0.71
+   "avg CLV (pts)": 0.72
   }
  },
  "always under ROI %": -3.5,
@@ -243,28 +243,111 @@
  "calibration (gap 5+): model chance vs actual win rate": [
   {
    "b": "(0.5, 0.6]",
-   "n": 7824,
-   "won": 0.521
+   "n": 7268,
+   "won": 0.529
   },
   {
    "b": "(0.6, 0.65]",
-   "n": 3873,
-   "won": 0.548
+   "n": 4179,
+   "won": 0.552
   },
   {
    "b": "(0.65, 0.7]",
-   "n": 2088,
+   "n": 1631,
    "won": 0.574
   },
   {
    "b": "(0.7, 0.75]",
-   "n": 519,
-   "won": 0.636
+   "n": 1073,
+   "won": 0.594
   },
   {
    "b": "(0.75, 1.0]",
-   "n": 548,
-   "won": 0.6
+   "n": 515,
+   "won": 0.623
   }
- ]
+ ],
+ "upgrade test (tuned Oct 20 - Nov 5, tested Nov 6 - 26)": {
+  "Old: model alone, top 10 per game": {
+   "bets": 1314,
+   "win %": 60.5,
+   "needed %": 49.9,
+   "ROI %": 22.5,
+   "range": [
+    16.2,
+    28.5
+   ]
+  },
+  "Old: model alone, every gap of 5+": {
+   "bets": 7329,
+   "win %": 54.8,
+   "needed %": 52.8,
+   "ROI %": 4.5,
+   "range": [
+    1.5,
+    7.3
+   ]
+  },
+  "New: blended, top 10 per game, 1 line per player": {
+   "bets": 1183,
+   "win %": 58.5,
+   "needed %": 46.8,
+   "ROI %": 24.9,
+   "range": [
+    18.8,
+    30.8
+   ]
+  },
+  "New: blended, every gap of 5+": {
+   "bets": 2782,
+   "win %": 56.2,
+   "needed %": 49.2,
+   "ROI %": 15.0,
+   "range": [
+    10.9,
+    19.3
+   ]
+  },
+  "New: blended, every gap of 10+": {
+   "bets": 465,
+   "win %": 59.6,
+   "needed %": 46.3,
+   "ROI %": 30.0,
+   "range": [
+    18.1,
+    41.3
+   ]
+  }
+ },
+ "upgrade accuracy (Brier, test period)": {
+  "model alone": 0.2499,
+  "blended": 0.2477,
+  "Stoiximan": 0.2508
+ },
+ "pinnacle": {
+  "model": 0.2514,
+  "stoiximan": 0.2507,
+  "pinnacle": 0.2517,
+  "n": 3411,
+  "agrees": {
+   "bets": 988,
+   "win %": 51.3,
+   "needed %": 53.0,
+   "ROI %": -2.6,
+   "range": [
+    -8.3,
+    3.0
+   ]
+  },
+  "disagrees": {
+   "bets": 810,
+   "win %": 53.8,
+   "needed %": 51.5,
+   "ROI %": 4.9,
+   "range": [
+    -1.2,
+    11.2
+   ]
+  }
+ }
 }

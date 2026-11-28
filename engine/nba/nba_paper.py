@@ -1,4 +1,4 @@
-"""NBA paper trading log (€10 paper stake, top 10 flagged lines per game by gap).
+"""NBA paper trading log (€10 paper stake, top 10 flagged lines per game by gap, at most one line per player).
 
   python3 nba_paper.py record /home/claude/runner/nba_scored_YYYYMMDD.csv
   python3 nba_paper.py grade
@@ -39,6 +39,7 @@ def record(path):
         if len(log) and c not in log:
             log[c] = np.nan
     have = set(zip(log.event_id, log.athlete_id, log.stat)) if len(log) else set()
+    players = set(zip(log.event_id, log.athlete_id)) if len(log) else set()   # one line per player per game
     count = log.groupby("event_id").size().to_dict() if len(log) else {}
     new = []
     for ev, x in s.sort_values("edge", ascending=False).groupby("event_id", sort=False):
@@ -46,8 +47,9 @@ def record(path):
         for r in x.to_dict("records"):
             if room <= 0:
                 break
-            if (ev, r["athlete_id"], r["stat"]) in have:
+            if (ev, r["athlete_id"], r["stat"]) in have or (ev, r["athlete_id"]) in players:
                 continue
+            players.add((ev, r["athlete_id"]))
             new.append(r)
             room -= 1
     if new:

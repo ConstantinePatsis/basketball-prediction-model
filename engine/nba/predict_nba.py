@@ -177,8 +177,9 @@ def main(path):
         for r in lines.itertuples():
             i = idx[r.athlete_id]
             x = gd.iloc[i]
-            p = E.p_over(sims, r.stat, i, r.line)
+            p_raw = E.p_over(sims, r.stat, i, r.line)
             bp = (1 / r.over_odds) / (1 / r.over_odds + 1 / r.under_odds)
+            p = E.blend(p_raw, bp)
             eo, eu = p - bp, (1 - p) - (1 - bp)
             team_unc = float(gtd_min.get(x.team, 0) - (x.avg5_fill if x.status == "GTD" else 0))
             flag = ""
@@ -191,7 +192,7 @@ def main(path):
                         "fixtureId": f, "game": f"{g['home']} vs {g['away']}", "home": g["home"], "away": g["away"],
                         "athlete_id": r.athlete_id, "player": x.player, "book_name": r.player_name, "team": x.team, "opp": x.opp,
                         "stat": r.stat, "line": r.line, "over_odds": r.over_odds, "under_odds": r.under_odds, "book": "Stoiximan",
-                        "book_P_over_novig": round(bp, 4), "model_P_over": round(p, 4),
+                        "book_P_over_novig": round(bp, 4), "model_P_over": round(p, 4), "raw_model_P_over": round(p_raw, 4),
                         "model_mean": round(float(sims[r.stat][i].mean()), 2),
                         "expected_minutes": round(float(x.m_median), 1), "min_low": round(float(x.m_q10), 1),
                         "min_high": round(float(x.m_q90), 1), "edge_over": round(eo, 4), "edge_under": round(eu, 4),

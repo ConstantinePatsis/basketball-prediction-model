@@ -9,9 +9,13 @@ import numpy as np
 import pandas as pd
 from sklearn.isotonic import IsotonicRegression
 
-D = "/home/claude/nba/"
+import os
+D = os.environ.get("OUTDIR", "/home/claude/nba/")
+os.makedirs(D, exist_ok=True)
+MARKET = os.environ.get("MARKET") == "1"
+TRAIN_MAX, VALID = int(os.environ.get("TRAIN_MAX", 2023)), int(os.environ.get("VALID", 2024))
 rng = np.random.default_rng(7)
-df = pd.read_parquet(D + "nba_dataset.parquet")
+df = pd.read_parquet("/home/claude/nba/nba_dataset.parquet")
 df = df[df["min"] > 0].copy()
 df["min"] = df["min"].clip(upper=58)
 
@@ -20,7 +24,9 @@ MBASE = ["is_home", "playoff", "min_last1", "min_avg3", "min_avg5", "min_avg10",
          "days_since_last", "min_trend", "net10", "opp_net10", "exp_margin", "abs_exp_margin",
          "team_min_available", "teammate_min_share", "missing_min"]
 SCHED = ["days_rest", "b2b", "g_last4", "g_last7", "travel_km", "tz_shift", "away_streak", "opp_days_rest", "opp_b2b"]
-train, valid, test = df[df.season <= 2023], df[df.season == 2024], df[df.season >= 2025].copy()
+MKT = ["mkt_margin", "mkt_abs_margin", "mkt_total", "mkt_team_pts"] if MARKET else []
+MBASE = MBASE + MKT
+train, valid, test = df[df.season <= TRAIN_MAX], df[df.season == VALID], df[df.season > VALID].copy()
 P = dict(learning_rate=0.03, num_leaves=63, min_data_in_leaf=200, feature_fraction=0.8, bagging_fraction=0.8,
          bagging_freq=1, lambda_l2=1.0, verbose=-1, seed=0)
 
@@ -64,7 +70,7 @@ for m, n in ((mmed, "median"), (q10, "q10"), (q90, "q90")):
 # ---------------- rate models
 CTX = ["is_home", "playoff", "start_rate_season", "start_rate5", "min_avg5", "season_min_avg", "prev_season_min",
        "exp_margin", "abs_exp_margin", "teammate_min_share", "missing_min", "exp_pace", "career_games",
-       "days_rest", "b2b"]
+       "days_rest", "b2b"] + MKT
 STATS = {"pts": "Points", "reb": "Rebounds", "ast": "Assists", "fg3m": "3-pointers made"}
 RATE = [c for c in df.columns if c.startswith("r_")] + ["usage_15"]
 rep.update(stat_given_minutes={}, dispersion_k={}, probabilities={})
