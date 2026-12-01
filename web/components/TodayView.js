@@ -3,7 +3,7 @@ import { pct, gap, ev, mins, side, time, day } from "@/lib";
 export default function TodayView({ lg }) {
   const slate = lg.slate || {}, nba = lg.base !== "";
   const games = slate.games || [];
-  if (!games.length) return (<><h1>No games on the slate</h1><p className="lede">{nba ? `Tonight's ${lg.name} games appear here in the evening (Athens time), once Stoiximan posts player props.` : "The next EuroLeague games appear here on game-day morning, after the 10:15 run."}</p></>);
+  if (!games.length) return (<><h1>No games on the slate</h1><p className="lede">{nba ? `The next ${lg.name} games with Stoiximan player props appear here on game day.` : "The next EuroLeague games appear here on game-day morning, after the 10:15 run."}</p></>);
   const all = games.flatMap((g) => g.lines.filter((l) => l.pick).map((l) => ({ ...l, gid: g.id, game: `${g.home_name} – ${g.away_name}` })));
   const best = all.sort((a, b) => b.edge - a.edge).slice(0, 15);
   return (<>

@@ -1,0 +1,343 @@
+{
+ "lines graded": 1190,
+ "games": 53,
+ "from": "2026-09-26",
+ "to": "2026-11-22",
+ "bookmaker margin %": 9.0,
+ "accuracy (Brier, lower=better)": {
+  "model": 0.2398,
+  "Stoiximan at bet time": 0.2489,
+  "blend 55/45": 0.2394,
+  "coin flip": 0.25
+ },
+ "strategies": {
+  "Top 10 per game (the paper strategy)": {
+   "bets": 461,
+   "win %": 64.2,
+   "break-even win %": 53.0,
+   "ROI %": 21.1,
+   "ROI 95% range %": [
+    8.7,
+    32.7
+   ],
+   "avg CLV (pts)": 0.05
+  },
+  "Gap of 5+ points": {
+   "bets": 832,
+   "win %": 59.9,
+   "break-even win %": 53.4,
+   "ROI %": 12.1,
+   "ROI 95% range %": [
+    2.9,
+    21.6
+   ],
+   "avg CLV (pts)": 0.02
+  },
+  "Gap of 10+ points": {
+   "bets": 519,
+   "win %": 61.7,
+   "break-even win %": 52.9,
+   "ROI %": 16.6,
+   "ROI 95% range %": [
+    4.2,
+    28.5
+   ],
+   "avg CLV (pts)": 0.04
+  },
+  "Gap of 15+ points": {
+   "bets": 315,
+   "win %": 64.4,
+   "break-even win %": 52.6,
+   "ROI %": 23.1,
+   "ROI 95% range %": [
+    7.5,
+    38.2
+   ],
+   "avg CLV (pts)": 0.06
+  }
+ },
+ "by stat (gap 5+)": {
+  "Assists": {
+   "bets": 111,
+   "win %": 61.3,
+   "break-even win %": 52.0,
+   "ROI %": 18.5,
+   "ROI 95% range %": [
+    0.9,
+    35.5
+   ],
+   "avg CLV (pts)": -0.16
+  },
+  "Points": {
+   "bets": 181,
+   "win %": 61.9,
+   "break-even win %": 54.4,
+   "ROI %": 13.4,
+   "ROI 95% range %": [
+    -1.0,
+    27.7
+   ],
+   "avg CLV (pts)": -0.11
+  },
+  "Pts+Ast": {
+   "bets": 101,
+   "win %": 60.4,
+   "break-even win %": 54.2,
+   "ROI %": 11.0,
+   "ROI 95% range %": [
+    -9.2,
+    30.9
+   ],
+   "avg CLV (pts)": 0.04
+  },
+  "Pts+Reb": {
+   "bets": 96,
+   "win %": 63.5,
+   "break-even win %": 54.3,
+   "ROI %": 16.9,
+   "ROI 95% range %": [
+    -2.8,
+    37.2
+   ],
+   "avg CLV (pts)": 0.01
+  },
+  "Pts+Reb+Ast": {
+   "bets": 60,
+   "win %": 53.3,
+   "break-even win %": 54.2,
+   "ROI %": -1.0,
+   "ROI 95% range %": [
+    -27.5,
+    25.8
+   ],
+   "avg CLV (pts)": -0.04
+  },
+  "Reb+Ast": {
+   "bets": 63,
+   "win %": 57.1,
+   "break-even win %": 52.0,
+   "ROI %": 11.3,
+   "ROI 95% range %": [
+    -10.3,
+    33.1
+   ],
+   "avg CLV (pts)": -0.21
+  },
+  "Rebounds": {
+   "bets": 102,
+   "win %": 65.7,
+   "break-even win %": 53.8,
+   "ROI %": 23.2,
+   "ROI 95% range %": [
+    5.2,
+    39.5
+   ],
+   "avg CLV (pts)": 0.22
+  },
+  "Threes": {
+   "bets": 118,
+   "win %": 51.7,
+   "break-even win %": 51.6,
+   "ROI %": -1.3,
+   "ROI 95% range %": [
+    -17.8,
+    15.5
+   ],
+   "avg CLV (pts)": 0.35
+  }
+ },
+ "by side (gap 5+)": {
+  "Over": {
+   "bets": 183,
+   "win %": 60.7,
+   "break-even win %": 53.8,
+   "ROI %": 12.8,
+   "ROI 95% range %": [
+    -7.1,
+    33.4
+   ],
+   "avg CLV (pts)": 0.01
+  },
+  "Under": {
+   "bets": 649,
+   "win %": 59.6,
+   "break-even win %": 53.2,
+   "ROI %": 11.9,
+   "ROI 95% range %": [
+    -0.8,
+    22.8
+   ],
+   "avg CLV (pts)": 0.03
+  }
+ },
+ "by week (top 10 per game)": {
+  "2026-09-21/2026-09-27": {
+   "bets": 15,
+   "win %": 40.0,
+   "break-even win %": 52.3,
+   "ROI %": -27.2,
+   "ROI 95% range %": [
+    -76.0,
+    5.3
+   ],
+   "avg CLV (pts)": -0.29
+  },
+  "2026-09-28/2026-10-04": {
+   "bets": 11,
+   "win %": 90.9,
+   "break-even win %": 53.5,
+   "ROI %": 70.0,
+   "ROI 95% range %": [
+    -100.0,
+    87.0
+   ],
+   "avg CLV (pts)": 0.0
+  },
+  "2026-10-05/2026-10-11": {
+   "bets": 45,
+   "win %": 73.3,
+   "break-even win %": 53.6,
+   "ROI %": 37.8,
+   "ROI 95% range %": [
+    4.3,
+    71.9
+   ],
+   "avg CLV (pts)": -0.33
+  },
+  "2026-10-12/2026-10-18": {
+   "bets": 57,
+   "win %": 49.1,
+   "break-even win %": 52.7,
+   "ROI %": -8.4,
+   "ROI 95% range %": [
+    -41.5,
+    25.2
+   ],
+   "avg CLV (pts)": -0.2
+  },
+  "2026-10-19/2026-10-25": {
+   "bets": 42,
+   "win %": 78.6,
+   "break-even win %": 52.0,
+   "ROI %": 50.5,
+   "ROI 95% range %": [
+    32.4,
+    64.6
+   ],
+   "avg CLV (pts)": 0.27
+  },
+  "2026-10-26/2026-11-01": {
+   "bets": 60,
+   "win %": 63.3,
+   "break-even win %": 53.4,
+   "ROI %": 18.6,
+   "ROI 95% range %": [
+    -19.8,
+    60.3
+   ],
+   "avg CLV (pts)": -0.08
+  },
+  "2026-11-02/2026-11-08": {
+   "bets": 82,
+   "win %": 63.4,
+   "break-even win %": 52.6,
+   "ROI %": 21.3,
+   "ROI 95% range %": [
+    -1.8,
+    43.7
+   ],
+   "avg CLV (pts)": -0.19
+  },
+  "2026-11-09/2026-11-15": {
+   "bets": 74,
+   "win %": 58.1,
+   "break-even win %": 52.9,
+   "ROI %": 9.7,
+   "ROI 95% range %": [
+    -20.4,
+    36.4
+   ],
+   "avg CLV (pts)": 0.07
+  },
+  "2026-11-16/2026-11-22": {
+   "bets": 75,
+   "win %": 70.7,
+   "break-even win %": 53.4,
+   "ROI %": 32.2,
+   "ROI 95% range %": [
+    8.7,
+    53.6
+   ],
+   "avg CLV (pts)": 0.7
+  }
+ },
+ "always under ROI %": 0.6,
+ "always over ROI %": -16.7,
+ "calibration (gap 5+): model chance vs actual win rate": [
+  {
+   "b": "(0.5, 0.6]",
+   "n": 318,
+   "won": 0.575
+  },
+  {
+   "b": "(0.6, 0.65]",
+   "n": 174,
+   "won": 0.592
+  },
+  {
+   "b": "(0.65, 0.7]",
+   "n": 171,
+   "won": 0.608
+  },
+  {
+   "b": "(0.7, 0.75]",
+   "n": 69,
+   "won": 0.609
+  },
+  {
+   "b": "(0.75, 1.0]",
+   "n": 74,
+   "won": 0.797
+  }
+ ],
+ "upgrade test (tuned before Nov 1, tested Nov 1 - 22)": {
+  "Model alone, top 10 per game, 1 line per player (the paper strategy)": {
+   "bets": 156,
+   "win %": 63.5,
+   "needed %": 52.4,
+   "ROI %": 21.1,
+   "range": [
+    6.6,
+    36.5
+   ]
+  },
+  "Model alone, top 10 per game": {
+   "bets": 291,
+   "win %": 63.9,
+   "needed %": 53.1,
+   "ROI %": 20.6,
+   "range": [
+    6.1,
+    34.5
+   ]
+  },
+  "Blended with Stoiximan, top 10 per game, 1 line per player": {
+   "bets": 159,
+   "win %": 63.5,
+   "needed %": 57.0,
+   "ROI %": 13.1,
+   "range": [
+    -0.8,
+    27.4
+   ]
+  }
+ },
+ "upgrade accuracy (Brier, test period)": {
+  "model alone": 0.2441,
+  "blended": 0.2501,
+  "Stoiximan": 0.2512
+ },
+ "upgrade_lede": "Out-of-time check: everything tuned on games before 1 November, tested only on the 31 games after. Here the model alone beats Stoiximan, and blending in Stoiximan's price made it worse, so live picks use the model alone.",
+ "note": "Stoiximan only offers player props on the EuroLeague clubs' domestic games (Olympiacos, Panathinaikos, Real Madrid, Barcelona, Baskonia, Valencia, Virtus, Milano), about 3 to 5 games and 100 to 150 lines a weekend. The model knows how many minutes each player got in his last EuroLeague game and how long ago it was, because clubs rest stars in league games.",
+ "limits": "Limits: 53 games over two months of one season, so the paper log is the real test."
+}

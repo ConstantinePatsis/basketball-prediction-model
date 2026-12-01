@@ -1,0 +1,110 @@
+{
+ "rows": {
+  "train": 121010,
+  "valid": 15355,
+  "test": 20039
+ },
+ "minutes": {
+  "baseline last-5 average": {
+   "MAE": 4.663,
+   "within_3min": 0.426
+  },
+  "model without schedule": {
+   "MAE": 4.22,
+   "within_3min": 0.458
+  },
+  "model with schedule": {
+   "MAE": 4.215,
+   "within_3min": 0.455
+  },
+  "chosen": "without schedule",
+  "10-90 coverage": 0.811
+ },
+ "minutes_segments": {
+  "back-to-back": {
+   "n": 0,
+   "MAE without": NaN,
+   "MAE with": NaN
+  },
+  "3+ games in 4 days... (g_last4>=2)": {
+   "n": 237,
+   "MAE without": 4.034,
+   "MAE with": 4.031
+  },
+  "travel > 2000 km": {
+   "n": 0,
+   "MAE without": NaN,
+   "MAE with": NaN
+  },
+  "big expected margin (>10)": {
+   "n": 6704,
+   "MAE without": 4.175,
+   "MAE with": 4.175
+  },
+  "teammates missing >= 25 min": {
+   "n": 4195,
+   "MAE without": 4.621,
+   "MAE with": 4.611
+  }
+ },
+ "stat_given_minutes": {
+  "Points": {
+   "MAE model": 3.254,
+   "MAE naive": 3.348
+  },
+  "Rebounds": {
+   "MAE model": 1.372,
+   "MAE naive": 1.394
+  },
+  "Assists": {
+   "MAE model": 0.992,
+   "MAE naive": 1.004
+  },
+  "3-pointers made": {
+   "MAE model": 0.669,
+   "MAE naive": 0.673
+  }
+ },
+ "dispersion_k": {
+  "Points": 8.07,
+  "Rebounds": 53.78,
+  "Assists": 24.2,
+  "3-pointers made": 26.62
+ },
+ "probabilities": {
+  "Points": {
+   "n": 20039,
+   "Brier model": 0.2409,
+   "Brier naive": 0.2528
+  },
+  "Rebounds": {
+   "n": 20039,
+   "Brier model": 0.2368,
+   "Brier naive": 0.2504
+  },
+  "Assists": {
+   "n": 20039,
+   "Brier model": 0.2261,
+   "Brier naive": 0.2379
+  },
+  "3-pointers made": {
+   "n": 20039,
+   "Brier model": 0.1925,
+   "Brier naive": 0.1988
+  }
+ },
+ "minutes_top_features": {
+  "teammate_min_share": 0.392,
+  "season_min_avg": 0.218,
+  "min_avg10": 0.063,
+  "min_avg3": 0.052,
+  "min_avg5": 0.047,
+  "min_last1": 0.033,
+  "team_min_available": 0.024,
+  "min_std5": 0.021,
+  "prev_season_min": 0.014,
+  "net10": 0.013,
+  "abs_exp_margin": 0.012,
+  "exp_margin": 0.01
+ }
+}

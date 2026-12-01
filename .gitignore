@@ -19,3 +19,6 @@ engine/odds/nba_live_today.json
 engine/ncaa/*.db
 engine/ncaa/*.parquet
 engine/odds/ncaa_live_today.json
+engine/dom/*.db
+engine/dom/*.parquet
+engine/odds/dom_live_today.json

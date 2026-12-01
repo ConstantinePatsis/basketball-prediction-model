@@ -56,7 +56,7 @@ def price_at(h, t):
 
 
 def run(league):
-    log_path = RUN + {"nba": "nba_paper_log.csv", "ncaa": "ncaa_paper_log.csv"}.get(league, "paper_log.csv")
+    log_path = RUN + {"nba": "nba_paper_log.csv", "ncaa": "ncaa_paper_log.csv", "dom": "dom_paper_log.csv"}.get(league, "paper_log.csv")
     if not os.path.exists(log_path):
         return
     log = pd.read_csv(log_path, dtype=str)
@@ -74,7 +74,7 @@ def run(league):
             log[c] = np.nan
         log[c] = log[c].astype(object)
     side_col, fx_col = "bet_side", "fixtureId"
-    if league in ("nba", "ncaa"):
+    if league in ("nba", "ncaa", "dom"):
         name_col = "book_name"
         tip = pd.to_datetime(log.tipoff, utc=True, errors="coerce")
         if "logged_at" not in log:

@@ -85,25 +85,13 @@ def remember_players(fixtures, league):
     new.to_csv(f, index=False)
 
 
-def picks():
-    now = datetime.now(timezone.utc)
-    r = requests.get("https://api.oddspapi.io/v4/odds-by-tournaments",
-                     params={"apiKey": key(), "tournamentIds": 138, "bookmaker": "stoiximan"}, timeout=120)
-    r.raise_for_status()
-    fx = r.json()
-    soon = [f for f in fx if now < pd.Timestamp(f["startTime"]) < now + timedelta(hours=30)]
-    print(f"{len(soon)} EuroLeague games in the next 30 hours with Stoiximan odds", flush=True)
-    if not soon:
-        return False
-    json.dump(soon, open(f"{ODDS}/live_today.json", "w"))
-    remember_players(soon, "el")
-    L = main_lines(soon)
-    if L.empty:
-        print("No player props posted yet.")
-        return False
-    L.to_csv(f"{RUN}/lines.csv", index=False)
-    print(f"{len(L)} player-prop lines", flush=True)
-    # full data refresh (all leagues) once per day; later runs only refresh odds, injuries and picks
+DOM = f"{BASE}/dom"
+DOM_LIVE = os.path.exists(f"{DOM}/LIVE")     # EuroLeague clubs' domestic games (Greek league, ACB, Serie A)
+DOM_T = (304, 264, 262)
+
+
+def refresh_data(now):
+    """full data refresh (all leagues) once per day; later runs only refresh odds, injuries and picks"""
     marker = f"{BASE}/dbs/.updated_{now.strftime('%Y%m%d')}"
     if not os.path.exists(marker):
         if sh([sys.executable, "update_data.py"], RUN):
@@ -111,6 +99,45 @@ def picks():
             open(marker, "w").write(now.isoformat())
     else:
         print("Data already refreshed today; skipping the full update.", flush=True)
+
+
+def has_props(f):
+    mm = {str(x["marketId"]): x for x in json.load(open(f"{ODDS}/markets_basketball.json"))}
+    return any(STAT.get(mm.get(m, {}).get("marketType")) for m in f.get("bookmakerOdds", {}).get("stoiximan", {}).get("markets", {}))
+
+
+def picks():
+    """EuroLeague + (if switched on) the EuroLeague clubs' domestic games: one OddsPapi request for all of them."""
+    now = datetime.now(timezone.utc)
+    ids = "138," + ",".join(map(str, DOM_T)) if DOM_LIVE else 138
+    r = requests.get("https://api.oddspapi.io/v4/odds-by-tournaments",
+                     params={"apiKey": key(), "tournamentIds": ids, "bookmaker": "stoiximan"}, timeout=120)
+    r.raise_for_status()
+    fx = [f for f in r.json() if now < pd.Timestamp(f["startTime"]) < now + timedelta(hours=30)]
+    soon = [f for f in fx if f.get("tournamentId", 138) == 138]
+    dom = [f for f in fx if f.get("tournamentId") in DOM_T and has_props(f)]
+    print(f"{len(soon)} EuroLeague games and {len(dom)} domestic games with player props in the next 30 hours", flush=True)
+    if not soon and not dom:
+        return False
+    refresh_data(now)
+    if dom:
+        json.dump(dom, open(f"{ODDS}/dom_live_today.json", "w"))
+        remember_players(dom, "dom")
+        sh([sys.executable, "make_dom_db.py"], DOM)
+        if sh([sys.executable, "predict_dom.py", f"{ODDS}/dom_live_today.json"], DOM):
+            scored = sorted(f for f in os.listdir(RUN) if f.startswith("dom_scored_"))
+            if scored:
+                sh([sys.executable, "dom_paper.py", "record", f"{RUN}/{scored[-1]}"], DOM)
+    if not soon:
+        return True
+    json.dump(soon, open(f"{ODDS}/live_today.json", "w"))
+    remember_players(soon, "el")
+    L = main_lines(soon)
+    if L.empty:
+        print("No EuroLeague player props posted yet.")
+        return bool(dom)
+    L.to_csv(f"{RUN}/lines.csv", index=False)
+    print(f"{len(L)} EuroLeague player-prop lines", flush=True)
     if not sh([sys.executable, "predict_round.py"], RUN):
         return False
     rounds = [int(f[18:-4]) for f in os.listdir(RUN) if f.startswith("lines_scored_round") and f.endswith(".csv")]
@@ -184,6 +211,13 @@ def grade():
     sh([sys.executable, "collect_euroleague.py", "--start", "2026", "--end", "2026"], BASE)
     sh([sys.executable, "paper_trade.py", "grade"], RUN)
     sh([sys.executable, "closing.py", "el"], RUN)
+    if DOM_LIVE:   # domestic box scores: refresh the three leagues, rebuild dom.db, grade
+        for lg in ("gbl", "acb", "lba"):
+            sh([sys.executable, "run_league.py", lg, "2026", "2026", "6"], f"{BASE}/leagues")
+        sh([sys.executable, "match_players.py"], f"{BASE}/leagues")
+        sh([sys.executable, "make_dom_db.py"], DOM)
+        sh([sys.executable, "dom_paper.py", "grade"], DOM)
+        sh([sys.executable, "closing.py", "dom"], RUN)
 
 
 if __name__ == "__main__":
@@ -200,3 +234,5 @@ if __name__ == "__main__":
     sh([sys.executable, "export_nba.py"], NBA)
     if NCAA_LIVE:
         sh([sys.executable, "export_ncaa.py"], NCAA)
+    if DOM_LIVE:
+        sh([sys.executable, "export_dom.py"], DOM)

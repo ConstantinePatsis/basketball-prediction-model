@@ -13,6 +13,7 @@ export default function About() {
     ["Injury statuses", "Before each run the model reads every player's status. Players ruled out are removed and their minutes go to the usual replacements; game-time decisions get no pick."],
     ["Same engine, trained on NBA", "Minutes and per-minute models trained on 2016–2023, tuned on 2024–25 and tested on 2025–26. Rest, back-to-backs and travel were tested and added nothing, so they're left out."],
     ["Top 10 per game", "Each night the 10 biggest gaps per game are logged with a €10 paper stake, then graded the next morning."],
+    ["Greek, Spanish and Italian leagues", "Stoiximan prices player props only for the EuroLeague clubs' league games. A separate model, trained on ten seasons of those three leagues, also knows each player's minutes and rest from his last EuroLeague game, because clubs rest stars in league games. In the backtest it was more accurate than Stoiximan on its own, so it uses no blend."],
     ["NCAA (trial)", "College games use the same engine, trained on four and a half seasons of Division I box scores. ESPN has almost no college injury news, so a player counts as available if he played in one of his team's last three games. It runs as a paper trial until its record shows whether it holds up."],
   ];
   return (<><h1>How it works</h1><p className="lede">The EuroLeague engine runs by itself on game days every two hours from 09:07 and grades results at 00:41 and 07:41 (Athens time). The NBA and NCAA engine runs at 18:17, 21:17 and 00:17 and grades at 10:17.</p>
