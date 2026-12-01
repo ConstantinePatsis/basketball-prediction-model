@@ -28,6 +28,7 @@ event_id,team,athlete_id,player,status,detail
 401910071,NY,2528426,Jordan Clarkson,GTD,Day-To-Day
 401910071,NY,6585,Andre Drummond,OUT,Out
 401910071,NY,3062679,Josh Hart,GTD,Day-To-Day
+401910072,HOU,2991230,Fred VanVleet,GTD,Day-To-Day
 401910072,HOU,4592857,Isaiah Crawford,GTD,Day-To-Day
 401910072,TOR,5149115,Allen Graves,GTD,Day-To-Day
 401910072,TOR,6450,Kawhi Leonard,OUT,Out
@@ -36,3 +37,20 @@ event_id,team,athlete_id,player,status,detail
 401910073,LAC,5108024,Yanic Konan Niederhauser,GTD,Day-To-Day
 401910073,LAC,6580,Bradley Beal,OUT,Out
 401910073,LAC,4396818,Jordan Miller,OUT,Out
+401910075,GS,4997536,Gui Santos,GTD,Day-To-Day
+401910075,GS,4709138,Brandin Podziemski,GTD,Day-To-Day
+401910075,GS,4066436,De'Anthony Melton,GTD,Day-To-Day
+401910075,GS,3975,Stephen Curry,OUT,Out
+401910075,GS,3102531,Kristaps Porzingis,OUT,Out
+401910075,UTAH,3133602,Svi Mykhailiuk,OUT,Out
+401910075,UTAH,4066336,Lauri Markkanen,OUT,Out
+401910075,UTAH,4277961,Jaren Jackson Jr.,OUT,Out
+401910074,POR,4706557,Chris Youngblood,OUT,Out
+401910074,POR,4066211,Robert Williams III,GTD,Day-To-Day
+401910074,POR,5217746,Yang Hansen,OUT,Out
+401910074,POR,6606,Damian Lillard,OUT,Out
+401910074,POR,4683021,Deni Avdija,GTD,Day-To-Day
+401910074,MIN,4432816,LaMelo Ball,OUT,Out
+401910074,MIN,4432247,Jaylen Clark,OUT,Out
+401910074,MIN,3934673,Donte DiVincenzo,OUT,Out
+401910074,MIN,4594268,Anthony Edwards,OUT,Out
