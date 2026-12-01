@@ -148,7 +148,7 @@ def main(path):
     F["player"] = F.player.fillna(F.athlete_id.map(nm))
     F.drop(columns=["status"]).to_parquet(N + "future_rows.parquet", index=False)
     stamp = min(tips.values()).strftime("%Y%m%d")
-    pd.DataFrame(inj_rows).to_csv(RUN + f"nba_injuries_{stamp}.csv", index=False)
+    pd.DataFrame(inj_rows, columns=["event_id", "team", "athlete_id", "player", "status", "detail"]).to_csv(RUN + f"nba_injuries_{stamp}.csv", index=False)
 
     env = dict(os.environ, NBA_FUTURE=N + "future_rows.parquet", NBA_OUT=N + "nba_dataset_live.parquet")
     subprocess.run([sys.executable, N + "build_nba.py"], env=env, check=True)

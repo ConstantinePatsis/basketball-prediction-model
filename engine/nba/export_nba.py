@@ -60,8 +60,9 @@ def slate():
     ranks = allowed.rank(ascending=False, method="min").astype(int)
     nteams = len(allowed)
     avg_min = box[box["min"] > 0].groupby("athlete_id")["min"].mean()
-    inj = pd.concat([pd.read_csv(f, dtype={"athlete_id": str, "event_id": str}) for f in glob.glob(RUN + "nba_injuries_*.csv")[-3:]]) \
-        if glob.glob(RUN + "nba_injuries_*.csv") else pd.DataFrame(columns=["event_id", "team", "athlete_id", "player", "status"])
+    inj = pd.concat([pd.DataFrame(columns=["event_id", "team", "athlete_id", "player", "status"])] +
+                    [pd.read_csv(f, dtype={"athlete_id": str, "event_id": str}) for f in sorted(glob.glob(RUN + "nba_injuries_*.csv"))[-3:]
+                     if os.path.getsize(f) > 5])
     logged = pd.read_csv(RUN + "nba_paper_log.csv", dtype={"event_id": str, "athlete_id": str}) if os.path.exists(RUN + "nba_paper_log.csv") else pd.DataFrame()
     logged_keys = set(zip(logged.event_id, logged.athlete_id, logged.stat)) if len(logged) else set()
     games = []
@@ -149,7 +150,7 @@ def results():
             "by_side": {k.title(): summ(v) for k, v in st.groupby("bet_side")},
             "by_edge": {k: summ(v) for k, v in st.groupby(pd.cut(st.edge, [0, .1, .2, 1], labels=["5-10", "10-20", "20+"]), observed=True)},
             "cumulative": [{"date": "start", "profit_eur": 0.0}] + [{"date": str(d), "profit_eur": round(float(v), 2)} for d, v in daily.items()],
-            "accuracy": acc, "clv": clv_summary(l[l.bet_side.isin(["OVER", "UNDER"])]),
+            "accuracy": acc, "clv": clv_summary(l[l.bet_side.isin(["OVER", "UNDER"])]), "clv": clv_summary(bets if "bets" in dir() else l),
             "recent": X.records(recent[["tipoff", "game", "player", "team", "stat_label", "line", "side", "bet_odds", "actual",
                                         "result", "profit_eur", "edge"]])}
 

@@ -1,0 +1,110 @@
+{
+ "rows": {
+  "train": 374375,
+  "valid": 126816,
+  "test": 36942
+ },
+ "minutes": {
+  "baseline last-5 average": {
+   "MAE": 6.977,
+   "within_3min": 0.316
+  },
+  "model without schedule": {
+   "MAE": 5.31,
+   "within_3min": 0.365
+  },
+  "model with schedule": {
+   "MAE": 5.306,
+   "within_3min": 0.367
+  },
+  "chosen": "without schedule",
+  "10-90 coverage": 0.789
+ },
+ "minutes_segments": {
+  "back-to-back": {
+   "n": 2472,
+   "MAE without": 5.039,
+   "MAE with": 5.028
+  },
+  "3+ games in 4 days... (g_last4>=2)": {
+   "n": 2222,
+   "MAE without": 5.133,
+   "MAE with": 5.123
+  },
+  "travel > 2000 km": {
+   "n": 274,
+   "MAE without": 5.7,
+   "MAE with": 5.685
+  },
+  "big expected margin (>10)": {
+   "n": 17741,
+   "MAE without": 4.979,
+   "MAE with": 4.977
+  },
+  "teammates missing >= 25 min": {
+   "n": 6291,
+   "MAE without": 6.73,
+   "MAE with": 6.725
+  }
+ },
+ "stat_given_minutes": {
+  "Points": {
+   "MAE model": 3.069,
+   "MAE naive": 3.347
+  },
+  "Rebounds": {
+   "MAE model": 1.39,
+   "MAE naive": 1.499
+  },
+  "Assists": {
+   "MAE model": 0.878,
+   "MAE naive": 0.926
+  },
+  "3-pointers made": {
+   "MAE model": 0.613,
+   "MAE naive": 0.62
+  }
+ },
+ "dispersion_k": {
+  "Points": 7.57,
+  "Rebounds": 31.97,
+  "Assists": 15.04,
+  "3-pointers made": 11.88
+ },
+ "probabilities": {
+  "Points": {
+   "n": 30000,
+   "Brier model": 0.2231,
+   "Brier naive": 0.2786
+  },
+  "Rebounds": {
+   "n": 30000,
+   "Brier model": 0.2199,
+   "Brier naive": 0.2785
+  },
+  "Assists": {
+   "n": 30000,
+   "Brier model": 0.2112,
+   "Brier naive": 0.2465
+  },
+  "3-pointers made": {
+   "n": 30000,
+   "Brier model": 0.1847,
+   "Brier naive": 0.2066
+  }
+ },
+ "minutes_top_features": {
+  "min_avg3": 0.482,
+  "teammate_min_share": 0.131,
+  "season_min_avg": 0.109,
+  "min_last1": 0.061,
+  "min_avg5": 0.054,
+  "min_avg10": 0.034,
+  "min_std5": 0.025,
+  "opp_net10": 0.016,
+  "abs_exp_margin": 0.011,
+  "net10": 0.01,
+  "exp_margin": 0.009,
+  "last_start": 0.009
+ }
+}

@@ -120,15 +120,20 @@ def picks():
 
 
 NBA = f"{BASE}/nba"
+NCAA = f"{BASE}/ncaa"
+NCAA_LIVE = os.path.exists(f"{NCAA}/LIVE")   # NCAA picks only once its backtest passed (flag file)
 
 
 def nba_picks():
     """NBA: 1 OddsPapi request. Games tipping off in the next 20 hours."""
     now = datetime.now(timezone.utc)
     r = requests.get("https://api.oddspapi.io/v4/odds-by-tournaments",
-                     params={"apiKey": key(), "tournamentIds": 132, "bookmaker": "stoiximan"}, timeout=120)
+                     params={"apiKey": key(), "tournamentIds": "132,648" if NCAA_LIVE else 132, "bookmaker": "stoiximan"}, timeout=120)
     r.raise_for_status()
-    soon = [f for f in r.json() if now < pd.Timestamp(f["startTime"]) < now + timedelta(hours=20)]
+    allf = [f for f in r.json() if now < pd.Timestamp(f["startTime"]) < now + timedelta(hours=20)]
+    if NCAA_LIVE:
+        ncaa_picks([f for f in allf if f.get("tournamentId") == 648])
+    soon = [f for f in allf if f.get("tournamentId", 132) == 132]
     if soon:   # one NBA night at a time (a team can't appear twice in the feature build)
         night = lambda f: (pd.Timestamp(f["startTime"]) - timedelta(hours=10)).date()
         first = min(night(f) for f in soon)
@@ -147,10 +152,32 @@ def nba_picks():
     return True
 
 
+def ncaa_picks(soon):
+    """NCAA: rides on the NBA request (no extra OddsPapi cost)."""
+    if soon:
+        night = lambda f: (pd.Timestamp(f["startTime"]) - timedelta(hours=10)).date()
+        first = min(night(f) for f in soon)
+        soon = [f for f in soon if night(f) == first]
+    print(f"{len(soon)} NCAA games in the next 20 hours with Stoiximan odds", flush=True)
+    if not soon:
+        return
+    json.dump(soon, open(f"{ODDS}/ncaa_live_today.json", "w"))
+    remember_players(soon, "ncaa")
+    sh([sys.executable, "collect_ncaa.py", "2026", "2026"], NCAA)
+    if sh([sys.executable, "predict_ncaa.py", f"{ODDS}/ncaa_live_today.json"], NCAA):
+        scored = sorted(f for f in os.listdir(RUN) if f.startswith("ncaa_scored_"))
+        if scored:
+            sh([sys.executable, "ncaa_paper.py", "record", f"{RUN}/{scored[-1]}"], NCAA)
+
+
 def nba_grade():
     sh([sys.executable, "collect_nba.py", "2026", "2026"], NBA)
     sh([sys.executable, "nba_paper.py", "grade"], NBA)
     sh([sys.executable, "closing.py", "nba"], RUN)
+    if NCAA_LIVE:
+        sh([sys.executable, "collect_ncaa.py", "2026", "2026"], NCAA)
+        sh([sys.executable, "ncaa_paper.py", "grade"], NCAA)
+        sh([sys.executable, "closing.py", "ncaa"], RUN)
 
 
 def grade():
@@ -171,3 +198,5 @@ if __name__ == "__main__":
         nba_grade()
     sh([sys.executable, "export_site.py"], RUN)
     sh([sys.executable, "export_nba.py"], NBA)
+    if NCAA_LIVE:
+        sh([sys.executable, "export_ncaa.py"], NCAA)

@@ -1,0 +1,299 @@
+{
+ "lines graded": 2856,
+ "games": 95,
+ "from": "2026-11-03",
+ "to": "2026-11-30",
+ "bookmaker margin %": 8.5,
+ "accuracy (Brier, lower=better)": {
+  "model": 0.2541,
+  "Stoiximan at bet time": 0.25,
+  "blend 55/45": 0.2483,
+  "coin flip": 0.25
+ },
+ "strategies": {
+  "Top 10 per game (the paper strategy)": {
+   "bets": 881,
+   "win %": 54.1,
+   "break-even win %": 52.2,
+   "ROI %": 4.4,
+   "ROI 95% range %": [
+    -5.2,
+    13.5
+   ],
+   "avg CLV (pts)": 0.17
+  },
+  "Gap of 5+ points": {
+   "bets": 2055,
+   "win %": 53.6,
+   "break-even win %": 53.2,
+   "ROI %": 1.2,
+   "ROI 95% range %": [
+    -5.9,
+    7.5
+   ],
+   "avg CLV (pts)": 0.13
+  },
+  "Gap of 10+ points": {
+   "bets": 1233,
+   "win %": 54.7,
+   "break-even win %": 52.5,
+   "ROI %": 4.8,
+   "ROI 95% range %": [
+    -3.4,
+    12.9
+   ],
+   "avg CLV (pts)": 0.2
+  },
+  "Gap of 15+ points": {
+   "bets": 627,
+   "win %": 58.2,
+   "break-even win %": 51.8,
+   "ROI %": 13.3,
+   "ROI 95% range %": [
+    3.2,
+    23.6
+   ],
+   "avg CLV (pts)": 0.24
+  }
+ },
+ "by stat (gap 5+)": {
+  "Assists": {
+   "bets": 241,
+   "win %": 56.4,
+   "break-even win %": 50.7,
+   "ROI %": 12.5,
+   "ROI 95% range %": [
+    -0.4,
+    25.6
+   ],
+   "avg CLV (pts)": 0.2
+  },
+  "Points": {
+   "bets": 350,
+   "win %": 52.0,
+   "break-even win %": 53.7,
+   "ROI %": -3.2,
+   "ROI 95% range %": [
+    -12.6,
+    5.9
+   ],
+   "avg CLV (pts)": 0.31
+  },
+  "Pts+Ast": {
+   "bets": 229,
+   "win %": 51.1,
+   "break-even win %": 54.2,
+   "ROI %": -5.6,
+   "ROI 95% range %": [
+    -18.3,
+    6.3
+   ],
+   "avg CLV (pts)": -0.04
+  },
+  "Pts+Reb": {
+   "bets": 287,
+   "win %": 55.1,
+   "break-even win %": 54.2,
+   "ROI %": 1.6,
+   "ROI 95% range %": [
+    -9.0,
+    12.4
+   ],
+   "avg CLV (pts)": 0.14
+  },
+  "Pts+Reb+Ast": {
+   "bets": 225,
+   "win %": 52.4,
+   "break-even win %": 54.4,
+   "ROI %": -3.4,
+   "ROI 95% range %": [
+    -16.2,
+    7.9
+   ],
+   "avg CLV (pts)": 0.02
+  },
+  "Reb+Ast": {
+   "bets": 234,
+   "win %": 47.9,
+   "break-even win %": 52.6,
+   "ROI %": -9.5,
+   "ROI 95% range %": [
+    -23.4,
+    4.3
+   ],
+   "avg CLV (pts)": 0.3
+  },
+  "Rebounds": {
+   "bets": 279,
+   "win %": 56.6,
+   "break-even win %": 52.9,
+   "ROI %": 7.6,
+   "ROI 95% range %": [
+    -3.2,
+    17.8
+   ],
+   "avg CLV (pts)": -0.07
+  },
+  "Threes": {
+   "bets": 210,
+   "win %": 57.1,
+   "break-even win %": 52.9,
+   "ROI %": 10.5,
+   "ROI 95% range %": [
+    -3.2,
+    22.7
+   ],
+   "avg CLV (pts)": 0.13
+  }
+ },
+ "by side (gap 5+)": {
+  "Over": {
+   "bets": 567,
+   "win %": 49.7,
+   "break-even win %": 52.7,
+   "ROI %": -4.6,
+   "ROI 95% range %": [
+    -15.7,
+    5.7
+   ],
+   "avg CLV (pts)": 0.06
+  },
+  "Under": {
+   "bets": 1488,
+   "win %": 55.0,
+   "break-even win %": 53.4,
+   "ROI %": 3.4,
+   "ROI 95% range %": [
+    -5.1,
+    11.0
+   ],
+   "avg CLV (pts)": 0.16
+  }
+ },
+ "by week (top 10 per game)": {
+  "2026-11-02/2026-11-08": {
+   "bets": 115,
+   "win %": 53.9,
+   "break-even win %": 53.2,
+   "ROI %": 0.9,
+   "ROI 95% range %": [
+    -17.0,
+    20.4
+   ],
+   "avg CLV (pts)": 0.02
+  },
+  "2026-11-09/2026-11-15": {
+   "bets": 192,
+   "win %": 57.8,
+   "break-even win %": 51.9,
+   "ROI %": 12.1,
+   "ROI 95% range %": [
+    -3.6,
+    28.9
+   ],
+   "avg CLV (pts)": 0.25
+  },
+  "2026-11-16/2026-11-22": {
+   "bets": 208,
+   "win %": 49.5,
+   "break-even win %": 52.9,
+   "ROI %": -5.1,
+   "ROI 95% range %": [
+    -26.8,
+    17.8
+   ],
+   "avg CLV (pts)": 0.04
+  },
+  "2026-11-23/2026-11-29": {
+   "bets": 356,
+   "win %": 53.9,
+   "break-even win %": 51.7,
+   "ROI %": 5.1,
+   "ROI 95% range %": [
+    -10.3,
+    19.4
+   ],
+   "avg CLV (pts)": 0.19
+  },
+  "2026-11-30/2026-12-06": {
+   "bets": 10,
+   "win %": 90.0,
+   "break-even win %": 54.8,
+   "ROI %": 63.7,
+   "ROI 95% range %": [
+    63.7,
+    63.7
+   ],
+   "avg CLV (pts)": 2.08
+  }
+ },
+ "always under ROI %": -1.1,
+ "always over ROI %": -13.6,
+ "calibration (gap 5+): model chance vs actual win rate": [
+  {
+   "b": "(0.5, 0.6]",
+   "n": 831,
+   "won": 0.513
+  },
+  {
+   "b": "(0.6, 0.65]",
+   "n": 592,
+   "won": 0.522
+  },
+  {
+   "b": "(0.65, 0.7]",
+   "n": 332,
+   "won": 0.569
+  },
+  {
+   "b": "(0.7, 0.75]",
+   "n": 136,
+   "won": 0.551
+  },
+  {
+   "b": "(0.75, 1.0]",
+   "n": 129,
+   "won": 0.674
+  }
+ ],
+ "upgrade accuracy (Brier, test period)": {
+  "model alone": 0.2546,
+  "blended": 0.2489,
+  "Stoiximan": 0.2507
+ },
+ "note": "NCAA is a paper trial: the backtest is positive but not yet proven (95 games, and the likely range still includes losing). The blend was tuned on games before 21 November and tested on the 47 games after. ESPN publishes almost no college injury news, so a player counts as available if he played in one of his team's last three games.",
+ "limits": "Limits: one bookmaker and four weeks of one season; the paper log decides whether NCAA stays.",
+ "upgrade test (tuned before Nov 21, tested Nov 21 - 30)": {
+  "Model alone, top 10 per game": {
+   "bets": 445,
+   "win %": 53.7,
+   "needed %": 52.1,
+   "ROI %": 4.0,
+   "range": [
+    -10.6,
+    17.4
+   ]
+  },
+  "Blended, top 10 per game, 1 line per player (the paper strategy)": {
+   "bets": 180,
+   "win %": 55.6,
+   "needed %": 49.7,
+   "ROI %": 13.7,
+   "range": [
+    -1.8,
+    28.4
+   ]
+  },
+  "Blended, every gap of 5+": {
+   "bets": 496,
+   "win %": 55.2,
+   "needed %": 51.9,
+   "ROI %": 7.4,
+   "range": [
+    -8.3,
+    23.4
+   ]
+  }
+ },
+ "upgrade_lede": "On its own the college model was less accurate than Stoiximan. The blend was tuned on games before 21 November and tested only on the 47 games after it."
+}

@@ -1,4 +1,4 @@
-name: Props model (EuroLeague + NBA)
+name: Props model (EuroLeague + NBA + NCAA)
 
 on:
   # Runs are started on time by cron-job.org (Europe/Athens), which calls GitHub's workflow_dispatch API:
@@ -46,6 +46,7 @@ jobs:
             engine/basketball.db
             engine/dbs
             engine/nba/nba.db
+            engine/ncaa/ncaa.db
           key: data-${{ github.run_id }}
           restore-keys: data-
 
@@ -54,7 +55,9 @@ jobs:
         run: tar -xJf data/seed/data_seed.tar.xz -C engine
 
       - name: NBA database (first run, or a cache saved before the NBA was added)
-        run: test -f engine/nba/nba.db || tar -xJf data/seed/nba_seed.tar.xz -C engine/nba
+        run: |
+          test -f engine/nba/nba.db || tar -xJf data/seed/nba_seed.tar.xz -C engine/nba
+          test -f engine/ncaa/ncaa.db || tar -xJf data/seed/ncaa_seed.tar.xz -C engine/ncaa
 
       - name: Point /home/claude at the engine (scripts use that path)
         run: sudo ln -sfn "$GITHUB_WORKSPACE/engine" /home/claude
@@ -89,6 +92,7 @@ jobs:
             engine/basketball.db
             engine/dbs
             engine/nba/nba.db
+            engine/ncaa/ncaa.db
           key: data-${{ github.run_id }}
 
       - name: Commit results (triggers the Vercel rebuild)

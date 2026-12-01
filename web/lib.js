@@ -5,7 +5,10 @@ import updated from "@/data/updated_at.json";
 import nbaSlate from "@/data/nba_slate.json";
 import nbaResults from "@/data/nba_results.json";
 import nbaBacktest from "@/data/nba_backtest.json";
-export { slate, results, backtest, updated, nbaSlate, nbaResults, nbaBacktest };
+import ncaaSlate from "@/data/ncaa_slate.json";
+import ncaaResults from "@/data/ncaa_results.json";
+import ncaaBacktest from "@/data/ncaa_backtest.json";
+export { slate, results, backtest, updated, nbaSlate, nbaResults, nbaBacktest, ncaaSlate, ncaaResults, ncaaBacktest };
 export const pct = (x) => (x == null ? "–" : `${Math.round(100 * x)}%`);
 export const gap = (x) => (x == null ? "–" : `${x >= 0 ? "+" : "−"}${Math.abs(Math.round(100 * x))}`);
 export const ev = (x) => (x == null ? "–" : `${x >= 0 ? "+" : "−"}${Math.abs(Math.round(100 * x))}%`);
@@ -19,4 +22,5 @@ export const stamp = (iso) => (iso ? new Date(iso).toLocaleString("en-GB", { wee
 export const LEAGUES = {
   el: { base: "", name: "EuroLeague", slate, results, backtest },
   nba: { base: "/nba", name: "NBA", slate: nbaSlate, results: nbaResults, backtest: nbaBacktest },
+  ncaa: { base: "/ncaa", name: "NCAA", slate: ncaaSlate, results: ncaaResults, backtest: ncaaBacktest },
 };
