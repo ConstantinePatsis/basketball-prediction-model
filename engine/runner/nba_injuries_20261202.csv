@@ -1,4 +1,5 @@
 event_id,team,athlete_id,player,status,detail
+401910068,CLE,4702134,Norchad Omier,OUT,Out
 401910068,CLE,5106268,Nae'Qwan Tomlin,OUT,Out
 401910068,CLE,4432158,Evan Mobley,OUT,Out
 401910068,IND,2530530,T.J. McConnell,GTD,Day-To-Day
@@ -24,16 +25,16 @@ event_id,team,athlete_id,player,status,detail
 401910071,CHI,5044385,Leonard Miller,GTD,Day-To-Day
 401910071,CHI,2595516,Norman Powell,OUT,Out
 401910071,CHI,5095151,Caleb Wilson,OUT,Out
-401910071,NY,2528426,Jordan Clarkson,GTD,Day-To-Day
+401910071,NY,3062679,Josh Hart,OUT,Out
+401910071,NY,2528426,Jordan Clarkson,OUT,Out
 401910071,NY,6585,Andre Drummond,OUT,Out
-401910071,NY,3062679,Josh Hart,GTD,Day-To-Day
-401910072,HOU,2991230,Fred VanVleet,GTD,Day-To-Day
-401910072,HOU,4592857,Isaiah Crawford,GTD,Day-To-Day
+401910072,HOU,4592857,Isaiah Crawford,OUT,Out
+401910072,HOU,2991230,Fred VanVleet,OUT,Out
 401910072,TOR,5149115,Allen Graves,GTD,Day-To-Day
 401910072,TOR,6450,Kawhi Leonard,OUT,Out
 401910072,TOR,4395625,RJ Barrett,OUT,Out
 401910073,PHX,4701232,Mark Williams,OUT,Out
-401910073,LAC,5108024,Yanic Konan Niederhauser,GTD,Day-To-Day
+401910073,LAC,5108024,Yanic Konan Niederhauser,OUT,Out
 401910073,LAC,6580,Bradley Beal,OUT,Out
 401910073,LAC,4396818,Jordan Miller,OUT,Out
 401910075,GS,4997536,Gui Santos,GTD,Day-To-Day
