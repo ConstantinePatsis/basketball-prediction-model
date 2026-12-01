@@ -106,6 +106,14 @@ def slate():
     return {"date": files[-1][-12:-4], "games": games}
 
 
+def clv_summary(l):
+    c = pd.to_numeric(l.get("clv", pd.Series(dtype=float)), errors="coerce").dropna()
+    if len(c) == 0:
+        return {}
+    return {"n": int(len(c)), "avg_pts": round(100 * float(c.mean()), 2), "up_pct": round(100 * float((c > 0).mean())),
+            "down_pct": round(100 * float((c < 0).mean()))}
+
+
 def results():
     f = RUN + "nba_paper_log.csv"
     if not os.path.exists(f):
@@ -141,7 +149,7 @@ def results():
             "by_side": {k.title(): summ(v) for k, v in st.groupby("bet_side")},
             "by_edge": {k: summ(v) for k, v in st.groupby(pd.cut(st.edge, [0, .1, .2, 1], labels=["5-10", "10-20", "20+"]), observed=True)},
             "cumulative": [{"date": "start", "profit_eur": 0.0}] + [{"date": str(d), "profit_eur": round(float(v), 2)} for d, v in daily.items()],
-            "accuracy": acc,
+            "accuracy": acc, "clv": clv_summary(l[l.bet_side.isin(["OVER", "UNDER"])]),
             "recent": X.records(recent[["tipoff", "game", "player", "team", "stat_label", "line", "side", "bet_odds", "actual",
                                         "result", "profit_eur", "edge"]])}
 

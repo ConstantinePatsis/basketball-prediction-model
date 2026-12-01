@@ -34,6 +34,7 @@ export default function ResultsView({ lg }) {
       <div className="stat"><strong>{o.roi_pct ?? "–"}%</strong><span>return per pick</span></div>
       <div className="stat"><strong>{a.brier_model ?? "–"}</strong><span>model accuracy score vs Stoiximan's {a.brier_stoiximan ?? "–"} (lower is better)</span></div>
     </div>
+    {results.clv?.n > 0 && <div className="note">Closing-line check ({results.clv.n} picks): between the moment a pick was logged and tip-off, Stoiximan's price moved toward the pick {results.clv.up_pct}% of the time and away from it {results.clv.down_pct}% (average {results.clv.avg_pts > 0 ? "+" : ""}{results.clv.avg_pts} points). Traders read a market that keeps moving your way as the strongest sign of a real edge.</div>}
     <div className="note">{o.bets < 300 ? `${o.bets} graded picks is still a small sample; a few hundred are needed before the numbers mean much.` : "The sample is getting meaningful. Watch the trend, not single nights."}{results.pending ? ` ${results.pending} picks are waiting for their games.` : ""}</div>
     <h2>Paper profit over time</h2><div className="stat"><Chart points={results.cumulative} /></div>
     <Split title="By size of the gap (points)" rows={results.by_edge} />

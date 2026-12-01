@@ -66,6 +66,25 @@ def main_lines(fixtures):
     return L.sort_values("gap").groupby(["player", "stat"]).head(1).drop(columns="gap")
 
 
+def remember_players(fixtures, league):
+    """fixture -> player name/ID list, so closing prices can be looked up after the game (closing.py)"""
+    rows = []
+    for fx in fixtures:
+        for m, v in fx.get("bookmakerOdds", {}).get("stoiximan", {}).get("markets", {}).items():
+            for o in v.get("outcomes", {}).values():
+                for pid, x in o.get("players", {}).items():
+                    if x.get("playerName"):
+                        rows.append({"league": league, "fixtureId": fx["fixtureId"], "startTime": fx["startTime"],
+                                     "player_name": x["playerName"], "player_oid": pid})
+    if not rows:
+        return
+    f = f"{ODDS}/fixture_players.csv"
+    new = pd.DataFrame(rows).drop_duplicates(["fixtureId", "player_oid"])
+    if os.path.exists(f):
+        new = pd.concat([pd.read_csv(f, dtype=str), new.astype(str)]).drop_duplicates(["fixtureId", "player_oid"])
+    new.to_csv(f, index=False)
+
+
 def picks():
     now = datetime.now(timezone.utc)
     r = requests.get("https://api.oddspapi.io/v4/odds-by-tournaments",
@@ -77,6 +96,7 @@ def picks():
     if not soon:
         return False
     json.dump(soon, open(f"{ODDS}/live_today.json", "w"))
+    remember_players(soon, "el")
     L = main_lines(soon)
     if L.empty:
         print("No player props posted yet.")
@@ -117,6 +137,7 @@ def nba_picks():
     if not soon:
         return False
     json.dump(soon, open(f"{ODDS}/nba_live_today.json", "w"))
+    remember_players(soon, "nba")
     sh([sys.executable, "collect_nba.py", "2026", "2026"], NBA)
     if not sh([sys.executable, "predict_nba.py", f"{ODDS}/nba_live_today.json"], NBA):
         return False
@@ -129,11 +150,13 @@ def nba_picks():
 def nba_grade():
     sh([sys.executable, "collect_nba.py", "2026", "2026"], NBA)
     sh([sys.executable, "nba_paper.py", "grade"], NBA)
+    sh([sys.executable, "closing.py", "nba"], RUN)
 
 
 def grade():
     sh([sys.executable, "collect_euroleague.py", "--start", "2026", "--end", "2026"], BASE)
     sh([sys.executable, "paper_trade.py", "grade"], RUN)
+    sh([sys.executable, "closing.py", "el"], RUN)
 
 
 if __name__ == "__main__":
