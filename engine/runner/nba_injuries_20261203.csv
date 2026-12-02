@@ -1,6 +1,6 @@
 event_id,team,athlete_id,player,status,detail
-401910076,DET,4432166,Cade Cunningham,OUT,Out
 401910076,DET,4433621,Jalen Duren,OUT,Out
+401910076,DET,4432166,Cade Cunningham,OUT,Out
 401910076,DET,4278562,Paul Reed,GTD,Day-To-Day
 401910076,DET,4066372,Kevin Huerter,GTD,Day-To-Day
 401910076,DET,5258459,Ebuka Okorie,OUT,Out
@@ -64,12 +64,16 @@ event_id,team,athlete_id,player,status,detail
 401910088,TOR,4433134,Scottie Barnes,GTD,Day-To-Day
 401910088,TOR,6450,Kawhi Leonard,OUT,Out
 401910088,TOR,4395625,RJ Barrett,OUT,Out
+401910083,PHX,4437244,Jalen Green,GTD,Day-To-Day
 401910083,PHX,4701232,Mark Williams,OUT,Out
 401910083,SAC,3064440,Zach LaVine,OUT,Out
 401910083,SAC,3907387,Ben Simmons,OUT,Out
-401910084,LAC,5108024,Yanic Konan Niederhauser,GTD,Day-To-Day
+401910084,LAC,5108024,Yanic Konan Niederhauser,OUT,Out
+401910084,LAC,4066648,Rui Hachimura,GTD,Day-To-Day
+401910084,LAC,3913176,Brandon Ingram,OUT,Out
 401910084,LAC,6580,Bradley Beal,OUT,Out
 401910084,LAC,4396818,Jordan Miller,OUT,Out
+401910084,MIN,3032976,Rudy Gobert,GTD,Day-To-Day
 401910084,MIN,4432816,LaMelo Ball,OUT,Out
 401910084,MIN,4432247,Jaylen Clark,OUT,Out
 401910084,MIN,3934673,Donte DiVincenzo,OUT,Out
