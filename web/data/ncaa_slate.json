@@ -21,14 +21,14 @@
      "stat_label": "Assists",
      "line": 1.5,
      "side": "UNDER",
-     "odds": 2.27,
-     "over_odds": 1.57,
-     "under_odds": 2.27,
-     "model_p": 0.5067999999999999,
-     "book_p": 0.40890000000000004,
-     "edge": 0.09789999999999988,
-     "ev": 0.1504359999999998,
-     "tier": "Lean",
+     "odds": 2.3,
+     "over_odds": 1.55,
+     "under_odds": 2.3,
+     "model_p": 0.5043,
+     "book_p": 0.40259999999999996,
+     "edge": 0.10170000000000001,
+     "ev": 0.15988999999999987,
+     "tier": "Good",
      "model_mean": 1.48,
      "expected_minutes": 28.4,
      "min_low": 22.0,
@@ -102,7 +102,7 @@
       "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
       "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 9 games (average 0.9).",
       "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
-      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 51%. Gap +10 points, expected return +15% per bet at 2.27."
+      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 50%. Gap +10 points, expected return +16% per bet at 2.30."
      ]
     },
     {
@@ -112,13 +112,13 @@
      "stat_label": "Reb+Ast",
      "line": 9.5,
      "side": "UNDER",
-     "odds": 2.05,
-     "over_odds": 1.67,
-     "under_odds": 2.05,
-     "model_p": 0.531,
-     "book_p": 0.44889999999999997,
-     "edge": 0.08210000000000006,
-     "ev": 0.0885499999999999,
+     "odds": 1.98,
+     "over_odds": 1.7,
+     "under_odds": 1.98,
+     "model_p": 0.536,
+     "book_p": 0.46199999999999997,
+     "edge": 0.07400000000000007,
+     "ev": 0.06128,
      "tier": "Lean",
      "model_mean": 8.68,
      "expected_minutes": 28.4,
@@ -193,32 +193,32 @@
       "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
       "Recent form: under 9.5 in 3 of his last 5 and 7 of his last 9 games (average 7.4).",
       "Matchup: Western Illinois Leathernecks allow 43.5 rebounds + assists per game to opponents, rank 464 of 639 (about average).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 53%. Gap +8 points, expected return +9% per bet at 2.05."
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 54%. Gap +7 points, expected return +6% per bet at 1.98."
      ]
     },
     {
-     "player": "Aiden Sherrell",
+     "player": "Darren Harris",
      "team": "IU",
      "stat": "fg3m",
      "stat_label": "Threes",
-     "line": 0.5,
+     "line": 1.5,
      "side": "UNDER",
-     "odds": 2.57,
-     "over_odds": 1.45,
-     "under_odds": 2.57,
-     "model_p": 0.4232,
-     "book_p": 0.3607,
-     "edge": 0.0625,
-     "ev": 0.08762399999999992,
+     "odds": 2.27,
+     "over_odds": 1.57,
+     "under_odds": 2.27,
+     "model_p": 0.47550000000000003,
+     "book_p": 0.40890000000000004,
+     "edge": 0.06659999999999999,
+     "ev": 0.07938500000000004,
      "tier": "Lean",
-     "model_mean": 1.12,
-     "expected_minutes": 28.4,
-     "min_low": 22.0,
-     "min_high": 34.4,
+     "model_mean": 1.9,
+     "expected_minutes": 29.7,
+     "min_low": 21.6,
+     "min_high": 34.7,
      "status": "AVAILABLE",
      "pick": true,
-     "logged": false,
-     "hit_l5": 2,
+     "logged": true,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 9,
@@ -228,81 +228,81 @@
        "date": "02 Dec",
        "opp": "RUTG",
        "value": 1.0,
-       "min": 33.0
+       "min": 28.0
       },
       {
        "date": "27 Nov",
        "opp": "BGSU",
-       "value": 2.0,
-       "min": 25.0
+       "value": 3.0,
+       "min": 18.0
       },
       {
        "date": "25 Nov",
        "opp": "JAX",
-       "value": 0.0,
-       "min": 30.0
+       "value": 2.0,
+       "min": 32.0
       },
       {
        "date": "21 Nov",
        "opp": "UK",
-       "value": 4.0,
-       "min": 33.0
+       "value": 2.0,
+       "min": 34.0
       },
       {
        "date": "18 Nov",
        "opp": "ARK",
-       "value": 0.0,
-       "min": 25.0
+       "value": 2.0,
+       "min": 34.0
       },
       {
        "date": "12 Nov",
        "opp": "TNTC",
        "value": 1.0,
-       "min": 30.0
+       "min": 27.0
       },
       {
        "date": "09 Nov",
        "opp": "SYR",
        "value": 2.0,
-       "min": 18.0
+       "min": 31.0
       },
       {
        "date": "05 Nov",
        "opp": "BELL",
-       "value": 1.0,
-       "min": 23.0
+       "value": 5.0,
+       "min": 22.0
       },
       {
        "date": "03 Nov",
        "opp": "EIU",
        "value": 0.0,
-       "min": 25.0
+       "min": 23.0
       }
      ],
      "reasons": [
-      "The model expects 1.1 threes against a line of 0.5 (+0.6).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 3 of his last 9 games (average 1.2).",
+      "The model expects 1.9 threes against a line of 1.5 (+0.4).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 9 games (average 2.0).",
       "Matchup: Western Illinois Leathernecks allow 4.8 threes per game to opponents, rank 625 of 639 (about average).",
-      "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 42%. Gap +6 points, expected return +9% per bet at 2.57."
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 48%. Gap +7 points, expected return +8% per bet at 2.27."
      ]
     },
     {
      "player": "Markus Burton",
      "team": "IU",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 19.5,
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 14.5,
      "side": "UNDER",
-     "odds": 1.87,
+     "odds": 1.91,
      "over_odds": 1.8,
-     "under_odds": 1.87,
-     "model_p": 0.5447,
-     "book_p": 0.49050000000000005,
-     "edge": 0.054199999999999915,
-     "ev": 0.018588999999999967,
+     "under_odds": 1.91,
+     "model_p": 0.5478000000000001,
+     "book_p": 0.48519999999999996,
+     "edge": 0.0626000000000001,
+     "ev": 0.04629800000000017,
      "tier": "Lean",
-     "model_mean": 18.22,
+     "model_mean": 13.52,
      "expected_minutes": 27.2,
      "min_low": 20.4,
      "min_high": 33.4,
@@ -312,97 +312,6 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 461,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 18.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 16.0,
-       "min": 23.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 20.0,
-       "min": 24.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 21.0,
-       "min": 28.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 12.0,
-       "min": 28.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 19.0,
-       "min": 24.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 24.0,
-       "min": 32.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 6.0,
-       "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 24.0,
-       "min": 24.0
-      }
-     ],
-     "reasons": [
-      "The model expects 18.2 points + assists against a line of 19.5 (-1.3).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 9 games (average 17.8).",
-      "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.87."
-     ]
-    },
-    {
-     "player": "Markus Burton",
-     "team": "IU",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 13.5,
-     "side": "UNDER",
-     "odds": 1.95,
-     "over_odds": 1.75,
-     "under_odds": 1.95,
-     "model_p": 0.5255000000000001,
-     "book_p": 0.473,
-     "edge": 0.0525000000000001,
-     "ev": 0.024725000000000108,
-     "tier": "Lean",
-     "model_mean": 13.52,
-     "expected_minutes": 27.2,
-     "min_low": 20.4,
-     "min_high": 33.4,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
      "n_l10": 9,
      "opp_rank": 473,
      "logs": [
@@ -462,11 +371,102 @@
       }
      ],
      "reasons": [
-      "The model expects 13.5 points against a line of 13.5 (+0.0).",
+      "The model expects 13.5 points against a line of 14.5 (-1.0).",
       "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 9 games (average 13.2).",
+      "Recent form: under 14.5 in 3 of his last 5 and 5 of his last 9 games (average 13.2).",
       "Matchup: Western Illinois Leathernecks allow 71.1 points per game to opponents, rank 473 of 639 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.95."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +6 points, expected return +5% per bet at 1.91."
+     ]
+    },
+    {
+     "player": "Markus Burton",
+     "team": "IU",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 17.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5417000000000001,
+     "book_p": 0.49050000000000005,
+     "edge": 0.05120000000000002,
+     "ev": 0.012979000000000296,
+     "tier": "Lean",
+     "model_mean": 16.16,
+     "expected_minutes": 27.2,
+     "min_low": 20.4,
+     "min_high": 33.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 478,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 19.0,
+       "min": 31.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 14.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 16.0,
+       "min": 24.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 16.0,
+       "min": 28.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 10.0,
+       "min": 28.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 14.0,
+       "min": 24.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 23.0,
+       "min": 32.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 4.0,
+       "min": 25.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 21.0,
+       "min": 24.0
+      }
+     ],
+     "reasons": [
+      "The model expects 16.2 points + rebounds against a line of 17.5 (-1.3).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
+      "Recent form: under 17.5 in 4 of his last 5 and 6 of his last 9 games (average 15.2).",
+      "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +1% per bet at 1.87."
      ]
     },
     {
@@ -476,20 +476,20 @@
      "stat_label": "Rebounds",
      "line": 2.5,
      "side": "UNDER",
-     "odds": 2.02,
-     "over_odds": 1.7,
-     "under_odds": 2.02,
-     "model_p": 0.5093,
-     "book_p": 0.45699999999999996,
-     "edge": 0.05230000000000001,
-     "ev": 0.02878599999999998,
-     "tier": "Lean",
+     "odds": 2.0,
+     "over_odds": 1.72,
+     "under_odds": 2.0,
+     "model_p": 0.5114000000000001,
+     "book_p": 0.46240000000000003,
+     "edge": 0.049000000000000044,
+     "ev": 0.022800000000000153,
+     "tier": "",
      "model_mean": 2.65,
      "expected_minutes": 27.2,
      "min_low": 20.4,
      "min_high": 33.4,
      "status": "AVAILABLE",
-     "pick": true,
+     "pick": false,
      "logged": true,
      "hit_l5": 5,
      "n_l5": 5,
@@ -557,462 +557,98 @@
       "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
       "Recent form: under 2.5 in 5 of his last 5 and 8 of his last 9 games (average 2.0).",
       "Matchup: Western Illinois Leathernecks allow 29.8 rebounds per game to opponents, rank 496 of 639 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +5 points, expected return +3% per bet at 2.02."
-     ]
-    },
-    {
-     "player": "Darren Harris",
-     "team": "IU",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 1.5,
-     "side": "UNDER",
-     "odds": 2.0,
-     "over_odds": 1.72,
-     "under_odds": 2.0,
-     "model_p": 0.5121,
-     "book_p": 0.46240000000000003,
-     "edge": 0.049699999999999966,
-     "ev": 0.0242,
-     "tier": "",
-     "model_mean": 1.67,
-     "expected_minutes": 29.7,
-     "min_low": 21.6,
-     "min_high": 34.7,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 404,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 1.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 1.0,
-       "min": 18.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 4.0,
-       "min": 32.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 0.0,
-       "min": 34.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 2.0,
-       "min": 34.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 2.0,
-       "min": 27.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 3.0,
-       "min": 31.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 0.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 1.0,
-       "min": 23.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.6).",
-      "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +5 points, expected return +2% per bet at 2.00."
      ]
     },
     {
-     "player": "Darren Harris",
+     "player": "Markus Burton",
      "team": "IU",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 1.5,
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 22.5,
      "side": "UNDER",
-     "odds": 2.12,
-     "over_odds": 1.65,
-     "under_odds": 2.12,
-     "model_p": 0.4868,
-     "book_p": 0.4377,
-     "edge": 0.04910000000000003,
-     "ev": 0.032016000000000044,
+     "odds": 1.85,
+     "over_odds": 1.83,
+     "under_odds": 1.85,
+     "model_p": 0.5461,
+     "book_p": 0.49729999999999996,
+     "edge": 0.048800000000000066,
+     "ev": 0.0102850000000001,
      "tier": "",
-     "model_mean": 1.9,
-     "expected_minutes": 29.7,
-     "min_low": 21.6,
-     "min_high": 34.7,
+     "model_mean": 20.86,
+     "expected_minutes": 27.2,
+     "min_low": 20.4,
+     "min_high": 33.4,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 7,
      "n_l10": 9,
-     "opp_rank": 625,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 1.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 3.0,
-       "min": 18.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 2.0,
-       "min": 32.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 2.0,
-       "min": 34.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 2.0,
-       "min": 34.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 1.0,
-       "min": 27.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 2.0,
-       "min": 31.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 5.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 0.0,
-       "min": 23.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.9 threes against a line of 1.5 (+0.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 9 games (average 2.0).",
-      "Matchup: Western Illinois Leathernecks allow 4.8 threes per game to opponents, rank 625 of 639 (about average).",
-      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +3% per bet at 2.12."
-     ]
-    },
-    {
-     "player": "Aiden Sherrell",
-     "team": "IU",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 21.5,
-     "side": "UNDER",
-     "odds": 1.91,
-     "over_odds": 1.75,
-     "under_odds": 1.91,
-     "model_p": 0.5217,
-     "book_p": 0.47809999999999997,
-     "edge": 0.04360000000000008,
-     "ev": -0.0035529999999999173,
-     "tier": "",
-     "model_mean": 21.25,
-     "expected_minutes": 28.4,
-     "min_low": 22.0,
-     "min_high": 34.4,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "opp_rank": 467,
      "logs": [
       {
        "date": "02 Dec",
        "opp": "RUTG",
        "value": 20.0,
-       "min": 33.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 25.0,
-       "min": 25.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 18.0,
-       "min": 30.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 23.0,
-       "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 23.0,
-       "min": 25.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 19.0,
-       "min": 30.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 7.0,
-       "min": 18.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 18.0,
-       "min": 23.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 15.0,
-       "min": 25.0
-      }
-     ],
-     "reasons": [
-      "The model expects 21.2 points + rebounds against a line of 21.5 (-0.2).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 21.5 in 2 of his last 5 and 6 of his last 9 games (average 18.7).",
-      "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -0% per bet at 1.91."
-     ]
-    },
-    {
-     "player": "Markus Burton",
-     "team": "IU",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 5.5,
-     "side": "UNDER",
-     "odds": 1.67,
-     "over_odds": 2.07,
-     "under_odds": 1.67,
-     "model_p": 0.5918,
-     "book_p": 0.5535,
-     "edge": 0.0383,
-     "ev": -0.011694000000000093,
-     "tier": "",
-     "model_mean": 4.7,
-     "expected_minutes": 27.2,
-     "min_low": 20.4,
-     "min_high": 33.4,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 404,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 1.0,
        "min": 31.0
       },
       {
        "date": "27 Nov",
        "opp": "BGSU",
-       "value": 4.0,
+       "value": 18.0,
        "min": 23.0
       },
       {
        "date": "25 Nov",
        "opp": "JAX",
-       "value": 6.0,
+       "value": 22.0,
        "min": 24.0
       },
       {
        "date": "21 Nov",
        "opp": "UK",
-       "value": 6.0,
+       "value": 22.0,
        "min": 28.0
       },
       {
        "date": "18 Nov",
        "opp": "ARK",
-       "value": 4.0,
+       "value": 14.0,
        "min": 28.0
       },
       {
        "date": "12 Nov",
        "opp": "TNTC",
-       "value": 7.0,
-       "min": 24.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 4.0,
-       "min": 32.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 4.0,
-       "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 5.0,
-       "min": 24.0
-      }
-     ],
-     "reasons": [
-      "The model expects 4.7 assists against a line of 5.5 (-0.8).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 9 games (average 4.6).",
-      "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
-      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 59%. Gap +4 points, expected return -1% per bet at 1.67."
-     ]
-    },
-    {
-     "player": "Markus Burton",
-     "team": "IU",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 16.5,
-     "side": "UNDER",
-     "odds": 1.85,
-     "over_odds": 1.83,
-     "under_odds": 1.85,
-     "model_p": 0.5328999999999999,
-     "book_p": 0.49729999999999996,
-     "edge": 0.035599999999999965,
-     "ev": -0.01413500000000012,
-     "tier": "",
-     "model_mean": 16.16,
-     "expected_minutes": 27.2,
-     "min_low": 20.4,
-     "min_high": 33.4,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 478,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 19.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 14.0,
-       "min": 23.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 16.0,
-       "min": 24.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 16.0,
-       "min": 28.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 10.0,
-       "min": 28.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 14.0,
-       "min": 24.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 23.0,
-       "min": 32.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 4.0,
-       "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
        "value": 21.0,
        "min": 24.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 27.0,
+       "min": 32.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 8.0,
+       "min": 25.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 26.0,
+       "min": 24.0
       }
      ],
      "reasons": [
-      "The model expects 16.2 points + rebounds against a line of 16.5 (-0.3).",
+      "The model expects 20.9 points + rebounds + assists against a line of 22.5 (-1.6).",
       "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 16.5 in 4 of his last 5 and 6 of his last 9 games (average 15.2).",
-      "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +4 points, expected return -1% per bet at 1.85."
+      "Recent form: under 22.5 in 5 of his last 5 and 7 of his last 9 games (average 19.8).",
+      "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +1% per bet at 1.85."
      ]
     },
     {
@@ -1022,13 +658,13 @@
      "stat_label": "Pts+Reb+Ast",
      "line": 23.5,
      "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.5439,
-     "book_p": 0.5095000000000001,
-     "edge": 0.034399999999999986,
-     "ev": -0.020979999999999888,
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5366,
+     "book_p": 0.49050000000000005,
+     "edge": 0.04609999999999992,
+     "ev": 0.003441999999999945,
      "tier": "",
      "model_mean": 22.73,
      "expected_minutes": 28.4,
@@ -1103,7 +739,7 @@
       "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
       "Recent form: under 23.5 in 2 of his last 5 and 6 of his last 9 games (average 19.6).",
       "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.80."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +0% per bet at 1.87."
      ]
     },
     {
@@ -1113,13 +749,13 @@
      "stat_label": "Pts+Ast",
      "line": 15.5,
      "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5363,
-     "book_p": 0.5041,
-     "edge": 0.032200000000000006,
-     "ev": -0.02393400000000001,
+     "odds": 1.88,
+     "over_odds": 1.78,
+     "under_odds": 1.88,
+     "model_p": 0.5296000000000001,
+     "book_p": 0.48629999999999995,
+     "edge": 0.043300000000000116,
+     "ev": -0.0043519999999999115,
      "tier": "",
      "model_mean": 15.53,
      "expected_minutes": 28.4,
@@ -1194,98 +830,280 @@
       "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
       "Recent form: under 15.5 in 2 of his last 5 and 6 of his last 9 games (average 13.0).",
       "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.82."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.88."
      ]
     },
     {
      "player": "Markus Burton",
      "team": "IU",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 21.5,
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 20.5,
      "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.9,
-     "under_odds": 1.78,
-     "model_p": 0.5465,
-     "book_p": 0.5163,
-     "edge": 0.030200000000000005,
-     "ev": -0.027229999999999976,
+     "odds": 1.75,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.5657,
+     "book_p": 0.5245,
+     "edge": 0.041200000000000014,
+     "ev": -0.010025000000000062,
      "tier": "",
-     "model_mean": 20.86,
+     "model_mean": 18.22,
      "expected_minutes": 27.2,
      "min_low": 20.4,
      "min_high": 33.4,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 9,
-     "opp_rank": 467,
+     "opp_rank": 461,
      "logs": [
       {
        "date": "02 Dec",
        "opp": "RUTG",
-       "value": 20.0,
+       "value": 18.0,
        "min": 31.0
       },
       {
        "date": "27 Nov",
        "opp": "BGSU",
-       "value": 18.0,
+       "value": 16.0,
        "min": 23.0
       },
       {
        "date": "25 Nov",
        "opp": "JAX",
-       "value": 22.0,
+       "value": 20.0,
        "min": 24.0
       },
       {
        "date": "21 Nov",
        "opp": "UK",
-       "value": 22.0,
+       "value": 21.0,
        "min": 28.0
       },
       {
        "date": "18 Nov",
        "opp": "ARK",
-       "value": 14.0,
+       "value": 12.0,
        "min": 28.0
       },
       {
        "date": "12 Nov",
        "opp": "TNTC",
-       "value": 21.0,
+       "value": 19.0,
        "min": 24.0
       },
       {
        "date": "09 Nov",
        "opp": "SYR",
-       "value": 27.0,
+       "value": 24.0,
        "min": 32.0
       },
       {
        "date": "05 Nov",
        "opp": "BELL",
-       "value": 8.0,
+       "value": 6.0,
        "min": 25.0
       },
       {
        "date": "03 Nov",
        "opp": "EIU",
-       "value": 26.0,
+       "value": 24.0,
        "min": 24.0
       }
      ],
      "reasons": [
-      "The model expects 20.9 points + rebounds + assists against a line of 21.5 (-0.6).",
+      "The model expects 18.2 points + assists against a line of 20.5 (-2.3).",
       "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 5 of his last 9 games (average 19.8).",
-      "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +3 points, expected return -3% per bet at 1.78."
+      "Recent form: under 20.5 in 4 of his last 5 and 6 of his last 9 games (average 17.8).",
+      "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +4 points, expected return -1% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Aiden Sherrell",
+     "team": "IU",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 22.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5488999999999999,
+     "book_p": 0.5095000000000001,
+     "edge": 0.03939999999999988,
+     "ev": -0.011980000000000102,
+     "tier": "",
+     "model_mean": 21.25,
+     "expected_minutes": 28.4,
+     "min_low": 22.0,
+     "min_high": 34.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 478,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 20.0,
+       "min": 33.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 25.0,
+       "min": 25.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 18.0,
+       "min": 30.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 23.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 23.0,
+       "min": 25.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 19.0,
+       "min": 30.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 7.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 18.0,
+       "min": 23.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 15.0,
+       "min": 25.0
+      }
+     ],
+     "reasons": [
+      "The model expects 21.2 points + rebounds against a line of 22.5 (-1.2).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
+      "Recent form: under 22.5 in 2 of his last 5 and 6 of his last 9 games (average 18.7).",
+      "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Darren Harris",
+     "team": "IU",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 12.5,
+     "side": "UNDER",
+     "odds": 1.91,
+     "over_odds": 1.8,
+     "under_odds": 1.91,
+     "model_p": 0.523,
+     "book_p": 0.48519999999999996,
+     "edge": 0.037800000000000056,
+     "ev": -0.0010700000000000154,
+     "tier": "",
+     "model_mean": 13.2,
+     "expected_minutes": 29.7,
+     "min_low": 21.6,
+     "min_high": 34.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 473,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 7.0,
+       "min": 28.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 9.0,
+       "min": 18.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 13.0,
+       "min": 32.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 15.0,
+       "min": 34.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 18.0,
+       "min": 34.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 4.0,
+       "min": 27.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 20.0,
+       "min": 31.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 23.0,
+       "min": 22.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 7.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 13.2 points against a line of 12.5 (+0.7).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
+      "Recent form: under 12.5 in 2 of his last 5 and 4 of his last 9 games (average 12.9).",
+      "Matchup: Western Illinois Leathernecks allow 71.1 points per game to opponents, rank 473 of 639 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +4 points, expected return -0% per bet at 1.91."
      ]
     },
     {
@@ -1295,13 +1113,13 @@
      "stat_label": "Points",
      "line": 14.5,
      "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.95,
-     "under_odds": 1.75,
-     "model_p": 0.5513,
-     "book_p": 0.527,
-     "edge": 0.02429999999999999,
-     "ev": -0.03522499999999995,
+     "odds": 1.82,
+     "over_odds": 1.88,
+     "under_odds": 1.82,
+     "model_p": 0.5441,
+     "book_p": 0.5081,
+     "edge": 0.03600000000000003,
+     "ev": -0.009737999999999913,
      "tier": "",
      "model_mean": 14.05,
      "expected_minutes": 28.4,
@@ -1376,98 +1194,7 @@
       "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
       "Recent form: under 14.5 in 2 of his last 5 and 6 of his last 9 games (average 12.1).",
       "Matchup: Western Illinois Leathernecks allow 71.1 points per game to opponents, rank 473 of 639 (about average).",
-      "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 55%. Gap +2 points, expected return -4% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Markus Burton",
-     "team": "IU",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 7.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.91,
-     "under_odds": 1.75,
-     "model_p": 0.5445,
-     "book_p": 0.5219,
-     "edge": 0.022599999999999953,
-     "ev": -0.047125000000000083,
-     "tier": "",
-     "model_mean": 7.35,
-     "expected_minutes": 27.2,
-     "min_low": 20.4,
-     "min_high": 33.4,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 464,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 3.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 6.0,
-       "min": 23.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 8.0,
-       "min": 24.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 7.0,
-       "min": 28.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 6.0,
-       "min": 28.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 9.0,
-       "min": 24.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 7.0,
-       "min": 32.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 6.0,
-       "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 7.0,
-       "min": 24.0
-      }
-     ],
-     "reasons": [
-      "The model expects 7.3 rebounds + assists against a line of 7.5 (-0.2).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 7.5 in 4 of his last 5 and 7 of his last 9 games (average 6.6).",
-      "Matchup: Western Illinois Leathernecks allow 43.5 rebounds + assists per game to opponents, rank 464 of 639 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -5% per bet at 1.75."
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.82."
      ]
     },
     {
@@ -1477,13 +1204,13 @@
      "stat_label": "Reb+Ast",
      "line": 4.5,
      "side": "OVER",
-     "odds": 1.93,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.4866,
-     "book_p": 0.4755,
-     "edge": 0.011099999999999999,
-     "ev": -0.06086200000000008,
+     "odds": 2.1,
+     "over_odds": 2.1,
+     "under_odds": 1.62,
+     "model_p": 0.4712,
+     "book_p": 0.4355,
+     "edge": 0.03570000000000001,
+     "ev": -0.010479999999999934,
      "tier": "",
      "model_mean": 4.99,
      "expected_minutes": 29.7,
@@ -1558,116 +1285,25 @@
       "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
       "Recent form: over 4.5 in 2 of his last 5 and 5 of his last 9 games (average 4.9).",
       "Matchup: Western Illinois Leathernecks allow 43.5 rebounds + assists per game to opponents, rank 464 of 639 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
-     ]
-    },
-    {
-     "player": "Aiden Sherrell",
-     "team": "IU",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 7.5,
-     "side": "OVER",
-     "odds": 2.18,
-     "over_odds": 2.18,
-     "under_odds": 1.62,
-     "model_p": 0.4326,
-     "book_p": 0.4263,
-     "edge": 0.006299999999999972,
-     "ev": -0.05693199999999998,
-     "tier": "",
-     "model_mean": 7.2,
-     "expected_minutes": 28.4,
-     "min_low": 22.0,
-     "min_high": 34.4,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 496,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 12.0,
-       "min": 33.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 9.0,
-       "min": 25.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 4.0,
-       "min": 30.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 7.0,
-       "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 6.0,
-       "min": 25.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 8.0,
-       "min": 30.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 1.0,
-       "min": 18.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 6.0,
-       "min": 23.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 6.0,
-       "min": 25.0
-      }
-     ],
-     "reasons": [
-      "The model expects 7.2 rebounds against a line of 7.5 (-0.3).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: over 7.5 in 2 of his last 5 and 3 of his last 9 games (average 6.6).",
-      "Matchup: Western Illinois Leathernecks allow 29.8 rebounds per game to opponents, rank 496 of 639 (about average).",
-      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 43%. Gap +1 points, expected return -6% per bet at 2.18."
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 47%. Gap +4 points, expected return -1% per bet at 2.10."
      ]
     },
     {
      "player": "Darren Harris",
      "team": "IU",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 11.5,
-     "side": "OVER",
-     "odds": 1.93,
-     "over_odds": 1.93,
-     "under_odds": 1.78,
-     "model_p": 0.4847,
-     "book_p": 0.4798,
-     "edge": 0.0049000000000000155,
-     "ev": -0.06452899999999995,
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.83,
+     "under_odds": 1.87,
+     "model_p": 0.5244,
+     "book_p": 0.49460000000000004,
+     "edge": 0.029799999999999938,
+     "ev": -0.019371999999999945,
      "tier": "",
-     "model_mean": 13.2,
+     "model_mean": 1.67,
      "expected_minutes": 29.7,
      "min_low": 21.6,
      "min_high": 34.7,
@@ -1678,24 +1314,297 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 9,
-     "opp_rank": 473,
+     "opp_rank": 404,
      "logs": [
       {
        "date": "02 Dec",
        "opp": "RUTG",
-       "value": 7.0,
+       "value": 1.0,
        "min": 28.0
       },
       {
        "date": "27 Nov",
        "opp": "BGSU",
-       "value": 9.0,
+       "value": 1.0,
        "min": 18.0
       },
       {
        "date": "25 Nov",
        "opp": "JAX",
-       "value": 13.0,
+       "value": 4.0,
+       "min": 32.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 0.0,
+       "min": 34.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 2.0,
+       "min": 34.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 2.0,
+       "min": 27.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 3.0,
+       "min": 31.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 0.0,
+       "min": 22.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 1.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.7 assists against a line of 1.5 (+0.2).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.6).",
+      "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
+     ]
+    },
+    {
+     "player": "Markus Burton",
+     "team": "IU",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.62,
+     "over_odds": 2.15,
+     "under_odds": 1.62,
+     "model_p": 0.5981000000000001,
+     "book_p": 0.5703,
+     "edge": 0.027800000000000047,
+     "ev": -0.031077999999999828,
+     "tier": "",
+     "model_mean": 4.7,
+     "expected_minutes": 27.2,
+     "min_low": 20.4,
+     "min_high": 33.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 404,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 1.0,
+       "min": 31.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 4.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 6.0,
+       "min": 24.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 6.0,
+       "min": 28.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 4.0,
+       "min": 28.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 7.0,
+       "min": 24.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 4.0,
+       "min": 32.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 4.0,
+       "min": 25.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 5.0,
+       "min": 24.0
+      }
+     ],
+     "reasons": [
+      "The model expects 4.7 assists against a line of 5.5 (-0.8).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 9 games (average 4.6).",
+      "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
+      "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 60%. Gap +3 points, expected return -3% per bet at 1.62."
+     ]
+    },
+    {
+     "player": "Markus Burton",
+     "team": "IU",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.88,
+     "under_odds": 1.78,
+     "model_p": 0.5413,
+     "book_p": 0.5137,
+     "edge": 0.027599999999999958,
+     "ev": -0.03648600000000002,
+     "tier": "",
+     "model_mean": 7.35,
+     "expected_minutes": 27.2,
+     "min_low": 20.4,
+     "min_high": 33.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 464,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 3.0,
+       "min": 31.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 6.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 8.0,
+       "min": 24.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 7.0,
+       "min": 28.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 6.0,
+       "min": 28.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 9.0,
+       "min": 24.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 7.0,
+       "min": 32.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 6.0,
+       "min": 25.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 7.0,
+       "min": 24.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.3 rebounds + assists against a line of 7.5 (-0.2).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
+      "Recent form: under 7.5 in 4 of his last 5 and 7 of his last 9 games (average 6.6).",
+      "Matchup: Western Illinois Leathernecks allow 43.5 rebounds + assists per game to opponents, rank 464 of 639 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -4% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Darren Harris",
+     "team": "IU",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.4989,
+     "book_p": 0.47550000000000003,
+     "edge": 0.023399999999999976,
+     "ev": -0.03712300000000002,
+     "tier": "",
+     "model_mean": 14.87,
+     "expected_minutes": 29.7,
+     "min_low": 21.6,
+     "min_high": 34.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 461,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 8.0,
+       "min": 28.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 10.0,
+       "min": 18.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 17.0,
        "min": 32.0
       },
       {
@@ -1707,19 +1616,19 @@
       {
        "date": "18 Nov",
        "opp": "ARK",
-       "value": 18.0,
+       "value": 20.0,
        "min": 34.0
       },
       {
        "date": "12 Nov",
        "opp": "TNTC",
-       "value": 4.0,
+       "value": 6.0,
        "min": 27.0
       },
       {
        "date": "09 Nov",
        "opp": "SYR",
-       "value": 20.0,
+       "value": 23.0,
        "min": 31.0
       },
       {
@@ -1731,107 +1640,16 @@
       {
        "date": "03 Nov",
        "opp": "EIU",
-       "value": 7.0,
+       "value": 8.0,
        "min": 23.0
       }
      ],
      "reasons": [
-      "The model expects 13.2 points against a line of 11.5 (+1.7).",
+      "The model expects 14.9 points + assists against a line of 13.5 (+1.4).",
       "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: over 11.5 in 3 of his last 5 and 5 of his last 9 games (average 12.9).",
-      "Matchup: Western Illinois Leathernecks allow 71.1 points per game to opponents, rank 473 of 639 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -6% per bet at 1.93."
-     ]
-    },
-    {
-     "player": "Darren Harris",
-     "team": "IU",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 16.5,
-     "side": "OVER",
-     "odds": 1.87,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.4943,
-     "book_p": 0.4905,
-     "edge": 0.0038000000000000256,
-     "ev": -0.07565899999999992,
-     "tier": "",
-     "model_mean": 18.19,
-     "expected_minutes": 29.7,
-     "min_low": 21.6,
-     "min_high": 34.7,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 467,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 10.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 11.0,
-       "min": 18.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 21.0,
-       "min": 32.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 19.0,
-       "min": 34.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 27.0,
-       "min": 34.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 10.0,
-       "min": 27.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 26.0,
-       "min": 31.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 24.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 12.0,
-       "min": 23.0
-      }
-     ],
-     "reasons": [
-      "The model expects 18.2 points + rebounds + assists against a line of 16.5 (+1.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: over 16.5 in 3 of his last 5 and 5 of his last 9 games (average 17.8).",
-      "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.87."
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 9 games (average 14.4).",
+      "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.93."
      ]
     },
     {
@@ -1841,13 +1659,13 @@
      "stat_label": "Pts+Reb",
      "line": 15.5,
      "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.91,
-     "under_odds": 1.75,
-     "model_p": 0.5256000000000001,
-     "book_p": 0.5219,
-     "edge": 0.0037000000000000366,
-     "ev": -0.08019999999999983,
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5136000000000001,
+     "book_p": 0.49050000000000005,
+     "edge": 0.02310000000000001,
+     "ev": -0.039567999999999826,
      "tier": "",
      "model_mean": 16.52,
      "expected_minutes": 29.7,
@@ -1922,7 +1740,189 @@
       "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
       "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 9 games (average 16.2).",
       "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +0 points, expected return -8% per bet at 1.75."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.87."
+     ]
+    },
+    {
+     "player": "Darren Harris",
+     "team": "IU",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 17.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.529,
+     "book_p": 0.5095000000000001,
+     "edge": 0.019499999999999962,
+     "ev": -0.047799999999999954,
+     "tier": "",
+     "model_mean": 18.19,
+     "expected_minutes": 29.7,
+     "min_low": 21.6,
+     "min_high": 34.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 467,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 10.0,
+       "min": 28.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 11.0,
+       "min": 18.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 21.0,
+       "min": 32.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 19.0,
+       "min": 34.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 27.0,
+       "min": 34.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 10.0,
+       "min": 27.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 26.0,
+       "min": 31.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 24.0,
+       "min": 22.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 12.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 18.2 points + rebounds + assists against a line of 17.5 (+0.7).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
+      "Recent form: under 17.5 in 2 of his last 5 and 4 of his last 9 games (average 17.8).",
+      "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Aiden Sherrell",
+     "team": "IU",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 7.5,
+     "side": "OVER",
+     "odds": 2.27,
+     "over_odds": 2.27,
+     "under_odds": 1.57,
+     "model_p": 0.4258,
+     "book_p": 0.4089,
+     "edge": 0.016900000000000026,
+     "ev": -0.033433999999999964,
+     "tier": "",
+     "model_mean": 7.2,
+     "expected_minutes": 28.4,
+     "min_low": 22.0,
+     "min_high": 34.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 496,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 9.0,
+       "min": 25.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 4.0,
+       "min": 30.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 7.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 6.0,
+       "min": 25.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 8.0,
+       "min": 30.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 1.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 6.0,
+       "min": 23.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 6.0,
+       "min": 25.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.2 rebounds against a line of 7.5 (-0.3).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
+      "Recent form: over 7.5 in 2 of his last 5 and 3 of his last 9 games (average 6.6).",
+      "Matchup: Western Illinois Leathernecks allow 29.8 rebounds per game to opponents, rank 496 of 639 (about average).",
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 43%. Gap +2 points, expected return -3% per bet at 2.27."
      ]
     },
     {
@@ -1932,13 +1932,13 @@
      "stat_label": "Rebounds",
      "line": 3.5,
      "side": "UNDER",
-     "odds": 1.65,
-     "over_odds": 2.12,
-     "under_odds": 1.65,
-     "model_p": 0.5654,
-     "book_p": 0.5623,
-     "edge": 0.0030999999999999917,
-     "ev": -0.06708999999999998,
+     "odds": 1.7,
+     "over_odds": 2.02,
+     "under_odds": 1.7,
+     "model_p": 0.558,
+     "book_p": 0.5429999999999999,
+     "edge": 0.015000000000000124,
+     "ev": -0.05139999999999989,
      "tier": "",
      "model_mean": 3.32,
      "expected_minutes": 29.7,
@@ -2013,7 +2013,98 @@
       "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
       "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 9 games (average 3.3).",
       "Matchup: Western Illinois Leathernecks allow 29.8 rebounds per game to opponents, rank 496 of 639 (about average).",
-      "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 57%. Gap +0 points, expected return -7% per bet at 1.65."
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +2 points, expected return -5% per bet at 1.70."
+     ]
+    },
+    {
+     "player": "Aiden Sherrell",
+     "team": "IU",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.55,
+     "over_odds": 2.55,
+     "under_odds": 1.45,
+     "model_p": 0.3725,
+     "book_p": 0.3625,
+     "edge": 0.010000000000000009,
+     "ev": -0.050125000000000086,
+     "tier": "",
+     "model_mean": 1.12,
+     "expected_minutes": 28.4,
+     "min_low": 22.0,
+     "min_high": 34.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 625,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "RUTG",
+       "value": 1.0,
+       "min": 33.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "BGSU",
+       "value": 2.0,
+       "min": 25.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "JAX",
+       "value": 0.0,
+       "min": 30.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "UK",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ARK",
+       "value": 0.0,
+       "min": 25.0
+      },
+      {
+       "date": "12 Nov",
+       "opp": "TNTC",
+       "value": 1.0,
+       "min": 30.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "SYR",
+       "value": 2.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Nov",
+       "opp": "BELL",
+       "value": 1.0,
+       "min": 23.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "EIU",
+       "value": 0.0,
+       "min": 25.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.1 threes against a line of 1.5 (-0.4).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 3 of his last 9 games (average 1.2).",
+      "Matchup: Western Illinois Leathernecks allow 4.8 threes per game to opponents, rank 625 of 639 (about average).",
+      "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 37%. Gap +1 points, expected return -5% per bet at 2.55."
      ]
     },
     {
@@ -2105,97 +2196,6 @@
       "Recent form: over 1.5 in 2 of his last 5 and 4 of his last 9 games (average 1.4).",
       "Matchup: Western Illinois Leathernecks allow 4.8 threes per game to opponents, rank 625 of 639 (about average).",
       "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 39%. Gap +0 points, expected return -7% per bet at 2.42."
-     ]
-    },
-    {
-     "player": "Darren Harris",
-     "team": "IU",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 13.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.512,
-     "book_p": 0.5095000000000001,
-     "edge": 0.0024999999999999467,
-     "ev": -0.07839999999999991,
-     "tier": "",
-     "model_mean": 14.87,
-     "expected_minutes": 29.7,
-     "min_low": 21.6,
-     "min_high": 34.7,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 461,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "RUTG",
-       "value": 8.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "BGSU",
-       "value": 10.0,
-       "min": 18.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "JAX",
-       "value": 17.0,
-       "min": 32.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "UK",
-       "value": 15.0,
-       "min": 34.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ARK",
-       "value": 20.0,
-       "min": 34.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "TNTC",
-       "value": 6.0,
-       "min": 27.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "SYR",
-       "value": 23.0,
-       "min": 31.0
-      },
-      {
-       "date": "05 Nov",
-       "opp": "BELL",
-       "value": 23.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "EIU",
-       "value": 8.0,
-       "min": 23.0
-      }
-     ],
-     "reasons": [
-      "The model expects 14.9 points + assists against a line of 13.5 (+1.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 9 games (average 14.4).",
-      "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +0 points, expected return -8% per bet at 1.80."
      ]
     }
    ],
