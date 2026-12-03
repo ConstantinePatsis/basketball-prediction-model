@@ -1,0 +1,89 @@
+game,gid,tipoff,player,stat,line,side,odds,model,stx,gap,logged,status
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Nikola Mirotic,Pts+Reb,16.5,UNDER,1.88,76,49,27,,NO_REPORT
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Armoni Brooks,Assists,1.5,UNDER,2.45,60,38,22,,NO_REPORT
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Jordan Loyd,Assists,1.5,OVER,2.35,61,39,22,,UNLISTED
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Neal Sako,Rebounds,6.5,UNDER,2.02,62,45,17,,NO_REPORT
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Dario Saric,Assists,2.5,UNDER,1.95,64,47,17,,UNLISTED
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Collin Malcolm,Rebounds,4.5,UNDER,2.07,60,44,16,,UNLISTED
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Kameron Taylor,Rebounds,4.5,UNDER,2.02,60,45,15,,NO_REPORT
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Cameron Payne,Assists,5.5,UNDER,1.78,64,52,12,,UNLISTED
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Pj Dozier,Rebounds,2.5,UNDER,1.67,67,55,12,,UNLISTED
+Anadolu Efes vs Valencia,ist-pam,2026-12-03T19:30,Matthew Strazel,Rebounds,1.5,OVER,1.72,64,53,11,,UNLISTED
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Jared Butler,Pts+Reb,13.5,UNDER,1.88,76,49,27,,NO_REPORT
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Tyson Carter,Pts+Ast,14.5,UNDER,1.93,72,48,24,,NO_REPORT
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Shavon Shields,Rebounds,4.5,UNDER,2.15,67,43,24,,UNLISTED
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Jordan Nwora,Assists,0.5,OVER,1.45,82,63,19,,NO_REPORT
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Christian Koloko,Pts+Reb,12.5,UNDER,1.8,68,51,17,,NO_REPORT
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Talen Horton Tucker,Rebounds,3.5,UNDER,2.07,60,44,16,,UNLISTED
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Chima Moneke,Threes,0.5,UNDER,2.47,51,37,14,,NO_REPORT
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Johnny Juzang,Points,6.5,UNDER,1.75,64,52,11,,UNLISTED
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Semi Ojeleye,Rebounds,2.5,UNDER,1.98,57,46,11,,NO_REPORT
+Fenerbahçe vs Crvena Zvezda,ulk-red,2026-12-03T19:45,Shane Larkin,Assists,2.5,OVER,1.8,61,51,10,,UNLISTED
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Leandro Bolmaro,Reb+Ast,4.5,OVER,2.05,70,45,26,,AVAILABLE
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Elijah Bryant,Threes,0.5,OVER,1.45,86,63,23,,NO_REPORT
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Moses Wright,Assists,1.5,UNDER,2.07,64,44,19,,UNLISTED
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Devon Hall,Pts+Reb+Ast,12.5,OVER,1.93,63,48,16,,UNLISTED
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Zach Leday,Threes,0.5,OVER,1.5,74,61,13,,NO_REPORT
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Marko Guduric,Threes,1.5,UNDER,1.75,62,52,10,,UNLISTED
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Tomas Satoransky,Threes,0.5,UNDER,2.15,51,43,8,,NO_REPORT
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Vasilije Micic,Pts+Ast,18.5,OVER,1.9,56,48,7,,NO_REPORT
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Antonio Blakeney,Rebounds,1.5,OVER,1.55,66,59,7,,NO_REPORT
+Hapoel Tel Aviv vs Milan,hta-mil,2026-12-03T20:45,Giampaolo Ricci,Threes,0.5,UNDER,2.5,42,37,6,,UNLISTED
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Sebastian Herrera,Threes,2.5,UNDER,2.27,75,40,35,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Tyson Etienne,Threes,2.5,UNDER,1.88,75,49,27,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Duane Washington,Threes,2.5,UNDER,1.93,74,48,26,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Austin Wiley,Rebounds,5.5,UNDER,1.75,78,52,25,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Jared Rhoden,Pts+Reb,16.5,UNDER,1.91,68,48,20,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Andreas Obst,Threes,2.5,UNDER,2.15,62,43,20,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Marjon Beauchamp,Assists,1.5,UNDER,2.45,57,38,20,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Mouhamed Faye,Points,6.5,UNDER,1.8,70,51,19,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Nadir Hifi,Threes,2.5,UNDER,2.05,62,45,18,,NO_REPORT
+Bayern vs Paris,mun-prs,2026-12-03T21:00,Allan Dokossi,Reb+Ast,7.5,UNDER,1.98,64,46,17,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Olivier Nkamhoua,Assists,1.5,UNDER,2.42,72,38,34,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Justin Minaya,Pts+Reb,9.5,UNDER,1.82,76,50,26,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Joel Parra,Assists,1.5,UNDER,2.22,64,41,22,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Timothe Luwawu-Cabarrot,Rebounds,2.5,UNDER,2.27,62,40,22,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Gabriele Procida,Threes,0.5,UNDER,2.55,58,36,22,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Justin Robinson,Threes,2.5,UNDER,2.22,62,41,21,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Tyrese Martin,Threes,0.5,OVER,1.42,86,65,21,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Andres Feliz,Pts+Reb+Ast,21.5,UNDER,1.83,70,50,20,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Chuma Okeke,Rebounds,3.5,UNDER,1.95,67,47,20,,NO_REPORT
+Real Madrid vs Barcelona,mad-bar,2026-12-03T21:45,Damian Jones,Points,8.5,UNDER,1.78,69,52,17,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,Yam Madar,Pts+Ast,16.5,UNDER,1.9,72,48,23,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,Chris Duarte,Pts+Ast,12.5,UNDER,1.88,72,49,23,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,Bonzie Colson,Points,9.5,UNDER,1.75,69,52,16,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,Stefan Joksimovic,Threes,0.5,UNDER,2.07,58,44,14,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,Kenan Kamenjas,Points,7.5,OVER,2.05,57,45,12,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,Kobi Simmons,Assists,4.5,UNDER,1.75,64,52,12,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,A.J. Lawson,Threes,1.5,UNDER,2.32,51,40,12,,NO_REPORT
+Baskonia vs Maccabi,bas-tel,2026-12-03T22:00,Damion Baugh,Points,4.5,UNDER,1.93,58,48,10,,NO_REPORT
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Aliou Diarra,Pts+Reb,19.5,UNDER,1.8,77,51,26,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Tonye Jekiri,Pts+Reb,13.5,UNDER,1.78,76,52,24,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Carlik Jones,Rebounds,2.5,OVER,2.15,64,43,22,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Trent Frazier,Assists,3.5,UNDER,2.12,57,43,14,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Kevarrius Hayes,Pts+Reb,13.5,UNDER,1.93,60,48,12,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Nikola Tanaskovic,Pts+Reb,9.5,OVER,1.98,57,46,11,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Marcus Carr,Pts+Ast,14.5,OVER,1.93,56,48,8,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Vanja Marinkovic,Points,5.5,UNDER,1.98,54,46,7,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Alessandro Pajola,Threes,0.5,UNDER,2.5,43,37,7,,UNLISTED
+Virtus vs Partizan,vir-par,2026-12-03T22:00,Robert Franks,Points,7.5,UNDER,1.93,54,48,6,,UNLISTED
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Ante Zizic,Rebounds,5.5,UNDER,1.93,78,48,30,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Nigel Hayes-Davis,Reb+Ast,4.5,OVER,2.05,70,45,25,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Sylvain Francisco,Rebounds,2.5,UNDER,2.2,67,42,25,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Juancho Hernangomez,Rebounds,4.5,UNDER,2.12,67,43,23,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Jerian Grant,Assists,1.5,OVER,2.3,61,40,21,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Eugene Omoruyi,Assists,2.5,UNDER,2.15,63,43,20,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Mathias Lessort,Rebounds,6.5,UNDER,1.65,75,55,20,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Kendrick Nunn,Pts+Reb,20.5,UNDER,1.9,66,48,18,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Lonnie Walker IV,Threes,2.5,UNDER,1.88,66,49,17,,NO_REPORT
+Beşiktaş vs Panathinaikos,bes-pan,2026-12-04T19:00,Guerschon Yabusele,Rebounds,5.5,UNDER,1.8,67,51,16,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Marius Grigonis,Threes,2.5,UNDER,2.2,86,42,45,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Jonas Valanciunas,Pts+Reb,22.5,UNDER,1.82,88,50,37,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Mfiondu Kabengele,Rebounds,8.5,UNDER,1.83,78,50,28,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Elie Okobo,Threes,1.5,UNDER,1.93,74,48,26,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Azuolas Tubelis,Assists,1.5,UNDER,2.52,63,36,26,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Keenan Evans,Threes,0.5,OVER,1.7,74,54,20,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Carsen Edwards,Threes,2.5,UNDER,2.05,62,45,18,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Sterling Brown,Threes,1.5,UNDER,1.98,62,46,16,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,Dustin Sleva,Rebounds,3.5,UNDER,2.07,60,44,16,,NO_REPORT
+Žalgiris vs Dubai,zal-dub,2026-12-04T20:00,McKinley Wright IV,Rebounds,2.5,UNDER,1.98,60,46,14,,NO_REPORT
