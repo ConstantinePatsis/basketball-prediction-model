@@ -106,13 +106,13 @@
      "stat_label": "Assists",
      "line": 4.5,
      "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.78,
-     "under_odds": 1.93,
-     "model_p": 0.5401,
-     "book_p": 0.4798,
-     "edge": 0.06030000000000002,
-     "ev": 0.0423929999999999,
+     "odds": 1.98,
+     "over_odds": 1.75,
+     "under_odds": 1.98,
+     "model_p": 0.5361,
+     "book_p": 0.46919999999999995,
+     "edge": 0.06690000000000007,
+     "ev": 0.06147799999999992,
      "tier": "Lean",
      "model_mean": 4.17,
      "expected_minutes": 27.9,
@@ -182,6 +182,176 @@
       "Recent form: under 4.5 in 4 of his last 5 and 6 of his last 8 games (average 4.4).",
       "Per-minute production is down lately: 5.1 per 30 minutes over the last 5 games, against 6.1 for the season.",
       "Matchup: Harvard Crimson allow 11.5 assists per game to opponents, rank 551 of 641 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 54%. Gap +7 points, expected return +6% per bet at 1.98."
+     ]
+    },
+    {
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 2.02,
+     "over_odds": 1.7,
+     "under_odds": 2.02,
+     "model_p": 0.5228999999999999,
+     "book_p": 0.45699999999999996,
+     "edge": 0.06589999999999996,
+     "ev": 0.05625799999999992,
+     "tier": "Lean",
+     "model_mean": 3.4,
+     "expected_minutes": 27.9,
+     "min_low": 17.9,
+     "min_high": 35.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 513,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 6.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 5.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 0.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 10.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 3.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 3.0,
+       "min": 22.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 3.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.4 rebounds against a line of 3.5 (-0.1).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 8 games (average 4.0).",
+      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +7 points, expected return +6% per bet at 2.02."
+     ]
+    },
+    {
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 19.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.5378000000000001,
+     "book_p": 0.47550000000000003,
+     "edge": 0.06230000000000002,
+     "ev": 0.03795400000000004,
+     "tier": "Lean",
+     "model_mean": 18.04,
+     "expected_minutes": 27.9,
+     "min_low": 17.9,
+     "min_high": 35.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 581,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 38.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 17.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 3.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 4.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 25.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 11.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 26.0,
+       "min": 22.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 15.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 18.0 points + rebounds + assists against a line of 19.5 (-1.5).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 8 games (average 17.4).",
+      "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +4% per bet at 1.93."
      ]
     },
@@ -192,13 +362,13 @@
      "stat_label": "Points",
      "line": 9.5,
      "side": "UNDER",
-     "odds": 2.0,
-     "over_odds": 1.72,
-     "under_odds": 2.0,
-     "model_p": 0.5215000000000001,
-     "book_p": 0.46240000000000003,
-     "edge": 0.05910000000000004,
-     "ev": 0.04300000000000015,
+     "odds": 1.98,
+     "over_odds": 1.75,
+     "under_odds": 1.98,
+     "model_p": 0.5241,
+     "book_p": 0.46919999999999995,
+     "edge": 0.05490000000000006,
+     "ev": 0.03771799999999992,
      "tier": "Lean",
      "model_mean": 9.53,
      "expected_minutes": 31.5,
@@ -268,177 +438,7 @@
       "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 8 games (average 10.0).",
       "Per-minute production is down lately: 10.0 per 30 minutes over the last 5 games, against 11.9 for the season.",
       "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +4% per bet at 2.00."
-     ]
-    },
-    {
-     "player": "Cayden Boozer",
-     "team": "DUKE",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.98,
-     "over_odds": 1.75,
-     "under_odds": 1.98,
-     "model_p": 0.5276000000000001,
-     "book_p": 0.46919999999999995,
-     "edge": 0.05840000000000012,
-     "ev": 0.04464800000000002,
-     "tier": "Lean",
-     "model_mean": 3.4,
-     "expected_minutes": 27.9,
-     "min_low": 17.9,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 513,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 6.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 5.0,
-       "min": 28.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 0.0,
-       "min": 11.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 2.0,
-       "min": 15.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 10.0,
-       "min": 22.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 3.0,
-       "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 3.0,
-       "min": 22.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 3.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 3.4 rebounds against a line of 3.5 (-0.1).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 8 games (average 4.0).",
-      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 53%. Gap +6 points, expected return +4% per bet at 1.98."
-     ]
-    },
-    {
-     "player": "Cayden Boozer",
-     "team": "DUKE",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 19.5,
-     "side": "UNDER",
-     "odds": 1.9,
-     "over_odds": 1.78,
-     "under_odds": 1.9,
-     "model_p": 0.5408999999999999,
-     "book_p": 0.4837,
-     "edge": 0.05719999999999992,
-     "ev": 0.0277099999999999,
-     "tier": "Lean",
-     "model_mean": 18.04,
-     "expected_minutes": 27.9,
-     "min_low": 17.9,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 581,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 38.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 17.0,
-       "min": 28.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 3.0,
-       "min": 11.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 4.0,
-       "min": 15.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 25.0,
-       "min": 22.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 11.0,
-       "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 26.0,
-       "min": 22.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 15.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 18.0 points + rebounds + assists against a line of 19.5 (-1.5).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 8 games (average 17.4).",
-      "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.90."
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +4% per bet at 1.98."
      ]
     },
     {
@@ -533,13 +533,13 @@
      "stat_label": "Pts+Ast",
      "line": 11.5,
      "side": "UNDER",
-     "odds": 1.9,
-     "over_odds": 1.78,
-     "under_odds": 1.9,
-     "model_p": 0.5285,
-     "book_p": 0.4837,
-     "edge": 0.04479999999999995,
-     "ev": 0.004149999999999876,
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5311,
+     "book_p": 0.49050000000000005,
+     "edge": 0.04059999999999997,
+     "ev": -0.0068429999999999325,
      "tier": "",
      "model_mean": 11.61,
      "expected_minutes": 31.5,
@@ -609,7 +609,7 @@
       "Recent form: under 11.5 in 3 of his last 5 and 4 of his last 8 games (average 12.2).",
       "Per-minute production is down lately: 12.4 per 30 minutes over the last 5 games, against 14.6 for the season.",
       "Matchup: Harvard Crimson allow 77.4 points + assists per game to opponents, rank 585 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +4 points, expected return +0% per bet at 1.90."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -1% per bet at 1.87."
      ]
     },
     {
@@ -700,272 +700,17 @@
     {
      "player": "Cayden Boozer",
      "team": "DUKE",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 10.5,
-     "side": "UNDER",
-     "odds": 1.87,
-     "over_odds": 1.83,
-     "under_odds": 1.87,
-     "model_p": 0.5338,
-     "book_p": 0.49460000000000004,
-     "edge": 0.03920000000000001,
-     "ev": -0.0017939999999998513,
-     "tier": "",
-     "model_mean": 10.47,
-     "expected_minutes": 27.9,
-     "min_low": 17.9,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 582,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 25.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 10.0,
-       "min": 28.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 0.0,
-       "min": 11.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 0.0,
-       "min": 15.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 11.0,
-       "min": 22.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 6.0,
-       "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 11.0,
-       "min": 22.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 9.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 10.5 points against a line of 10.5 (-0.0).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 5 of his last 8 games (average 9.0).",
-      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.87."
-     ]
-    },
-    {
-     "player": "Cayden Boozer",
-     "team": "DUKE",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 15.5,
-     "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.9,
-     "under_odds": 1.78,
-     "model_p": 0.5545,
-     "book_p": 0.5163,
-     "edge": 0.03820000000000001,
-     "ev": -0.012989999999999946,
-     "tier": "",
-     "model_mean": 14.64,
-     "expected_minutes": 27.9,
-     "min_low": 17.9,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 585,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 32.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 12.0,
-       "min": 28.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 3.0,
-       "min": 11.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 2.0,
-       "min": 15.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 15.0,
-       "min": 22.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 8.0,
-       "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 23.0,
-       "min": 22.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 12.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 14.6 points + assists against a line of 15.5 (-0.9).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 8 games (average 13.4).",
-      "Matchup: Harvard Crimson allow 77.4 points + assists per game to opponents, rank 585 of 641 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.78."
-     ]
-    },
-    {
-     "player": "Joaquim Boumtje Boumtje",
-     "team": "DUKE",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 10.5,
-     "side": "UNDER",
-     "odds": 1.87,
-     "over_odds": 1.83,
-     "under_odds": 1.87,
-     "model_p": 0.5322,
-     "book_p": 0.49460000000000004,
-     "edge": 0.03759999999999997,
-     "ev": -0.004785999999999957,
-     "tier": "",
-     "model_mean": 10.81,
-     "expected_minutes": 24.9,
-     "min_low": 15.2,
-     "min_high": 32.4,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 582,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 3.0,
-       "min": 14.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 12.0,
-       "min": 33.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 16.0,
-       "min": 27.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 17.0,
-       "min": 26.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 11.0,
-       "min": 22.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 5.0,
-       "min": 21.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 9.0,
-       "min": 19.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 15.0,
-       "min": 19.0
-      }
-     ],
-     "reasons": [
-      "The model expects 10.8 points against a line of 10.5 (+0.3).",
-      "Expected minutes: about 25 (normal range 15\u201332), against 22.6 per game this season and 24.4 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 3 of his last 8 games (average 11.0).",
-      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.87."
-     ]
-    },
-    {
-     "player": "Cayden Boozer",
-     "team": "DUKE",
      "stat": "pr",
      "stat_label": "Pts+Reb",
      "line": 14.5,
      "side": "UNDER",
      "odds": 1.83,
-     "over_odds": 1.85,
+     "over_odds": 1.83,
      "under_odds": 1.83,
-     "model_p": 0.5393,
-     "book_p": 0.5026999999999999,
-     "edge": 0.03660000000000008,
-     "ev": -0.01308100000000001,
+     "model_p": 0.5382,
+     "book_p": 0.5,
+     "edge": 0.03820000000000001,
+     "ev": -0.01509399999999994,
      "tier": "",
      "model_mean": 13.87,
      "expected_minutes": 27.9,
@@ -1034,7 +779,262 @@
       "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
       "Recent form: under 14.5 in 2 of his last 5 and 5 of his last 8 games (average 13.0).",
       "Matchup: Harvard Crimson allow 95.4 points + rebounds per game to opponents, rank 575 of 641 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.83."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -2% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 10.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.85,
+     "model_p": 0.5359,
+     "book_p": 0.5,
+     "edge": 0.03590000000000004,
+     "ev": -0.008584999999999843,
+     "tier": "",
+     "model_mean": 10.47,
+     "expected_minutes": 27.9,
+     "min_low": 17.9,
+     "min_high": 35.1,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 582,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 25.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 10.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 0.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 0.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 11.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 6.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 11.0,
+       "min": 22.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 9.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 10.5 points against a line of 10.5 (-0.0).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
+      "Recent form: under 10.5 in 3 of his last 5 and 5 of his last 8 games (average 9.0).",
+      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 15.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.91,
+     "under_odds": 1.75,
+     "model_p": 0.5566,
+     "book_p": 0.5219,
+     "edge": 0.03469999999999995,
+     "ev": -0.02595000000000003,
+     "tier": "",
+     "model_mean": 14.64,
+     "expected_minutes": 27.9,
+     "min_low": 17.9,
+     "min_high": 35.1,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 585,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 32.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 12.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 3.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 15.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 8.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 23.0,
+       "min": 22.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 12.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.6 points + assists against a line of 15.5 (-0.9).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
+      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 8 games (average 13.4).",
+      "Matchup: Harvard Crimson allow 77.4 points + assists per game to opponents, rank 585 of 641 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +3 points, expected return -3% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Joaquim Boumtje Boumtje",
+     "team": "DUKE",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 10.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.85,
+     "model_p": 0.5342,
+     "book_p": 0.5,
+     "edge": 0.03420000000000001,
+     "ev": -0.011729999999999907,
+     "tier": "",
+     "model_mean": 10.81,
+     "expected_minutes": 24.9,
+     "min_low": 15.2,
+     "min_high": 32.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 582,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 3.0,
+       "min": 14.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 16.0,
+       "min": 27.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 17.0,
+       "min": 26.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 11.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 5.0,
+       "min": 21.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 9.0,
+       "min": 19.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 15.0,
+       "min": 19.0
+      }
+     ],
+     "reasons": [
+      "The model expects 10.8 points against a line of 10.5 (+0.3).",
+      "Expected minutes: about 25 (normal range 15\u201332), against 22.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 10.5 in 1 of his last 5 and 3 of his last 8 games (average 11.0).",
+      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -1% per bet at 1.85."
      ]
     },
     {
@@ -1130,12 +1130,12 @@
      "line": 14.5,
      "side": "UNDER",
      "odds": 1.8,
-     "over_odds": 1.9,
+     "over_odds": 1.91,
      "under_odds": 1.8,
-     "model_p": 0.5432,
-     "book_p": 0.5135000000000001,
-     "edge": 0.02969999999999995,
-     "ev": -0.022239999999999926,
+     "model_p": 0.5437000000000001,
+     "book_p": 0.5147999999999999,
+     "edge": 0.028900000000000148,
+     "ev": -0.021339999999999804,
      "tier": "",
      "model_mean": 14.33,
      "expected_minutes": 30.6,
@@ -1299,13 +1299,13 @@
      "stat_label": "Pts+Reb+Ast",
      "line": 15.5,
      "side": "UNDER",
-     "odds": 1.88,
+     "odds": 1.87,
      "over_odds": 1.8,
-     "under_odds": 1.88,
-     "model_p": 0.5131,
-     "book_p": 0.4891,
-     "edge": 0.02400000000000002,
-     "ev": -0.03537200000000007,
+     "under_odds": 1.87,
+     "model_p": 0.5137,
+     "book_p": 0.49050000000000005,
+     "edge": 0.0232,
+     "ev": -0.03938099999999989,
      "tier": "",
      "model_mean": 16.26,
      "expected_minutes": 31.5,
@@ -1374,7 +1374,7 @@
       "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
       "Recent form: under 15.5 in 2 of his last 5 and 3 of his last 8 games (average 15.8).",
       "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.88."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.87."
      ]
     },
     {
@@ -1635,17 +1635,102 @@
     {
      "player": "Patrick Ngongba II",
      "team": "DUKE",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 24.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.88,
+     "under_odds": 1.8,
+     "model_p": 0.5295000000000001,
+     "book_p": 0.5109,
+     "edge": 0.01860000000000006,
+     "ev": -0.04689999999999983,
+     "tier": "",
+     "model_mean": 25.42,
+     "expected_minutes": 30.6,
+     "min_low": 22.6,
+     "min_high": 36.9,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 581,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 27.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 33.0,
+       "min": 32.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 34.0,
+       "min": 31.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 13.0,
+       "min": 24.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 26.0,
+       "min": 21.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 24.0,
+       "min": 29.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 39.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 18.0,
+       "min": 24.0
+      }
+     ],
+     "reasons": [
+      "The model expects 25.4 points + rebounds + assists against a line of 24.5 (+0.9).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
+      "Recent form: under 24.5 in 1 of his last 5 and 3 of his last 8 games (average 26.8).",
+      "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Patrick Ngongba II",
+     "team": "DUKE",
      "stat": "ast",
      "stat_label": "Assists",
      "line": 2.5,
      "side": "OVER",
-     "odds": 1.8,
-     "over_odds": 1.8,
-     "under_odds": 1.91,
-     "model_p": 0.5343,
-     "book_p": 0.5148,
-     "edge": 0.019499999999999962,
-     "ev": -0.03825999999999996,
+     "odds": 1.78,
+     "over_odds": 1.78,
+     "under_odds": 1.93,
+     "model_p": 0.5363,
+     "book_p": 0.5202,
+     "edge": 0.016100000000000003,
+     "ev": -0.04538600000000004,
      "tier": "",
      "model_mean": 3.57,
      "expected_minutes": 30.6,
@@ -1714,7 +1799,92 @@
       "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
       "Recent form: over 2.5 in 3 of his last 5 and 4 of his last 8 games (average 3.2).",
       "Matchup: Harvard Crimson allow 11.5 assists per game to opponents, rank 551 of 641 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -5% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Dame Sarr",
+     "team": "DUKE",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 2.05,
+     "over_odds": 1.7,
+     "under_odds": 2.05,
+     "model_p": 0.469,
+     "book_p": 0.45330000000000004,
+     "edge": 0.015699999999999936,
+     "ev": -0.038550000000000195,
+     "tier": "",
+     "model_mean": 4.64,
+     "expected_minutes": 31.5,
+     "min_low": 22.3,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 513,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 2.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 8.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 4.0,
+       "min": 29.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 1.0,
+       "min": 19.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 4.0,
+       "min": 23.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 2.0,
+       "min": 26.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 3.0,
+       "min": 23.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 4.0,
+       "min": 21.0
+      }
+     ],
+     "reasons": [
+      "The model expects 4.6 rebounds against a line of 3.5 (+1.1).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 8 games (average 3.5).",
+      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 47%. Gap +2 points, expected return -4% per bet at 2.05."
      ]
     },
     {
@@ -1803,189 +1973,19 @@
      ]
     },
     {
-     "player": "Patrick Ngongba II",
-     "team": "DUKE",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 24.5,
-     "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.9,
-     "under_odds": 1.78,
-     "model_p": 0.5316000000000001,
-     "book_p": 0.5163,
-     "edge": 0.015300000000000091,
-     "ev": -0.05375199999999991,
-     "tier": "",
-     "model_mean": 25.42,
-     "expected_minutes": 30.6,
-     "min_low": 22.6,
-     "min_high": 36.9,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 581,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 27.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 33.0,
-       "min": 32.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 34.0,
-       "min": 31.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 13.0,
-       "min": 24.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 26.0,
-       "min": 21.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 24.0,
-       "min": 29.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 39.0,
-       "min": 25.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 18.0,
-       "min": 24.0
-      }
-     ],
-     "reasons": [
-      "The model expects 25.4 points + rebounds + assists against a line of 24.5 (+0.9).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: under 24.5 in 1 of his last 5 and 3 of his last 8 games (average 26.8).",
-      "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.78."
-     ]
-    },
-    {
-     "player": "Dame Sarr",
-     "team": "DUKE",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 2.02,
-     "over_odds": 1.7,
-     "under_odds": 2.02,
-     "model_p": 0.47040000000000004,
-     "book_p": 0.45699999999999996,
-     "edge": 0.013400000000000079,
-     "ev": -0.04979199999999995,
-     "tier": "",
-     "model_mean": 4.64,
-     "expected_minutes": 31.5,
-     "min_low": 22.3,
-     "min_high": 37.5,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 513,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 2.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 8.0,
-       "min": 33.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 4.0,
-       "min": 29.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 1.0,
-       "min": 19.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 4.0,
-       "min": 23.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 2.0,
-       "min": 26.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 3.0,
-       "min": 23.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 4.0,
-       "min": 21.0
-      }
-     ],
-     "reasons": [
-      "The model expects 4.6 rebounds against a line of 3.5 (+1.1).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 8 games (average 3.5).",
-      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -5% per bet at 2.02."
-     ]
-    },
-    {
      "player": "Dame Sarr",
      "team": "DUKE",
      "stat": "fg3m",
      "stat_label": "Threes",
      "line": 1.5,
      "side": "OVER",
-     "odds": 2.52,
-     "over_odds": 2.52,
-     "under_odds": 1.47,
-     "model_p": 0.3799,
-     "book_p": 0.3684,
-     "edge": 0.01150000000000001,
-     "ev": -0.04265199999999991,
+     "odds": 2.55,
+     "over_odds": 2.55,
+     "under_odds": 1.45,
+     "model_p": 0.3776,
+     "book_p": 0.3625,
+     "edge": 0.015100000000000002,
+     "ev": -0.03712000000000004,
      "tier": "",
      "model_mean": 1.22,
      "expected_minutes": 31.5,
@@ -2055,177 +2055,7 @@
       "Recent form: over 1.5 in 2 of his last 5 and 2 of his last 8 games (average 0.8).",
       "Per-minute production is up lately: 1.2 per 30 minutes over the last 5 games, against 0.7 for the season.",
       "Matchup: Harvard Crimson allow 6.7 threes per game to opponents, rank 515 of 641 (about average).",
-      "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 38%. Gap +1 points, expected return -4% per bet at 2.52."
-     ]
-    },
-    {
-     "player": "Dame Sarr",
-     "team": "DUKE",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 1.5,
-     "side": "OVER",
-     "odds": 1.9,
-     "over_odds": 1.9,
-     "under_odds": 1.82,
-     "model_p": 0.5002,
-     "book_p": 0.4892,
-     "edge": 0.010999999999999954,
-     "ev": -0.04962000000000011,
-     "tier": "",
-     "model_mean": 2.09,
-     "expected_minutes": 31.5,
-     "min_low": 22.3,
-     "min_high": 37.5,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 551,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 1.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 2.0,
-       "min": 33.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 4.0,
-       "min": 29.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 1.0,
-       "min": 19.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 3.0,
-       "min": 23.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 1.0,
-       "min": 26.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 3.0,
-       "min": 23.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 3.0,
-       "min": 21.0
-      }
-     ],
-     "reasons": [
-      "The model expects 2.1 assists against a line of 1.5 (+0.6).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 8 games (average 2.2).",
-      "Matchup: Harvard Crimson allow 11.5 assists per game to opponents, rank 551 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -5% per bet at 1.90."
-     ]
-    },
-    {
-     "player": "Dame Sarr",
-     "team": "DUKE",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 5.5,
-     "side": "OVER",
-     "odds": 1.82,
-     "over_odds": 1.82,
-     "under_odds": 1.85,
-     "model_p": 0.5136,
-     "book_p": 0.5041,
-     "edge": 0.009499999999999953,
-     "ev": -0.06524800000000008,
-     "tier": "",
-     "model_mean": 6.73,
-     "expected_minutes": 31.5,
-     "min_low": 22.3,
-     "min_high": 37.5,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 554,
-     "logs": [
-      {
-       "date": "02 Dec",
-       "opp": "FLA",
-       "value": 3.0,
-       "min": 38.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "CONN",
-       "value": 10.0,
-       "min": 33.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "WSU",
-       "value": 8.0,
-       "min": 29.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "ILL",
-       "value": 2.0,
-       "min": 19.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SIUE",
-       "value": 7.0,
-       "min": 23.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "MSU",
-       "value": 3.0,
-       "min": 26.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 6.0,
-       "min": 23.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "ARMY",
-       "value": 7.0,
-       "min": 21.0
-      }
-     ],
-     "reasons": [
-      "The model expects 6.7 rebounds + assists against a line of 5.5 (+1.2).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 8 games (average 5.8).",
-      "Matchup: Harvard Crimson allow 41.0 rebounds + assists per game to opponents, rank 554 of 641 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -7% per bet at 1.82."
+      "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 38%. Gap +2 points, expected return -4% per bet at 2.55."
      ]
     },
     {
@@ -2235,13 +2065,13 @@
      "stat_label": "Pts+Reb",
      "line": 15.5,
      "side": "OVER",
-     "odds": 1.88,
-     "over_odds": 1.88,
+     "odds": 1.9,
+     "over_odds": 1.9,
      "under_odds": 1.78,
-     "model_p": 0.4953,
-     "book_p": 0.4863,
-     "edge": 0.009000000000000008,
-     "ev": -0.06883600000000001,
+     "model_p": 0.4943,
+     "book_p": 0.4837,
+     "edge": 0.010599999999999998,
+     "ev": -0.06083000000000005,
      "tier": "",
      "model_mean": 17.29,
      "expected_minutes": 30.1,
@@ -2310,7 +2140,177 @@
       "Expected minutes: about 30 (normal range 24\u201336), against 28.8 per game this season and 30.2 over his last 5.",
       "Recent form: over 15.5 in 1 of his last 5 and 3 of his last 8 games (average 14.6).",
       "Matchup: Harvard Crimson allow 95.4 points + rebounds per game to opponents, rank 575 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -7% per bet at 1.88."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Dame Sarr",
+     "team": "DUKE",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 5.5,
+     "side": "OVER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.85,
+     "model_p": 0.5131,
+     "book_p": 0.5027,
+     "edge": 0.010399999999999965,
+     "ev": -0.06102699999999994,
+     "tier": "",
+     "model_mean": 6.73,
+     "expected_minutes": 31.5,
+     "min_low": 22.3,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 554,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 3.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 10.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 8.0,
+       "min": 29.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 19.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 7.0,
+       "min": 23.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 3.0,
+       "min": 26.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 6.0,
+       "min": 23.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 7.0,
+       "min": 21.0
+      }
+     ],
+     "reasons": [
+      "The model expects 6.7 rebounds + assists against a line of 5.5 (+1.2).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 8 games (average 5.8).",
+      "Matchup: Harvard Crimson allow 41.0 rebounds + assists per game to opponents, rank 554 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Dame Sarr",
+     "team": "DUKE",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 1.87,
+     "over_odds": 1.87,
+     "under_odds": 1.83,
+     "model_p": 0.5023,
+     "book_p": 0.4946,
+     "edge": 0.007699999999999985,
+     "ev": -0.06069900000000006,
+     "tier": "",
+     "model_mean": 2.09,
+     "expected_minutes": 31.5,
+     "min_low": 22.3,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 551,
+     "logs": [
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 1.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 4.0,
+       "min": 29.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 1.0,
+       "min": 19.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 3.0,
+       "min": 23.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 3.0,
+       "min": 23.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "ARMY",
+       "value": 3.0,
+       "min": 21.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.1 assists against a line of 1.5 (+0.6).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 8 games (average 2.2).",
+      "Matchup: Harvard Crimson allow 11.5 assists per game to opponents, rank 551 of 641 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
     {
@@ -6444,68 +6444,19 @@
    },
    "lines": [
     {
-     "player": "Solo Ball",
-     "team": "CONN",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 2.5,
-     "side": "UNDER",
-     "odds": 2.35,
-     "over_odds": 1.53,
-     "under_odds": 2.35,
-     "model_p": 0.5740000000000001,
-     "book_p": 0.3943,
-     "edge": 0.17970000000000008,
-     "ev": 0.3489000000000002,
-     "tier": "Strong",
-     "model_mean": 1.42,
-     "expected_minutes": 14.4,
-     "min_low": 4.6,
-     "min_high": 24.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 1,
-     "n_l5": 2,
-     "hit_l10": 1,
-     "n_l10": 2,
-     "opp_rank": 615,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 3.0,
-       "min": 20.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 2.0,
-       "min": 14.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.4 rebounds against a line of 2.5 (-1.1).",
-      "Expected minutes: about 14 (normal range 5\u201324), against 17.0 per game this season and 17.0 over his last 5.",
-      "Recent form: under 2.5 in 1 of his last 2 and 1 of his last 2 games (average 2.5).",
-      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
-      "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 57%. Gap +18 points, expected return +35% per bet at 2.35."
-     ]
-    },
-    {
      "player": "Stefan Vaaks",
      "team": "ILL",
      "stat": "reb",
      "stat_label": "Rebounds",
      "line": 3.5,
      "side": "UNDER",
-     "odds": 2.15,
-     "over_odds": 1.62,
-     "under_odds": 2.15,
-     "model_p": 0.5448999999999999,
-     "book_p": 0.42969999999999997,
-     "edge": 0.11519999999999997,
-     "ev": 0.17153499999999977,
+     "odds": 2.2,
+     "over_odds": 1.5,
+     "under_odds": 2.2,
+     "model_p": 0.5354,
+     "book_p": 0.4054,
+     "edge": 0.13,
+     "ev": 0.17788000000000004,
      "tier": "Good",
      "model_mean": 2.65,
      "expected_minutes": 24.6,
@@ -6574,7 +6525,56 @@
       "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
       "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 8 games (average 5.1).",
       "Matchup: UConn Huskies allow 26.7 rebounds per game to opponents, rank 607 of 641 (about average).",
-      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 54%. Gap +12 points, expected return +17% per bet at 2.15."
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 54%. Gap +13 points, expected return +18% per bet at 2.20."
+     ]
+    },
+    {
+     "player": "Solo Ball",
+     "team": "CONN",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.35,
+     "over_odds": 1.53,
+     "under_odds": 2.35,
+     "model_p": 0.5083,
+     "book_p": 0.3943,
+     "edge": 0.11399999999999999,
+     "ev": 0.19450499999999993,
+     "tier": "Good",
+     "model_mean": 1.42,
+     "expected_minutes": 14.4,
+     "min_low": 4.6,
+     "min_high": 24.3,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 0,
+     "n_l5": 2,
+     "hit_l10": 0,
+     "n_l10": 2,
+     "opp_rank": 615,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 3.0,
+       "min": 20.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 2.0,
+       "min": 14.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.4 rebounds against a line of 1.5 (-0.1).",
+      "Expected minutes: about 14 (normal range 5\u201324), against 17.0 per game this season and 17.0 over his last 5.",
+      "Recent form: under 1.5 in 0 of his last 2 and 0 of his last 2 games (average 2.5).",
+      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
+      "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 51%. Gap +11 points, expected return +19% per bet at 2.35."
      ]
     },
     {
@@ -6584,13 +6584,13 @@
      "stat_label": "Points",
      "line": 19.5,
      "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.78,
-     "under_odds": 1.93,
-     "model_p": 0.5915,
-     "book_p": 0.4798,
-     "edge": 0.11170000000000002,
-     "ev": 0.14159499999999992,
+     "odds": 1.9,
+     "over_odds": 1.82,
+     "under_odds": 1.9,
+     "model_p": 0.595,
+     "book_p": 0.48919999999999997,
+     "edge": 0.1058,
+     "ev": 0.13049999999999984,
      "tier": "Good",
      "model_mean": 15.12,
      "expected_minutes": 30.5,
@@ -6653,7 +6653,56 @@
       "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
       "Recent form: under 19.5 in 3 of his last 5 and 3 of his last 7 games (average 18.3).",
       "Matchup: Illinois Fighting Illini allow 71.8 points per game to opponents, rank 463 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 59%. Gap +11 points, expected return +14% per bet at 1.93."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 60%. Gap +11 points, expected return +13% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Solo Ball",
+     "team": "CONN",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.72,
+     "over_odds": 2.0,
+     "under_odds": 1.72,
+     "model_p": 0.6374,
+     "book_p": 0.5376000000000001,
+     "edge": 0.09979999999999989,
+     "ev": 0.09632799999999997,
+     "tier": "Lean",
+     "model_mean": 0.74,
+     "expected_minutes": 14.4,
+     "min_low": 4.6,
+     "min_high": 24.3,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 2,
+     "hit_l10": 1,
+     "n_l10": 2,
+     "opp_rank": 300,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 2.0,
+       "min": 20.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 1.0,
+       "min": 14.0
+      }
+     ],
+     "reasons": [
+      "The model expects 0.7 assists against a line of 1.5 (-0.8).",
+      "Expected minutes: about 14 (normal range 5\u201324), against 17.0 per game this season and 17.0 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 2 and 1 of his last 2 games (average 1.5).",
+      "Matchup: Illinois Fighting Illini allow 15.2 assists per game to opponents, rank 300 of 641 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 64%. Gap +10 points, expected return +10% per bet at 1.72."
      ]
     },
     {
@@ -6663,14 +6712,14 @@
      "stat_label": "Reb+Ast",
      "line": 8.5,
      "side": "UNDER",
-     "odds": 2.02,
-     "over_odds": 1.67,
-     "under_odds": 2.02,
-     "model_p": 0.5565,
-     "book_p": 0.4526,
-     "edge": 0.10389999999999999,
-     "ev": 0.12413000000000007,
-     "tier": "Good",
+     "odds": 2.0,
+     "over_odds": 1.7,
+     "under_odds": 2.0,
+     "model_p": 0.5590999999999999,
+     "book_p": 0.4595,
+     "edge": 0.09959999999999991,
+     "ev": 0.11819999999999986,
+     "tier": "Lean",
      "model_mean": 7.24,
      "expected_minutes": 29.8,
      "min_low": 20.9,
@@ -6732,7 +6781,7 @@
       "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
       "Recent form: under 8.5 in 2 of his last 5 and 3 of his last 7 games (average 8.3).",
       "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 56%. Gap +10 points, expected return +12% per bet at 2.02."
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 56%. Gap +10 points, expected return +12% per bet at 2.00."
      ]
     },
     {
@@ -6742,13 +6791,13 @@
      "stat_label": "Pts+Reb",
      "line": 22.5,
      "side": "UNDER",
-     "odds": 1.9,
+     "odds": 1.91,
      "over_odds": 1.78,
-     "under_odds": 1.9,
-     "model_p": 0.5761000000000001,
-     "book_p": 0.4837,
-     "edge": 0.09240000000000004,
-     "ev": 0.09458999999999995,
+     "under_odds": 1.91,
+     "model_p": 0.5756,
+     "book_p": 0.48240000000000005,
+     "edge": 0.09319999999999995,
+     "ev": 0.09939600000000004,
      "tier": "Lean",
      "model_mean": 18.23,
      "expected_minutes": 30.5,
@@ -6811,74 +6860,25 @@
       "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
       "Recent form: under 22.5 in 4 of his last 5 and 5 of his last 7 games (average 21.1).",
       "Matchup: Illinois Fighting Illini allow 98.0 points + rebounds per game to opponents, rank 540 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +9 points, expected return +9% per bet at 1.90."
-     ]
-    },
-    {
-     "player": "Solo Ball",
-     "team": "CONN",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 1.5,
-     "side": "UNDER",
-     "odds": 1.67,
-     "over_odds": 2.07,
-     "under_odds": 1.67,
-     "model_p": 0.643,
-     "book_p": 0.5535,
-     "edge": 0.08950000000000002,
-     "ev": 0.07380999999999993,
-     "tier": "Lean",
-     "model_mean": 0.74,
-     "expected_minutes": 14.4,
-     "min_low": 4.6,
-     "min_high": 24.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 2,
-     "hit_l10": 1,
-     "n_l10": 2,
-     "opp_rank": 300,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 2.0,
-       "min": 20.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 1.0,
-       "min": 14.0
-      }
-     ],
-     "reasons": [
-      "The model expects 0.7 assists against a line of 1.5 (-0.8).",
-      "Expected minutes: about 14 (normal range 5\u201324), against 17.0 per game this season and 17.0 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 2 and 1 of his last 2 games (average 1.5).",
-      "Matchup: Illinois Fighting Illini allow 15.2 assists per game to opponents, rank 300 of 641 (about average).",
-      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 64%. Gap +9 points, expected return +7% per bet at 1.67."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +9 points, expected return +10% per bet at 1.91."
      ]
     },
     {
      "player": "Braylon Mullins",
      "team": "CONN",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 24.5,
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 21.5,
      "side": "UNDER",
-     "odds": 1.91,
-     "over_odds": 1.75,
-     "under_odds": 1.91,
-     "model_p": 0.5669,
-     "book_p": 0.47809999999999997,
-     "edge": 0.08879999999999999,
-     "ev": 0.08277899999999994,
+     "odds": 1.82,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.5920000000000001,
+     "book_p": 0.5041,
+     "edge": 0.08790000000000009,
+     "ev": 0.07744000000000018,
      "tier": "Lean",
-     "model_mean": 19.92,
+     "model_mean": 16.81,
      "expected_minutes": 30.5,
      "min_low": 21.5,
      "min_high": 35.4,
@@ -6888,6 +6888,85 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 416,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 13.0,
+       "min": 25.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 13.0,
+       "min": 23.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 29.0,
+       "min": 36.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 25.0,
+       "min": 32.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 14.0,
+       "min": 24.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 23.0,
+       "min": 27.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 21.0,
+       "min": 25.0
+      }
+     ],
+     "reasons": [
+      "The model expects 16.8 points + assists against a line of 21.5 (-4.7).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
+      "Recent form: under 21.5 in 3 of his last 5 and 4 of his last 7 games (average 19.7).",
+      "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +8% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Braylon Mullins",
+     "team": "CONN",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 25.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.91,
+     "under_odds": 1.78,
+     "model_p": 0.6026,
+     "book_p": 0.5176000000000001,
+     "edge": 0.08499999999999996,
+     "ev": 0.07262800000000014,
+     "tier": "Lean",
+     "model_mean": 19.92,
+     "expected_minutes": 30.5,
+     "min_low": 21.5,
+     "min_high": 35.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 5,
      "n_l10": 7,
      "opp_rank": 495,
      "logs": [
@@ -6935,11 +7014,11 @@
       }
      ],
      "reasons": [
-      "The model expects 19.9 points + rebounds + assists against a line of 24.5 (-4.6).",
+      "The model expects 19.9 points + rebounds + assists against a line of 25.5 (-5.6).",
       "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 24.5 in 3 of his last 5 and 4 of his last 7 games (average 22.6).",
+      "Recent form: under 25.5 in 4 of his last 5 and 5 of his last 7 games (average 22.6).",
       "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +9 points, expected return +8% per bet at 1.91."
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 60%. Gap +8 points, expected return +7% per bet at 1.78."
      ]
     },
     {
@@ -7023,736 +7102,19 @@
      ]
     },
     {
-     "player": "Braylon Mullins",
-     "team": "CONN",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 21.5,
-     "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.9,
-     "under_odds": 1.78,
-     "model_p": 0.5965,
-     "book_p": 0.5163,
-     "edge": 0.08020000000000005,
-     "ev": 0.0617700000000001,
-     "tier": "Lean",
-     "model_mean": 16.81,
-     "expected_minutes": 30.5,
-     "min_low": 21.5,
-     "min_high": 35.4,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 416,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 13.0,
-       "min": 25.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 13.0,
-       "min": 23.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 29.0,
-       "min": 36.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 25.0,
-       "min": 32.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 14.0,
-       "min": 24.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 23.0,
-       "min": 27.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 21.0,
-       "min": 25.0
-      }
-     ],
-     "reasons": [
-      "The model expects 16.8 points + assists against a line of 21.5 (-4.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 4 of his last 7 games (average 19.7).",
-      "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 60%. Gap +8 points, expected return +6% per bet at 1.78."
-     ]
-    },
-    {
-     "player": "Andrej Stojakovic",
-     "team": "ILL",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 27.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.5533,
-     "book_p": 0.47550000000000003,
-     "edge": 0.07779999999999998,
-     "ev": 0.06786899999999996,
-     "tier": "Lean",
-     "model_mean": 24.51,
-     "expected_minutes": 31.4,
-     "min_low": 23.0,
-     "min_high": 37.0,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 618,
-     "logs": [
-      {
-       "date": "27 Nov",
-       "opp": "WKU",
-       "value": 26.0,
-       "min": 24.0
-      },
-      {
-       "date": "24 Nov",
-       "opp": "WIN",
-       "value": 32.0,
-       "min": 27.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "EIU",
-       "value": 12.0,
-       "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "DUKE",
-       "value": 52.0,
-       "min": 34.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SHSU",
-       "value": 31.0,
-       "min": 33.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "TTU",
-       "value": 21.0,
-       "min": 33.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "PENN",
-       "value": 30.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "FDU",
-       "value": 27.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 24.5 points + rebounds against a line of 27.5 (-3.0).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 28.8 over his last 5.",
-      "Recent form: under 27.5 in 2 of his last 5 and 4 of his last 8 games (average 28.9).",
-      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +8 points, expected return +7% per bet at 1.93."
-     ]
-    },
-    {
-     "player": "Colben Landrew",
-     "team": "CONN",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 5.5,
-     "side": "UNDER",
-     "odds": 2.05,
-     "over_odds": 1.7,
-     "under_odds": 2.05,
-     "model_p": 0.5261,
-     "book_p": 0.45330000000000004,
-     "edge": 0.07279999999999998,
-     "ev": 0.07850499999999982,
-     "tier": "Lean",
-     "model_mean": 5.25,
-     "expected_minutes": 29.8,
-     "min_low": 20.9,
-     "min_high": 36.1,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 615,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 9.0,
-       "min": 26.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 7.0,
-       "min": 33.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 10.0,
-       "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 4.0,
-       "min": 32.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 1.0,
-       "min": 23.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 8.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 5.0,
-       "min": 22.0
-      }
-     ],
-     "reasons": [
-      "The model expects 5.2 rebounds against a line of 5.5 (-0.2).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 7 games (average 6.3).",
-      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 53%. Gap +7 points, expected return +8% per bet at 2.05."
-     ]
-    },
-    {
-     "player": "Silas Demary Jr.",
-     "team": "CONN",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 21.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5754,
-     "book_p": 0.5041,
-     "edge": 0.07130000000000003,
-     "ev": 0.04722800000000005,
-     "tier": "Lean",
-     "model_mean": 18.09,
-     "expected_minutes": 32.9,
-     "min_low": 24.1,
-     "min_high": 37.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 416,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 15.0,
-       "min": 23.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 29.0,
-       "min": 40.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 21.0,
-       "min": 38.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 19.0,
-       "min": 24.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 22.0,
-       "min": 27.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 25.0,
-       "min": 36.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 13.0,
-       "min": 26.0
-      }
-     ],
-     "reasons": [
-      "The model expects 18.1 points + assists against a line of 21.5 (-3.4).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 4 of his last 7 games (average 20.6).",
-      "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +7 points, expected return +5% per bet at 1.82."
-     ]
-    },
-    {
-     "player": "Silas Demary Jr.",
-     "team": "CONN",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 14.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.78,
-     "under_odds": 1.93,
-     "model_p": 0.5488,
-     "book_p": 0.4798,
-     "edge": 0.06899999999999995,
-     "ev": 0.0591839999999999,
-     "tier": "Lean",
-     "model_mean": 12.91,
-     "expected_minutes": 32.9,
-     "min_low": 24.1,
-     "min_high": 37.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 463,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 10.0,
-       "min": 23.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 25.0,
-       "min": 40.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 15.0,
-       "min": 38.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 10.0,
-       "min": 24.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 18.0,
-       "min": 27.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 21.0,
-       "min": 36.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 5.0,
-       "min": 26.0
-      }
-     ],
-     "reasons": [
-      "The model expects 12.9 points against a line of 14.5 (-1.6).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 3 of his last 7 games (average 14.9).",
-      "Matchup: Illinois Fighting Illini allow 71.8 points per game to opponents, rank 463 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +6% per bet at 1.93."
-     ]
-    },
-    {
-     "player": "Silas Demary Jr.",
-     "team": "CONN",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 10.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.5434,
-     "book_p": 0.47550000000000003,
-     "edge": 0.06789999999999996,
-     "ev": 0.04876199999999997,
-     "tier": "Lean",
-     "model_mean": 9.27,
-     "expected_minutes": 32.9,
-     "min_low": 24.1,
-     "min_high": 37.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 537,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 7.0,
-       "min": 23.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 7.0,
-       "min": 40.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 9.0,
-       "min": 38.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 11.0,
-       "min": 24.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 7.0,
-       "min": 27.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 11.0,
-       "min": 36.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 16.0,
-       "min": 26.0
-      }
-     ],
-     "reasons": [
-      "The model expects 9.3 rebounds + assists against a line of 10.5 (-1.2).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 10.5 in 4 of his last 5 and 4 of his last 7 games (average 9.7).",
-      "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +7 points, expected return +5% per bet at 1.93."
-     ]
-    },
-    {
-     "player": "Silas Demary Jr.",
-     "team": "CONN",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 1.5,
-     "side": "UNDER",
-     "odds": 1.91,
-     "over_odds": 1.8,
-     "under_odds": 1.91,
-     "model_p": 0.5516,
-     "book_p": 0.48519999999999996,
-     "edge": 0.06640000000000001,
-     "ev": 0.05355599999999994,
-     "tier": "Lean",
-     "model_mean": 1.35,
-     "expected_minutes": 32.9,
-     "min_low": 24.1,
-     "min_high": 37.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 213,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 1.0,
-       "min": 23.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 5.0,
-       "min": 40.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 0.0,
-       "min": 38.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 0.0,
-       "min": 24.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 2.0,
-       "min": 27.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 2.0,
-       "min": 36.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 0.0,
-       "min": 26.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 7 games (average 1.4).",
-      "Matchup: Illinois Fighting Illini allow 9.1 threes per game to opponents, rank 213 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +7 points, expected return +5% per bet at 1.91."
-     ]
-    },
-    {
-     "player": "Silas Demary Jr.",
-     "team": "CONN",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 25.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5681,
-     "book_p": 0.5041,
-     "edge": 0.06400000000000006,
-     "ev": 0.03394200000000014,
-     "tier": "Lean",
-     "model_mean": 22.17,
-     "expected_minutes": 32.9,
-     "min_low": 24.1,
-     "min_high": 37.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 495,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 17.0,
-       "min": 23.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 32.0,
-       "min": 40.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 24.0,
-       "min": 38.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 21.0,
-       "min": 24.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 25.0,
-       "min": 27.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 32.0,
-       "min": 36.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 21.0,
-       "min": 26.0
-      }
-     ],
-     "reasons": [
-      "The model expects 22.2 points + rebounds + assists against a line of 25.5 (-3.3).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 25.5 in 4 of his last 5 and 5 of his last 7 games (average 24.6).",
-      "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +6 points, expected return +3% per bet at 1.82."
-     ]
-    },
-    {
-     "player": "Silas Demary Jr.",
-     "team": "CONN",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 18.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.536,
-     "book_p": 0.47550000000000003,
-     "edge": 0.0605,
-     "ev": 0.034480000000000066,
-     "tier": "Lean",
-     "model_mean": 16.99,
-     "expected_minutes": 32.9,
-     "min_low": 24.1,
-     "min_high": 37.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 540,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 12.0,
-       "min": 23.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 28.0,
-       "min": 40.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 18.0,
-       "min": 38.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 12.0,
-       "min": 24.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 21.0,
-       "min": 27.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 28.0,
-       "min": 36.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 13.0,
-       "min": 26.0
-      }
-     ],
-     "reasons": [
-      "The model expects 17.0 points + rebounds against a line of 18.5 (-1.5).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 18.5 in 3 of his last 5 and 4 of his last 7 games (average 18.9).",
-      "Matchup: Illinois Fighting Illini allow 98.0 points + rebounds per game to opponents, rank 540 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.93."
-     ]
-    },
-    {
      "player": "Andrej Stojakovic",
      "team": "ILL",
      "stat": "pts",
      "stat_label": "Points",
      "line": 21.5,
      "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.88,
-     "under_odds": 1.82,
-     "model_p": 0.5638000000000001,
-     "book_p": 0.5081,
-     "edge": 0.05570000000000008,
-     "ev": 0.02611600000000025,
+     "odds": 1.95,
+     "over_odds": 1.75,
+     "under_odds": 1.95,
+     "model_p": 0.5505,
+     "book_p": 0.473,
+     "edge": 0.07750000000000001,
+     "ev": 0.07347499999999996,
      "tier": "Lean",
      "model_mean": 18.89,
      "expected_minutes": 31.4,
@@ -7821,28 +7183,192 @@
       "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 28.8 over his last 5.",
       "Recent form: under 21.5 in 2 of his last 5 and 4 of his last 8 games (average 23.5).",
       "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.82."
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 55%. Gap +8 points, expected return +7% per bet at 1.95."
      ]
     },
     {
-     "player": "Braylon Mullins",
+     "player": "Silas Demary Jr.",
+     "team": "CONN",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 21.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.5738,
+     "book_p": 0.5,
+     "edge": 0.07379999999999998,
+     "ev": 0.05005400000000004,
+     "tier": "Lean",
+     "model_mean": 18.09,
+     "expected_minutes": 32.9,
+     "min_low": 24.1,
+     "min_high": 37.7,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 416,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 15.0,
+       "min": 23.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 29.0,
+       "min": 40.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 21.0,
+       "min": 38.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 19.0,
+       "min": 24.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 22.0,
+       "min": 27.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 25.0,
+       "min": 36.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 13.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 18.1 points + assists against a line of 21.5 (-3.4).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 21.5 in 3 of his last 5 and 4 of his last 7 games (average 20.6).",
+      "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +5% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Tomislav Ivisic",
+     "team": "ILL",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 12.5,
+     "side": "OVER",
+     "odds": 2.35,
+     "over_odds": 2.35,
+     "under_odds": 1.5,
+     "model_p": 0.4613,
+     "book_p": 0.3896,
+     "edge": 0.07169999999999999,
+     "ev": 0.08405499999999999,
+     "tier": "Lean",
+     "model_mean": 16.01,
+     "expected_minutes": 24.9,
+     "min_low": 17.2,
+     "min_high": 32.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 618,
+     "logs": [
+      {
+       "date": "27 Nov",
+       "opp": "WKU",
+       "value": 10.0,
+       "min": 20.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "WIN",
+       "value": 17.0,
+       "min": 22.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "EIU",
+       "value": 26.0,
+       "min": 25.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "DUKE",
+       "value": 3.0,
+       "min": 14.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SHSU",
+       "value": 33.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "TTU",
+       "value": 20.0,
+       "min": 30.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "PENN",
+       "value": 5.0,
+       "min": 20.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "FDU",
+       "value": 14.0,
+       "min": 16.0
+      }
+     ],
+     "reasons": [
+      "The model expects 16.0 points + rebounds against a line of 12.5 (+3.5).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
+      "Recent form: over 12.5 in 3 of his last 5 and 5 of his last 8 games (average 16.0).",
+      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
+      "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 46%. Gap +7 points, expected return +8% per bet at 2.35."
+     ]
+    },
+    {
+     "player": "Colben Landrew",
      "team": "CONN",
      "stat": "reb",
      "stat_label": "Rebounds",
-     "line": 3.5,
+     "line": 5.5,
      "side": "UNDER",
-     "odds": 1.88,
-     "over_odds": 1.83,
-     "under_odds": 1.88,
-     "model_p": 0.5474,
-     "book_p": 0.49329999999999996,
-     "edge": 0.05410000000000004,
-     "ev": 0.029112000000000027,
+     "odds": 2.02,
+     "over_odds": 1.7,
+     "under_odds": 2.02,
+     "model_p": 0.5275000000000001,
+     "book_p": 0.45699999999999996,
+     "edge": 0.07050000000000012,
+     "ev": 0.06555000000000022,
      "tier": "Lean",
-     "model_mean": 3.11,
-     "expected_minutes": 30.5,
-     "min_low": 21.5,
-     "min_high": 35.4,
+     "model_mean": 5.25,
+     "expected_minutes": 29.8,
+     "min_low": 20.9,
+     "min_high": 36.1,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
@@ -7855,52 +7381,52 @@
       {
        "date": "30 Nov",
        "opp": "RID",
-       "value": 4.0,
-       "min": 25.0
+       "value": 9.0,
+       "min": 26.0
       },
       {
        "date": "26 Nov",
        "opp": "DUKE",
-       "value": 1.0,
-       "min": 23.0
+       "value": 7.0,
+       "min": 33.0
       },
       {
        "date": "19 Nov",
        "opp": "ARIZ",
-       "value": 5.0,
-       "min": 36.0
+       "value": 10.0,
+       "min": 37.0
       },
       {
        "date": "14 Nov",
        "opp": "OSU",
-       "value": 0.0,
+       "value": 4.0,
        "min": 32.0
       },
       {
        "date": "10 Nov",
        "opp": "WAG",
-       "value": 4.0,
-       "min": 24.0
+       "value": 1.0,
+       "min": 23.0
       },
       {
        "date": "07 Nov",
        "opp": "MICH",
-       "value": 4.0,
-       "min": 27.0
+       "value": 8.0,
+       "min": 22.0
       },
       {
        "date": "03 Nov",
        "opp": "GWEB",
-       "value": 2.0,
-       "min": 25.0
+       "value": 5.0,
+       "min": 22.0
       }
      ],
      "reasons": [
-      "The model expects 3.1 rebounds against a line of 3.5 (-0.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 7 games (average 2.9).",
+      "The model expects 5.2 rebounds against a line of 5.5 (-0.2).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 7 games (average 6.3).",
       "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +5 points, expected return +3% per bet at 1.88."
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 53%. Gap +7 points, expected return +7% per bet at 2.02."
      ]
     },
     {
@@ -7910,13 +7436,13 @@
      "stat_label": "Reb+Ast",
      "line": 3.5,
      "side": "UNDER",
-     "odds": 1.62,
-     "over_odds": 2.12,
-     "under_odds": 1.62,
-     "model_p": 0.6198,
-     "book_p": 0.5668,
-     "edge": 0.05300000000000005,
-     "ev": 0.004076000000000191,
+     "odds": 1.7,
+     "over_odds": 2.0,
+     "under_odds": 1.7,
+     "model_p": 0.6102000000000001,
+     "book_p": 0.5405,
+     "edge": 0.0697000000000001,
+     "ev": 0.03734000000000015,
      "tier": "Lean",
      "model_mean": 2.16,
      "expected_minutes": 14.4,
@@ -7949,7 +7475,323 @@
       "Expected minutes: about 14 (normal range 5\u201324), against 17.0 per game this season and 17.0 over his last 5.",
       "Recent form: under 3.5 in 1 of his last 2 and 1 of his last 2 games (average 4.0).",
       "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
-      "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 62%. Gap +5 points, expected return +0% per bet at 1.62."
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 61%. Gap +7 points, expected return +4% per bet at 1.70."
+     ]
+    },
+    {
+     "player": "Silas Demary Jr.",
+     "team": "CONN",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 25.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.82,
+     "under_odds": 1.85,
+     "model_p": 0.5650999999999999,
+     "book_p": 0.4959,
+     "edge": 0.06919999999999993,
+     "ev": 0.04543499999999989,
+     "tier": "Lean",
+     "model_mean": 22.17,
+     "expected_minutes": 32.9,
+     "min_low": 24.1,
+     "min_high": 37.7,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 7,
+     "opp_rank": 495,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 17.0,
+       "min": 23.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 32.0,
+       "min": 40.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 24.0,
+       "min": 38.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 21.0,
+       "min": 24.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 25.0,
+       "min": 27.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 32.0,
+       "min": 36.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 21.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 22.2 points + rebounds + assists against a line of 25.5 (-3.3).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 25.5 in 4 of his last 5 and 5 of his last 7 games (average 24.6).",
+      "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +5% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Silas Demary Jr.",
+     "team": "CONN",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 10.5,
+     "side": "UNDER",
+     "odds": 1.91,
+     "over_odds": 1.75,
+     "under_odds": 1.91,
+     "model_p": 0.5443,
+     "book_p": 0.47809999999999997,
+     "edge": 0.06620000000000004,
+     "ev": 0.0396129999999999,
+     "tier": "Lean",
+     "model_mean": 9.27,
+     "expected_minutes": 32.9,
+     "min_low": 24.1,
+     "min_high": 37.7,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 537,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 7.0,
+       "min": 23.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 7.0,
+       "min": 40.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 9.0,
+       "min": 38.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 11.0,
+       "min": 24.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 7.0,
+       "min": 27.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 11.0,
+       "min": 36.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 16.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 9.3 rebounds + assists against a line of 10.5 (-1.2).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 4 of his last 7 games (average 9.7).",
+      "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +7 points, expected return +4% per bet at 1.91."
+     ]
+    },
+    {
+     "player": "Silas Demary Jr.",
+     "team": "CONN",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.9,
+     "over_odds": 1.8,
+     "under_odds": 1.9,
+     "model_p": 0.5521,
+     "book_p": 0.48650000000000004,
+     "edge": 0.06559999999999999,
+     "ev": 0.04899000000000009,
+     "tier": "Lean",
+     "model_mean": 1.35,
+     "expected_minutes": 32.9,
+     "min_low": 24.1,
+     "min_high": 37.7,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 213,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 1.0,
+       "min": 23.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 5.0,
+       "min": 40.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 0.0,
+       "min": 38.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 0.0,
+       "min": 24.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 2.0,
+       "min": 27.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 2.0,
+       "min": 36.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 0.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.4 threes against a line of 1.5 (-0.1).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 7 games (average 1.4).",
+      "Matchup: Illinois Fighting Illini allow 9.1 threes per game to opponents, rank 213 of 641 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +7 points, expected return +5% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Colben Landrew",
+     "team": "CONN",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 11.5,
+     "side": "UNDER",
+     "odds": 1.95,
+     "over_odds": 1.75,
+     "under_odds": 1.95,
+     "model_p": 0.53,
+     "book_p": 0.473,
+     "edge": 0.05700000000000005,
+     "ev": 0.033500000000000085,
+     "tier": "Lean",
+     "model_mean": 11.29,
+     "expected_minutes": 29.8,
+     "min_low": 20.9,
+     "min_high": 36.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 463,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 17.0,
+       "min": 26.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 9.0,
+       "min": 33.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 12.0,
+       "min": 37.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 12.0,
+       "min": 32.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 5.0,
+       "min": 23.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 14.0,
+       "min": 22.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 11.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 11.3 points against a line of 11.5 (-0.2).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 3 of his last 7 games (average 11.4).",
+      "Matchup: Illinois Fighting Illini allow 71.8 points per game to opponents, rank 463 of 641 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 53%. Gap +6 points, expected return +3% per bet at 1.95."
      ]
     },
     {
@@ -7959,13 +7801,13 @@
      "stat_label": "Pts+Reb",
      "line": 17.5,
      "side": "UNDER",
-     "odds": 1.88,
-     "over_odds": 1.8,
-     "under_odds": 1.88,
-     "model_p": 0.5412,
-     "book_p": 0.4891,
-     "edge": 0.052100000000000035,
-     "ev": 0.017455999999999916,
+     "odds": 1.91,
+     "over_odds": 1.78,
+     "under_odds": 1.91,
+     "model_p": 0.5386,
+     "book_p": 0.48240000000000005,
+     "edge": 0.05619999999999992,
+     "ev": 0.028725999999999807,
      "tier": "Lean",
      "model_mean": 16.54,
      "expected_minutes": 29.8,
@@ -8028,7 +7870,165 @@
       "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
       "Recent form: under 17.5 in 3 of his last 5 and 4 of his last 7 games (average 17.7).",
       "Matchup: Illinois Fighting Illini allow 98.0 points + rebounds per game to opponents, rank 540 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.88."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.91."
+     ]
+    },
+    {
+     "player": "Braylon Mullins",
+     "team": "CONN",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 1.72,
+     "over_odds": 2.0,
+     "under_odds": 1.72,
+     "model_p": 0.5898,
+     "book_p": 0.5376000000000001,
+     "edge": 0.05219999999999991,
+     "ev": 0.014456000000000024,
+     "tier": "Lean",
+     "model_mean": 2.8,
+     "expected_minutes": 30.5,
+     "min_low": 21.5,
+     "min_high": 35.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 213,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 2.0,
+       "min": 23.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 6.0,
+       "min": 36.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 5.0,
+       "min": 32.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 1.0,
+       "min": 24.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 3.0,
+       "min": 27.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 4.0,
+       "min": 25.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.8 threes against a line of 3.5 (-0.7).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 7 games (average 3.4).",
+      "Matchup: Illinois Fighting Illini allow 9.1 threes per game to opponents, rank 213 of 641 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 59%. Gap +5 points, expected return +1% per bet at 1.72."
+     ]
+    },
+    {
+     "player": "Braylon Mullins",
+     "team": "CONN",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.85,
+     "under_odds": 1.87,
+     "model_p": 0.5489999999999999,
+     "book_p": 0.49729999999999996,
+     "edge": 0.05169999999999997,
+     "ev": 0.02662999999999993,
+     "tier": "Lean",
+     "model_mean": 3.11,
+     "expected_minutes": 30.5,
+     "min_low": 21.5,
+     "min_high": 35.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 615,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 4.0,
+       "min": 25.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 1.0,
+       "min": 23.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 5.0,
+       "min": 36.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 0.0,
+       "min": 32.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 4.0,
+       "min": 24.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 4.0,
+       "min": 27.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 2.0,
+       "min": 25.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.1 rebounds against a line of 3.5 (-0.4).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 7 games (average 2.9).",
+      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +3% per bet at 1.87."
      ]
     },
     {
@@ -8111,103 +8111,188 @@
      ]
     },
     {
-     "player": "Colben Landrew",
+     "player": "Tomislav Ivisic",
+     "team": "ILL",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 7.5,
+     "side": "OVER",
+     "odds": 2.0,
+     "over_odds": 2.0,
+     "under_odds": 1.72,
+     "model_p": 0.5129,
+     "book_p": 0.4624,
+     "edge": 0.050500000000000045,
+     "ev": 0.025800000000000045,
+     "tier": "Lean",
+     "model_mean": 11.19,
+     "expected_minutes": 24.9,
+     "min_low": 17.2,
+     "min_high": 32.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 612,
+     "logs": [
+      {
+       "date": "27 Nov",
+       "opp": "WKU",
+       "value": 6.0,
+       "min": 20.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "WIN",
+       "value": 9.0,
+       "min": 22.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "EIU",
+       "value": 22.0,
+       "min": 25.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "DUKE",
+       "value": 2.0,
+       "min": 14.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SHSU",
+       "value": 28.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "TTU",
+       "value": 14.0,
+       "min": 30.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "PENN",
+       "value": 2.0,
+       "min": 20.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "FDU",
+       "value": 10.0,
+       "min": 16.0
+      }
+     ],
+     "reasons": [
+      "The model expects 11.2 points against a line of 7.5 (+3.7).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
+      "Recent form: over 7.5 in 3 of his last 5 and 5 of his last 8 games (average 11.6).",
+      "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +5 points, expected return +3% per bet at 2.00."
+     ]
+    },
+    {
+     "player": "Silas Demary Jr.",
      "team": "CONN",
      "stat": "pts",
      "stat_label": "Points",
-     "line": 11.5,
+     "line": 15.5,
      "side": "UNDER",
-     "odds": 1.91,
-     "over_odds": 1.8,
-     "under_odds": 1.91,
-     "model_p": 0.5347,
-     "book_p": 0.48519999999999996,
-     "edge": 0.04949999999999999,
-     "ev": 0.02127699999999977,
-     "tier": "",
-     "model_mean": 11.29,
-     "expected_minutes": 29.8,
-     "min_low": 20.9,
-     "min_high": 36.1,
+     "odds": 1.75,
+     "over_odds": 1.95,
+     "under_odds": 1.75,
+     "model_p": 0.5771,
+     "book_p": 0.527,
+     "edge": 0.05009999999999992,
+     "ev": 0.009924999999999962,
+     "tier": "Lean",
+     "model_mean": 12.91,
+     "expected_minutes": 32.9,
+     "min_low": 24.1,
+     "min_high": 37.7,
      "status": "AVAILABLE",
-     "pick": false,
+     "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 7,
      "opp_rank": 463,
      "logs": [
       {
        "date": "30 Nov",
        "opp": "RID",
-       "value": 17.0,
-       "min": 26.0
+       "value": 10.0,
+       "min": 23.0
       },
       {
        "date": "26 Nov",
        "opp": "DUKE",
-       "value": 9.0,
-       "min": 33.0
+       "value": 25.0,
+       "min": 40.0
       },
       {
        "date": "19 Nov",
        "opp": "ARIZ",
-       "value": 12.0,
-       "min": 37.0
+       "value": 15.0,
+       "min": 38.0
       },
       {
        "date": "14 Nov",
        "opp": "OSU",
-       "value": 12.0,
-       "min": 32.0
+       "value": 10.0,
+       "min": 24.0
       },
       {
        "date": "10 Nov",
        "opp": "WAG",
-       "value": 5.0,
-       "min": 23.0
+       "value": 18.0,
+       "min": 27.0
       },
       {
        "date": "07 Nov",
        "opp": "MICH",
-       "value": 14.0,
-       "min": 22.0
+       "value": 21.0,
+       "min": 36.0
       },
       {
        "date": "03 Nov",
        "opp": "GWEB",
-       "value": 11.0,
-       "min": 22.0
+       "value": 5.0,
+       "min": 26.0
       }
      ],
      "reasons": [
-      "The model expects 11.3 points against a line of 11.5 (-0.2).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 3 of his last 7 games (average 11.4).",
+      "The model expects 12.9 points against a line of 15.5 (-2.6).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 7 games (average 14.9).",
       "Matchup: Illinois Fighting Illini allow 71.8 points per game to opponents, rank 463 of 641 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.91."
+      "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 58%. Gap +5 points, expected return +1% per bet at 1.75."
      ]
     },
     {
-     "player": "Braylon Mullins",
+     "player": "Silas Demary Jr.",
      "team": "CONN",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 3.5,
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 19.5,
      "side": "UNDER",
-     "odds": 1.7,
-     "over_odds": 2.05,
-     "under_odds": 1.7,
-     "model_p": 0.5931,
-     "book_p": 0.5467,
-     "edge": 0.0464,
-     "ev": 0.00827,
+     "odds": 1.75,
+     "over_odds": 1.91,
+     "under_odds": 1.75,
+     "model_p": 0.5708,
+     "book_p": 0.5219,
+     "edge": 0.048899999999999944,
+     "ev": -0.001100000000000101,
      "tier": "",
-     "model_mean": 2.8,
-     "expected_minutes": 30.5,
-     "min_low": 21.5,
-     "min_high": 35.4,
+     "model_mean": 16.99,
+     "expected_minutes": 32.9,
+     "min_low": 24.1,
+     "min_high": 37.7,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
@@ -8215,57 +8300,57 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 7,
-     "opp_rank": 213,
+     "opp_rank": 540,
      "logs": [
       {
        "date": "30 Nov",
        "opp": "RID",
-       "value": 3.0,
-       "min": 25.0
+       "value": 12.0,
+       "min": 23.0
       },
       {
        "date": "26 Nov",
        "opp": "DUKE",
-       "value": 2.0,
-       "min": 23.0
+       "value": 28.0,
+       "min": 40.0
       },
       {
        "date": "19 Nov",
        "opp": "ARIZ",
-       "value": 6.0,
-       "min": 36.0
+       "value": 18.0,
+       "min": 38.0
       },
       {
        "date": "14 Nov",
        "opp": "OSU",
-       "value": 5.0,
-       "min": 32.0
+       "value": 12.0,
+       "min": 24.0
       },
       {
        "date": "10 Nov",
        "opp": "WAG",
-       "value": 1.0,
-       "min": 24.0
+       "value": 21.0,
+       "min": 27.0
       },
       {
        "date": "07 Nov",
        "opp": "MICH",
-       "value": 3.0,
-       "min": 27.0
+       "value": 28.0,
+       "min": 36.0
       },
       {
        "date": "03 Nov",
        "opp": "GWEB",
-       "value": 4.0,
-       "min": 25.0
+       "value": 13.0,
+       "min": 26.0
       }
      ],
      "reasons": [
-      "The model expects 2.8 threes against a line of 3.5 (-0.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 7 games (average 3.4).",
-      "Matchup: Illinois Fighting Illini allow 9.1 threes per game to opponents, rank 213 of 641 (about average).",
-      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 59%. Gap +5 points, expected return +1% per bet at 1.70."
+      "The model expects 17.0 points + rebounds against a line of 19.5 (-2.5).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 4 of his last 7 games (average 18.9).",
+      "Matchup: Illinois Fighting Illini allow 98.0 points + rebounds per game to opponents, rank 540 of 641 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return -0% per bet at 1.75."
      ]
     },
     {
@@ -8275,13 +8360,13 @@
      "stat_label": "Threes",
      "line": 0.5,
      "side": "UNDER",
-     "odds": 2.07,
-     "over_odds": 1.67,
-     "under_odds": 2.07,
-     "model_p": 0.49019999999999997,
-     "book_p": 0.4465,
-     "edge": 0.04369999999999996,
-     "ev": 0.014713999999999894,
+     "odds": 2.1,
+     "over_odds": 1.65,
+     "under_odds": 2.1,
+     "model_p": 0.4877,
+     "book_p": 0.43999999999999995,
+     "edge": 0.047700000000000076,
+     "ev": 0.024170000000000025,
      "tier": "",
      "model_mean": 0.84,
      "expected_minutes": 31.4,
@@ -8351,7 +8436,7 @@
       "Recent form: under 0.5 in 2 of his last 5 and 2 of his last 8 games (average 1.0).",
       "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.1 for the season.",
       "Matchup: UConn Huskies allow 6.1 threes per game to opponents, rank 563 of 641 (about average).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 49%. Gap +4 points, expected return +1% per bet at 2.07."
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +2% per bet at 2.10."
      ]
     },
     {
@@ -8361,13 +8446,13 @@
      "stat_label": "Reb+Ast",
      "line": 5.5,
      "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.9,
-     "under_odds": 1.78,
-     "model_p": 0.5588,
-     "book_p": 0.5163,
-     "edge": 0.04249999999999998,
-     "ev": -0.005336000000000007,
+     "odds": 1.8,
+     "over_odds": 1.88,
+     "under_odds": 1.8,
+     "model_p": 0.5567,
+     "book_p": 0.5109,
+     "edge": 0.04579999999999995,
+     "ev": 0.0020599999999999508,
      "tier": "",
      "model_mean": 4.8,
      "expected_minutes": 30.5,
@@ -8430,47 +8515,47 @@
       "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
       "Recent form: under 5.5 in 4 of his last 5 and 6 of his last 7 games (average 4.3).",
       "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return -1% per bet at 1.78."
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +0% per bet at 1.80."
      ]
     },
     {
      "player": "Stefan Vaaks",
      "team": "ILL",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 9.5,
-     "side": "UNDER",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 4.5,
+     "side": "OVER",
      "odds": 2.07,
-     "over_odds": 1.57,
-     "under_odds": 2.07,
-     "model_p": 0.4709,
-     "book_p": 0.4313,
-     "edge": 0.03959999999999997,
-     "ev": -0.025237000000000065,
+     "over_odds": 2.07,
+     "under_odds": 1.65,
+     "model_p": 0.4839,
+     "book_p": 0.4435,
+     "edge": 0.04039999999999999,
+     "ev": 0.0016729999999998135,
      "tier": "",
-     "model_mean": 12.2,
+     "model_mean": 5.31,
      "expected_minutes": 24.6,
      "min_low": 15.6,
      "min_high": 30.9,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 1,
+     "hit_l10": 7,
      "n_l10": 8,
-     "opp_rank": 612,
+     "opp_rank": 633,
      "logs": [
       {
        "date": "27 Nov",
        "opp": "WKU",
-       "value": 24.0,
+       "value": 5.0,
        "min": 27.0
       },
       {
        "date": "24 Nov",
        "opp": "WIN",
-       "value": 22.0,
+       "value": 5.0,
        "min": 23.0
       },
       {
@@ -8482,40 +8567,204 @@
       {
        "date": "18 Nov",
        "opp": "DUKE",
-       "value": 2.0,
+       "value": 9.0,
        "min": 18.0
       },
       {
        "date": "14 Nov",
        "opp": "SHSU",
-       "value": 14.0,
+       "value": 6.0,
        "min": 24.0
       },
       {
        "date": "11 Nov",
        "opp": "TTU",
-       "value": 10.0,
+       "value": 3.0,
        "min": 22.0
       },
       {
        "date": "06 Nov",
        "opp": "PENN",
-       "value": 11.0,
+       "value": 8.0,
        "min": 19.0
       },
       {
        "date": "03 Nov",
        "opp": "FDU",
-       "value": 20.0,
+       "value": 7.0,
        "min": 19.0
       }
      ],
      "reasons": [
-      "The model expects 12.2 points against a line of 9.5 (+2.7).",
+      "The model expects 5.3 rebounds + assists against a line of 4.5 (+0.8).",
       "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: under 9.5 in 1 of his last 5 and 1 of his last 8 games (average 15.4).",
-      "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
-      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 47%. Gap +4 points, expected return -3% per bet at 2.07."
+      "Recent form: over 4.5 in 5 of his last 5 and 7 of his last 8 games (average 7.9).",
+      "Matchup: UConn Huskies allow 35.7 rebounds + assists per game to opponents, rank 633 of 641 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 48%. Gap +4 points, expected return +0% per bet at 2.07."
+     ]
+    },
+    {
+     "player": "Stefan Vaaks",
+     "team": "ILL",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 14.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.5159,
+     "book_p": 0.47550000000000003,
+     "edge": 0.04039999999999999,
+     "ev": -0.004313000000000011,
+     "tier": "",
+     "model_mean": 14.86,
+     "expected_minutes": 24.6,
+     "min_low": 15.6,
+     "min_high": 30.9,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 8,
+     "opp_rank": 618,
+     "logs": [
+      {
+       "date": "27 Nov",
+       "opp": "WKU",
+       "value": 27.0,
+       "min": 27.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "WIN",
+       "value": 26.0,
+       "min": 23.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "EIU",
+       "value": 31.0,
+       "min": 27.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "DUKE",
+       "value": 10.0,
+       "min": 18.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SHSU",
+       "value": 17.0,
+       "min": 24.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "TTU",
+       "value": 13.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "PENN",
+       "value": 17.0,
+       "min": 19.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "FDU",
+       "value": 23.0,
+       "min": 19.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.9 points + rebounds against a line of 14.5 (+0.4).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
+      "Recent form: under 14.5 in 1 of his last 5 and 2 of his last 8 games (average 20.5).",
+      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -0% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Colben Landrew",
+     "team": "CONN",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 19.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.5403,
+     "book_p": 0.5,
+     "edge": 0.0403,
+     "ev": -0.011251000000000011,
+     "tier": "",
+     "model_mean": 18.54,
+     "expected_minutes": 29.8,
+     "min_low": 20.9,
+     "min_high": 36.1,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 495,
+     "logs": [
+      {
+       "date": "30 Nov",
+       "opp": "RID",
+       "value": 30.0,
+       "min": 26.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "DUKE",
+       "value": 18.0,
+       "min": 33.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "ARIZ",
+       "value": 24.0,
+       "min": 37.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "OSU",
+       "value": 16.0,
+       "min": 32.0
+      },
+      {
+       "date": "10 Nov",
+       "opp": "WAG",
+       "value": 7.0,
+       "min": 23.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "MICH",
+       "value": 24.0,
+       "min": 22.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "GWEB",
+       "value": 19.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 18.5 points + rebounds + assists against a line of 19.5 (-1.0).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 4 of his last 7 games (average 19.7).",
+      "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.83."
      ]
     },
     {
@@ -8681,96 +8930,17 @@
     {
      "player": "Colben Landrew",
      "team": "CONN",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 19.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5418000000000001,
-     "book_p": 0.5041,
-     "edge": 0.03770000000000007,
-     "ev": -0.013923999999999825,
-     "tier": "",
-     "model_mean": 18.54,
-     "expected_minutes": 29.8,
-     "min_low": 20.9,
-     "min_high": 36.1,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 495,
-     "logs": [
-      {
-       "date": "30 Nov",
-       "opp": "RID",
-       "value": 30.0,
-       "min": 26.0
-      },
-      {
-       "date": "26 Nov",
-       "opp": "DUKE",
-       "value": 18.0,
-       "min": 33.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "ARIZ",
-       "value": 24.0,
-       "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 16.0,
-       "min": 32.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "WAG",
-       "value": 7.0,
-       "min": 23.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "MICH",
-       "value": 24.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "GWEB",
-       "value": 19.0,
-       "min": 22.0
-      }
-     ],
-     "reasons": [
-      "The model expects 18.5 points + rebounds + assists against a line of 19.5 (-1.0).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 4 of his last 7 games (average 19.7).",
-      "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.82."
-     ]
-    },
-    {
-     "player": "Colben Landrew",
-     "team": "CONN",
      "stat": "pa",
      "stat_label": "Pts+Ast",
      "line": 13.5,
      "side": "UNDER",
-     "odds": 1.85,
-     "over_odds": 1.82,
-     "under_odds": 1.85,
-     "model_p": 0.5332,
-     "book_p": 0.4959,
-     "edge": 0.0373,
-     "ev": -0.013579999999999925,
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.5347999999999999,
+     "book_p": 0.5,
+     "edge": 0.03479999999999994,
+     "ev": -0.021316000000000113,
      "tier": "",
      "model_mean": 13.29,
      "expected_minutes": 29.8,
@@ -8833,25 +9003,25 @@
       "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
       "Recent form: under 13.5 in 3 of his last 5 and 3 of his last 7 games (average 13.4).",
       "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +4 points, expected return -1% per bet at 1.85."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -2% per bet at 1.83."
      ]
     },
     {
      "player": "Stefan Vaaks",
      "team": "ILL",
-     "stat": "fg3m",
-     "stat_label": "Threes",
+     "stat": "ast",
+     "stat_label": "Assists",
      "line": 1.5,
      "side": "UNDER",
-     "odds": 2.02,
-     "over_odds": 1.72,
-     "under_odds": 2.02,
-     "model_p": 0.488,
-     "book_p": 0.4599,
-     "edge": 0.028100000000000014,
-     "ev": -0.01424000000000003,
+     "odds": 2.42,
+     "over_odds": 1.5,
+     "under_odds": 2.42,
+     "model_p": 0.4174,
+     "book_p": 0.38270000000000004,
+     "edge": 0.03469999999999995,
+     "ev": 0.010108000000000006,
      "tier": "",
-     "model_mean": 2.02,
+     "model_mean": 2.65,
      "expected_minutes": 24.6,
      "min_low": 15.6,
      "min_high": 30.9,
@@ -8862,63 +9032,63 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 563,
+     "opp_rank": 637,
      "logs": [
       {
        "date": "27 Nov",
        "opp": "WKU",
-       "value": 6.0,
+       "value": 2.0,
        "min": 27.0
       },
       {
        "date": "24 Nov",
        "opp": "WIN",
-       "value": 4.0,
+       "value": 1.0,
        "min": 23.0
       },
       {
        "date": "21 Nov",
        "opp": "EIU",
-       "value": 4.0,
+       "value": 9.0,
        "min": 27.0
       },
       {
        "date": "18 Nov",
        "opp": "DUKE",
-       "value": 0.0,
+       "value": 1.0,
        "min": 18.0
       },
       {
        "date": "14 Nov",
        "opp": "SHSU",
-       "value": 1.0,
+       "value": 3.0,
        "min": 24.0
       },
       {
        "date": "11 Nov",
        "opp": "TTU",
-       "value": 2.0,
+       "value": 0.0,
        "min": 22.0
       },
       {
        "date": "06 Nov",
        "opp": "PENN",
-       "value": 0.0,
+       "value": 2.0,
        "min": 19.0
       },
       {
        "date": "03 Nov",
        "opp": "FDU",
-       "value": 5.0,
+       "value": 4.0,
        "min": 19.0
       }
      ],
      "reasons": [
-      "The model expects 2.0 threes against a line of 1.5 (+0.5).",
+      "The model expects 2.6 assists against a line of 1.5 (+1.1).",
       "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
       "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 8 games (average 2.8).",
-      "Matchup: UConn Huskies allow 6.1 threes per game to opponents, rank 563 of 641 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -1% per bet at 2.02."
+      "Matchup: UConn Huskies allow 9.0 assists per game to opponents, rank 637 of 641 (about average).",
+      "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 42%. Gap +3 points, expected return +1% per bet at 2.42."
      ]
     },
     {
@@ -8928,13 +9098,13 @@
      "stat_label": "Rebounds",
      "line": 4.5,
      "side": "OVER",
-     "odds": 2.15,
-     "over_odds": 2.15,
-     "under_odds": 1.53,
-     "model_p": 0.4436,
-     "book_p": 0.4158,
-     "edge": 0.02779999999999999,
-     "ev": -0.04626000000000008,
+     "odds": 2.2,
+     "over_odds": 2.2,
+     "under_odds": 1.5,
+     "model_p": 0.4396,
+     "book_p": 0.4054,
+     "edge": 0.03420000000000001,
+     "ev": -0.03287999999999991,
      "tier": "",
      "model_mean": 4.83,
      "expected_minutes": 24.9,
@@ -9003,7 +9173,7 @@
       "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
       "Recent form: over 4.5 in 2 of his last 5 and 3 of his last 8 games (average 4.4).",
       "Matchup: UConn Huskies allow 26.7 rebounds per game to opponents, rank 607 of 641 (about average).",
-      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 44%. Gap +3 points, expected return -5% per bet at 2.15."
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 44%. Gap +3 points, expected return -3% per bet at 2.20."
      ]
     },
     {
@@ -9013,13 +9183,13 @@
      "stat_label": "Assists",
      "line": 1.5,
      "side": "OVER",
-     "odds": 1.83,
-     "over_odds": 1.83,
-     "under_odds": 1.88,
-     "model_p": 0.5312,
-     "book_p": 0.5067,
-     "edge": 0.024499999999999966,
-     "ev": -0.02790399999999993,
+     "odds": 1.88,
+     "over_odds": 1.88,
+     "under_odds": 1.82,
+     "model_p": 0.5255,
+     "book_p": 0.4919,
+     "edge": 0.03359999999999996,
+     "ev": -0.01206000000000007,
      "tier": "",
      "model_mean": 2.42,
      "expected_minutes": 24.9,
@@ -9088,177 +9258,92 @@
       "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
       "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 8 games (average 3.1).",
       "Matchup: UConn Huskies allow 9.0 assists per game to opponents, rank 637 of 641 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -3% per bet at 1.83."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +3 points, expected return -1% per bet at 1.88."
      ]
     },
     {
-     "player": "Tomislav Ivisic",
+     "player": "Stefan Vaaks",
      "team": "ILL",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 8.5,
-     "side": "OVER",
-     "odds": 1.98,
-     "over_odds": 1.98,
-     "under_odds": 1.75,
-     "model_p": 0.4909,
-     "book_p": 0.4692,
-     "edge": 0.021699999999999997,
-     "ev": -0.028017999999999987,
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.0,
+     "over_odds": 1.72,
+     "under_odds": 2.0,
+     "model_p": 0.489,
+     "book_p": 0.46240000000000003,
+     "edge": 0.026599999999999957,
+     "ev": -0.02200000000000002,
      "tier": "",
-     "model_mean": 11.19,
-     "expected_minutes": 24.9,
-     "min_low": 17.2,
-     "min_high": 32.6,
+     "model_mean": 2.02,
+     "expected_minutes": 24.6,
+     "min_low": 15.6,
+     "min_high": 30.9,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 612,
+     "opp_rank": 563,
      "logs": [
       {
        "date": "27 Nov",
        "opp": "WKU",
        "value": 6.0,
-       "min": 20.0
+       "min": 27.0
       },
       {
        "date": "24 Nov",
        "opp": "WIN",
-       "value": 9.0,
-       "min": 22.0
+       "value": 4.0,
+       "min": 23.0
       },
       {
        "date": "21 Nov",
        "opp": "EIU",
-       "value": 22.0,
-       "min": 25.0
+       "value": 4.0,
+       "min": 27.0
       },
       {
        "date": "18 Nov",
        "opp": "DUKE",
-       "value": 2.0,
-       "min": 14.0
+       "value": 0.0,
+       "min": 18.0
       },
       {
        "date": "14 Nov",
        "opp": "SHSU",
-       "value": 28.0,
-       "min": 22.0
+       "value": 1.0,
+       "min": 24.0
       },
       {
        "date": "11 Nov",
        "opp": "TTU",
-       "value": 14.0,
-       "min": 30.0
+       "value": 2.0,
+       "min": 22.0
       },
       {
        "date": "06 Nov",
        "opp": "PENN",
-       "value": 2.0,
-       "min": 20.0
+       "value": 0.0,
+       "min": 19.0
       },
       {
        "date": "03 Nov",
        "opp": "FDU",
-       "value": 10.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 11.2 points against a line of 8.5 (+2.7).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 8.5 in 3 of his last 5 and 5 of his last 8 games (average 11.6).",
-      "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -3% per bet at 1.98."
-     ]
-    },
-    {
-     "player": "Tomislav Ivisic",
-     "team": "ILL",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 13.5,
-     "side": "OVER",
-     "odds": 1.93,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.4948,
-     "book_p": 0.4755,
-     "edge": 0.01930000000000004,
-     "ev": -0.045035999999999965,
-     "tier": "",
-     "model_mean": 16.01,
-     "expected_minutes": 24.9,
-     "min_low": 17.2,
-     "min_high": 32.6,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 618,
-     "logs": [
-      {
-       "date": "27 Nov",
-       "opp": "WKU",
-       "value": 10.0,
-       "min": 20.0
-      },
-      {
-       "date": "24 Nov",
-       "opp": "WIN",
-       "value": 17.0,
-       "min": 22.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "EIU",
-       "value": 26.0,
-       "min": 25.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "DUKE",
-       "value": 3.0,
-       "min": 14.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SHSU",
-       "value": 33.0,
-       "min": 22.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "TTU",
-       "value": 20.0,
-       "min": 30.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "PENN",
        "value": 5.0,
-       "min": 20.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "FDU",
-       "value": 14.0,
-       "min": 16.0
+       "min": 19.0
       }
      ],
      "reasons": [
-      "The model expects 16.0 points + rebounds against a line of 13.5 (+2.5).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 8 games (average 16.0).",
-      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
+      "The model expects 2.0 threes against a line of 1.5 (+0.5).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 8 games (average 2.8).",
+      "Matchup: UConn Huskies allow 6.1 threes per game to opponents, rank 563 of 641 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -2% per bet at 2.00."
      ]
     },
     {
@@ -9268,13 +9353,13 @@
      "stat_label": "Assists",
      "line": 2.5,
      "side": "UNDER",
-     "odds": 1.55,
-     "over_odds": 2.3,
-     "under_odds": 1.55,
-     "model_p": 0.6119,
-     "book_p": 0.5973999999999999,
-     "edge": 0.014500000000000068,
-     "ev": -0.05155500000000002,
+     "odds": 1.6,
+     "over_odds": 2.22,
+     "under_odds": 1.6,
+     "model_p": 0.6058,
+     "book_p": 0.5811999999999999,
+     "edge": 0.024600000000000066,
+     "ev": -0.03071999999999997,
      "tier": "",
      "model_mean": 2.0,
      "expected_minutes": 29.8,
@@ -9338,7 +9423,7 @@
       "Recent form: under 2.5 in 4 of his last 5 and 5 of his last 7 games (average 2.0).",
       "Per-minute production is down lately: 1.9 per 30 minutes over the last 5 games, against 2.3 for the season.",
       "Matchup: Illinois Fighting Illini allow 15.2 assists per game to opponents, rank 300 of 641 (about average).",
-      "Market: Stoiximan's odds imply 60% for this side (margin removed); the model says 61%. Gap +1 points, expected return -5% per bet at 1.55."
+      "Market: Stoiximan's odds imply 58% for this side (margin removed); the model says 61%. Gap +2 points, expected return -3% per bet at 1.60."
      ]
     },
     {
@@ -9348,13 +9433,13 @@
      "stat_label": "Threes",
      "line": 1.5,
      "side": "UNDER",
-     "odds": 1.62,
-     "over_odds": 2.15,
-     "under_odds": 1.62,
-     "model_p": 0.5838,
-     "book_p": 0.5703,
-     "edge": 0.013499999999999956,
-     "ev": -0.05424399999999996,
+     "odds": 1.67,
+     "over_odds": 2.07,
+     "under_odds": 1.67,
+     "model_p": 0.5774,
+     "book_p": 0.5535,
+     "edge": 0.023900000000000032,
+     "ev": -0.03574200000000005,
      "tier": "",
      "model_mean": 1.38,
      "expected_minutes": 24.9,
@@ -9424,7 +9509,92 @@
       "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 8 games (average 1.9).",
       "Per-minute production is up lately: 3.2 per 30 minutes over the last 5 games, against 2.6 for the season.",
       "Matchup: UConn Huskies allow 6.1 threes per game to opponents, rank 563 of 641 (about average).",
-      "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 58%. Gap +1 points, expected return -5% per bet at 1.62."
+      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 58%. Gap +2 points, expected return -4% per bet at 1.67."
+     ]
+    },
+    {
+     "player": "Stefan Vaaks",
+     "team": "ILL",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 11.5,
+     "side": "OVER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.5141,
+     "book_p": 0.5,
+     "edge": 0.014100000000000001,
+     "ev": -0.059196999999999944,
+     "tier": "",
+     "model_mean": 14.86,
+     "expected_minutes": 24.6,
+     "min_low": 15.6,
+     "min_high": 30.9,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 626,
+     "logs": [
+      {
+       "date": "27 Nov",
+       "opp": "WKU",
+       "value": 26.0,
+       "min": 27.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "WIN",
+       "value": 23.0,
+       "min": 23.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "EIU",
+       "value": 29.0,
+       "min": 27.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "DUKE",
+       "value": 3.0,
+       "min": 18.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SHSU",
+       "value": 17.0,
+       "min": 24.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "TTU",
+       "value": 10.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "PENN",
+       "value": 13.0,
+       "min": 19.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "FDU",
+       "value": 24.0,
+       "min": 19.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.9 points + assists against a line of 11.5 (+3.4).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
+      "Recent form: over 11.5 in 4 of his last 5 and 6 of his last 8 games (average 18.1).",
+      "Matchup: UConn Huskies allow 72.3 points + assists per game to opponents, rank 626 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.83."
      ]
     },
     {
@@ -9435,12 +9605,12 @@
      "line": 6.5,
      "side": "UNDER",
      "odds": 1.5,
-     "over_odds": 2.42,
+     "over_odds": 2.4,
      "under_odds": 1.5,
-     "model_p": 0.6291,
-     "book_p": 0.6173,
-     "edge": 0.011800000000000033,
-     "ev": -0.05635000000000001,
+     "model_p": 0.6283000000000001,
+     "book_p": 0.6154,
+     "edge": 0.012900000000000134,
+     "ev": -0.05754999999999988,
      "tier": "",
      "model_mean": 5.18,
      "expected_minutes": 32.9,
@@ -9507,231 +9677,61 @@
      ]
     },
     {
-     "player": "Andrej Stojakovic",
-     "team": "ILL",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 5.5,
-     "side": "OVER",
-     "odds": 2.1,
-     "over_odds": 2.1,
-     "under_odds": 1.65,
-     "model_p": 0.4513,
-     "book_p": 0.44,
-     "edge": 0.011299999999999977,
-     "ev": -0.05227000000000004,
-     "tier": "",
-     "model_mean": 5.62,
-     "expected_minutes": 31.4,
-     "min_low": 23.0,
-     "min_high": 37.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 607,
-     "logs": [
-      {
-       "date": "27 Nov",
-       "opp": "WKU",
-       "value": 8.0,
-       "min": 24.0
-      },
-      {
-       "date": "24 Nov",
-       "opp": "WIN",
-       "value": 3.0,
-       "min": 27.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "EIU",
-       "value": 6.0,
-       "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "DUKE",
-       "value": 6.0,
-       "min": 34.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SHSU",
-       "value": 5.0,
-       "min": 33.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "TTU",
-       "value": 3.0,
-       "min": 33.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "PENN",
-       "value": 5.0,
-       "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "FDU",
-       "value": 7.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 5.6 rebounds against a line of 5.5 (+0.1).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 28.8 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 4 of his last 8 games (average 5.4).",
-      "Matchup: UConn Huskies allow 26.7 rebounds per game to opponents, rank 607 of 641 (about average).",
-      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -5% per bet at 2.10."
-     ]
-    },
-    {
-     "player": "Tomislav Ivisic",
-     "team": "ILL",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 6.5,
-     "side": "OVER",
-     "odds": 1.91,
-     "over_odds": 1.91,
-     "under_odds": 1.78,
-     "model_p": 0.4893,
-     "book_p": 0.4824,
-     "edge": 0.006900000000000017,
-     "ev": -0.06543699999999997,
-     "tier": "",
-     "model_mean": 7.25,
-     "expected_minutes": 24.9,
-     "min_low": 17.2,
-     "min_high": 32.6,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 633,
-     "logs": [
-      {
-       "date": "27 Nov",
-       "opp": "WKU",
-       "value": 11.0,
-       "min": 20.0
-      },
-      {
-       "date": "24 Nov",
-       "opp": "WIN",
-       "value": 10.0,
-       "min": 22.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "EIU",
-       "value": 8.0,
-       "min": 25.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "DUKE",
-       "value": 1.0,
-       "min": 14.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "SHSU",
-       "value": 6.0,
-       "min": 22.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "TTU",
-       "value": 9.0,
-       "min": 30.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "PENN",
-       "value": 10.0,
-       "min": 20.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "FDU",
-       "value": 5.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 7.2 rebounds + assists against a line of 6.5 (+0.8).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 6.5 in 3 of his last 5 and 5 of his last 8 games (average 7.5).",
-      "Matchup: UConn Huskies allow 35.7 rebounds + assists per game to opponents, rank 633 of 641 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -7% per bet at 1.91."
-     ]
-    },
-    {
      "player": "Stefan Vaaks",
      "team": "ILL",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 13.5,
-     "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.91,
-     "under_odds": 1.78,
-     "model_p": 0.5215000000000001,
-     "book_p": 0.5176000000000001,
-     "edge": 0.0039000000000000146,
-     "ev": -0.07172999999999985,
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 15.5,
+     "side": "OVER",
+     "odds": 1.87,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5024,
+     "book_p": 0.4905,
+     "edge": 0.011899999999999966,
+     "ev": -0.06051200000000001,
      "tier": "",
-     "model_mean": 14.86,
+     "model_mean": 17.51,
      "expected_minutes": 24.6,
      "min_low": 15.6,
      "min_high": 30.9,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 2,
+     "hit_l10": 6,
      "n_l10": 8,
-     "opp_rank": 618,
+     "opp_rank": 626,
      "logs": [
       {
        "date": "27 Nov",
        "opp": "WKU",
-       "value": 27.0,
+       "value": 29.0,
        "min": 27.0
       },
       {
        "date": "24 Nov",
        "opp": "WIN",
-       "value": 26.0,
+       "value": 27.0,
        "min": 23.0
       },
       {
        "date": "21 Nov",
        "opp": "EIU",
-       "value": 31.0,
+       "value": 40.0,
        "min": 27.0
       },
       {
        "date": "18 Nov",
        "opp": "DUKE",
-       "value": 10.0,
+       "value": 11.0,
        "min": 18.0
       },
       {
        "date": "14 Nov",
        "opp": "SHSU",
-       "value": 17.0,
+       "value": 20.0,
        "min": 24.0
       },
       {
@@ -9743,22 +9743,22 @@
       {
        "date": "06 Nov",
        "opp": "PENN",
-       "value": 17.0,
+       "value": 19.0,
        "min": 19.0
       },
       {
        "date": "03 Nov",
        "opp": "FDU",
-       "value": 23.0,
+       "value": 27.0,
        "min": 19.0
       }
      ],
      "reasons": [
-      "The model expects 14.9 points + rebounds against a line of 13.5 (+1.4).",
+      "The model expects 17.5 points + rebounds + assists against a line of 15.5 (+2.0).",
       "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: under 13.5 in 1 of his last 5 and 2 of his last 8 games (average 20.5).",
-      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +0 points, expected return -7% per bet at 1.78."
+      "Recent form: over 15.5 in 4 of his last 5 and 6 of his last 8 games (average 23.2).",
+      "Matchup: UConn Huskies allow 99.0 points + rebounds + assists per game to opponents, rank 626 of 641 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
     {
@@ -9768,13 +9768,13 @@
      "stat_label": "Pts+Ast",
      "line": 9.5,
      "side": "OVER",
-     "odds": 1.75,
-     "over_odds": 1.75,
-     "under_odds": 1.91,
-     "model_p": 0.5253,
-     "book_p": 0.5219,
-     "edge": 0.0033999999999999586,
-     "ev": -0.08072500000000005,
+     "odds": 1.78,
+     "over_odds": 1.78,
+     "under_odds": 1.88,
+     "model_p": 0.5222,
+     "book_p": 0.5137,
+     "edge": 0.008499999999999952,
+     "ev": -0.07048399999999999,
      "tier": "",
      "model_mean": 13.61,
      "expected_minutes": 24.9,
@@ -9843,7 +9843,92 @@
       "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
       "Recent form: over 9.5 in 4 of his last 5 and 6 of his last 8 games (average 14.8).",
       "Matchup: UConn Huskies allow 72.3 points + assists per game to opponents, rank 626 of 641 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +0 points, expected return -8% per bet at 1.75."
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Stefan Vaaks",
+     "team": "ILL",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 10.5,
+     "side": "OVER",
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.78,
+     "model_p": 0.4832,
+     "book_p": 0.4798,
+     "edge": 0.003400000000000014,
+     "ev": -0.06742400000000004,
+     "tier": "",
+     "model_mean": 12.2,
+     "expected_minutes": 24.6,
+     "min_low": 15.6,
+     "min_high": 30.9,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 612,
+     "logs": [
+      {
+       "date": "27 Nov",
+       "opp": "WKU",
+       "value": 24.0,
+       "min": 27.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "WIN",
+       "value": 22.0,
+       "min": 23.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "EIU",
+       "value": 20.0,
+       "min": 27.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "DUKE",
+       "value": 2.0,
+       "min": 18.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SHSU",
+       "value": 14.0,
+       "min": 24.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "TTU",
+       "value": 10.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "PENN",
+       "value": 11.0,
+       "min": 19.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "FDU",
+       "value": 20.0,
+       "min": 19.0
+      }
+     ],
+     "reasons": [
+      "The model expects 12.2 points against a line of 10.5 (+1.7).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
+      "Recent form: over 10.5 in 4 of his last 5 and 6 of his last 8 games (average 15.4).",
+      "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.93."
      ]
     },
     {
@@ -9929,6 +10014,91 @@
       "Recent form: under 14.5 in 1 of his last 5 and 2 of his last 8 games (average 19.1).",
       "Matchup: UConn Huskies allow 99.0 points + rebounds + assists per game to opponents, rank 626 of 641 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Tomislav Ivisic",
+     "team": "ILL",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 6.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.85,
+     "under_odds": 1.83,
+     "model_p": 0.505,
+     "book_p": 0.5026999999999999,
+     "edge": 0.0023000000000000798,
+     "ev": -0.07584999999999997,
+     "tier": "",
+     "model_mean": 7.25,
+     "expected_minutes": 24.9,
+     "min_low": 17.2,
+     "min_high": 32.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 633,
+     "logs": [
+      {
+       "date": "27 Nov",
+       "opp": "WKU",
+       "value": 11.0,
+       "min": 20.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "WIN",
+       "value": 10.0,
+       "min": 22.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "EIU",
+       "value": 8.0,
+       "min": 25.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "DUKE",
+       "value": 1.0,
+       "min": 14.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SHSU",
+       "value": 6.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "TTU",
+       "value": 9.0,
+       "min": 30.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "PENN",
+       "value": 10.0,
+       "min": 20.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "FDU",
+       "value": 5.0,
+       "min": 16.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.2 rebounds + assists against a line of 6.5 (+0.8).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 3 of his last 8 games (average 7.5).",
+      "Matchup: UConn Huskies allow 35.7 rebounds + assists per game to opponents, rank 633 of 641 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +0 points, expected return -8% per bet at 1.83."
      ]
     }
    ],
