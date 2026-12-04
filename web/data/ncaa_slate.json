@@ -38,10 +38,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 404,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 394,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -99,9 +105,9 @@
      ],
      "reasons": [
       "The model expects 1.5 assists against a line of 1.5 (-0.0).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 9 games (average 0.9).",
-      "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 8 of his last 10 games (average 0.8).",
+      "Matchup: Western Illinois Leathernecks allow 13.9 assists per game to opponents, rank 394 of 641 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 50%. Gap +10 points, expected return +16% per bet at 2.30."
      ]
     },
@@ -129,10 +135,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 464,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 442,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 9.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -190,9 +202,9 @@
      ],
      "reasons": [
       "The model expects 8.7 rebounds + assists against a line of 9.5 (-0.8).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 7 of his last 9 games (average 7.4).",
-      "Matchup: Western Illinois Leathernecks allow 43.5 rebounds + assists per game to opponents, rank 464 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: under 9.5 in 3 of his last 5 and 8 of his last 10 games (average 7.6).",
+      "Matchup: Western Illinois Leathernecks allow 44.3 rebounds + assists per game to opponents, rank 442 of 641 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 54%. Gap +7 points, expected return +6% per bet at 1.98."
      ]
     },
@@ -221,9 +233,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 625,
+     "n_l10": 10,
+     "opp_rank": 615,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 2.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -281,9 +299,9 @@
      ],
      "reasons": [
       "The model expects 1.9 threes against a line of 1.5 (+0.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 9 games (average 2.0).",
-      "Matchup: Western Illinois Leathernecks allow 4.8 threes per game to opponents, rank 625 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 10 games (average 2.0).",
+      "Matchup: Western Illinois Leathernecks allow 5.2 threes per game to opponents, rank 615 of 641 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 48%. Gap +7 points, expected return +8% per bet at 2.27."
      ]
     },
@@ -311,10 +329,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 473,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 445,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 13.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -372,9 +396,9 @@
      ],
      "reasons": [
       "The model expects 13.5 points against a line of 14.5 (-1.0).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 14.5 in 3 of his last 5 and 5 of his last 9 games (average 13.2).",
-      "Matchup: Western Illinois Leathernecks allow 71.1 points per game to opponents, rank 473 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 6 of his last 10 games (average 13.2).",
+      "Matchup: Western Illinois Leathernecks allow 72.6 points per game to opponents, rank 445 of 641 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +6 points, expected return +5% per bet at 1.91."
      ]
     },
@@ -402,10 +426,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 450,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 14.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -463,9 +493,9 @@
      ],
      "reasons": [
       "The model expects 16.2 points + rebounds against a line of 17.5 (-1.3).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 17.5 in 4 of his last 5 and 6 of his last 9 games (average 15.2).",
-      "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: under 17.5 in 4 of his last 5 and 7 of his last 10 games (average 15.1).",
+      "Matchup: Western Illinois Leathernecks allow 103.0 points + rebounds per game to opponents, rank 450 of 641 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +1% per bet at 1.87."
      ]
     },
@@ -493,10 +523,16 @@
      "logged": true,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 9,
-     "opp_rank": 496,
+     "hit_l10": 9,
+     "n_l10": 10,
+     "opp_rank": 469,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 1.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -554,9 +590,9 @@
      ],
      "reasons": [
       "The model expects 2.6 rebounds against a line of 2.5 (+0.1).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 2.5 in 5 of his last 5 and 8 of his last 9 games (average 2.0).",
-      "Matchup: Western Illinois Leathernecks allow 29.8 rebounds per game to opponents, rank 496 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: under 2.5 in 5 of his last 5 and 9 of his last 10 games (average 1.9).",
+      "Matchup: Western Illinois Leathernecks allow 30.4 rebounds per game to opponents, rank 469 of 641 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +5 points, expected return +2% per bet at 2.00."
      ]
     },
@@ -584,10 +620,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 467,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 448,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 16.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -645,9 +687,9 @@
      ],
      "reasons": [
       "The model expects 20.9 points + rebounds + assists against a line of 22.5 (-1.6).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 22.5 in 5 of his last 5 and 7 of his last 9 games (average 19.8).",
-      "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: under 22.5 in 5 of his last 5 and 8 of his last 10 games (average 19.4).",
+      "Matchup: Western Illinois Leathernecks allow 116.9 points + rebounds + assists per game to opponents, rank 448 of 641 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +1% per bet at 1.85."
      ]
     },
@@ -676,9 +718,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 467,
+     "n_l10": 10,
+     "opp_rank": 448,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 24.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -736,9 +784,9 @@
      ],
      "reasons": [
       "The model expects 22.7 points + rebounds + assists against a line of 23.5 (-0.8).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 23.5 in 2 of his last 5 and 6 of his last 9 games (average 19.6).",
-      "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: under 23.5 in 2 of his last 5 and 6 of his last 10 games (average 20.0).",
+      "Matchup: Western Illinois Leathernecks allow 116.9 points + rebounds + assists per game to opponents, rank 448 of 641 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +0% per bet at 1.87."
      ]
     },
@@ -764,12 +812,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 461,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 425,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 15.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -827,9 +881,9 @@
      ],
      "reasons": [
       "The model expects 15.5 points + assists against a line of 15.5 (+0.0).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 6 of his last 9 games (average 13.0).",
-      "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 7 of his last 10 games (average 13.2).",
+      "Matchup: Western Illinois Leathernecks allow 86.5 points + assists per game to opponents, rank 425 of 641 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.88."
      ]
     },
@@ -857,10 +911,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 461,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 425,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 15.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -918,9 +978,9 @@
      ],
      "reasons": [
       "The model expects 18.2 points + assists against a line of 20.5 (-2.3).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 20.5 in 4 of his last 5 and 6 of his last 9 games (average 17.8).",
-      "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: under 20.5 in 4 of his last 5 and 7 of his last 10 games (average 17.5).",
+      "Matchup: Western Illinois Leathernecks allow 86.5 points + assists per game to opponents, rank 425 of 641 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +4 points, expected return -1% per bet at 1.75."
      ]
     },
@@ -949,9 +1009,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "n_l10": 10,
+     "opp_rank": 450,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 24.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1009,9 +1075,9 @@
      ],
      "reasons": [
       "The model expects 21.2 points + rebounds against a line of 22.5 (-1.2).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 22.5 in 2 of his last 5 and 6 of his last 9 games (average 18.7).",
-      "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: under 22.5 in 2 of his last 5 and 6 of his last 10 games (average 19.2).",
+      "Matchup: Western Illinois Leathernecks allow 103.0 points + rebounds per game to opponents, rank 450 of 641 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.80."
      ]
     },
@@ -1037,12 +1103,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 473,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 445,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 8.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1100,9 +1172,10 @@
      ],
      "reasons": [
       "The model expects 13.2 points against a line of 12.5 (+0.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 12.5 in 2 of his last 5 and 4 of his last 9 games (average 12.9).",
-      "Matchup: Western Illinois Leathernecks allow 71.1 points per game to opponents, rank 473 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 5 of his last 10 games (average 12.4).",
+      "Per-minute production is down lately: 11.5 per 30 minutes over the last 5 games, against 13.8 for the season.",
+      "Matchup: Western Illinois Leathernecks allow 72.6 points per game to opponents, rank 445 of 641 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +4 points, expected return -0% per bet at 1.91."
      ]
     },
@@ -1131,9 +1204,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 473,
+     "n_l10": 10,
+     "opp_rank": 445,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 15.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1191,9 +1270,9 @@
      ],
      "reasons": [
       "The model expects 14.1 points against a line of 14.5 (-0.4).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 6 of his last 9 games (average 12.1).",
-      "Matchup: Western Illinois Leathernecks allow 71.1 points per game to opponents, rank 473 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 6 of his last 10 games (average 12.4).",
+      "Matchup: Western Illinois Leathernecks allow 72.6 points per game to opponents, rank 445 of 641 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.82."
      ]
     },
@@ -1219,12 +1298,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 464,
+     "n_l10": 10,
+     "opp_rank": 442,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 3.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1282,9 +1367,9 @@
      ],
      "reasons": [
       "The model expects 5.0 rebounds + assists against a line of 4.5 (+0.5).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 5 of his last 9 games (average 4.9).",
-      "Matchup: Western Illinois Leathernecks allow 43.5 rebounds + assists per game to opponents, rank 464 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: over 4.5 in 1 of his last 5 and 5 of his last 10 games (average 4.7).",
+      "Matchup: Western Illinois Leathernecks allow 44.3 rebounds + assists per game to opponents, rank 442 of 641 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 47%. Gap +4 points, expected return -1% per bet at 2.10."
      ]
     },
@@ -1313,9 +1398,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 404,
+     "n_l10": 10,
+     "opp_rank": 394,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 2.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1373,9 +1464,9 @@
      ],
      "reasons": [
       "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.6).",
-      "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 10 games (average 1.6).",
+      "Matchup: Western Illinois Leathernecks allow 13.9 assists per game to opponents, rank 394 of 641 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
      ]
     },
@@ -1403,10 +1494,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 404,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 394,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 2.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1464,9 +1561,9 @@
      ],
      "reasons": [
       "The model expects 4.7 assists against a line of 5.5 (-0.8).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 9 games (average 4.6).",
-      "Matchup: Western Illinois Leathernecks allow 13.7 assists per game to opponents, rank 404 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 7 of his last 10 games (average 4.3).",
+      "Matchup: Western Illinois Leathernecks allow 13.9 assists per game to opponents, rank 394 of 641 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 60%. Gap +3 points, expected return -3% per bet at 1.62."
      ]
     },
@@ -1494,10 +1591,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 464,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 442,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 3.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1555,9 +1658,9 @@
      ],
      "reasons": [
       "The model expects 7.3 rebounds + assists against a line of 7.5 (-0.2).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: under 7.5 in 4 of his last 5 and 7 of his last 9 games (average 6.6).",
-      "Matchup: Western Illinois Leathernecks allow 43.5 rebounds + assists per game to opponents, rank 464 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: under 7.5 in 4 of his last 5 and 8 of his last 10 games (average 6.2).",
+      "Matchup: Western Illinois Leathernecks allow 44.3 rebounds + assists per game to opponents, rank 442 of 641 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -4% per bet at 1.78."
      ]
     },
@@ -1583,12 +1686,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 461,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 425,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 10.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1646,9 +1755,9 @@
      ],
      "reasons": [
       "The model expects 14.9 points + assists against a line of 13.5 (+1.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 9 games (average 14.4).",
-      "Matchup: Western Illinois Leathernecks allow 84.8 points + assists per game to opponents, rank 461 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 14.0).",
+      "Matchup: Western Illinois Leathernecks allow 86.5 points + assists per game to opponents, rank 425 of 641 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.93."
      ]
     },
@@ -1674,12 +1783,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 450,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 9.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1737,9 +1852,10 @@
      ],
      "reasons": [
       "The model expects 16.5 points + rebounds against a line of 15.5 (+1.0).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 9 games (average 16.2).",
-      "Matchup: Western Illinois Leathernecks allow 100.9 points + rebounds per game to opponents, rank 478 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 15.5).",
+      "Per-minute production is down lately: 14.0 per 30 minutes over the last 5 games, against 17.0 for the season.",
+      "Matchup: Western Illinois Leathernecks allow 103.0 points + rebounds per game to opponents, rank 450 of 641 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.87."
      ]
     },
@@ -1765,12 +1881,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 467,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 448,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 11.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1828,9 +1950,10 @@
      ],
      "reasons": [
       "The model expects 18.2 points + rebounds + assists against a line of 17.5 (+0.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 17.5 in 2 of his last 5 and 4 of his last 9 games (average 17.8).",
-      "Matchup: Western Illinois Leathernecks allow 114.6 points + rebounds + assists per game to opponents, rank 467 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 5 of his last 10 games (average 17.1).",
+      "Per-minute production is down lately: 15.7 per 30 minutes over the last 5 games, against 18.7 for the season.",
+      "Matchup: Western Illinois Leathernecks allow 116.9 points + rebounds + assists per game to opponents, rank 448 of 641 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.80."
      ]
     },
@@ -1856,12 +1979,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 496,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 469,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 9.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -1919,9 +2048,9 @@
      ],
      "reasons": [
       "The model expects 7.2 rebounds against a line of 7.5 (-0.3).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: over 7.5 in 2 of his last 5 and 3 of his last 9 games (average 6.6).",
-      "Matchup: Western Illinois Leathernecks allow 29.8 rebounds per game to opponents, rank 496 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: over 7.5 in 3 of his last 5 and 4 of his last 10 games (average 6.8).",
+      "Matchup: Western Illinois Leathernecks allow 30.4 rebounds per game to opponents, rank 469 of 641 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 43%. Gap +2 points, expected return -3% per bet at 2.27."
      ]
     },
@@ -1947,12 +2076,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 496,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 469,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 1.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -2010,9 +2145,10 @@
      ],
      "reasons": [
       "The model expects 3.3 rebounds against a line of 3.5 (-0.2).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.7 per game this season and 29.2 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 9 games (average 3.3).",
-      "Matchup: Western Illinois Leathernecks allow 29.8 rebounds per game to opponents, rank 496 of 639 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 27.4 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 5 of his last 10 games (average 3.1).",
+      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.2 for the season.",
+      "Matchup: Western Illinois Leathernecks allow 30.4 rebounds per game to opponents, rank 469 of 641 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +2 points, expected return -5% per bet at 1.70."
      ]
     },
@@ -2041,9 +2177,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 625,
+     "n_l10": 10,
+     "opp_rank": 615,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -2101,9 +2243,9 @@
      ],
      "reasons": [
       "The model expects 1.1 threes against a line of 1.5 (-0.4).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 26.9 per game this season and 29.2 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 3 of his last 9 games (average 1.2).",
-      "Matchup: Western Illinois Leathernecks allow 4.8 threes per game to opponents, rank 625 of 639 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 26.8 per game this season and 29.4 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 3 of his last 10 games (average 1.1).",
+      "Matchup: Western Illinois Leathernecks allow 5.2 threes per game to opponents, rank 615 of 641 (about average).",
       "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 37%. Gap +1 points, expected return -5% per bet at 2.55."
      ]
     },
@@ -2132,9 +2274,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 625,
+     "n_l10": 10,
+     "opp_rank": 615,
      "logs": [
+      {
+       "date": "03 Dec",
+       "opp": "WIU",
+       "value": 1.0,
+       "min": 24.0
+      },
       {
        "date": "02 Dec",
        "opp": "RUTG",
@@ -2192,14 +2340,14 @@
      ],
      "reasons": [
       "The model expects 1.2 threes against a line of 1.5 (-0.3).",
-      "Expected minutes: about 27 (normal range 20\u201333), against 26.6 per game this season and 26.8 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 4 of his last 9 games (average 1.4).",
-      "Matchup: Western Illinois Leathernecks allow 4.8 threes per game to opponents, rank 625 of 639 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201333), against 26.3 per game this season and 26.0 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.4).",
+      "Matchup: Western Illinois Leathernecks allow 5.2 threes per game to opponents, rank 615 of 641 (about average).",
       "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 39%. Gap +0 points, expected return -7% per bet at 2.42."
      ]
     }
    ],
-   "n_teams": 639
+   "n_teams": 641
   }
  ]
 }
