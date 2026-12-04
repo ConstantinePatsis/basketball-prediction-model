@@ -9,7 +9,7 @@
   "profit_eur": 888.5,
   "roi_pct": 12.9
  },
- "pending": 163,
+ "pending": 177,
  "voids": 32,
  "by_stat": {
   "Assists": {
@@ -195,7 +195,12 @@
   "brier_model": 0.2435,
   "brier_stoiximan": 0.2504
  },
- "clv": {},
+ "clv": {
+  "n": 163,
+  "avg_pts": 0.54,
+  "up_pct": 48,
+  "down_pct": 39
+ },
  "recent": [
   {
    "tipoff": "Dec 03, 2026 21:00",
