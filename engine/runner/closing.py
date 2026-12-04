@@ -6,7 +6,7 @@ CLV = our side's no-vig chance at close minus at bet time, in points. Positive =
 import json, os, sys, time
 import numpy as np, pandas as pd, requests
 
-ODDS = "/home/claude/odds/"
+ODDS = os.environ.get("ODDS_DIR", "/home/claude/odds/")
 RUN = "/home/claude/runner/"
 CACHE = ODDS + "close_cache/"
 os.makedirs(CACHE, exist_ok=True)

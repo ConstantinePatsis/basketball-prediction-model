@@ -99,7 +99,7 @@ jobs:
         run: |
           git config user.name "model-bot"
           git config user.email "model-bot@users.noreply.github.com"
-          git add web/data engine/runner/*.csv engine/leagues/lkl_index.json || true
+          git add web/data engine/runner/*.csv engine/leagues/lkl_index.json engine/odds/fixture_players.csv || true
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Model run: ${{ steps.mode.outputs.mode }} $(date -u +'%Y-%m-%d %H:%M UTC')"
           git push
