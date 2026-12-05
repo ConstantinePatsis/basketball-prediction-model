@@ -125,7 +125,7 @@ def picks():
         remember_players(dom, "dom")
         sh([sys.executable, "make_dom_db.py"], DOM)
         if sh([sys.executable, "predict_dom.py", f"{ODDS}/dom_live_today.json"], DOM):
-            scored = sorted(f for f in os.listdir(RUN) if f.startswith("dom_scored_"))
+            scored = sorted((f for f in os.listdir(RUN) if f.startswith("dom_scored_")), key=lambda f: os.path.getmtime(f"{RUN}/{f}"))
             if scored:
                 sh([sys.executable, "dom_paper.py", "record", f"{RUN}/{scored[-1]}"], DOM)
     if not soon:
@@ -173,7 +173,7 @@ def nba_picks():
     sh([sys.executable, "collect_nba.py", "2026", "2026"], NBA)
     if not sh([sys.executable, "predict_nba.py", f"{ODDS}/nba_live_today.json"], NBA):
         return False
-    scored = sorted(f for f in os.listdir(RUN) if f.startswith("nba_scored_"))
+    scored = sorted((f for f in os.listdir(RUN) if f.startswith("nba_scored_")), key=lambda f: os.path.getmtime(f"{RUN}/{f}"))
     if scored:
         sh([sys.executable, "nba_paper.py", "record", f"{RUN}/{scored[-1]}"], NBA)
     return True
@@ -192,7 +192,7 @@ def ncaa_picks(soon):
     remember_players(soon, "ncaa")
     sh([sys.executable, "collect_ncaa.py", "2026", "2026"], NCAA)
     if sh([sys.executable, "predict_ncaa.py", f"{ODDS}/ncaa_live_today.json"], NCAA):
-        scored = sorted(f for f in os.listdir(RUN) if f.startswith("ncaa_scored_"))
+        scored = sorted((f for f in os.listdir(RUN) if f.startswith("ncaa_scored_")), key=lambda f: os.path.getmtime(f"{RUN}/{f}"))
         if scored:
             sh([sys.executable, "ncaa_paper.py", "record", f"{RUN}/{scored[-1]}"], NCAA)
 
