@@ -338,6 +338,6 @@
   "Stoiximan": 0.2512
  },
  "upgrade_lede": "Out-of-time check: everything tuned on games before 1 November, tested only on the 31 games after. Here the model alone beats Stoiximan, and blending in Stoiximan's price made it worse, so live picks use the model alone.",
- "note": "Stoiximan only offers player props on the EuroLeague clubs' domestic games (Olympiacos, Panathinaikos, Real Madrid, Barcelona, Baskonia, Valencia, Virtus, Milano), about 3 to 5 games and 100 to 150 lines a weekend. The model knows how many minutes each player got in his last EuroLeague game and how long ago it was, because clubs rest stars in league games.",
+ "note": "Backtested on the EuroLeague clubs' domestic games (Olympiacos, Panathinaikos, Real Madrid, Barcelona, Baskonia, Valencia, Virtus, Milano), the only domestic games Stoiximan offered player props on until December. Since 5 December Stoiximan also prices other teams' games; those run as a separate paper trial with no backtest behind them, and the results page shows the two apart. The model knows each player's minutes and rest from his last EuroLeague game, because clubs rest stars in league games.",
  "limits": "Limits: 53 games over two months of one season, so the paper log is the real test."
 }

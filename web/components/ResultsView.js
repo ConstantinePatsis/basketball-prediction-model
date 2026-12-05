@@ -40,6 +40,7 @@ export default function ResultsView({ lg }) {
     <Split title="By size of the gap (points)" rows={results.by_edge} />
     <Split title="Over or under" rows={results.by_side} />
     <Split title="By stat" rows={results.by_stat} />
+    {results.by_scope && <Split title="Which games" rows={results.by_scope} />}
     {results.by_tag && <Split title="By situation" rows={Object.fromEntries(Object.entries(results.by_tag || {}).map(([k, v]) => [TAGS[k] || k, v]))} />}
     <h2>Latest graded picks</h2>
     <div className="board"><table><thead><tr><th>Game</th><th>Player</th><th>Pick</th><th className="n">Odds</th><th className="n">Actual</th><th>Result</th><th className="n">Paper €</th></tr></thead>

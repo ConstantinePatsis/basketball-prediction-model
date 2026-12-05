@@ -56,13 +56,45 @@ def toks(s):
     return [w for w in re.sub(r"[^A-Z ]", " ", s).split() if w not in ("JR", "SR", "II", "III", "IV")]
 
 
+GR = dict(zip("ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩΆΈΉΊΌΎΏΪΫ", ["A", "V", "G", "D", "E", "Z", "I", "TH", "I", "K", "L", "M", "N", "X", "O", "P", "R", "S", "T", "I", "F", "CH", "PS", "O",
+                                                         "A", "E", "I", "I", "O", "I", "O", "I", "I"]))
+DIGRAPH = [("ΟΥ", "OU"), ("ΑΙ", "E"), ("ΕΙ", "I"), ("ΟΙ", "I"), ("ΜΠ", "B"), ("ΝΤ", "D"), ("ΓΚ", "G"), ("ΤΣ", "TS"), ("ΤΖ", "J")]
+
+
+def latin(s):
+    s = str(s).upper()
+    if not any("\u0370" <= ch <= "\u03ff" for ch in s):
+        return s
+    for a, b in DIGRAPH:
+        s = s.replace(a, b)
+    return "".join(GR.get(ch, ch) for ch in s)
+
+
 def match(name, cands):
+    """Stoiximan 'Surname, First' vs our names ('First Surname', Latin or Greek letters)"""
+    import difflib
     sur, _, first = str(name).partition(",")
     st, ft = toks(sur), toks(first)
-    hits = [a for a, n in cands if st and " ".join(st) in " ".join(toks(n))]
+    lc = [(a, toks(latin(n))) for a, n in cands]
+    hits = [a for a, t in lc if st and " ".join(st) in " ".join(t)]
     if len(hits) > 1 and ft:
-        hits = [a for a, n in cands if a in hits and toks(n) and toks(n)[0][:3] == ft[0][:3]]
-    return hits[0] if len(hits) == 1 else None
+        hits = [a for a, t in lc if a in hits and t and t[0][:3] == ft[0][:3]]
+    if len(hits) == 1:
+        return hits[0]
+    if hits or not st:
+        return None
+    # fuzzy: best surname similarity within this game's two rosters; must be clearly best
+    sc = []
+    for a, t in lc:
+        if not t:
+            continue
+        s1 = max(difflib.SequenceMatcher(None, " ".join(st), w).ratio() for w in t + [" ".join(t[1:])])
+        s2 = difflib.SequenceMatcher(None, ft[0], t[0]).ratio() if ft else 0.5
+        sc.append((0.75 * s1 + 0.25 * s2, a))
+    sc.sort(reverse=True)
+    if sc and sc[0][0] >= 0.72 and (len(sc) == 1 or sc[0][0] - sc[1][0] >= 0.08):
+        return sc[0][1]
+    return None
 
 
 def el_out():
@@ -80,7 +112,8 @@ def main(path):
     for f in fixtures:
         f.setdefault("participant1Name", pn.get(str(f.get("participant1Id"))))
         f.setdefault("participant2Name", pn.get(str(f.get("participant2Id"))))
-    fixtures = [f for f in fixtures if T.is_el_club(f.get("participant1Name")) or T.is_el_club(f.get("participant2Name"))]
+    for f in fixtures:   # EuroLeague clubs' games were backtested; other teams' games are a trial since Stoiximan began pricing them (Dec 2026)
+        f["scope"] = "el_club" if (T.is_el_club(f.get("participant1Name")) or T.is_el_club(f.get("participant2Name"))) else "trial"
     L = main_lines(fixtures)
     if L.empty:
         print("no domestic player props posted yet")
@@ -99,7 +132,7 @@ def main(path):
             print("could not map", f["participant1Name"], f["participant2Name"])
             continue
         ev, tip = "LIVE:" + f["fixtureId"], pd.Timestamp(f["startTime"])
-        meta[f["fixtureId"]] = {"event_id": ev, "tip": tip, "home": h, "away": a, "league": lg}
+        meta[f["fixtureId"]] = {"event_id": ev, "tip": tip, "home": h, "away": a, "league": lg, "scope": f["scope"]}
         for team, opp, home in ((h, a, 1), (a, h, 0)):
             dates = box[box.team == team].date.drop_duplicates().sort_values().tail(3)
             ids = box[(box.team == team) & box.date.isin(dates) & (box["min"] > 0)].drop_duplicates("athlete_id")
@@ -142,7 +175,7 @@ def main(path):
             eo, eu = p - bp, (1 - p) - (1 - bp)
             flag = ("OVER" if eo > eu else "UNDER") if max(eo, eu) >= 0.05 else ""
             rows.append({"date": g["tip"].strftime("%Y-%m-%d"), "tipoff": g["tip"].isoformat(), "event_id": g["event_id"], "fixtureId": f,
-                         "league": g["league"], "game": f"{g['home'].split(':', 1)[1]} vs {g['away'].split(':', 1)[1]}",
+                         "league": g["league"], "scope": g["scope"], "game": f"{g['home'].split(':', 1)[1]} vs {g['away'].split(':', 1)[1]}",
                          "home": g["home"], "away": g["away"], "athlete_id": r.athlete_id, "player": x.player, "book_name": r.player_name,
                          "player_oid": r.player_oid, "team": x.team, "opp": x.opp, "stat": r.stat, "line": r.line,
                          "over_odds": r.over_odds, "under_odds": r.under_odds, "book": "Stoiximan",
