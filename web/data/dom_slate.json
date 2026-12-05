@@ -1,4 +1,1690 @@
 {
- "date": null,
- "games": []
+ "date": "20261206",
+ "games": [
+  {
+   "id": "doxa-lefkadas-olympiacos",
+   "league": "GBL",
+   "game": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET vs GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+   "home": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+   "away": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+   "home_name": "Doxa Lefkadas",
+   "away_name": "Olympiacos",
+   "tipoff": "2026-12-06T17:30:00+02:00",
+   "injuries": {
+    "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET": [],
+    "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3": []
+   },
+   "lines": [
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "UNDER",
+     "odds": 2.2,
+     "over_odds": 1.57,
+     "under_odds": 2.2,
+     "model_p": 0.7168,
+     "book_p": 0.4164,
+     "edge": 0.3004,
+     "ev": 0.5769600000000001,
+     "tier": "Strong",
+     "model_mean": 3.4,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 25,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 7.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 3.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 5.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 4.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 2.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 5.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 2.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.4 rebounds against a line of 4.5 (-1.1).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 7 games (average 4.0).",
+      "Matchup: Doxa Lefkadas allow 33.0 rebounds per game to opponents, rank 25 of 48 (about average).",
+      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 72%. Gap +30 points, expected return +58% per bet at 2.20."
+     ]
+    },
+    {
+     "player": "Sasha Vezenkov",
+     "team": "Olympiacos",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.25,
+     "over_odds": 1.55,
+     "under_odds": 2.25,
+     "model_p": 0.6199,
+     "book_p": 0.40790000000000004,
+     "edge": 0.21199999999999997,
+     "ev": 0.3947750000000001,
+     "tier": "Strong",
+     "model_mean": 1.4,
+     "expected_minutes": 24.8,
+     "min_low": 17.0,
+     "min_high": 30.9,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 34,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 3.0,
+       "min": 30.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 1.0,
+       "min": 35.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 33.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 3.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 3.0,
+       "min": 19.5
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 1.0,
+       "min": 28.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 1.0,
+       "min": 20.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 2.0,
+       "min": 22.5
+      }
+     ],
+     "reasons": [
+      "The model expects 1.4 threes against a line of 1.5 (-0.1).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 8 games (average 2.0).",
+      "Per-minute production is up lately: 2.8 per 30 minutes over the last 5 games, against 2.4 for the season.",
+      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 34 of 48 (about average).",
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 62%. Gap +21 points, expected return +39% per bet at 2.25."
+     ]
+    },
+    {
+     "player": "Evan Fournier",
+     "team": "Olympiacos",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 14.5,
+     "side": "UNDER",
+     "odds": 1.82,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.6846,
+     "book_p": 0.5041,
+     "edge": 0.1805,
+     "ev": 0.24597200000000008,
+     "tier": "Strong",
+     "model_mean": 11.83,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 29.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 5,
+     "opp_rank": 39,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 15.0,
+       "min": 20.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 29.0,
+       "min": 31.9
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 20.0,
+       "min": 34.9
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 14.0,
+       "min": 25.4
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 4.0,
+       "min": 19.7
+      }
+     ],
+     "reasons": [
+      "The model expects 11.8 points against a line of 14.5 (-2.7).",
+      "Expected minutes: about 22 (normal range 16\u201330), against 26.4 per game this season and 26.4 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 2 of his last 5 games (average 16.4).",
+      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 68%. Gap +18 points, expected return +25% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Evan Fournier",
+     "team": "Olympiacos",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 17.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.8,
+     "under_odds": 1.88,
+     "model_p": 0.6667000000000001,
+     "book_p": 0.4891,
+     "edge": 0.1776000000000001,
+     "ev": 0.25339599999999995,
+     "tier": "Strong",
+     "model_mean": 14.85,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 29.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 5,
+     "opp_rank": 40,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 17.0,
+       "min": 20.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 31.0,
+       "min": 31.9
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 26.0,
+       "min": 34.9
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 17.0,
+       "min": 25.4
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 7.0,
+       "min": 19.7
+      }
+     ],
+     "reasons": [
+      "The model expects 14.8 points + assists against a line of 17.5 (-2.7).",
+      "Expected minutes: about 22 (normal range 16\u201330), against 26.4 per game this season and 26.4 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 3 of his last 5 games (average 19.6).",
+      "Matchup: Doxa Lefkadas allow 97.0 points + assists per game to opponents, rank 40 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 67%. Gap +18 points, expected return +25% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Cory Joseph",
+     "team": "Olympiacos",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.8,
+     "under_odds": 1.88,
+     "model_p": 0.6534,
+     "book_p": 0.4891,
+     "edge": 0.1643,
+     "ev": 0.22839199999999993,
+     "tier": "Strong",
+     "model_mean": 2.9,
+     "expected_minutes": 19.9,
+     "min_low": 12.2,
+     "min_high": 25.9,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 5,
+     "opp_rank": 44,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 1.0,
+       "min": 25.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 1.0,
+       "min": 15.1
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 24.4
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 2.0,
+       "min": 10.5
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 2.0,
+       "min": 17.2
+      }
+     ],
+     "reasons": [
+      "The model expects 2.9 assists against a line of 3.5 (-0.6).",
+      "Expected minutes: about 20 (normal range 12\u201326), against 18.6 per game this season and 18.6 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 5 games (average 2.6).",
+      "Matchup: Doxa Lefkadas allow 15.8 assists per game to opponents, rank 44 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 65%. Gap +16 points, expected return +23% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Nikola Milutinov",
+     "team": "Olympiacos",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.82,
+     "under_odds": 1.85,
+     "model_p": 0.6134,
+     "book_p": 0.4959,
+     "edge": 0.11749999999999994,
+     "ev": 0.13478999999999997,
+     "tier": "Good",
+     "model_mean": 6.52,
+     "expected_minutes": 16.6,
+     "min_low": 7.9,
+     "min_high": 24.3,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 6,
+     "opp_rank": 39,
+     "logs": [
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 8.0,
+       "min": 26.9
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 4.0,
+       "min": 11.2
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 10.0,
+       "min": 13.0
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 10.0,
+       "min": 20.0
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 4.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 10.0,
+       "min": 21.5
+      }
+     ],
+     "reasons": [
+      "The model expects 6.5 points against a line of 7.5 (-1.0).",
+      "Expected minutes: about 17 (normal range 8\u201324), against 18.8 per game this season and 18.2 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 2 of his last 6 games (average 7.7).",
+      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 61%. Gap +12 points, expected return +13% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 2.5,
+     "side": "OVER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.617,
+     "book_p": 0.5,
+     "edge": 0.11699999999999999,
+     "ev": 0.12911000000000006,
+     "tier": "Good",
+     "model_mean": 3.51,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 44,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 6.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 1.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 0.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 2.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 7.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 4.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 1.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.5 assists against a line of 2.5 (+1.0).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 3 of his last 7 games (average 3.0).",
+      "Matchup: Doxa Lefkadas allow 15.8 assists per game to opponents, rank 44 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 62%. Gap +12 points, expected return +13% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Sasha Vezenkov",
+     "team": "Olympiacos",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "OVER",
+     "odds": 2.02,
+     "over_odds": 2.02,
+     "under_odds": 1.67,
+     "model_p": 0.5612,
+     "book_p": 0.4526,
+     "edge": 0.10860000000000003,
+     "ev": 0.13362399999999997,
+     "tier": "Good",
+     "model_mean": 5.32,
+     "expected_minutes": 24.8,
+     "min_low": 17.0,
+     "min_high": 30.9,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 25,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 2.0,
+       "min": 30.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 7.0,
+       "min": 35.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 3.0,
+       "min": 33.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 7.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 6.0,
+       "min": 19.5
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 7.0,
+       "min": 28.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 4.0,
+       "min": 20.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 3.0,
+       "min": 22.5
+      }
+     ],
+     "reasons": [
+      "The model expects 5.3 rebounds against a line of 4.5 (+0.8).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
+      "Recent form: over 4.5 in 3 of his last 5 and 4 of his last 8 games (average 4.9).",
+      "Matchup: Doxa Lefkadas allow 33.0 rebounds per game to opponents, rank 25 of 48 (about average).",
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 56%. Gap +11 points, expected return +13% per bet at 2.02."
+     ]
+    },
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 9.5,
+     "side": "OVER",
+     "odds": 1.95,
+     "over_odds": 1.95,
+     "under_odds": 1.72,
+     "model_p": 0.5761,
+     "book_p": 0.4687,
+     "edge": 0.10739999999999994,
+     "ev": 0.12339499999999992,
+     "tier": "Good",
+     "model_mean": 11.04,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 40,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 15.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 2.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 16.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 7.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 11.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 12.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 5.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 11.0 points + assists against a line of 9.5 (+1.5).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: over 9.5 in 3 of his last 5 and 4 of his last 7 games (average 9.7).",
+      "Matchup: Doxa Lefkadas allow 97.0 points + assists per game to opponents, rank 40 of 48 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 58%. Gap +11 points, expected return +12% per bet at 1.95."
+     ]
+    },
+    {
+     "player": "Cory Joseph",
+     "team": "Olympiacos",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.52,
+     "over_odds": 2.32,
+     "under_odds": 1.52,
+     "model_p": 0.6973,
+     "book_p": 0.6042000000000001,
+     "edge": 0.09309999999999996,
+     "ev": 0.05989599999999995,
+     "tier": "Lean",
+     "model_mean": 1.22,
+     "expected_minutes": 19.9,
+     "min_low": 12.2,
+     "min_high": 25.9,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 5,
+     "opp_rank": 34,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 2.0,
+       "min": 25.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 0.0,
+       "min": 15.1
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 1.0,
+       "min": 24.4
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 1.0,
+       "min": 10.5
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 1.0,
+       "min": 17.2
+      }
+     ],
+     "reasons": [
+      "The model expects 1.2 threes against a line of 1.5 (-0.3).",
+      "Expected minutes: about 20 (normal range 12\u201326), against 18.6 per game this season and 18.6 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 4 of his last 5 games (average 1.0).",
+      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 34 of 48 (about average).",
+      "Market: Stoiximan's odds imply 60% for this side (margin removed); the model says 70%. Gap +9 points, expected return +6% per bet at 1.52."
+     ]
+    },
+    {
+     "player": "Mbaye Ndiaye",
+     "team": "Olympiacos",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5976,
+     "book_p": 0.5095000000000001,
+     "edge": 0.08809999999999996,
+     "ev": 0.07567999999999997,
+     "tier": "Lean",
+     "model_mean": 4.14,
+     "expected_minutes": 17.2,
+     "min_low": 10.2,
+     "min_high": 24.2,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 25,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 5.0,
+       "min": 11.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 2.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 15.6
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 7.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 4.0,
+       "min": 20.5
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 6.0,
+       "min": 20.0
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 5.0,
+       "min": 22.2
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 7.0,
+       "min": 19.6
+      }
+     ],
+     "reasons": [
+      "The model expects 4.1 rebounds against a line of 4.5 (-0.4).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 3 of his last 8 games (average 4.8).",
+      "Matchup: Doxa Lefkadas allow 33.0 rebounds per game to opponents, rank 25 of 48 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 60%. Gap +9 points, expected return +8% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Sasha Vezenkov",
+     "team": "Olympiacos",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 15.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.6036,
+     "book_p": 0.5245,
+     "edge": 0.07910000000000006,
+     "ev": 0.05630000000000002,
+     "tier": "Lean",
+     "model_mean": 14.3,
+     "expected_minutes": 24.8,
+     "min_low": 17.0,
+     "min_high": 30.9,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 39,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 13.0,
+       "min": 30.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 19.0,
+       "min": 35.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 18.0,
+       "min": 33.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 21.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 14.0,
+       "min": 19.5
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 15.0,
+       "min": 28.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 16.0,
+       "min": 20.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 14.0,
+       "min": 22.5
+      }
+     ],
+     "reasons": [
+      "The model expects 14.3 points against a line of 15.5 (-1.2).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 8 games (average 16.2).",
+      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 60%. Gap +8 points, expected return +6% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Sasha Vezenkov",
+     "team": "Olympiacos",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 20.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.91,
+     "under_odds": 1.75,
+     "model_p": 0.5836,
+     "book_p": 0.5219,
+     "edge": 0.06169999999999998,
+     "ev": 0.021300000000000097,
+     "tier": "Lean",
+     "model_mean": 19.62,
+     "expected_minutes": 24.8,
+     "min_low": 17.0,
+     "min_high": 30.9,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 15.0,
+       "min": 30.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 26.0,
+       "min": 35.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 21.0,
+       "min": 33.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 28.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 20.0,
+       "min": 19.5
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 22.0,
+       "min": 28.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 20.0,
+       "min": 20.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 17.0,
+       "min": 22.5
+      }
+     ],
+     "reasons": [
+      "The model expects 19.6 points + rebounds against a line of 20.5 (-0.9).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 4 of his last 8 games (average 21.1).",
+      "Matchup: Doxa Lefkadas allow 114.2 points + rebounds per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 58%. Gap +6 points, expected return +2% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Cory Joseph",
+     "team": "Olympiacos",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 11.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.5719000000000001,
+     "book_p": 0.5245,
+     "edge": 0.04740000000000011,
+     "ev": 0.0008250000000000757,
+     "tier": "",
+     "model_mean": 10.82,
+     "expected_minutes": 19.9,
+     "min_low": 12.2,
+     "min_high": 25.9,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 5,
+     "opp_rank": 40,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 16.0,
+       "min": 25.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 1.0,
+       "min": 15.1
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 12.0,
+       "min": 24.4
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 14.0,
+       "min": 10.5
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 5.0,
+       "min": 17.2
+      }
+     ],
+     "reasons": [
+      "The model expects 10.8 points + assists against a line of 11.5 (-0.7).",
+      "Expected minutes: about 20 (normal range 12\u201326), against 18.6 per game this season and 18.6 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 2 of his last 5 games (average 9.6).",
+      "Matchup: Doxa Lefkadas allow 97.0 points + assists per game to opponents, rank 40 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +0% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Cory Joseph",
+     "team": "Olympiacos",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.82,
+     "under_odds": 1.85,
+     "model_p": 0.5327,
+     "book_p": 0.4959,
+     "edge": 0.036799999999999944,
+     "ev": -0.01450499999999999,
+     "tier": "",
+     "model_mean": 7.93,
+     "expected_minutes": 19.9,
+     "min_low": 12.2,
+     "min_high": 25.9,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 5,
+     "opp_rank": 39,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 15.0,
+       "min": 25.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 0.0,
+       "min": 15.1
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 5.0,
+       "min": 24.4
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 12.0,
+       "min": 10.5
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 3.0,
+       "min": 17.2
+      }
+     ],
+     "reasons": [
+      "The model expects 7.9 points against a line of 7.5 (+0.4).",
+      "Expected minutes: about 20 (normal range 12\u201326), against 18.6 per game this season and 18.6 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 3 of his last 5 games (average 7.0).",
+      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +4 points, expected return -1% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 0.5,
+     "side": "OVER",
+     "odds": 1.7,
+     "over_odds": 1.7,
+     "under_odds": 1.98,
+     "model_p": 0.5742,
+     "book_p": 0.538,
+     "edge": 0.03620000000000001,
+     "ev": -0.023859999999999992,
+     "tier": "",
+     "model_mean": 0.99,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 34,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 1.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 0.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 0.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 0.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 2.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 1.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.0 threes against a line of 0.5 (+0.5).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: over 0.5 in 2 of his last 5 and 4 of his last 7 games (average 0.9).",
+      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 0.9 for the season.",
+      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 34 of 48 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 57%. Gap +4 points, expected return -2% per bet at 1.70."
+     ]
+    },
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 6.5,
+     "side": "UNDER",
+     "odds": 1.9,
+     "over_odds": 1.78,
+     "under_odds": 1.9,
+     "model_p": 0.5196000000000001,
+     "book_p": 0.4837,
+     "edge": 0.03590000000000004,
+     "ev": -0.012759999999999883,
+     "tier": "",
+     "model_mean": 6.91,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 35,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 13.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 4.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 5.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 6.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 9.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 9.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 3.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 6.9 rebounds + assists against a line of 6.5 (+0.4).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 7 games (average 7.0).",
+      "Matchup: Doxa Lefkadas allow 48.8 rebounds + assists per game to opponents, rank 35 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 6.5,
+     "side": "OVER",
+     "odds": 1.88,
+     "over_odds": 1.88,
+     "under_odds": 1.8,
+     "model_p": 0.5242,
+     "book_p": 0.4891,
+     "edge": 0.03510000000000002,
+     "ev": -0.014504000000000072,
+     "tier": "",
+     "model_mean": 7.53,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 39,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 9.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 1.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 16.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 5.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 4.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 8.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 4.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.5 points against a line of 6.5 (+1.0).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: over 6.5 in 2 of his last 5 and 3 of his last 7 games (average 6.7).",
+      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 13.5,
+     "side": "OVER",
+     "odds": 1.88,
+     "over_odds": 1.88,
+     "under_odds": 1.78,
+     "model_p": 0.5134,
+     "book_p": 0.4863,
+     "edge": 0.027099999999999957,
+     "ev": -0.03480800000000006,
+     "tier": "",
+     "model_mean": 14.44,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 39,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 22.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 5.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 21.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 11.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 13.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 17.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 7.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.4 points + rebounds + assists against a line of 13.5 (+0.9).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: over 13.5 in 2 of his last 5 and 3 of his last 7 games (average 13.7).",
+      "Matchup: Doxa Lefkadas allow 130.0 points + rebounds + assists per game to opponents, rank 39 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +3 points, expected return -3% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Evan Fournier",
+     "team": "Olympiacos",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.15,
+     "over_odds": 1.6,
+     "under_odds": 2.15,
+     "model_p": 0.4465,
+     "book_p": 0.42669999999999997,
+     "edge": 0.01980000000000004,
+     "ev": -0.04002499999999998,
+     "tier": "",
+     "model_mean": 1.89,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 29.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 1,
+     "n_l10": 5,
+     "opp_rank": 34,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 2.0,
+       "min": 20.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 3.0,
+       "min": 31.9
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 3.0,
+       "min": 34.9
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 2.0,
+       "min": 25.4
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 1.0,
+       "min": 19.7
+      }
+     ],
+     "reasons": [
+      "The model expects 1.9 threes against a line of 1.5 (+0.4).",
+      "Expected minutes: about 22 (normal range 16\u201330), against 26.4 per game this season and 26.4 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 1 of his last 5 games (average 2.2).",
+      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 34 of 48 (about average).",
+      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 45%. Gap +2 points, expected return -4% per bet at 2.15."
+     ]
+    },
+    {
+     "player": "Tyson Ward",
+     "team": "Olympiacos",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 10.5,
+     "side": "OVER",
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.515,
+     "book_p": 0.4959,
+     "edge": 0.019100000000000006,
+     "ev": -0.0472499999999999,
+     "tier": "",
+     "model_mean": 10.93,
+     "expected_minutes": 23.5,
+     "min_low": 16.4,
+     "min_high": 31.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 16.0,
+       "min": 37.5
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 4.0,
+       "min": 18.0
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 21.0,
+       "min": 35.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+       "value": 9.0,
+       "min": 21.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 6.0,
+       "min": 20.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 13.0,
+       "min": 30.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 6.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 10.9 points + rebounds against a line of 10.5 (+0.4).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
+      "Recent form: over 10.5 in 2 of his last 5 and 3 of his last 7 games (average 10.7).",
+      "Matchup: Doxa Lefkadas allow 114.2 points + rebounds per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -5% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Evan Fournier",
+     "team": "Olympiacos",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 2.5,
+     "side": "UNDER",
+     "odds": 1.95,
+     "over_odds": 1.72,
+     "under_odds": 1.95,
+     "model_p": 0.473,
+     "book_p": 0.4687,
+     "edge": 0.0042999999999999705,
+     "ev": -0.07765000000000011,
+     "tier": "",
+     "model_mean": 3.02,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 29.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 5,
+     "opp_rank": 44,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 2.0,
+       "min": 20.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 2.0,
+       "min": 31.9
+      },
+      {
+       "date": "08 Nov",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 6.0,
+       "min": 34.9
+      },
+      {
+       "date": "11 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 3.0,
+       "min": 25.4
+      },
+      {
+       "date": "04 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 3.0,
+       "min": 19.7
+      }
+     ],
+     "reasons": [
+      "The model expects 3.0 assists against a line of 2.5 (+0.5).",
+      "Expected minutes: about 22 (normal range 16\u201330), against 26.4 per game this season and 26.4 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 2 of his last 5 games (average 3.2).",
+      "Matchup: Doxa Lefkadas allow 15.8 assists per game to opponents, rank 44 of 48 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 47%. Gap +0 points, expected return -8% per bet at 1.95."
+     ]
+    }
+   ],
+   "n_teams": 48
+  }
+ ]
 }
