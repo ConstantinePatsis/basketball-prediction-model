@@ -54,7 +54,7 @@ def season_box():
 
 
 def slate():
-    files = sorted(glob.glob(RUN + "dom_scored_*.csv"), key=os.path.getmtime)
+    files = sorted(glob.glob(RUN + "dom_scored_*.csv"), key=lambda f: (os.path.getmtime(f), f))
     if not files:
         return {"date": None, "games": []}
     s = pd.concat([pd.read_csv(f, dtype={"athlete_id": str, "event_id": str}) for f in files[-3:]])
