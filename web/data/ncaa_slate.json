@@ -39,9 +39,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 554,
+     "n_l10": 9,
+     "opp_rank": 477,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 10.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -93,9 +99,10 @@
      ],
      "reasons": [
       "The model expects 7.6 rebounds + assists against a line of 8.5 (-0.9).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 8 games (average 8.4).",
-      "Matchup: Harvard Crimson allow 41.0 rebounds + assists per game to opponents, rank 554 of 641 (about average).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.1 per game this season and 22.6 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 9 games (average 8.6).",
+      "Per-minute production is down lately: 9.6 per 30 minutes over the last 5 games, against 11.5 for the season.",
+      "Matchup: Harvard Crimson allow 43.3 rebounds + assists per game to opponents, rank 477 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +7 points, expected return +5% per bet at 1.93."
      ]
     },
@@ -124,9 +131,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 513,
+     "n_l10": 9,
+     "opp_rank": 430,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -178,9 +191,10 @@
      ],
      "reasons": [
       "The model expects 3.4 rebounds against a line of 3.5 (-0.1).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 8 games (average 4.0).",
-      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.1 per game this season and 22.6 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 9 games (average 4.1).",
+      "Per-minute production is down lately: 4.2 per 30 minutes over the last 5 games, against 5.3 for the season.",
+      "Matchup: Harvard Crimson allow 31.3 rebounds per game to opponents, rank 430 of 644 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 53%. Gap +6 points, expected return +4% per bet at 1.98."
      ]
     },
@@ -206,12 +220,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 581,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 544,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 14.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -263,9 +283,10 @@
      ],
      "reasons": [
       "The model expects 18.0 points + rebounds + assists against a line of 19.5 (-1.5).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 8 games (average 17.4).",
-      "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.1 per game this season and 22.6 over his last 5.",
+      "Recent form: under 19.5 in 4 of his last 5 and 6 of his last 9 games (average 17.0).",
+      "Per-minute production is down lately: 16.9 per 30 minutes over the last 5 games, against 21.3 for the season.",
+      "Matchup: Harvard Crimson allow 110.3 points + rebounds + assists per game to opponents, rank 544 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.91."
      ]
     },
@@ -291,12 +312,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 551,
+     "n_l10": 9,
+     "opp_rank": 519,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -348,10 +375,9 @@
      ],
      "reasons": [
       "The model expects 4.2 assists against a line of 4.5 (-0.3).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 4.5 in 4 of his last 5 and 6 of his last 8 games (average 4.4).",
-      "Per-minute production is down lately: 5.1 per 30 minutes over the last 5 games, against 6.1 for the season.",
-      "Matchup: Harvard Crimson allow 11.5 assists per game to opponents, rank 551 of 641 (about average).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.1 per game this season and 22.6 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 9 games (average 4.4).",
+      "Matchup: Harvard Crimson allow 12.0 assists per game to opponents, rank 519 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +6 points, expected return +4% per bet at 1.91."
      ]
     },
@@ -377,12 +403,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 538,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 14.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -434,9 +466,10 @@
      ],
      "reasons": [
       "The model expects 14.2 points + rebounds against a line of 14.5 (-0.3).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: under 14.5 in 3 of his last 5 and 4 of his last 8 games (average 13.5).",
-      "Matchup: Harvard Crimson allow 95.4 points + rebounds per game to opponents, rank 575 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: under 14.5 in 4 of his last 5 and 5 of his last 9 games (average 13.6).",
+      "Per-minute production is down lately: 13.1 per 30 minutes over the last 5 games, against 16.0 for the season.",
+      "Matchup: Harvard Crimson allow 98.3 points + rebounds per game to opponents, rank 538 of 644 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +2% per bet at 1.95."
      ]
     },
@@ -462,12 +495,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 538,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 14.0,
+       "min": 17.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -519,9 +558,9 @@
      ],
      "reasons": [
       "The model expects 16.1 points + rebounds against a line of 16.5 (-0.4).",
-      "Expected minutes: about 25 (normal range 15\u201332), against 22.6 per game this season and 24.4 over his last 5.",
-      "Recent form: under 16.5 in 2 of his last 5 and 4 of his last 8 games (average 16.4).",
-      "Matchup: Harvard Crimson allow 95.4 points + rebounds per game to opponents, rank 575 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 15\u201332), against 22.0 per game this season and 23.4 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 5 of his last 9 games (average 16.1).",
+      "Matchup: Harvard Crimson allow 98.3 points + rebounds per game to opponents, rank 538 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.91."
      ]
     },
@@ -550,9 +589,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 585,
+     "n_l10": 9,
+     "opp_rank": 570,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 14.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -604,10 +649,10 @@
      ],
      "reasons": [
       "The model expects 11.6 points + assists against a line of 11.5 (+0.1).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 4 of his last 8 games (average 12.2).",
-      "Per-minute production is down lately: 12.4 per 30 minutes over the last 5 games, against 14.6 for the season.",
-      "Matchup: Harvard Crimson allow 77.4 points + assists per game to opponents, rank 585 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 4 of his last 9 games (average 12.4).",
+      "Per-minute production is down lately: 11.9 per 30 minutes over the last 5 games, against 14.8 for the season.",
+      "Matchup: Harvard Crimson allow 79.0 points + assists per game to opponents, rank 570 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +1% per bet at 1.91."
      ]
     },
@@ -633,12 +678,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 582,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 566,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 4.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -690,9 +741,10 @@
      ],
      "reasons": [
       "The model expects 10.5 points against a line of 10.5 (-0.0).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 5 of his last 8 games (average 9.0).",
-      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.1 per game this season and 22.6 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 6 of his last 9 games (average 8.4).",
+      "Per-minute production is down lately: 7.2 per 30 minutes over the last 5 games, against 9.8 for the season.",
+      "Matchup: Harvard Crimson allow 67.0 points per game to opponents, rank 566 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return +0% per bet at 1.88."
      ]
     },
@@ -720,10 +772,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 585,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 570,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 9.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -775,9 +833,10 @@
      ],
      "reasons": [
       "The model expects 14.6 points + assists against a line of 15.5 (-0.9).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 8 games (average 13.4).",
-      "Matchup: Harvard Crimson allow 77.4 points + assists per game to opponents, rank 585 of 641 (about average).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.1 per game this season and 22.6 over his last 5.",
+      "Recent form: under 15.5 in 4 of his last 5 and 7 of his last 9 games (average 12.9).",
+      "Per-minute production is down lately: 12.6 per 30 minutes over the last 5 games, against 16.0 for the season.",
+      "Matchup: Harvard Crimson allow 79.0 points + assists per game to opponents, rank 570 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.78."
      ]
     },
@@ -806,9 +865,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 582,
+     "n_l10": 9,
+     "opp_rank": 566,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 11.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -860,10 +925,10 @@
      ],
      "reasons": [
       "The model expects 9.5 points against a line of 10.5 (-1.0).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 4 of his last 8 games (average 10.0).",
-      "Per-minute production is down lately: 10.0 per 30 minutes over the last 5 games, against 11.9 for the season.",
-      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: under 10.5 in 3 of his last 5 and 4 of his last 9 games (average 10.1).",
+      "Per-minute production is down lately: 9.5 per 30 minutes over the last 5 games, against 12.0 for the season.",
+      "Matchup: Harvard Crimson allow 67.0 points per game to opponents, rank 566 of 644 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -1% per bet at 1.75."
      ]
     },
@@ -889,12 +954,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 582,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 566,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 8.0,
+       "min": 17.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -946,9 +1017,9 @@
      ],
      "reasons": [
       "The model expects 10.8 points against a line of 10.5 (+0.3).",
-      "Expected minutes: about 25 (normal range 15\u201332), against 22.6 per game this season and 24.4 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 3 of his last 8 games (average 11.0).",
-      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 15\u201332), against 22.0 per game this season and 23.4 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 9 games (average 10.7).",
+      "Matchup: Harvard Crimson allow 67.0 points per game to opponents, rank 566 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.88."
      ]
     },
@@ -974,12 +1045,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 585,
+     "n_l10": 9,
+     "opp_rank": 570,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 21.0,
+       "min": 23.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1031,9 +1108,9 @@
      ],
      "reasons": [
       "The model expects 17.9 points + assists against a line of 17.5 (+0.4).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: under 17.5 in 2 of his last 5 and 4 of his last 8 games (average 19.2).",
-      "Matchup: Harvard Crimson allow 77.4 points + assists per game to opponents, rank 585 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 29.6 over his last 5.",
+      "Recent form: under 17.5 in 1 of his last 5 and 4 of his last 9 games (average 19.4).",
+      "Matchup: Harvard Crimson allow 79.0 points + assists per game to opponents, rank 570 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.91."
      ]
     },
@@ -1059,12 +1136,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 538,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 9.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1116,9 +1199,10 @@
      ],
      "reasons": [
       "The model expects 13.9 points + rebounds against a line of 14.5 (-0.6).",
-      "Expected minutes: about 28 (normal range 18\u201335), against 22.2 per game this season and 22.8 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 5 of his last 8 games (average 13.0).",
-      "Matchup: Harvard Crimson allow 95.4 points + rebounds per game to opponents, rank 575 of 641 (about average).",
+      "Expected minutes: about 28 (normal range 18\u201335), against 22.1 per game this season and 22.6 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 6 of his last 9 games (average 12.6).",
+      "Per-minute production is down lately: 11.5 per 30 minutes over the last 5 games, against 15.0 for the season.",
+      "Matchup: Harvard Crimson allow 98.3 points + rebounds per game to opponents, rank 538 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -2% per bet at 1.82."
      ]
     },
@@ -1144,12 +1228,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 582,
+     "n_l10": 9,
+     "opp_rank": 566,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 18.0,
+       "min": 23.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1201,9 +1291,9 @@
      ],
      "reasons": [
       "The model expects 14.3 points against a line of 14.5 (-0.2).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 4 of his last 8 games (average 16.0).",
-      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 29.6 over his last 5.",
+      "Recent form: under 14.5 in 1 of his last 5 and 4 of his last 9 games (average 16.2).",
+      "Matchup: Harvard Crimson allow 67.0 points per game to opponents, rank 566 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.82."
      ]
     },
@@ -1229,12 +1319,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 513,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 430,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 6.0,
+       "min": 23.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1286,9 +1382,10 @@
      ],
      "reasons": [
       "The model expects 7.5 rebounds against a line of 6.5 (+1.0).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 2 of his last 8 games (average 7.5).",
-      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 29.6 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 3 of his last 9 games (average 7.3).",
+      "Per-minute production is down lately: 7.0 per 30 minutes over the last 5 games, against 8.3 for the season.",
+      "Matchup: Harvard Crimson allow 31.3 rebounds per game to opponents, rank 430 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 47%. Gap +3 points, expected return -2% per bet at 2.07."
      ]
     },
@@ -1317,9 +1414,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 581,
+     "n_l10": 9,
+     "opp_rank": 544,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 17.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1371,9 +1474,10 @@
      ],
      "reasons": [
       "The model expects 16.3 points + rebounds + assists against a line of 15.5 (+0.8).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 3 of his last 8 games (average 15.8).",
-      "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 3 of his last 9 games (average 15.9).",
+      "Per-minute production is down lately: 15.5 per 30 minutes over the last 5 games, against 18.8 for the season.",
+      "Matchup: Harvard Crimson allow 110.3 points + rebounds + assists per game to opponents, rank 544 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +3 points, expected return -4% per bet at 1.88."
      ]
     },
@@ -1402,9 +1506,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "n_l10": 9,
+     "opp_rank": 538,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 24.0,
+       "min": 23.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1456,9 +1566,9 @@
      ],
      "reasons": [
       "The model expects 21.9 points + rebounds against a line of 21.5 (+0.4).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: under 21.5 in 1 of his last 5 and 3 of his last 8 games (average 23.5).",
-      "Matchup: Harvard Crimson allow 95.4 points + rebounds per game to opponents, rank 575 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 29.6 over his last 5.",
+      "Recent form: under 21.5 in 1 of his last 5 and 3 of his last 9 games (average 23.6).",
+      "Matchup: Harvard Crimson allow 98.3 points + rebounds per game to opponents, rank 538 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -4% per bet at 1.83."
      ]
     },
@@ -1487,9 +1597,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 513,
+     "n_l10": 9,
+     "opp_rank": 430,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 6.0,
+       "min": 17.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1541,9 +1657,10 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds against a line of 5.5 (-0.2).",
-      "Expected minutes: about 25 (normal range 15\u201332), against 22.6 per game this season and 24.4 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 8 games (average 5.4).",
-      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 15\u201332), against 22.0 per game this season and 23.4 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 9 games (average 5.4).",
+      "Per-minute production is down lately: 6.2 per 30 minutes over the last 5 games, against 7.6 for the season.",
+      "Matchup: Harvard Crimson allow 31.3 rebounds per game to opponents, rank 430 of 644 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 55%. Gap +2 points, expected return -4% per bet at 1.75."
      ]
     },
@@ -1569,12 +1686,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 554,
+     "n_l10": 9,
+     "opp_rank": 477,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 9.0,
+       "min": 23.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1626,9 +1749,9 @@
      ],
      "reasons": [
       "The model expects 11.1 rebounds + assists against a line of 9.5 (+1.6).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: over 9.5 in 3 of his last 5 and 5 of his last 8 games (average 10.8).",
-      "Matchup: Harvard Crimson allow 41.0 rebounds + assists per game to opponents, rank 554 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 29.6 over his last 5.",
+      "Recent form: over 9.5 in 2 of his last 5 and 5 of his last 9 games (average 10.6).",
+      "Matchup: Harvard Crimson allow 43.3 rebounds + assists per game to opponents, rank 477 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.90."
      ]
     },
@@ -1657,9 +1780,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 582,
+     "n_l10": 9,
+     "opp_rank": 566,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1711,9 +1840,9 @@
      ],
      "reasons": [
       "The model expects 13.5 points against a line of 11.5 (+2.0).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 28.8 per game this season and 30.2 over his last 5.",
-      "Recent form: over 11.5 in 1 of his last 5 and 3 of his last 8 games (average 11.5).",
-      "Matchup: Harvard Crimson allow 65.9 points per game to opponents, rank 582 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 28.3 per game this season and 30.8 over his last 5.",
+      "Recent form: over 11.5 in 1 of his last 5 and 3 of his last 9 games (average 10.8).",
+      "Matchup: Harvard Crimson allow 67.0 points per game to opponents, rank 566 of 644 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 48%. Gap +2 points, expected return -4% per bet at 2.00."
      ]
     },
@@ -1742,9 +1871,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 581,
+     "n_l10": 9,
+     "opp_rank": 544,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 27.0,
+       "min": 23.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1796,9 +1931,9 @@
      ],
      "reasons": [
       "The model expects 25.4 points + rebounds + assists against a line of 24.5 (+0.9).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: under 24.5 in 1 of his last 5 and 3 of his last 8 games (average 26.8).",
-      "Matchup: Harvard Crimson allow 106.9 points + rebounds + assists per game to opponents, rank 581 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 29.6 over his last 5.",
+      "Recent form: under 24.5 in 1 of his last 5 and 3 of his last 9 games (average 26.8).",
+      "Matchup: Harvard Crimson allow 110.3 points + rebounds + assists per game to opponents, rank 544 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.80."
      ]
     },
@@ -1826,10 +1961,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 551,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 519,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 3.0,
+       "min": 23.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1881,9 +2022,9 @@
      ],
      "reasons": [
       "The model expects 3.6 assists against a line of 2.5 (+1.1).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 28.0 per game this season and 29.2 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 4 of his last 8 games (average 3.2).",
-      "Matchup: Harvard Crimson allow 11.5 assists per game to opponents, rank 551 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 29.6 over his last 5.",
+      "Recent form: over 2.5 in 3 of his last 5 and 5 of his last 9 games (average 3.2).",
+      "Matchup: Harvard Crimson allow 12.0 assists per game to opponents, rank 519 of 644 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -5% per bet at 1.78."
      ]
     },
@@ -1909,12 +2050,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 513,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 430,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 3.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -1966,9 +2113,9 @@
      ],
      "reasons": [
       "The model expects 4.6 rebounds against a line of 3.5 (+1.1).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 8 games (average 3.5).",
-      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 5 of his last 9 games (average 3.4).",
+      "Matchup: Harvard Crimson allow 31.3 rebounds per game to opponents, rank 430 of 644 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -5% per bet at 2.02."
      ]
     },
@@ -1994,12 +2141,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
+     "hit_l10": 3,
+     "n_l10": 9,
      "opp_rank": 515,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 3.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -2051,10 +2204,10 @@
      ],
      "reasons": [
       "The model expects 1.2 threes against a line of 1.5 (-0.3).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 2 of his last 8 games (average 0.8).",
-      "Per-minute production is up lately: 1.2 per 30 minutes over the last 5 games, against 0.7 for the season.",
-      "Matchup: Harvard Crimson allow 6.7 threes per game to opponents, rank 515 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 3 of his last 9 games (average 1.0).",
+      "Per-minute production is up lately: 1.7 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: Harvard Crimson allow 6.7 threes per game to opponents, rank 515 of 644 (about average).",
       "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 38%. Gap +1 points, expected return -4% per bet at 2.52."
      ]
     },
@@ -2082,10 +2235,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 554,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 477,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 6.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -2137,9 +2296,9 @@
      ],
      "reasons": [
       "The model expects 6.7 rebounds + assists against a line of 5.5 (+1.2).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 8 games (average 5.8).",
-      "Matchup: Harvard Crimson allow 41.0 rebounds + assists per game to opponents, rank 554 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 6 of his last 9 games (average 5.8).",
+      "Matchup: Harvard Crimson allow 43.3 rebounds + assists per game to opponents, rank 477 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.83."
      ]
     },
@@ -2167,10 +2326,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 551,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 519,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 3.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -2222,9 +2387,9 @@
      ],
      "reasons": [
       "The model expects 2.1 assists against a line of 1.5 (+0.6).",
-      "Expected minutes: about 32 (normal range 22\u201338), against 26.5 per game this season and 28.4 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 8 games (average 2.2).",
-      "Matchup: Harvard Crimson allow 11.5 assists per game to opponents, rank 551 of 641 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201338), against 26.3 per game this season and 28.8 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 6 of his last 9 games (average 2.3).",
+      "Matchup: Harvard Crimson allow 12.0 assists per game to opponents, rank 519 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.88."
      ]
     },
@@ -2250,12 +2415,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 513,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 430,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -2307,9 +2478,10 @@
      ],
      "reasons": [
       "The model expects 3.8 rebounds against a line of 3.5 (+0.3).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 28.8 per game this season and 30.2 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 4 of his last 8 games (average 3.1).",
-      "Matchup: Harvard Crimson allow 29.5 rebounds per game to opponents, rank 513 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 28.3 per game this season and 30.8 over his last 5.",
+      "Recent form: over 3.5 in 4 of his last 5 and 5 of his last 9 games (average 3.3).",
+      "Per-minute production is up lately: 4.2 per 30 minutes over the last 5 games, against 3.4 for the season.",
+      "Matchup: Harvard Crimson allow 31.3 rebounds per game to opponents, rank 430 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 46%. Gap +1 points, expected return -6% per bet at 2.07."
      ]
     },
@@ -2338,9 +2510,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "n_l10": 9,
+     "opp_rank": 538,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 10.0,
+       "min": 25.0
+      },
       {
        "date": "02 Dec",
        "opp": "FLA",
@@ -2392,14 +2570,14 @@
      ],
      "reasons": [
       "The model expects 17.3 points + rebounds against a line of 15.5 (+1.8).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 28.8 per game this season and 30.2 over his last 5.",
-      "Recent form: over 15.5 in 1 of his last 5 and 3 of his last 8 games (average 14.6).",
-      "Matchup: Harvard Crimson allow 95.4 points + rebounds per game to opponents, rank 575 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 28.3 per game this season and 30.8 over his last 5.",
+      "Recent form: over 15.5 in 1 of his last 5 and 3 of his last 9 games (average 14.1).",
+      "Matchup: Harvard Crimson allow 98.3 points + rebounds per game to opponents, rank 538 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -7% per bet at 1.87."
      ]
     }
    ],
-   "n_teams": 641
+   "n_teams": 644
   },
   {
    "id": "hall-ksu",
@@ -2440,7 +2618,7 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 8,
-     "opp_rank": 406,
+     "opp_rank": 410,
      "logs": [
       {
        "date": "27 Nov",
@@ -2495,7 +2673,7 @@
       "The model expects 1.1 assists against a line of 1.5 (-0.4).",
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 8 games (average 1.2).",
-      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 406 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 410 of 644 (about average).",
       "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 53%. Gap +17 points, expected return +39% per bet at 2.62."
      ]
     },
@@ -2523,10 +2701,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 406,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 410,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 0.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -2578,10 +2762,10 @@
      ],
      "reasons": [
       "The model expects 1.1 assists against a line of 1.5 (-0.4).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 5 of his last 8 games (average 1.4).",
-      "Per-minute production is down lately: 0.7 per 30 minutes over the last 5 games, against 2.3 for the season.",
-      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 406 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 9 games (average 1.2).",
+      "Per-minute production is down lately: 0.7 per 30 minutes over the last 5 games, against 2.0 for the season.",
+      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 410 of 644 (about average).",
       "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 53%. Gap +14 points, expected return +26% per bet at 2.35."
      ]
     },
@@ -2610,9 +2794,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 503,
+     "n_l10": 9,
+     "opp_rank": 508,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 5.0,
+       "min": 32.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -2664,9 +2854,9 @@
      ],
      "reasons": [
       "The model expects 2.8 rebounds against a line of 3.5 (-0.8).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 30.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 8 games (average 4.4).",
-      "Matchup: Seton Hall Pirates allow 29.8 rebounds per game to opponents, rank 503 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 30.6 per game this season and 30.6 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 9 games (average 4.4).",
+      "Matchup: Seton Hall Pirates allow 29.7 rebounds per game to opponents, rank 508 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 55%. Gap +10 points, expected return +13% per bet at 2.07."
      ]
     },
@@ -2694,10 +2884,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 595,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 605,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 17.0,
+       "min": 32.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -2749,10 +2945,9 @@
      ],
      "reasons": [
       "The model expects 15.4 points + rebounds against a line of 19.5 (-4.1).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 30.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 3 of his last 8 games (average 21.2).",
-      "Per-minute production is down lately: 17.3 per 30 minutes over the last 5 games, against 20.4 for the season.",
-      "Matchup: Seton Hall Pirates allow 93.8 points + rebounds per game to opponents, rank 595 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 30.6 per game this season and 30.6 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 4 of his last 9 games (average 20.8).",
+      "Matchup: Seton Hall Pirates allow 92.9 points + rebounds per game to opponents, rank 605 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +8 points, expected return +7% per bet at 1.85."
      ]
     },
@@ -2781,9 +2976,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 340,
+     "n_l10": 9,
+     "opp_rank": 320,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 4.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -2835,10 +3036,10 @@
      ],
      "reasons": [
       "The model expects 2.3 rebounds against a line of 2.5 (-0.2).",
-      "Expected minutes: about 20 (normal range 14\u201328), against 19.2 per game this season and 21.6 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 8 games (average 2.1).",
-      "Per-minute production is down lately: 3.5 per 30 minutes over the last 5 games, against 4.8 for the season.",
-      "Matchup: Kansas State Wildcats allow 33.2 rebounds per game to opponents, rank 340 of 641 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201328), against 20.3 per game this season and 23.0 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 9 games (average 2.3).",
+      "Per-minute production is down lately: 3.2 per 30 minutes over the last 5 games, against 4.8 for the season.",
+      "Matchup: Kansas State Wildcats allow 34.1 rebounds per game to opponents, rank 320 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 53%. Gap +8 points, expected return +9% per bet at 2.07."
      ]
     },
@@ -2868,7 +3069,7 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 8,
-     "opp_rank": 457,
+     "opp_rank": 460,
      "logs": [
       {
        "date": "27 Nov",
@@ -2924,7 +3125,7 @@
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: under 0.5 in 1 of his last 5 and 2 of his last 8 games (average 1.1).",
       "Per-minute production is up lately: 1.5 per 30 minutes over the last 5 games, against 1.3 for the season.",
-      "Matchup: Seton Hall Pirates allow 7.0 threes per game to opponents, rank 457 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 7.0 threes per game to opponents, rank 460 of 644 (about average).",
       "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 44%. Gap +8 points, expected return +13% per bet at 2.55."
      ]
     },
@@ -2953,9 +3154,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 595,
+     "n_l10": 9,
+     "opp_rank": 605,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 20.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -3007,10 +3214,9 @@
      ],
      "reasons": [
       "The model expects 15.4 points + rebounds against a line of 17.5 (-2.1).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 17.5 in 1 of his last 5 and 4 of his last 8 games (average 17.8).",
-      "Per-minute production is up lately: 30.9 per 30 minutes over the last 5 games, against 25.0 for the season.",
-      "Matchup: Seton Hall Pirates allow 93.8 points + rebounds per game to opponents, rank 595 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 17.5 in 1 of his last 5 and 4 of his last 9 games (average 18.0).",
+      "Matchup: Seton Hall Pirates allow 92.9 points + rebounds per game to opponents, rank 605 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 56%. Gap +7 points, expected return +6% per bet at 1.90."
      ]
     },
@@ -3038,10 +3244,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 604,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 615,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 12.0,
+       "min": 32.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -3093,10 +3305,10 @@
      ],
      "reasons": [
       "The model expects 12.7 points against a line of 15.5 (-2.8).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 30.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 3 of his last 8 games (average 16.9).",
-      "Per-minute production is down lately: 13.2 per 30 minutes over the last 5 games, against 16.1 for the season.",
-      "Matchup: Seton Hall Pirates allow 64.0 points per game to opponents, rank 604 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 30.6 per game this season and 30.6 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 9 games (average 16.3).",
+      "Per-minute production is down lately: 13.0 per 30 minutes over the last 5 games, against 15.6 for the season.",
+      "Matchup: Seton Hall Pirates allow 63.2 points per game to opponents, rank 615 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 56%. Gap +7 points, expected return +6% per bet at 1.88."
      ]
     },
@@ -3122,12 +3334,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 254,
+     "n_l10": 9,
+     "opp_rank": 272,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 16.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -3179,10 +3397,9 @@
      ],
      "reasons": [
       "The model expects 6.7 points against a line of 7.5 (-0.8).",
-      "Expected minutes: about 20 (normal range 14\u201328), against 19.2 per game this season and 21.6 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 8 games (average 6.2).",
-      "Per-minute production is down lately: 9.7 per 30 minutes over the last 5 games, against 12.1 for the season.",
-      "Matchup: Kansas State Wildcats allow 82.0 points per game to opponents, rank 254 of 641 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201328), against 20.3 per game this season and 23.0 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 9 games (average 7.3).",
+      "Matchup: Kansas State Wildcats allow 80.9 points per game to opponents, rank 272 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +6% per bet at 1.93."
      ]
     },
@@ -3210,10 +3427,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 457,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 460,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 2.0,
+       "min": 32.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -3265,10 +3488,10 @@
      ],
      "reasons": [
       "The model expects 2.4 threes against a line of 3.5 (-1.1).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 30.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 8 games (average 3.4).",
-      "Per-minute production is down lately: 2.2 per 30 minutes over the last 5 games, against 3.2 for the season.",
-      "Matchup: Seton Hall Pirates allow 7.0 threes per game to opponents, rank 457 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 30.6 per game this season and 30.6 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 9 games (average 3.2).",
+      "Per-minute production is down lately: 2.1 per 30 minutes over the last 5 games, against 3.1 for the season.",
+      "Matchup: Seton Hall Pirates allow 7.0 threes per game to opponents, rank 460 of 644 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 63%. Gap +7 points, expected return +4% per bet at 1.65."
      ]
     },
@@ -3298,7 +3521,7 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 8,
-     "opp_rank": 503,
+     "opp_rank": 508,
      "logs": [
       {
        "date": "27 Nov",
@@ -3354,7 +3577,7 @@
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 8 games (average 3.6).",
       "Per-minute production is down lately: 3.1 per 30 minutes over the last 5 games, against 3.8 for the season.",
-      "Matchup: Seton Hall Pirates allow 29.8 rebounds per game to opponents, rank 503 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 29.7 rebounds per game to opponents, rank 508 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 52%. Gap +7 points, expected return +7% per bet at 2.05."
      ]
     },
@@ -3384,7 +3607,7 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 595,
+     "opp_rank": 605,
      "logs": [
       {
        "date": "27 Nov",
@@ -3439,7 +3662,7 @@
       "The model expects 10.8 points + rebounds against a line of 12.5 (-1.7).",
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: under 12.5 in 3 of his last 5 and 3 of his last 8 games (average 13.2).",
-      "Matchup: Seton Hall Pirates allow 93.8 points + rebounds per game to opponents, rank 595 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 92.9 points + rebounds per game to opponents, rank 605 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +7 points, expected return +4% per bet at 1.85."
      ]
     },
@@ -3465,12 +3688,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 581,
+     "n_l10": 9,
+     "opp_rank": 602,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 15.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -3522,9 +3751,9 @@
      ],
      "reasons": [
       "The model expects 10.7 points + assists against a line of 11.5 (-0.8).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 4 of his last 8 games (average 13.5).",
-      "Matchup: Seton Hall Pirates allow 77.6 points + assists per game to opponents, rank 581 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 11.5 in 1 of his last 5 and 4 of his last 9 games (average 13.7).",
+      "Matchup: Seton Hall Pirates allow 76.8 points + assists per game to opponents, rank 602 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +4% per bet at 1.93."
      ]
     },
@@ -3550,12 +3779,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 216,
+     "n_l10": 9,
+     "opp_rank": 220,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 3.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -3607,10 +3842,9 @@
      ],
      "reasons": [
       "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.8 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 8 games (average 1.4).",
-      "Per-minute production is down lately: 1.0 per 30 minutes over the last 5 games, against 1.5 for the season.",
-      "Matchup: Kansas State Wildcats allow 17.6 assists per game to opponents, rank 216 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.6).",
+      "Matchup: Kansas State Wildcats allow 17.2 assists per game to opponents, rank 220 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 51%. Gap +6 points, expected return +5% per bet at 2.07."
      ]
     },
@@ -3636,12 +3870,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 604,
+     "n_l10": 9,
+     "opp_rank": 615,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 15.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -3693,10 +3933,10 @@
      ],
      "reasons": [
       "The model expects 9.5 points against a line of 10.5 (-1.0).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 4 of his last 8 games (average 12.1).",
-      "Per-minute production is up lately: 20.4 per 30 minutes over the last 5 games, against 16.8 for the season.",
-      "Matchup: Seton Hall Pirates allow 64.0 points per game to opponents, rank 604 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 10.5 in 0 of his last 5 and 4 of his last 9 games (average 12.4).",
+      "Per-minute production is up lately: 19.9 per 30 minutes over the last 5 games, against 16.7 for the season.",
+      "Matchup: Seton Hall Pirates allow 63.2 points per game to opponents, rank 615 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +4% per bet at 1.87."
      ]
     },
@@ -3725,9 +3965,15 @@
      "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 472,
+     "n_l10": 9,
+     "opp_rank": 479,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 5.0,
+       "min": 30.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -3779,9 +4025,9 @@
      ],
      "reasons": [
       "The model expects 4.0 rebounds + assists against a line of 3.5 (+0.5).",
-      "Expected minutes: about 17 (normal range 9\u201325), against 15.9 per game this season and 19.0 over his last 5.",
-      "Recent form: under 3.5 in 0 of his last 5 and 3 of his last 8 games (average 4.6).",
-      "Matchup: Seton Hall Pirates allow 43.4 rebounds + assists per game to opponents, rank 472 of 641 (about average).",
+      "Expected minutes: about 17 (normal range 9\u201325), against 17.4 per game this season and 20.8 over his last 5.",
+      "Recent form: under 3.5 in 0 of his last 5 and 3 of his last 9 games (average 4.7).",
+      "Matchup: Seton Hall Pirates allow 43.2 rebounds + assists per game to opponents, rank 479 of 644 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 49%. Gap +6 points, expected return +4% per bet at 2.12."
      ]
     },
@@ -3811,7 +4057,7 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 8,
-     "opp_rank": 581,
+     "opp_rank": 602,
      "logs": [
       {
        "date": "27 Nov",
@@ -3866,7 +4112,7 @@
       "The model expects 8.5 points + assists against a line of 9.5 (-1.0).",
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: under 9.5 in 2 of his last 5 and 2 of his last 8 games (average 10.9).",
-      "Matchup: Seton Hall Pirates allow 77.6 points + assists per game to opponents, rank 581 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 76.8 points + assists per game to opponents, rank 602 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +6 points, expected return +2% per bet at 1.88."
      ]
     },
@@ -3896,7 +4142,7 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 8,
-     "opp_rank": 604,
+     "opp_rank": 615,
      "logs": [
       {
        "date": "27 Nov",
@@ -3951,7 +4197,7 @@
       "The model expects 7.4 points against a line of 8.5 (-1.1).",
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: under 8.5 in 3 of his last 5 and 4 of his last 8 games (average 9.6).",
-      "Matchup: Seton Hall Pirates allow 64.0 points per game to opponents, rank 604 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 63.2 points per game to opponents, rank 615 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
     },
@@ -3981,7 +4227,7 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 8,
-     "opp_rank": 577,
+     "opp_rank": 586,
      "logs": [
       {
        "date": "27 Nov",
@@ -4036,7 +4282,7 @@
       "The model expects 11.9 points + rebounds + assists against a line of 13.5 (-1.6).",
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: under 13.5 in 2 of his last 5 and 2 of his last 8 games (average 14.5).",
-      "Matchup: Seton Hall Pirates allow 107.4 points + rebounds + assists per game to opponents, rank 577 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 106.4 points + rebounds + assists per game to opponents, rank 586 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.87."
      ]
     },
@@ -4062,12 +4308,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 503,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 508,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 5.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -4119,10 +4371,9 @@
      ],
      "reasons": [
       "The model expects 5.9 rebounds against a line of 6.5 (-0.6).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 6.5 in 1 of his last 5 and 4 of his last 8 games (average 5.6).",
-      "Per-minute production is up lately: 10.5 per 30 minutes over the last 5 games, against 8.2 for the season.",
-      "Matchup: Seton Hall Pirates allow 29.8 rebounds per game to opponents, rank 503 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 9 games (average 5.6).",
+      "Matchup: Seton Hall Pirates allow 29.7 rebounds per game to opponents, rank 508 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +2% per bet at 1.85."
      ]
     },
@@ -4151,9 +4402,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 577,
+     "n_l10": 9,
+     "opp_rank": 586,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 20.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -4205,10 +4462,9 @@
      ],
      "reasons": [
       "The model expects 16.5 points + rebounds + assists against a line of 18.5 (-2.0).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 18.5 in 1 of his last 5 and 4 of his last 8 games (average 19.1).",
-      "Per-minute production is up lately: 31.6 per 30 minutes over the last 5 games, against 27.3 for the season.",
-      "Matchup: Seton Hall Pirates allow 107.4 points + rebounds + assists per game to opponents, rank 577 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 4 of his last 9 games (average 19.2).",
+      "Matchup: Seton Hall Pirates allow 106.4 points + rebounds + assists per game to opponents, rank 586 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +1% per bet at 1.85."
      ]
     },
@@ -4234,12 +4490,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
+     "n_l10": 9,
      "opp_rank": 287,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 20.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -4291,10 +4553,9 @@
      ],
      "reasons": [
       "The model expects 9.1 points + rebounds against a line of 9.5 (-0.4).",
-      "Expected minutes: about 20 (normal range 14\u201328), against 19.2 per game this season and 21.6 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 5 of his last 8 games (average 8.4).",
-      "Per-minute production is down lately: 13.2 per 30 minutes over the last 5 games, against 17.0 for the season.",
-      "Matchup: Kansas State Wildcats allow 115.2 points + rebounds per game to opponents, rank 287 of 641 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201328), against 20.3 per game this season and 23.0 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 9 games (average 9.7).",
+      "Matchup: Kansas State Wildcats allow 115.0 points + rebounds per game to opponents, rank 287 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.87."
      ]
     },
@@ -4320,12 +4581,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 457,
+     "n_l10": 9,
+     "opp_rank": 460,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 3.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -4377,9 +4644,10 @@
      ],
      "reasons": [
       "The model expects 1.0 threes against a line of 0.5 (+0.5).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 0.5 in 1 of his last 5 and 2 of his last 8 games (average 1.5).",
-      "Matchup: Seton Hall Pirates allow 7.0 threes per game to opponents, rank 457 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 0.5 in 0 of his last 5 and 2 of his last 9 games (average 1.7).",
+      "Per-minute production is up lately: 2.8 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: Seton Hall Pirates allow 7.0 threes per game to opponents, rank 460 of 644 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 46%. Gap +4 points, expected return +1% per bet at 2.20."
      ]
     },
@@ -4405,12 +4673,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 295,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 286,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 12.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -4462,10 +4736,9 @@
      ],
      "reasons": [
       "The model expects 6.6 rebounds + assists against a line of 5.5 (+1.1).",
-      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.8 over his last 5.",
-      "Recent form: over 5.5 in 1 of his last 5 and 3 of his last 8 games (average 5.9).",
-      "Per-minute production is down lately: 4.8 per 30 minutes over the last 5 games, against 6.1 for the season.",
-      "Matchup: Kansas State Wildcats allow 50.9 rebounds + assists per game to opponents, rank 295 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.2 over his last 5.",
+      "Recent form: over 5.5 in 2 of his last 5 and 4 of his last 9 games (average 6.6).",
+      "Matchup: Kansas State Wildcats allow 51.3 rebounds + assists per game to opponents, rank 286 of 644 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +4 points, expected return -1% per bet at 2.00."
      ]
     },
@@ -4491,12 +4764,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 275,
+     "n_l10": 9,
+     "opp_rank": 278,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 24.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -4548,10 +4827,9 @@
      ],
      "reasons": [
       "The model expects 12.7 points + rebounds + assists against a line of 13.5 (-0.8).",
-      "Expected minutes: about 20 (normal range 14\u201328), against 19.2 per game this season and 21.6 over his last 5.",
-      "Recent form: under 13.5 in 4 of his last 5 and 6 of his last 8 games (average 11.6).",
-      "Per-minute production is down lately: 17.9 per 30 minutes over the last 5 games, against 21.4 for the season.",
-      "Matchup: Kansas State Wildcats allow 132.9 points + rebounds + assists per game to opponents, rank 275 of 641 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201328), against 20.3 per game this season and 23.0 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 6 of his last 9 games (average 13.0).",
+      "Matchup: Kansas State Wildcats allow 132.2 points + rebounds + assists per game to opponents, rank 278 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.80."
      ]
     },
@@ -4577,12 +4855,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 472,
+     "n_l10": 9,
+     "opp_rank": 479,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 10.0,
+       "min": 32.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -4634,9 +4918,9 @@
      ],
      "reasons": [
       "The model expects 3.8 rebounds + assists against a line of 4.5 (-0.7).",
-      "Expected minutes: about 29 (normal range 21\u201336), against 29.5 per game this season and 28.6 over his last 5.",
-      "Recent form: under 4.5 in 2 of his last 5 and 3 of his last 8 games (average 5.2).",
-      "Matchup: Seton Hall Pirates allow 43.4 rebounds + assists per game to opponents, rank 472 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201336), against 29.8 per game this season and 30.4 over his last 5.",
+      "Recent form: under 4.5 in 1 of his last 5 and 3 of his last 9 games (average 5.8).",
+      "Matchup: Seton Hall Pirates allow 43.2 rebounds + assists per game to opponents, rank 479 of 644 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 60%. Gap +3 points, expected return -3% per bet at 1.62."
      ]
     },
@@ -4664,10 +4948,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 8,
-     "opp_rank": 406,
+     "hit_l10": 9,
+     "n_l10": 9,
+     "opp_rank": 410,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 2.0,
+       "min": 30.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -4719,9 +5009,9 @@
      ],
      "reasons": [
       "The model expects 2.2 assists against a line of 1.5 (+0.7).",
-      "Expected minutes: about 17 (normal range 9\u201325), against 15.9 per game this season and 19.0 over his last 5.",
-      "Recent form: over 1.5 in 5 of his last 5 and 8 of his last 8 games (average 2.8).",
-      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 406 of 641 (about average).",
+      "Expected minutes: about 17 (normal range 9\u201325), against 17.4 per game this season and 20.8 over his last 5.",
+      "Recent form: over 1.5 in 5 of his last 5 and 9 of his last 9 games (average 2.7).",
+      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 410 of 644 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -1% per bet at 2.02."
      ]
     },
@@ -4750,9 +5040,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 340,
+     "n_l10": 9,
+     "opp_rank": 320,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 9.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -4804,10 +5100,9 @@
      ],
      "reasons": [
       "The model expects 4.9 rebounds against a line of 4.5 (+0.4).",
-      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.8 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 8 games (average 4.5).",
-      "Per-minute production is down lately: 3.8 per 30 minutes over the last 5 games, against 4.6 for the season.",
-      "Matchup: Kansas State Wildcats allow 33.2 rebounds per game to opponents, rank 340 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.2 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 9 games (average 5.0).",
+      "Matchup: Kansas State Wildcats allow 34.1 rebounds per game to opponents, rank 320 of 644 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 50%. Gap +3 points, expected return -2% per bet at 1.95."
      ]
     },
@@ -4835,10 +5130,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 8,
-     "opp_rank": 581,
+     "hit_l10": 8,
+     "n_l10": 9,
+     "opp_rank": 602,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 8.0,
+       "min": 30.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -4890,9 +5191,9 @@
      ],
      "reasons": [
       "The model expects 8.0 points + assists against a line of 5.5 (+2.5).",
-      "Expected minutes: about 17 (normal range 9\u201325), against 15.9 per game this season and 19.0 over his last 5.",
-      "Recent form: over 5.5 in 5 of his last 5 and 7 of his last 8 games (average 8.0).",
-      "Matchup: Seton Hall Pirates allow 77.6 points + assists per game to opponents, rank 581 of 641 (about average).",
+      "Expected minutes: about 17 (normal range 9\u201325), against 17.4 per game this season and 20.8 over his last 5.",
+      "Recent form: over 5.5 in 5 of his last 5 and 8 of his last 9 games (average 8.0).",
+      "Matchup: Seton Hall Pirates allow 76.8 points + assists per game to opponents, rank 602 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -3% per bet at 1.91."
      ]
     },
@@ -4918,12 +5219,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 216,
+     "n_l10": 9,
+     "opp_rank": 220,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 4.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -4975,9 +5282,9 @@
      ],
      "reasons": [
       "The model expects 3.7 assists against a line of 3.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 14\u201328), against 19.2 per game this season and 21.6 over his last 5.",
-      "Recent form: under 3.5 in 3 of his last 5 and 5 of his last 8 games (average 3.2).",
-      "Matchup: Kansas State Wildcats allow 17.6 assists per game to opponents, rank 216 of 641 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201328), against 20.3 per game this season and 23.0 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 9 games (average 3.3).",
+      "Matchup: Kansas State Wildcats allow 17.2 assists per game to opponents, rank 220 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -3% per bet at 1.82."
      ]
     },
@@ -5003,12 +5310,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 472,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 479,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 5.0,
+       "min": 27.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -5060,9 +5373,9 @@
      ],
      "reasons": [
       "The model expects 7.0 rebounds + assists against a line of 7.5 (-0.5).",
-      "Expected minutes: about 23 (normal range 14\u201331), against 20.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 8 games (average 7.0).",
-      "Matchup: Seton Hall Pirates allow 43.4 rebounds + assists per game to opponents, rank 472 of 641 (about average).",
+      "Expected minutes: about 23 (normal range 14\u201331), against 21.3 per game this season and 25.4 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 9 games (average 6.8).",
+      "Matchup: Seton Hall Pirates allow 43.2 rebounds + assists per game to opponents, rank 479 of 644 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +3 points, expected return -4% per bet at 1.70."
      ]
     },
@@ -5090,10 +5403,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 295,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 286,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 8.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -5145,9 +5464,9 @@
      ],
      "reasons": [
       "The model expects 6.0 rebounds + assists against a line of 5.5 (+0.5).",
-      "Expected minutes: about 20 (normal range 14\u201328), against 19.2 per game this season and 21.6 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 4 of his last 8 games (average 5.4).",
-      "Matchup: Kansas State Wildcats allow 50.9 rebounds + assists per game to opponents, rank 295 of 641 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201328), against 20.3 per game this season and 23.0 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 9 games (average 5.7).",
+      "Matchup: Kansas State Wildcats allow 51.3 rebounds + assists per game to opponents, rank 286 of 644 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 46%. Gap +2 points, expected return -3% per bet at 2.10."
      ]
     },
@@ -5175,10 +5494,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
+     "hit_l10": 5,
+     "n_l10": 9,
      "opp_rank": 287,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 20.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -5230,9 +5555,9 @@
      ],
      "reasons": [
       "The model expects 16.7 points + rebounds against a line of 14.5 (+2.2).",
-      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.8 over his last 5.",
-      "Recent form: over 14.5 in 3 of his last 5 and 4 of his last 8 games (average 15.5).",
-      "Matchup: Kansas State Wildcats allow 115.2 points + rebounds per game to opponents, rank 287 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.2 over his last 5.",
+      "Recent form: over 14.5 in 3 of his last 5 and 5 of his last 9 games (average 16.0).",
+      "Matchup: Kansas State Wildcats allow 115.0 points + rebounds per game to opponents, rank 287 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -5260,10 +5585,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 503,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 508,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 3.0,
+       "min": 30.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -5315,10 +5646,10 @@
      ],
      "reasons": [
       "The model expects 1.8 rebounds against a line of 1.5 (+0.3).",
-      "Expected minutes: about 17 (normal range 9\u201325), against 15.9 per game this season and 19.0 over his last 5.",
-      "Recent form: over 1.5 in 5 of his last 5 and 5 of his last 8 games (average 1.9).",
-      "Per-minute production is up lately: 4.6 per 30 minutes over the last 5 games, against 3.2 for the season.",
-      "Matchup: Seton Hall Pirates allow 29.8 rebounds per game to opponents, rank 503 of 641 (about average).",
+      "Expected minutes: about 17 (normal range 9\u201325), against 17.4 per game this season and 20.8 over his last 5.",
+      "Recent form: over 1.5 in 5 of his last 5 and 6 of his last 9 games (average 2.0).",
+      "Per-minute production is up lately: 4.3 per 30 minutes over the last 5 games, against 3.2 for the season.",
+      "Matchup: Seton Hall Pirates allow 29.7 rebounds per game to opponents, rank 508 of 644 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 46%. Gap +2 points, expected return -4% per bet at 2.10."
      ]
     },
@@ -5346,10 +5677,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 8,
-     "opp_rank": 406,
+     "hit_l10": 8,
+     "n_l10": 9,
+     "opp_rank": 410,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 4.0,
+       "min": 32.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -5401,9 +5738,9 @@
      ],
      "reasons": [
       "The model expects 1.5 assists against a line of 1.5 (-0.0).",
-      "Expected minutes: about 29 (normal range 21\u201336), against 29.5 per game this season and 28.6 over his last 5.",
-      "Recent form: over 1.5 in 4 of his last 5 and 7 of his last 8 games (average 2.5).",
-      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 406 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201336), against 29.8 per game this season and 30.4 over his last 5.",
+      "Recent form: over 1.5 in 4 of his last 5 and 8 of his last 9 games (average 2.7).",
+      "Matchup: Seton Hall Pirates allow 13.6 assists per game to opponents, rank 410 of 644 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 42%. Gap +1 points, expected return -5% per bet at 2.25."
      ]
     },
@@ -5429,12 +5766,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 247,
+     "n_l10": 9,
+     "opp_rank": 260,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 20.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -5486,9 +5829,9 @@
      ],
      "reasons": [
       "The model expects 10.4 points + assists against a line of 10.5 (-0.1).",
-      "Expected minutes: about 20 (normal range 14\u201328), against 19.2 per game this season and 21.6 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 5 of his last 8 games (average 9.5).",
-      "Matchup: Kansas State Wildcats allow 99.6 points + assists per game to opponents, rank 247 of 641 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201328), against 20.3 per game this season and 23.0 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 5 of his last 9 games (average 10.7).",
+      "Matchup: Kansas State Wildcats allow 98.1 points + assists per game to opponents, rank 260 of 644 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 55%. Gap +1 points, expected return -6% per bet at 1.72."
      ]
     },
@@ -5517,9 +5860,15 @@
      "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 595,
+     "n_l10": 9,
+     "opp_rank": 605,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 9.0,
+       "min": 30.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -5571,9 +5920,9 @@
      ],
      "reasons": [
       "The model expects 7.6 points + rebounds against a line of 4.5 (+3.1).",
-      "Expected minutes: about 17 (normal range 9\u201325), against 15.9 per game this season and 19.0 over his last 5.",
-      "Recent form: under 4.5 in 0 of his last 5 and 2 of his last 8 games (average 7.1).",
-      "Matchup: Seton Hall Pirates allow 93.8 points + rebounds per game to opponents, rank 595 of 641 (about average).",
+      "Expected minutes: about 17 (normal range 9\u201325), against 17.4 per game this season and 20.8 over his last 5.",
+      "Recent form: under 4.5 in 0 of his last 5 and 2 of his last 9 games (average 7.3).",
+      "Matchup: Seton Hall Pirates allow 92.9 points + rebounds per game to opponents, rank 605 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 46%. Gap +1 points, expected return -6% per bet at 2.02."
      ]
     },
@@ -5603,7 +5952,7 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 472,
+     "opp_rank": 479,
      "logs": [
       {
        "date": "27 Nov",
@@ -5658,7 +6007,7 @@
       "The model expects 4.4 rebounds + assists against a line of 4.5 (-0.1).",
       "Expected minutes: about 24 (normal range 14\u201333), against 25.0 per game this season and 20.6 over his last 5.",
       "Recent form: over 4.5 in 1 of his last 5 and 3 of his last 8 games (average 4.9).",
-      "Matchup: Seton Hall Pirates allow 43.4 rebounds + assists per game to opponents, rank 472 of 641 (about average).",
+      "Matchup: Seton Hall Pirates allow 43.2 rebounds + assists per game to opponents, rank 479 of 644 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 44%. Gap +1 points, expected return -7% per bet at 2.12."
      ]
     },
@@ -5687,9 +6036,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 254,
+     "n_l10": 9,
+     "opp_rank": 272,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 11.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -5741,9 +6096,9 @@
      ],
      "reasons": [
       "The model expects 11.8 points against a line of 10.5 (+1.3).",
-      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.8 over his last 5.",
-      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 8 games (average 11.0).",
-      "Matchup: Kansas State Wildcats allow 82.0 points per game to opponents, rank 254 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.2 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 9 games (average 11.0).",
+      "Matchup: Kansas State Wildcats allow 80.9 points per game to opponents, rank 272 of 644 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +0 points, expected return -7% per bet at 1.78."
      ]
     },
@@ -5772,9 +6127,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 247,
+     "n_l10": 9,
+     "opp_rank": 260,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 14.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -5826,9 +6187,9 @@
      ],
      "reasons": [
       "The model expects 13.5 points + assists against a line of 11.5 (+2.0).",
-      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.8 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 4 of his last 8 games (average 12.4).",
-      "Matchup: Kansas State Wildcats allow 99.6 points + assists per game to opponents, rank 247 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.2 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 4 of his last 9 games (average 12.6).",
+      "Matchup: Kansas State Wildcats allow 98.1 points + assists per game to opponents, rank 260 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -8% per bet at 1.91."
      ]
     },
@@ -5854,12 +6215,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 503,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 508,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "HALL",
+       "value": 6.0,
+       "min": 32.0
+      },
       {
        "date": "27 Nov",
        "opp": "ALA",
@@ -5911,9 +6278,9 @@
      ],
      "reasons": [
       "The model expects 2.3 rebounds against a line of 2.5 (-0.2).",
-      "Expected minutes: about 29 (normal range 21\u201336), against 29.5 per game this season and 28.6 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 5 of his last 8 games (average 2.8).",
-      "Matchup: Seton Hall Pirates allow 29.8 rebounds per game to opponents, rank 503 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201336), against 29.8 per game this season and 30.4 over his last 5.",
+      "Recent form: over 2.5 in 4 of his last 5 and 6 of his last 9 games (average 3.1).",
+      "Matchup: Seton Hall Pirates allow 29.7 rebounds per game to opponents, rank 508 of 644 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 42%. Gap +0 points, expected return -7% per bet at 2.22."
      ]
     },
@@ -5941,10 +6308,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 275,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 278,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "KSU",
+       "value": 23.0,
+       "min": 29.0
+      },
       {
        "date": "28 Nov",
        "opp": "SIE",
@@ -5996,14 +6369,14 @@
      ],
      "reasons": [
       "The model expects 18.4 points + rebounds + assists against a line of 16.5 (+1.9).",
-      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.8 over his last 5.",
-      "Recent form: over 16.5 in 3 of his last 5 and 4 of his last 8 games (average 16.9).",
-      "Matchup: Kansas State Wildcats allow 132.9 points + rebounds + assists per game to opponents, rank 275 of 641 (about average).",
+      "Expected minutes: about 29 (normal range 22\u201336), against 29.2 per game this season and 29.2 over his last 5.",
+      "Recent form: over 16.5 in 3 of his last 5 and 5 of his last 9 games (average 17.6).",
+      "Matchup: Kansas State Wildcats allow 132.2 points + rebounds + assists per game to opponents, rank 278 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +0 points, expected return -8% per bet at 1.80."
      ]
     }
    ],
-   "n_teams": 641
+   "n_teams": 644
   },
   {
    "id": "ill-conn",
@@ -6042,10 +6415,16 @@
      "logged": true,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 607,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 604,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -6097,9 +6476,9 @@
      ],
      "reasons": [
       "The model expects 2.7 rebounds against a line of 3.5 (-0.8).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 8 games (average 5.1).",
-      "Matchup: UConn Huskies allow 26.7 rebounds per game to opponents, rank 607 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 9 games (average 4.9).",
+      "Matchup: UConn Huskies allow 26.9 rebounds per game to opponents, rank 604 of 644 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 54%. Gap +13 points, expected return +17% per bet at 2.18."
      ]
     },
@@ -6125,12 +6504,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 213,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 278,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 0.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6176,9 +6561,9 @@
      ],
      "reasons": [
       "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 7 games (average 1.4).",
-      "Matchup: Illinois Fighting Illini allow 9.1 threes per game to opponents, rank 213 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 5 of his last 8 games (average 1.2).",
+      "Matchup: Illinois Fighting Illini allow 8.6 threes per game to opponents, rank 278 of 644 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 52%. Gap +11 points, expected return +18% per bet at 2.25."
      ]
     },
@@ -6206,10 +6591,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 416,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 422,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 21.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6255,9 +6646,9 @@
      ],
      "reasons": [
       "The model expects 18.1 points + assists against a line of 22.5 (-4.4).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 22.5 in 4 of his last 5 and 5 of his last 7 games (average 20.6).",
-      "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 22.5 in 4 of his last 5 and 6 of his last 8 games (average 20.6).",
+      "Matchup: Illinois Fighting Illini allow 86.8 points + assists per game to opponents, rank 422 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +10 points, expected return +11% per bet at 1.93."
      ]
     },
@@ -6285,10 +6676,16 @@
      "logged": true,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 463,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 476,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 13.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6334,9 +6731,9 @@
      ],
      "reasons": [
       "The model expects 15.1 points against a line of 19.5 (-4.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 3 of his last 7 games (average 18.3).",
-      "Matchup: Illinois Fighting Illini allow 71.8 points per game to opponents, rank 463 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 4 of his last 8 games (average 17.6).",
+      "Matchup: Illinois Fighting Illini allow 71.3 points per game to opponents, rank 476 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 60%. Gap +10 points, expected return +10% per bet at 1.83."
      ]
     },
@@ -6364,10 +6761,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 213,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 278,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 3.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6413,9 +6816,9 @@
      ],
      "reasons": [
       "The model expects 2.8 threes against a line of 3.5 (-0.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 7 games (average 3.4).",
-      "Matchup: Illinois Fighting Illini allow 9.1 threes per game to opponents, rank 213 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 5 of his last 8 games (average 3.4).",
+      "Matchup: Illinois Fighting Illini allow 8.6 threes per game to opponents, rank 278 of 644 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 56%. Gap +10 points, expected return +12% per bet at 1.98."
      ]
     },
@@ -6443,10 +6846,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 416,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 422,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 15.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6492,9 +6901,9 @@
      ],
      "reasons": [
       "The model expects 16.8 points + assists against a line of 21.5 (-4.8).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 4 of his last 7 games (average 19.7).",
-      "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: under 21.5 in 3 of his last 5 and 5 of his last 8 games (average 19.1).",
+      "Matchup: Illinois Fighting Illini allow 86.8 points + assists per game to opponents, rank 422 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +9% per bet at 1.85."
      ]
     },
@@ -6520,12 +6929,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 300,
+     "n_l10": 8,
+     "opp_rank": 291,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 9.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6571,9 +6986,9 @@
      ],
      "reasons": [
       "The model expects 5.1 assists against a line of 5.5 (-0.4).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 4 of his last 7 games (average 5.7).",
-      "Matchup: Illinois Fighting Illini allow 15.2 assists per game to opponents, rank 300 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 8 games (average 6.1).",
+      "Matchup: Illinois Fighting Illini allow 15.4 assists per game to opponents, rank 291 of 644 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 52%. Gap +9 points, expected return +12% per bet at 2.15."
      ]
     },
@@ -6601,10 +7016,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 495,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 494,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 17.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6650,9 +7071,9 @@
      ],
      "reasons": [
       "The model expects 19.9 points + rebounds + assists against a line of 25.5 (-5.6).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 25.5 in 4 of his last 5 and 5 of his last 7 games (average 22.6).",
-      "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: under 25.5 in 4 of his last 5 and 6 of his last 8 games (average 21.9).",
+      "Matchup: Illinois Fighting Illini allow 113.3 points + rebounds + assists per game to opponents, rank 494 of 644 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 60%. Gap +9 points, expected return +7% per bet at 1.78."
      ]
     },
@@ -6680,10 +7101,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 495,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 494,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 25.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6729,9 +7156,9 @@
      ],
      "reasons": [
       "The model expects 22.2 points + rebounds + assists against a line of 25.5 (-3.3).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 25.5 in 4 of his last 5 and 5 of his last 7 games (average 24.6).",
-      "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 25.5 in 4 of his last 5 and 6 of his last 8 games (average 24.6).",
+      "Matchup: Illinois Fighting Illini allow 113.3 points + rebounds + assists per game to opponents, rank 494 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +8 points, expected return +7% per bet at 1.93."
      ]
     },
@@ -6757,12 +7184,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 633,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 626,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -6814,9 +7247,9 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 5.5 (-0.2).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 8 games (average 7.9).",
-      "Matchup: UConn Huskies allow 35.7 rebounds + assists per game to opponents, rank 633 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 4 of his last 9 games (average 7.3).",
+      "Matchup: UConn Huskies allow 37.0 rebounds + assists per game to opponents, rank 626 of 644 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 51%. Gap +8 points, expected return +8% per bet at 2.10."
      ]
     },
@@ -6845,9 +7278,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 618,
+     "n_l10": 9,
+     "opp_rank": 599,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 22.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -6899,9 +7338,9 @@
      ],
      "reasons": [
       "The model expects 14.8 points + rebounds against a line of 13.5 (+1.3).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: under 13.5 in 1 of his last 5 and 2 of his last 8 games (average 20.5).",
-      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 2 of his last 9 games (average 20.7).",
+      "Matchup: UConn Huskies allow 93.5 points + rebounds per game to opponents, rank 599 of 644 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 48%. Gap +8 points, expected return +9% per bet at 2.30."
      ]
     },
@@ -6927,12 +7366,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 463,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 476,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 12.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -6978,9 +7423,9 @@
      ],
      "reasons": [
       "The model expects 13.0 points against a line of 15.5 (-2.5).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 7 games (average 14.9).",
-      "Matchup: Illinois Fighting Illini allow 71.8 points per game to opponents, rank 463 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 15.5 in 4 of his last 5 and 5 of his last 8 games (average 14.5).",
+      "Matchup: Illinois Fighting Illini allow 71.3 points per game to opponents, rank 476 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +7% per bet at 1.93."
      ]
     },
@@ -7006,12 +7451,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 540,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 545,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 16.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -7057,9 +7508,9 @@
      ],
      "reasons": [
       "The model expects 17.1 points + rebounds against a line of 19.5 (-2.4).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 4 of his last 7 games (average 18.9).",
-      "Matchup: Illinois Fighting Illini allow 98.0 points + rebounds per game to opponents, rank 540 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 19.5 in 4 of his last 5 and 5 of his last 8 games (average 18.5).",
+      "Matchup: Illinois Fighting Illini allow 97.9 points + rebounds per game to opponents, rank 545 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 56%. Gap +7 points, expected return +6% per bet at 1.90."
      ]
     },
@@ -7085,12 +7536,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 615,
+     "n_l10": 8,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 12.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -7136,9 +7593,9 @@
      ],
      "reasons": [
       "The model expects 5.2 rebounds against a line of 5.5 (-0.3).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 7 games (average 6.3).",
-      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 3 of his last 8 games (average 7.0).",
+      "Matchup: Illinois Fighting Illini allow 26.6 rebounds per game to opponents, rank 613 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 52%. Gap +7 points, expected return +7% per bet at 2.07."
      ]
     },
@@ -7166,10 +7623,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 540,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 545,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 15.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -7215,9 +7678,9 @@
      ],
      "reasons": [
       "The model expects 18.2 points + rebounds against a line of 23.5 (-5.3).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 23.5 in 4 of his last 5 and 5 of his last 7 games (average 21.1).",
-      "Matchup: Illinois Fighting Illini allow 98.0 points + rebounds per game to opponents, rank 540 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: under 23.5 in 4 of his last 5 and 6 of his last 8 games (average 20.4).",
+      "Matchup: Illinois Fighting Illini allow 97.9 points + rebounds per game to opponents, rank 545 of 644 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 59%. Gap +7 points, expected return +5% per bet at 1.78."
      ]
     },
@@ -7243,12 +7706,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 7,
-     "opp_rank": 537,
+     "hit_l10": 7,
+     "n_l10": 8,
+     "opp_rank": 518,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 4.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -7294,9 +7763,10 @@
      ],
      "reasons": [
       "The model expects 4.8 rebounds + assists against a line of 5.5 (-0.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 5.5 in 4 of his last 5 and 6 of his last 7 games (average 4.3).",
-      "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: under 5.5 in 5 of his last 5 and 7 of his last 8 games (average 4.2).",
+      "Per-minute production is down lately: 3.9 per 30 minutes over the last 5 games, against 4.7 for the season.",
+      "Matchup: Illinois Fighting Illini allow 42.0 rebounds + assists per game to opponents, rank 518 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +7 points, expected return +5% per bet at 1.93."
      ]
     },
@@ -7325,9 +7795,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 615,
+     "n_l10": 8,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 26.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -7373,9 +7849,9 @@
      ],
      "reasons": [
       "The model expects 3.4 rebounds against a line of 2.5 (+0.9).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 30.0 per game this season and 30.2 over his last 5.",
-      "Recent form: over 2.5 in 2 of his last 5 and 3 of his last 7 games (average 2.4).",
-      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 3 of his last 8 games (average 2.4).",
+      "Matchup: Illinois Fighting Illini allow 26.6 rebounds per game to opponents, rank 613 of 644 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 48%. Gap +7 points, expected return +8% per bet at 2.25."
      ]
     },
@@ -7401,12 +7877,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 612,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 572,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 19.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -7458,9 +7940,9 @@
      ],
      "reasons": [
       "The model expects 19.0 points against a line of 21.5 (-2.5).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 28.8 over his last 5.",
-      "Recent form: under 21.5 in 2 of his last 5 and 4 of his last 8 games (average 23.5).",
-      "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.2 per game this season and 27.4 over his last 5.",
+      "Recent form: under 21.5 in 3 of his last 5 and 5 of his last 9 games (average 23.0).",
+      "Matchup: UConn Huskies allow 66.6 points per game to opponents, rank 572 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 56%. Gap +6 points, expected return +5% per bet at 1.88."
      ]
     },
@@ -7488,10 +7970,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 416,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 422,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 4.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -7537,9 +8025,9 @@
      ],
      "reasons": [
       "The model expects 13.1 points + assists against a line of 14.5 (-1.4).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 14.5 in 4 of his last 5 and 5 of his last 7 games (average 13.4).",
-      "Matchup: Illinois Fighting Illini allow 87.0 points + assists per game to opponents, rank 416 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 14.5 in 4 of his last 5 and 6 of his last 8 games (average 12.2).",
+      "Matchup: Illinois Fighting Illini allow 86.8 points + assists per game to opponents, rank 422 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +4% per bet at 1.93."
      ]
     },
@@ -7565,12 +8053,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 618,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 599,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 22.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -7622,9 +8116,9 @@
      ],
      "reasons": [
       "The model expects 24.7 points + rebounds against a line of 26.5 (-1.8).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 28.8 over his last 5.",
-      "Recent form: under 26.5 in 2 of his last 5 and 3 of his last 8 games (average 28.9).",
-      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.2 per game this season and 27.4 over his last 5.",
+      "Recent form: under 26.5 in 3 of his last 5 and 4 of his last 9 games (average 28.1).",
+      "Matchup: UConn Huskies allow 93.5 points + rebounds per game to opponents, rank 599 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +2% per bet at 1.90."
      ]
     },
@@ -7650,12 +8144,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 637,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 618,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -7707,9 +8207,9 @@
      ],
      "reasons": [
       "The model expects 2.5 assists against a line of 1.5 (+1.0).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 8 games (average 3.1).",
-      "Matchup: UConn Huskies allow 9.0 assists per game to opponents, rank 637 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: over 1.5 in 4 of his last 5 and 6 of his last 9 games (average 3.0).",
+      "Matchup: UConn Huskies allow 10.1 assists per game to opponents, rank 618 of 644 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +6 points, expected return +3% per bet at 2.02."
      ]
     },
@@ -7737,10 +8237,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 540,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 545,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 14.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -7786,9 +8292,9 @@
      ],
      "reasons": [
       "The model expects 16.3 points + rebounds against a line of 17.5 (-1.2).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 4 of his last 7 games (average 17.7).",
-      "Matchup: Illinois Fighting Illini allow 98.0 points + rebounds per game to opponents, rank 540 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 5 of his last 8 games (average 17.2).",
+      "Matchup: Illinois Fighting Illini allow 97.9 points + rebounds per game to opponents, rank 545 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +1% per bet at 1.87."
      ]
     },
@@ -7816,10 +8322,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 563,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 513,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -7871,10 +8383,10 @@
      ],
      "reasons": [
       "The model expects 0.8 threes against a line of 0.5 (+0.3).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 28.8 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 2 of his last 8 games (average 1.0).",
-      "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: UConn Huskies allow 6.1 threes per game to opponents, rank 563 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.2 per game this season and 27.4 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 3 of his last 9 games (average 0.9).",
+      "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.0 for the season.",
+      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 513 of 644 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +3% per bet at 2.12."
      ]
     },
@@ -7900,12 +8412,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 637,
+     "n_l10": 9,
+     "opp_rank": 618,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -7957,9 +8475,9 @@
      ],
      "reasons": [
       "The model expects 2.7 assists against a line of 1.5 (+1.2).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 8 games (average 2.8).",
-      "Matchup: UConn Huskies allow 9.0 assists per game to opponents, rank 637 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 5 of his last 9 games (average 2.4).",
+      "Matchup: UConn Huskies allow 10.1 assists per game to opponents, rank 618 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.91."
      ]
     },
@@ -7987,10 +8505,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 495,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 494,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 16.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8036,9 +8560,9 @@
      ],
      "reasons": [
       "The model expects 18.3 points + rebounds + assists against a line of 19.5 (-1.2).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 4 of his last 7 games (average 19.7).",
-      "Matchup: Illinois Fighting Illini allow 113.2 points + rebounds + assists per game to opponents, rank 495 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 8 games (average 19.2).",
+      "Matchup: Illinois Fighting Illini allow 113.3 points + rebounds + assists per game to opponents, rank 494 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.80."
      ]
     },
@@ -8064,12 +8588,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 5,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 615,
+     "n_l10": 8,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 4.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8115,10 +8645,10 @@
      ],
      "reasons": [
       "The model expects 4.1 rebounds against a line of 3.5 (+0.6).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 3.5 in 5 of his last 5 and 5 of his last 7 games (average 4.0).",
-      "Per-minute production is down lately: 2.6 per 30 minutes over the last 5 games, against 4.0 for the season.",
-      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 8 games (average 4.0).",
+      "Per-minute production is down lately: 2.7 per 30 minutes over the last 5 games, against 4.0 for the season.",
+      "Matchup: Illinois Fighting Illini allow 26.6 rebounds per game to opponents, rank 613 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 49%. Gap +4 points, expected return +1% per bet at 2.07."
      ]
     },
@@ -8144,12 +8674,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 615,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8195,9 +8731,10 @@
      ],
      "reasons": [
       "The model expects 3.1 rebounds against a line of 3.5 (-0.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 7 games (average 2.9).",
-      "Matchup: Illinois Fighting Illini allow 26.2 rebounds per game to opponents, rank 615 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 8 games (average 2.8).",
+      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.0 for the season.",
+      "Matchup: Illinois Fighting Illini allow 26.6 rebounds per game to opponents, rank 613 of 644 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 56%. Gap +3 points, expected return -2% per bet at 1.75."
      ]
     },
@@ -8223,12 +8760,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 7,
-     "opp_rank": 537,
+     "n_l10": 8,
+     "opp_rank": 518,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 14.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8274,9 +8817,9 @@
      ],
      "reasons": [
       "The model expects 7.3 rebounds + assists against a line of 7.5 (-0.2).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 2 of his last 7 games (average 8.3).",
-      "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 7.5 in 1 of his last 5 and 2 of his last 8 games (average 9.0).",
+      "Matchup: Illinois Fighting Illini allow 42.0 rebounds + assists per game to opponents, rank 518 of 644 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -3% per bet at 1.80."
      ]
     },
@@ -8304,10 +8847,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 300,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 291,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8353,10 +8902,9 @@
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 1.5 (-0.1).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 30.0 per game this season and 30.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 7 games (average 1.0).",
-      "Per-minute production is up lately: 1.3 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Illinois Fighting Illini allow 15.2 assists per game to opponents, rank 300 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 8 games (average 0.9).",
+      "Matchup: Illinois Fighting Illini allow 15.4 assists per game to opponents, rank 291 of 644 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 57%. Gap +3 points, expected return -3% per bet at 1.70."
      ]
     },
@@ -8384,10 +8932,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 463,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 476,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8433,9 +8987,9 @@
      ],
      "reasons": [
       "The model expects 11.0 points against a line of 11.5 (-0.5).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 3 of his last 7 games (average 11.4).",
-      "Matchup: Illinois Fighting Illini allow 71.8 points per game to opponents, rank 463 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 4 of his last 8 games (average 10.2).",
+      "Matchup: Illinois Fighting Illini allow 71.3 points per game to opponents, rank 476 of 644 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +3 points, expected return -2% per bet at 1.78."
      ]
     },
@@ -8461,12 +9015,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 563,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 513,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 1.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -8518,10 +9078,10 @@
      ],
      "reasons": [
       "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 8 games (average 1.9).",
-      "Per-minute production is up lately: 3.2 per 30 minutes over the last 5 games, against 2.6 for the season.",
-      "Matchup: UConn Huskies allow 6.1 threes per game to opponents, rank 563 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.8).",
+      "Per-minute production is down lately: 1.9 per 30 minutes over the last 5 games, against 2.5 for the season.",
+      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 513 of 644 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 57%. Gap +3 points, expected return -2% per bet at 1.70."
      ]
     },
@@ -8549,10 +9109,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 612,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 572,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 11.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -8604,9 +9170,9 @@
      ],
      "reasons": [
       "The model expects 11.1 points against a line of 8.5 (+2.6).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 8.5 in 3 of his last 5 and 5 of his last 8 games (average 11.6).",
-      "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: over 8.5 in 3 of his last 5 and 6 of his last 9 games (average 11.6).",
+      "Matchup: UConn Huskies allow 66.6 points per game to opponents, rank 572 of 644 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -2% per bet at 2.00."
      ]
     },
@@ -8632,12 +9198,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 563,
+     "n_l10": 9,
+     "opp_rank": 513,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 4.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -8689,9 +9261,9 @@
      ],
      "reasons": [
       "The model expects 2.0 threes against a line of 1.5 (+0.5).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 8 games (average 2.8).",
-      "Matchup: UConn Huskies allow 6.1 threes per game to opponents, rank 563 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 9 games (average 2.9).",
+      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 513 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 48%. Gap +2 points, expected return -2% per bet at 2.05."
      ]
     },
@@ -8719,10 +9291,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 7,
-     "opp_rank": 213,
+     "hit_l10": 8,
+     "n_l10": 8,
+     "opp_rank": 278,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 0.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8768,10 +9346,10 @@
      ],
      "reasons": [
       "The model expects 0.9 threes against a line of 1.5 (-0.6).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 1.5 in 5 of his last 5 and 7 of his last 7 games (average 0.7).",
-      "Per-minute production is down lately: 0.6 per 30 minutes over the last 5 games, against 0.8 for the season.",
-      "Matchup: Illinois Fighting Illini allow 9.1 threes per game to opponents, rank 213 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 1.5 in 5 of his last 5 and 8 of his last 8 games (average 0.6).",
+      "Per-minute production is down lately: 0.6 per 30 minutes over the last 5 games, against 0.7 for the season.",
+      "Matchup: Illinois Fighting Illini allow 8.6 threes per game to opponents, rank 278 of 644 (about average).",
       "Market: Stoiximan's odds imply 64% for this side (margin removed); the model says 66%. Gap +2 points, expected return -5% per bet at 1.45."
      ]
     },
@@ -8799,10 +9377,16 @@
      "logged": true,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 618,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 599,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 15.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -8854,9 +9438,9 @@
      ],
      "reasons": [
       "The model expects 16.0 points + rebounds against a line of 13.5 (+2.5).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 8 games (average 16.0).",
-      "Matchup: UConn Huskies allow 90.0 points + rebounds per game to opponents, rank 618 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: over 13.5 in 3 of his last 5 and 6 of his last 9 games (average 15.9).",
+      "Matchup: UConn Huskies allow 93.5 points + rebounds per game to opponents, rank 599 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -8884,10 +9468,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 7,
-     "opp_rank": 300,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 291,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 29.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -8933,10 +9523,9 @@
      ],
      "reasons": [
       "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.4 per game this season and 28.0 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 2 of his last 7 games (average 1.4).",
-      "Per-minute production is up lately: 2.1 per 30 minutes over the last 5 games, against 1.6 for the season.",
-      "Matchup: Illinois Fighting Illini allow 15.2 assists per game to opponents, rank 300 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.0 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 3 of his last 8 games (average 1.5).",
+      "Matchup: Illinois Fighting Illini allow 15.4 assists per game to opponents, rank 291 of 644 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 45%. Gap +2 points, expected return -4% per bet at 2.15."
      ]
     },
@@ -8962,12 +9551,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 607,
+     "n_l10": 9,
+     "opp_rank": 604,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 4.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9019,9 +9614,9 @@
      ],
      "reasons": [
       "The model expects 4.9 rebounds against a line of 4.5 (+0.4).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 3 of his last 8 games (average 4.4).",
-      "Matchup: UConn Huskies allow 26.7 rebounds per game to opponents, rank 607 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: over 4.5 in 1 of his last 5 and 3 of his last 9 games (average 4.3).",
+      "Matchup: UConn Huskies allow 26.9 rebounds per game to opponents, rank 604 of 644 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 46%. Gap +2 points, expected return -7% per bet at 2.02."
      ]
     },
@@ -9049,10 +9644,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 300,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 291,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 38.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -9098,10 +9699,9 @@
      ],
      "reasons": [
       "The model expects 2.0 assists against a line of 2.5 (-0.5).",
-      "Expected minutes: about 30 (normal range 21\u201336), against 27.9 per game this season and 30.2 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 5 of his last 7 games (average 2.0).",
-      "Per-minute production is down lately: 1.9 per 30 minutes over the last 5 games, against 2.3 for the season.",
-      "Matchup: Illinois Fighting Illini allow 15.2 assists per game to opponents, rank 300 of 641 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201336), against 29.1 per game this season and 33.2 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 6 of his last 8 games (average 2.0).",
+      "Matchup: Illinois Fighting Illini allow 15.4 assists per game to opponents, rank 291 of 644 (about average).",
       "Market: Stoiximan's odds imply 60% for this side (margin removed); the model says 61%. Gap +1 points, expected return -5% per bet at 1.55."
      ]
     },
@@ -9129,10 +9729,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 633,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 626,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 6.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9184,9 +9790,9 @@
      ],
      "reasons": [
       "The model expects 7.4 rebounds + assists against a line of 6.5 (+0.9).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 3 of his last 8 games (average 7.5).",
-      "Matchup: UConn Huskies allow 35.7 rebounds + assists per game to opponents, rank 633 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 9 games (average 7.3).",
+      "Matchup: UConn Huskies allow 37.0 rebounds + assists per game to opponents, rank 626 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
      ]
     },
@@ -9215,9 +9821,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 626,
+     "n_l10": 9,
+     "opp_rank": 610,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 17.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9269,9 +9881,9 @@
      ],
      "reasons": [
       "The model expects 18.4 points + rebounds + assists against a line of 14.5 (+3.9).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: under 14.5 in 1 of his last 5 and 2 of his last 8 games (average 19.1).",
-      "Matchup: UConn Huskies allow 99.0 points + rebounds + assists per game to opponents, rank 626 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: under 14.5 in 1 of his last 5 and 2 of his last 9 games (average 18.9).",
+      "Matchup: UConn Huskies allow 103.6 points + rebounds + assists per game to opponents, rank 610 of 644 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +1 points, expected return -6% per bet at 1.95."
      ]
     },
@@ -9299,10 +9911,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 626,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 603,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 19.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9354,9 +9972,9 @@
      ],
      "reasons": [
       "The model expects 14.8 points + assists against a line of 11.5 (+3.3).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: over 11.5 in 4 of his last 5 and 6 of his last 8 games (average 18.1).",
-      "Matchup: UConn Huskies allow 72.3 points + assists per game to opponents, rank 626 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: over 11.5 in 4 of his last 5 and 7 of his last 9 games (average 18.2).",
+      "Matchup: UConn Huskies allow 76.8 points + assists per game to opponents, rank 603 of 644 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.82."
      ]
     },
@@ -9385,9 +10003,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 7,
-     "opp_rank": 537,
+     "n_l10": 8,
+     "opp_rank": 518,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 26.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -9433,9 +10057,9 @@
      ],
      "reasons": [
       "The model expects 4.7 rebounds + assists against a line of 4.5 (+0.2).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 30.0 per game this season and 30.2 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 2 of his last 7 games (average 3.4).",
-      "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 2 of his last 8 games (average 3.2).",
+      "Matchup: Illinois Fighting Illini allow 42.0 rebounds + assists per game to opponents, rank 518 of 644 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -7% per bet at 1.98."
      ]
     },
@@ -9463,10 +10087,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 626,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 610,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 22.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9518,9 +10148,9 @@
      ],
      "reasons": [
       "The model expects 17.5 points + rebounds + assists against a line of 15.5 (+2.0).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: over 15.5 in 4 of his last 5 and 6 of his last 8 games (average 23.2).",
-      "Matchup: UConn Huskies allow 99.0 points + rebounds + assists per game to opponents, rank 626 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: over 15.5 in 4 of his last 5 and 7 of his last 9 games (average 23.1).",
+      "Matchup: UConn Huskies allow 103.6 points + rebounds + assists per game to opponents, rank 610 of 644 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -7% per bet at 1.87."
      ]
     },
@@ -9549,9 +10179,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 607,
+     "n_l10": 9,
+     "opp_rank": 604,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9603,9 +10239,9 @@
      ],
      "reasons": [
       "The model expects 5.7 rebounds against a line of 5.5 (+0.2).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 28.8 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 4 of his last 8 games (average 5.4).",
-      "Matchup: UConn Huskies allow 26.7 rebounds per game to opponents, rank 607 of 641 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.2 per game this season and 27.4 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 4 of his last 9 games (average 5.1).",
+      "Matchup: UConn Huskies allow 26.9 rebounds per game to opponents, rank 604 of 644 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 45%. Gap +1 points, expected return -6% per bet at 2.07."
      ]
     },
@@ -9631,12 +10267,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 537,
+     "n_l10": 8,
+     "opp_rank": 518,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "ILL",
+       "value": 13.0,
+       "min": 32.0
+      },
       {
        "date": "30 Nov",
        "opp": "RID",
@@ -9682,9 +10324,9 @@
      ],
      "reasons": [
       "The model expects 9.2 rebounds + assists against a line of 9.5 (-0.3).",
-      "Expected minutes: about 33 (normal range 24\u201338), against 30.6 per game this season and 30.4 over his last 5.",
-      "Recent form: under 9.5 in 4 of his last 5 and 4 of his last 7 games (average 9.7).",
-      "Matchup: Illinois Fighting Illini allow 41.5 rebounds + assists per game to opponents, rank 537 of 641 (about average).",
+      "Expected minutes: about 33 (normal range 24\u201338), against 30.8 per game this season and 31.4 over his last 5.",
+      "Recent form: under 9.5 in 3 of his last 5 and 4 of his last 8 games (average 10.1).",
+      "Matchup: Illinois Fighting Illini allow 42.0 rebounds + assists per game to opponents, rank 518 of 644 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 56%. Gap +1 points, expected return -7% per bet at 1.67."
      ]
     },
@@ -9712,10 +10354,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 612,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 572,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 19.0,
+       "min": 26.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9767,9 +10415,9 @@
      ],
      "reasons": [
       "The model expects 12.2 points against a line of 10.5 (+1.7).",
-      "Expected minutes: about 25 (normal range 16\u201331), against 22.4 per game this season and 23.8 over his last 5.",
-      "Recent form: over 10.5 in 4 of his last 5 and 6 of his last 8 games (average 15.4).",
-      "Matchup: UConn Huskies allow 63.3 points per game to opponents, rank 612 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201331), against 22.8 per game this season and 24.2 over his last 5.",
+      "Recent form: over 10.5 in 4 of his last 5 and 7 of his last 9 games (average 15.8).",
+      "Matchup: UConn Huskies allow 66.6 points per game to opponents, rank 572 of 644 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.93."
      ]
     },
@@ -9797,10 +10445,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 626,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 603,
      "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "CONN",
+       "value": 13.0,
+       "min": 19.0
+      },
       {
        "date": "27 Nov",
        "opp": "WKU",
@@ -9852,14 +10506,14 @@
      ],
      "reasons": [
       "The model expects 13.5 points + assists against a line of 9.5 (+4.0).",
-      "Expected minutes: about 25 (normal range 17\u201333), against 21.1 per game this season and 20.6 over his last 5.",
-      "Recent form: over 9.5 in 4 of his last 5 and 6 of his last 8 games (average 14.8).",
-      "Matchup: UConn Huskies allow 72.3 points + assists per game to opponents, rank 626 of 641 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201333), against 20.9 per game this season and 20.0 over his last 5.",
+      "Recent form: over 9.5 in 4 of his last 5 and 7 of his last 9 games (average 14.6).",
+      "Matchup: UConn Huskies allow 76.8 points + assists per game to opponents, rank 603 of 644 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +0 points, expected return -8% per bet at 1.75."
      ]
     }
    ],
-   "n_teams": 641
+   "n_teams": 644
   }
  ]
 }
