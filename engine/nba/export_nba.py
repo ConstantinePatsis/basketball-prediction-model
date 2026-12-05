@@ -38,10 +38,11 @@ def season_box():
 
 
 def slate():
-    files = sorted(glob.glob(RUN + "nba_scored_*.csv"))
+    files = sorted(glob.glob(RUN + "nba_scored_*.csv"), key=os.path.getmtime)
     if not files:
         return {"date": None, "games": []}
-    s = pd.read_csv(files[-1], dtype={"athlete_id": str, "event_id": str})
+    s = pd.concat([pd.read_csv(f, dtype={"athlete_id": str, "event_id": str}) for f in files[-3:]])
+    s = s.drop_duplicates(["event_id", "athlete_id", "stat"], keep="last")   # newest run wins
     s = s[pd.to_datetime(s.tipoff, utc=True) > pd.Timestamp.now(tz="UTC") - pd.Timedelta(hours=14)]
     if s.empty:
         return {"date": None, "games": []}
