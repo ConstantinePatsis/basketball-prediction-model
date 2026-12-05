@@ -166,7 +166,7 @@ def results():
             "by_stat": {X.LABEL.get(k, k): summ(v) for k, v in st.groupby("stat")},
             "by_side": {k.title(): summ(v) for k, v in st.groupby("bet_side")},
             "by_scope": {{"el_club": "EuroLeague clubs' games (backtested)", "trial": "Other teams' games (trial)"}.get(k, k): summ(v)
-                         for k, v in st.groupby(st["scope"] if "scope" in st else pd.Series("el_club", index=st.index))},
+                         for k, v in st.groupby(st["scope"].fillna("el_club") if "scope" in st else pd.Series("el_club", index=st.index))},
             "by_edge": {k: summ(v) for k, v in st.groupby(pd.cut(st.edge, [0, .1, .2, 1], labels=["5-10", "10-20", "20+"]), observed=True)},
             "cumulative": [{"date": "start", "profit_eur": 0.0}] + [{"date": str(d), "profit_eur": round(float(v), 2)} for d, v in daily.items()],
             "accuracy": acc, "clv": clv_summary(l[l.bet_side.isin(["OVER", "UNDER"])]), "clv": clv_summary(bets if "bets" in dir() else l),
