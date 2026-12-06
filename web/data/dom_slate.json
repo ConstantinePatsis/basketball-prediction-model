@@ -39,10 +39,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 44,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 39,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 0.0,
+       "min": 6.8
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -94,9 +100,9 @@
      ],
      "reasons": [
       "The model expects 0.8 assists against a line of 1.5 (-0.7).",
-      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 5 of his last 8 games (average 1.0).",
-      "Matchup: Doxa Lefkadas allow 15.8 assists per game to opponents, rank 44 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 17.4 per game this season and 14.9 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 9 games (average 0.9).",
+      "Matchup: Doxa Lefkadas allow 16.4 assists per game to opponents, rank 39 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 79%. Gap +35 points, expected return +63% per bet at 2.07."
      ]
     },
@@ -124,10 +130,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 35,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 30,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 0.0,
+       "min": 6.8
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -179,9 +191,9 @@
      ],
      "reasons": [
       "The model expects 5.0 rebounds + assists against a line of 6.5 (-1.5).",
-      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
-      "Recent form: under 6.5 in 4 of his last 5 and 5 of his last 8 games (average 5.8).",
-      "Matchup: Doxa Lefkadas allow 48.8 rebounds + assists per game to opponents, rank 35 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 17.4 per game this season and 14.9 over his last 5.",
+      "Recent form: under 6.5 in 4 of his last 5 and 6 of his last 9 games (average 5.1).",
+      "Matchup: Doxa Lefkadas allow 49.9 rebounds + assists per game to opponents, rank 30 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 73%. Gap +24 points, expected return +39% per bet at 1.91."
      ]
     },
@@ -210,9 +222,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 35,
+     "n_l10": 9,
+     "opp_rank": 32,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 3.0,
+       "min": 33.2
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -264,10 +282,9 @@
      ],
      "reasons": [
       "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 8 games (average 2.0).",
-      "Per-minute production is up lately: 2.8 per 30 minutes over the last 5 games, against 2.4 for the season.",
-      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 35 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 27.4 per game this season and 31.2 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 9 games (average 2.1).",
+      "Matchup: Doxa Lefkadas allow 9.2 threes per game to opponents, rank 32 of 48 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 62%. Gap +22 points, expected return +43% per bet at 2.30."
      ]
     },
@@ -293,12 +310,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 40,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 6.8
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -350,9 +373,10 @@
      ],
      "reasons": [
       "The model expects 13.1 points + rebounds + assists against a line of 16.5 (-3.4).",
-      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
-      "Recent form: under 16.5 in 4 of his last 5 and 5 of his last 8 games (average 14.6).",
-      "Matchup: Doxa Lefkadas allow 130.0 points + rebounds + assists per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 17.4 per game this season and 14.9 over his last 5.",
+      "Recent form: under 16.5 in 5 of his last 5 and 6 of his last 9 games (average 13.1).",
+      "Per-minute production is down lately: 18.0 per 30 minutes over the last 5 games, against 21.6 for the season.",
+      "Matchup: Doxa Lefkadas allow 131.9 points + rebounds + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 71%. Gap +21 points, expected return +30% per bet at 1.82."
      ]
     },
@@ -378,12 +402,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 40,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 37,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 6.8
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -435,9 +465,10 @@
      ],
      "reasons": [
       "The model expects 8.9 points + assists against a line of 11.5 (-2.6).",
-      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
-      "Recent form: under 11.5 in 4 of his last 5 and 6 of his last 8 games (average 9.9).",
-      "Matchup: Doxa Lefkadas allow 97.0 points + assists per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 17.4 per game this season and 14.9 over his last 5.",
+      "Recent form: under 11.5 in 5 of his last 5 and 7 of his last 9 games (average 8.9).",
+      "Per-minute production is down lately: 12.0 per 30 minutes over the last 5 games, against 14.7 for the season.",
+      "Matchup: Doxa Lefkadas allow 98.4 points + assists per game to opponents, rank 37 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 72%. Gap +20 points, expected return +27% per bet at 1.75."
      ]
     },
@@ -465,10 +496,16 @@
      "logged": true,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 39,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 37,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 8.0,
+       "min": 20.4
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -520,9 +557,9 @@
      ],
      "reasons": [
       "The model expects 7.3 points against a line of 8.5 (-1.2).",
-      "Expected minutes: about 20 (normal range 12\u201326), against 22.4 per game this season and 19.7 over his last 5.",
-      "Recent form: under 8.5 in 5 of his last 5 and 6 of his last 8 games (average 7.1).",
-      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201326), against 22.1 per game this season and 19.3 over his last 5.",
+      "Recent form: under 8.5 in 5 of his last 5 and 7 of his last 9 games (average 7.2).",
+      "Matchup: Doxa Lefkadas allow 82.0 points per game to opponents, rank 37 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 65%. Gap +18 points, expected return +27% per bet at 1.95."
      ]
     },
@@ -548,12 +585,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 38,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 6.8
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -605,9 +648,10 @@
      ],
      "reasons": [
       "The model expects 12.2 points + rebounds against a line of 15.5 (-3.3).",
-      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
-      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 8 games (average 13.6).",
-      "Matchup: Doxa Lefkadas allow 114.2 points + rebounds per game to opponents, rank 38 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 17.4 per game this season and 14.9 over his last 5.",
+      "Recent form: under 15.5 in 5 of his last 5 and 7 of his last 9 games (average 12.2).",
+      "Per-minute production is down lately: 16.6 per 30 minutes over the last 5 games, against 20.2 for the season.",
+      "Matchup: Doxa Lefkadas allow 115.4 points + rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 70%. Gap +18 points, expected return +23% per bet at 1.75."
      ]
     },
@@ -635,10 +679,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 27,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 22,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 0.0,
+       "min": 6.8
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -690,9 +740,9 @@
      ],
      "reasons": [
       "The model expects 4.2 rebounds against a line of 5.5 (-1.3).",
-      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
-      "Recent form: under 5.5 in 4 of his last 5 and 5 of his last 8 games (average 4.8).",
-      "Matchup: Doxa Lefkadas allow 33.0 rebounds per game to opponents, rank 27 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 17.4 per game this season and 14.9 over his last 5.",
+      "Recent form: under 5.5 in 4 of his last 5 and 6 of his last 9 games (average 4.2).",
+      "Matchup: Doxa Lefkadas allow 33.4 rebounds per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 72%. Gap +18 points, expected return +22% per bet at 1.70."
      ]
     },
@@ -718,12 +768,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 39,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 37,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 6.8
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -775,9 +831,10 @@
      ],
      "reasons": [
       "The model expects 8.1 points against a line of 9.5 (-1.4).",
-      "Expected minutes: about 17 (normal range 10\u201324), against 18.7 per game this season and 17.6 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 5 of his last 8 games (average 8.9).",
-      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 10\u201324), against 17.4 per game this season and 14.9 over his last 5.",
+      "Recent form: under 9.5 in 4 of his last 5 and 6 of his last 9 games (average 8.0).",
+      "Per-minute production is down lately: 10.6 per 30 minutes over the last 5 games, against 13.2 for the season.",
+      "Matchup: Doxa Lefkadas allow 82.0 points per game to opponents, rank 37 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 65%. Gap +17 points, expected return +24% per bet at 1.91."
      ]
     },
@@ -803,12 +860,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 38,
+     "n_l10": 8,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 15.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -854,9 +917,9 @@
      ],
      "reasons": [
       "The model expects 11.2 points + rebounds against a line of 12.5 (-1.3).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 4 of his last 7 games (average 10.7).",
-      "Matchup: Doxa Lefkadas allow 114.2 points + rebounds per game to opponents, rank 38 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: under 12.5 in 2 of his last 5 and 4 of his last 8 games (average 11.2).",
+      "Matchup: Doxa Lefkadas allow 115.4 points + rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 65%. Gap +15 points, expected return +19% per bet at 1.83."
      ]
     },
@@ -882,12 +945,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 38,
+     "n_l10": 9,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 31.0,
+       "min": 33.2
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -939,9 +1008,9 @@
      ],
      "reasons": [
       "The model expects 19.7 points + rebounds against a line of 21.5 (-1.8).",
-      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 5 of his last 8 games (average 21.1).",
-      "Matchup: Doxa Lefkadas allow 114.2 points + rebounds per game to opponents, rank 38 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 27.4 per game this season and 31.2 over his last 5.",
+      "Recent form: under 21.5 in 2 of his last 5 and 5 of his last 9 games (average 22.2).",
+      "Matchup: Doxa Lefkadas allow 115.4 points + rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 65%. Gap +15 points, expected return +18% per bet at 1.82."
      ]
     },
@@ -967,12 +1036,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 39,
+     "n_l10": 9,
+     "opp_rank": 37,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 27.0,
+       "min": 33.2
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1024,9 +1099,9 @@
      ],
      "reasons": [
       "The model expects 14.4 points against a line of 16.5 (-2.1).",
-      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 16.5 in 2 of his last 5 and 5 of his last 8 games (average 16.2).",
-      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 27.4 per game this season and 31.2 over his last 5.",
+      "Recent form: under 16.5 in 1 of his last 5 and 5 of his last 9 games (average 17.4).",
+      "Matchup: Doxa Lefkadas allow 82.0 points per game to opponents, rank 37 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 65%. Gap +14 points, expected return +17% per bet at 1.80."
      ]
     },
@@ -1052,12 +1127,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 35,
+     "n_l10": 8,
+     "opp_rank": 32,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 3.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1103,10 +1184,9 @@
      ],
      "reasons": [
       "The model expects 1.0 threes against a line of 1.5 (-0.5).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 5 of his last 7 games (average 0.9).",
-      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 0.9 for the season.",
-      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 35 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 8 games (average 1.1).",
+      "Matchup: Doxa Lefkadas allow 9.2 threes per game to opponents, rank 32 of 48 (about average).",
       "Market: Stoiximan's odds imply 64% for this side (margin removed); the model says 76%. Gap +13 points, expected return +10% per bet at 1.44."
      ]
     },
@@ -1132,12 +1212,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 27,
+     "n_l10": 9,
+     "opp_rank": 22,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 4.0,
+       "min": 33.2
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1189,9 +1275,10 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds against a line of 4.5 (+0.8).",
-      "Expected minutes: about 25 (normal range 17\u201331), against 26.7 per game this season and 28.4 over his last 5.",
-      "Recent form: over 4.5 in 3 of his last 5 and 4 of his last 8 games (average 4.9).",
-      "Matchup: Doxa Lefkadas allow 33.0 rebounds per game to opponents, rank 27 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 17\u201331), against 27.4 per game this season and 31.2 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 9 games (average 4.8).",
+      "Per-minute production is down lately: 4.7 per 30 minutes over the last 5 games, against 5.5 for the season.",
+      "Matchup: Doxa Lefkadas allow 33.4 rebounds per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 56%. Gap +12 points, expected return +16% per bet at 2.07."
      ]
     },
@@ -1217,12 +1304,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 39,
+     "n_l10": 8,
+     "opp_rank": 37,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 11.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1268,9 +1361,9 @@
      ],
      "reasons": [
       "The model expects 7.7 points against a line of 8.5 (-0.8).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 7 games (average 6.7).",
-      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 5 of his last 8 games (average 7.2).",
+      "Matchup: Doxa Lefkadas allow 82.0 points per game to opponents, rank 37 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 61%. Gap +11 points, expected return +13% per bet at 1.85."
      ]
     },
@@ -1296,12 +1389,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 27,
+     "n_l10": 8,
+     "opp_rank": 22,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 4.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1347,9 +1446,9 @@
      ],
      "reasons": [
       "The model expects 3.5 rebounds against a line of 3.5 (-0.0).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 7 games (average 4.0).",
-      "Matchup: Doxa Lefkadas allow 33.0 rebounds per game to opponents, rank 27 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: under 3.5 in 1 of his last 5 and 3 of his last 8 games (average 4.0).",
+      "Matchup: Doxa Lefkadas allow 33.4 rebounds per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 56%. Gap +10 points, expected return +12% per bet at 2.00."
      ]
     },
@@ -1375,12 +1474,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 40,
+     "n_l10": 8,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 16.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1426,9 +1531,9 @@
      ],
      "reasons": [
       "The model expects 14.7 points + rebounds + assists against a line of 15.5 (-0.8).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 7 games (average 13.7).",
-      "Matchup: Doxa Lefkadas allow 130.0 points + rebounds + assists per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 8 games (average 14.0).",
+      "Matchup: Doxa Lefkadas allow 131.9 points + rebounds + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 60%. Gap +9 points, expected return +9% per bet at 1.80."
      ]
     },
@@ -1454,12 +1559,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 44,
+     "n_l10": 8,
+     "opp_rank": 39,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1505,9 +1616,10 @@
      ],
      "reasons": [
       "The model expects 3.5 assists against a line of 2.5 (+1.0).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: over 2.5 in 2 of his last 5 and 3 of his last 7 games (average 3.0).",
-      "Matchup: Doxa Lefkadas allow 15.8 assists per game to opponents, rank 44 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: over 2.5 in 1 of his last 5 and 3 of his last 8 games (average 2.8).",
+      "Per-minute production is down lately: 2.1 per 30 minutes over the last 5 games, against 3.3 for the season.",
+      "Matchup: Doxa Lefkadas allow 16.4 assists per game to opponents, rank 39 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 62%. Gap +9 points, expected return +8% per bet at 1.75."
      ]
     },
@@ -1533,12 +1645,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 6,
-     "opp_rank": 39,
+     "n_l10": 7,
+     "opp_rank": 37,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 14.0,
+       "min": 19.9
+      },
       {
        "date": "08 Nov",
        "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
@@ -1578,9 +1696,9 @@
      ],
      "reasons": [
       "The model expects 6.5 points against a line of 7.5 (-1.0).",
-      "Expected minutes: about 17 (normal range 8\u201324), against 18.8 per game this season and 18.2 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 2 of his last 6 games (average 7.7).",
-      "Matchup: Doxa Lefkadas allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 17 (normal range 8\u201324), against 18.9 per game this season and 18.2 over his last 5.",
+      "Recent form: under 7.5 in 1 of his last 5 and 2 of his last 7 games (average 8.6).",
+      "Matchup: Doxa Lefkadas allow 82.0 points per game to opponents, rank 37 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 61%. Gap +8 points, expected return +6% per bet at 1.72."
      ]
     },
@@ -1606,12 +1724,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 35,
+     "n_l10": 9,
+     "opp_rank": 32,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 2.0,
+       "min": 20.4
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1663,9 +1787,10 @@
      ],
      "reasons": [
       "The model expects 0.9 threes against a line of 0.5 (+0.4).",
-      "Expected minutes: about 20 (normal range 12\u201326), against 22.4 per game this season and 19.7 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 4 of his last 8 games (average 1.0).",
-      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 35 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201326), against 22.1 per game this season and 19.3 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 9 games (average 1.1).",
+      "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.5 for the season.",
+      "Matchup: Doxa Lefkadas allow 9.2 threes per game to opponents, rank 32 of 48 (about average).",
       "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 43%. Gap +6 points, expected return +7% per bet at 2.52."
      ]
     },
@@ -1693,10 +1818,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 5,
-     "opp_rank": 35,
+     "hit_l10": 5,
+     "n_l10": 6,
+     "opp_rank": 32,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 3.0,
+       "min": 33.5
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1730,9 +1861,9 @@
      ],
      "reasons": [
       "The model expects 1.2 threes against a line of 0.5 (+0.7).",
-      "Expected minutes: about 20 (normal range 12\u201326), against 18.6 per game this season and 18.6 over his last 5.",
-      "Recent form: over 0.5 in 4 of his last 5 and 4 of his last 5 games (average 1.0).",
-      "Matchup: Doxa Lefkadas allow 9.0 threes per game to opponents, rank 35 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201326), against 21.1 per game this season and 21.9 over his last 5.",
+      "Recent form: over 0.5 in 4 of his last 5 and 5 of his last 6 games (average 1.3).",
+      "Matchup: Doxa Lefkadas allow 9.2 threes per game to opponents, rank 32 of 48 (about average).",
       "Market: Stoiximan's odds imply 64% for this side (margin removed); the model says 70%. Gap +6 points, expected return -1% per bet at 1.42."
      ]
     },
@@ -1758,12 +1889,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 44,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 39,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 19.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1809,9 +1946,9 @@
      ],
      "reasons": [
       "The model expects 1.3 assists against a line of 1.5 (-0.2).",
-      "Expected minutes: about 14 (normal range 8\u201322), against 18.1 per game this season and 16.9 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 7 games (average 1.4).",
-      "Matchup: Doxa Lefkadas allow 15.8 assists per game to opponents, rank 44 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201322), against 18.2 per game this season and 16.1 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 8 games (average 1.4).",
+      "Matchup: Doxa Lefkadas allow 16.4 assists per game to opponents, rank 39 of 48 (about average).",
       "Market: Stoiximan's odds imply 59% for this side (margin removed); the model says 64%. Gap +6 points, expected return +1% per bet at 1.57."
      ]
     },
@@ -1837,12 +1974,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 40,
+     "n_l10": 8,
+     "opp_rank": 37,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 12.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1888,9 +2031,9 @@
      ],
      "reasons": [
       "The model expects 11.2 points + assists against a line of 11.5 (-0.3).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 4 of his last 7 games (average 9.7).",
-      "Matchup: Doxa Lefkadas allow 97.0 points + assists per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 4 of his last 8 games (average 10.0).",
+      "Matchup: Doxa Lefkadas allow 98.4 points + assists per game to opponents, rank 37 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.80."
      ]
     },
@@ -1916,12 +2059,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 35,
+     "n_l10": 8,
+     "opp_rank": 30,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 5.0,
+       "min": 25.0
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1967,9 +2116,9 @@
      ],
      "reasons": [
       "The model expects 7.0 rebounds + assists against a line of 6.5 (+0.5).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.2 per game this season and 26.6 over his last 5.",
-      "Recent form: over 6.5 in 2 of his last 5 and 3 of his last 7 games (average 7.0).",
-      "Matchup: Doxa Lefkadas allow 48.8 rebounds + assists per game to opponents, rank 35 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 26.1 per game this season and 27.5 over his last 5.",
+      "Recent form: over 6.5 in 1 of his last 5 and 3 of his last 8 games (average 6.8).",
+      "Matchup: Doxa Lefkadas allow 49.9 rebounds + assists per game to opponents, rank 30 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +0 points, expected return -8% per bet at 1.80."
      ]
     }
@@ -2015,9 +2164,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 12.0,
+       "min": 23.2
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -2075,10 +2230,10 @@
      ],
      "reasons": [
       "The model expects 5.2 rebounds against a line of 7.5 (-2.3).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.1 per game this season and 19.3 over his last 5.",
-      "Recent form: under 7.5 in 1 of his last 5 and 5 of his last 9 games (average 7.4).",
-      "Per-minute production is up lately: 14.3 per 30 minutes over the last 5 games, against 12.0 for the season.",
-      "Matchup: Unicaja allow 30.1 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 7.5 in 1 of his last 5 and 5 of his last 10 games (average 7.9).",
+      "Per-minute production is up lately: 14.5 per 30 minutes over the last 5 games, against 12.4 for the season.",
+      "Matchup: Unicaja allow 31.3 rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 84%. Gap +39 points, expected return +73% per bet at 2.05."
      ]
     },
@@ -2104,12 +2259,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 15,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 13.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -2167,10 +2328,10 @@
      ],
      "reasons": [
       "The model expects 4.1 rebounds + assists against a line of 5.5 (-1.4).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 9 games (average 4.6).",
-      "Per-minute production is up lately: 5.8 per 30 minutes over the last 5 games, against 5.1 for the season.",
-      "Matchup: Valencia Basket allow 52.7 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 6 of his last 10 games (average 5.4).",
+      "Per-minute production is up lately: 7.6 per 30 minutes over the last 5 games, against 5.9 for the season.",
+      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 77%. Gap +35 points, expected return +66% per bet at 2.15."
      ]
     },
@@ -2198,10 +2359,16 @@
      "logged": true,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 15.3
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -2259,9 +2426,9 @@
      ],
      "reasons": [
       "The model expects 2.4 assists against a line of 3.5 (-1.1).",
-      "Expected minutes: about 14 (normal range 8\u201320), against 16.1 per game this season and 15.2 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 9 games (average 3.7).",
-      "Matchup: Unicaja allow 15.9 assists per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201320), against 16.0 per game this season and 14.9 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.5).",
+      "Matchup: Unicaja allow 15.6 assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 77%. Gap +26 points, expected return +39% per bet at 1.80."
      ]
     },
@@ -2290,9 +2457,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 45,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 14.0,
+       "min": 23.2
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -2350,10 +2523,10 @@
      ],
      "reasons": [
       "The model expects 5.8 rebounds + assists against a line of 7.5 (-1.7).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.1 per game this season and 19.3 over his last 5.",
-      "Recent form: under 7.5 in 1 of his last 5 and 5 of his last 9 games (average 7.8).",
-      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 12.6 for the season.",
-      "Matchup: Unicaja allow 46.0 rebounds + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 7.5 in 1 of his last 5 and 5 of his last 10 games (average 8.4).",
+      "Per-minute production is up lately: 15.3 per 30 minutes over the last 5 games, against 13.1 for the season.",
+      "Matchup: Unicaja allow 46.9 rebounds + assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 77%. Gap +24 points, expected return +33% per bet at 1.72."
      ]
     },
@@ -2379,12 +2552,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 6,
-     "opp_rank": 39,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 36,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 1.0,
+       "min": 16.4
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -2424,9 +2603,9 @@
      ],
      "reasons": [
       "The model expects 1.2 threes against a line of 1.5 (-0.3).",
-      "Expected minutes: about 15 (normal range 8\u201322), against 15.9 per game this season and 16.4 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 6 games (average 2.0).",
-      "Matchup: Unicaja allow 8.6 threes per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 7 games (average 1.9).",
+      "Matchup: Unicaja allow 8.8 threes per game to opponents, rank 36 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 70%. Gap +23 points, expected return +36% per bet at 1.95."
      ]
     },
@@ -2452,12 +2631,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 45,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 4.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -2515,10 +2700,10 @@
      ],
      "reasons": [
       "The model expects 3.8 rebounds + assists against a line of 4.5 (-0.7).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 9 games (average 4.3).",
-      "Per-minute production is down lately: 5.0 per 30 minutes over the last 5 games, against 6.6 for the season.",
-      "Matchup: Unicaja allow 46.0 rebounds + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 4.5 in 4 of his last 5 and 5 of his last 10 games (average 4.3).",
+      "Per-minute production is down lately: 4.5 per 30 minutes over the last 5 games, against 6.5 for the season.",
+      "Matchup: Unicaja allow 46.9 rebounds + assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 67%. Gap +22 points, expected return +38% per bet at 2.05."
      ]
     },
@@ -2544,12 +2729,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 2,
+     "n_l10": 10,
+     "opp_rank": 4,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 6.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -2607,9 +2798,10 @@
      ],
      "reasons": [
       "The model expects 1.9 rebounds against a line of 2.5 (-0.6).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 7 of his last 9 games (average 2.2).",
-      "Matchup: Valencia Basket allow 36.1 rebounds per game to opponents, rank 2 of 48 (one of the most generous).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 7 of his last 10 games (average 2.6).",
+      "Per-minute production is up lately: 3.4 per 30 minutes over the last 5 games, against 2.9 for the season.",
+      "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 72%. Gap +22 points, expected return +33% per bet at 1.85."
      ]
     },
@@ -2638,9 +2830,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 41,
+     "n_l10": 10,
+     "opp_rank": 36,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 24.0,
+       "min": 23.2
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -2698,9 +2896,9 @@
      ],
      "reasons": [
       "The model expects 12.4 points + rebounds + assists against a line of 15.5 (-3.1).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.1 per game this season and 19.3 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 9 games (average 15.2).",
-      "Matchup: Unicaja allow 128.7 points + rebounds + assists per game to opponents, rank 41 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 10 games (average 16.1).",
+      "Matchup: Unicaja allow 131.4 points + rebounds + assists per game to opponents, rank 36 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 71%. Gap +20 points, expected return +27% per bet at 1.78."
      ]
     },
@@ -2726,12 +2924,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 35.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -2789,9 +2993,9 @@
      ],
      "reasons": [
       "The model expects 16.4 points + rebounds + assists against a line of 19.5 (-3.1).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 4 of his last 9 games (average 19.6).",
-      "Matchup: Valencia Basket allow 144.2 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 19.5 in 1 of his last 5 and 4 of his last 10 games (average 21.1).",
+      "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 67%. Gap +18 points, expected return +27% per bet at 1.90."
      ]
     },
@@ -2817,12 +3021,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 6,
-     "opp_rank": 36,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 7.0,
+       "min": 16.4
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -2862,9 +3072,9 @@
      ],
      "reasons": [
       "The model expects 9.2 points against a line of 11.5 (-2.3).",
-      "Expected minutes: about 15 (normal range 8\u201322), against 15.9 per game this season and 16.4 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 2 of his last 6 games (average 12.7).",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 3 of his last 7 games (average 11.9).",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 68%. Gap +18 points, expected return +25% per bet at 1.82."
      ]
     },
@@ -2893,9 +3103,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 25,
+     "n_l10": 10,
+     "opp_rank": 28,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 2.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -2953,9 +3169,9 @@
      ],
      "reasons": [
       "The model expects 1.6 threes against a line of 1.5 (+0.1).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 9 games (average 1.9).",
-      "Matchup: Valencia Basket allow 10.0 threes per game to opponents, rank 25 of 48 (about average).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 10 games (average 1.9).",
+      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 28 of 48 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 59%. Gap +18 points, expected return +32% per bet at 2.25."
      ]
     },
@@ -2981,12 +3197,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 25,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 28,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3044,9 +3266,9 @@
      ],
      "reasons": [
       "The model expects 1.1 threes against a line of 1.5 (-0.4).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.3).",
-      "Matchup: Valencia Basket allow 10.0 threes per game to opponents, rank 25 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 10 games (average 1.2).",
+      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 28 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 71%. Gap +17 points, expected return +21% per bet at 1.70."
      ]
     },
@@ -3075,9 +3297,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 40,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 22.0,
+       "min": 23.2
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -3135,9 +3363,9 @@
      ],
      "reasons": [
       "The model expects 11.8 points + rebounds against a line of 14.5 (-2.7).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.1 per game this season and 19.3 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 5 of his last 9 games (average 14.9).",
-      "Matchup: Unicaja allow 112.8 points + rebounds per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 5 of his last 10 games (average 15.6).",
+      "Matchup: Unicaja allow 115.8 points + rebounds per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 67%. Gap +17 points, expected return +23% per bet at 1.82."
      ]
     },
@@ -3163,12 +3391,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 6,
-     "opp_rank": 40,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 11.0,
+       "min": 16.4
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -3208,9 +3442,9 @@
      ],
      "reasons": [
       "The model expects 11.7 points + rebounds against a line of 14.5 (-2.8).",
-      "Expected minutes: about 15 (normal range 8\u201322), against 15.9 per game this season and 16.4 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 2 of his last 6 games (average 15.8).",
-      "Matchup: Unicaja allow 112.8 points + rebounds per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 3 of his last 7 games (average 15.1).",
+      "Matchup: Unicaja allow 115.8 points + rebounds per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 67%. Gap +16 points, expected return +21% per bet at 1.80."
      ]
     },
@@ -3238,10 +3472,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 9.0,
+       "min": 15.3
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -3299,9 +3539,9 @@
      ],
      "reasons": [
       "The model expects 7.5 points + assists against a line of 9.5 (-2.0).",
-      "Expected minutes: about 14 (normal range 8\u201320), against 16.1 per game this season and 15.2 over his last 5.",
-      "Recent form: under 9.5 in 4 of his last 5 and 5 of his last 9 games (average 9.4).",
-      "Matchup: Unicaja allow 98.6 points + assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201320), against 16.0 per game this season and 14.9 over his last 5.",
+      "Recent form: under 9.5 in 4 of his last 5 and 6 of his last 10 games (average 9.4).",
+      "Matchup: Unicaja allow 100.1 points + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 69%. Gap +15 points, expected return +18% per bet at 1.72."
      ]
     },
@@ -3327,12 +3567,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
+     "hit_l10": 5,
+     "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 13.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3390,9 +3636,9 @@
      ],
      "reasons": [
       "The model expects 13.1 points + assists against a line of 15.5 (-2.4).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 9 games (average 14.6).",
-      "Matchup: Valencia Basket allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 14.4).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 67%. Gap +15 points, expected return +19% per bet at 1.78."
      ]
     },
@@ -3421,9 +3667,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -3481,10 +3733,10 @@
      ],
      "reasons": [
       "The model expects 1.3 assists against a line of 1.5 (-0.2).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 9 games (average 1.7).",
-      "Per-minute production is down lately: 2.1 per 30 minutes over the last 5 games, against 2.5 for the season.",
-      "Matchup: Unicaja allow 15.9 assists per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.7).",
+      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.6 for the season.",
+      "Matchup: Unicaja allow 15.6 assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 61%. Gap +15 points, expected return +20% per bet at 1.95."
      ]
     },
@@ -3513,9 +3765,15 @@
      "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 9,
-     "opp_rank": 39,
+     "n_l10": 10,
+     "opp_rank": 36,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 5.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -3573,10 +3831,10 @@
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 2.5 (-0.3).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 2.5 in 0 of his last 5 and 2 of his last 9 games (average 3.2).",
-      "Per-minute production is up lately: 7.0 per 30 minutes over the last 5 games, against 5.2 for the season.",
-      "Matchup: Unicaja allow 8.6 threes per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 2.5 in 0 of his last 5 and 2 of his last 10 games (average 3.4).",
+      "Per-minute production is up lately: 7.1 per 30 minutes over the last 5 games, against 5.3 for the season.",
+      "Matchup: Unicaja allow 8.8 threes per game to opponents, rank 36 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 65%. Gap +14 points, expected return +18% per bet at 1.80."
      ]
     },
@@ -3605,9 +3863,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 8,
+     "n_l10": 10,
+     "opp_rank": 9,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 28.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3665,9 +3929,9 @@
      ],
      "reasons": [
       "The model expects 14.2 points + rebounds against a line of 16.5 (-2.3).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 16.5 in 2 of his last 5 and 4 of his last 9 games (average 17.2).",
-      "Matchup: Valencia Basket allow 127.7 points + rebounds per game to opponents, rank 8 of 48 (about average).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 16.5 in 2 of his last 5 and 4 of his last 10 games (average 18.3).",
+      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 65%. Gap +14 points, expected return +18% per bet at 1.80."
      ]
     },
@@ -3693,12 +3957,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 12,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 13.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3756,9 +4026,9 @@
      ],
      "reasons": [
       "The model expects 12.3 points against a line of 14.5 (-2.2).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 4 of his last 9 games (average 14.0).",
-      "Matchup: Valencia Basket allow 91.6 points per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 5 of his last 10 games (average 13.9).",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 65%. Gap +13 points, expected return +16% per bet at 1.78."
      ]
     },
@@ -3787,9 +4057,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 36,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 10.0,
+       "min": 23.2
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -3847,9 +4123,10 @@
      ],
      "reasons": [
       "The model expects 6.6 points against a line of 7.5 (-0.9).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.1 per game this season and 19.3 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 9 games (average 7.4).",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 7.7).",
+      "Per-minute production is down lately: 9.9 per 30 minutes over the last 5 games, against 12.4 for the season.",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 61%. Gap +13 points, expected return +17% per bet at 1.91."
      ]
     },
@@ -3878,9 +4155,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 29.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3938,9 +4221,9 @@
      ],
      "reasons": [
       "The model expects 14.6 points + assists against a line of 16.5 (-1.9).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 16.5 in 1 of his last 5 and 4 of his last 9 games (average 17.3).",
-      "Matchup: Valencia Basket allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 16.5 in 1 of his last 5 and 4 of his last 10 games (average 18.5).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 63%. Gap +13 points, expected return +15% per bet at 1.83."
      ]
     },
@@ -3969,9 +4252,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 12,
+     "n_l10": 10,
+     "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 22.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4029,9 +4318,9 @@
      ],
      "reasons": [
       "The model expects 12.3 points against a line of 13.5 (-1.2).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 13.5 in 1 of his last 5 and 3 of his last 9 games (average 15.0).",
-      "Matchup: Valencia Basket allow 91.6 points per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 3 of his last 10 games (average 15.7).",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 60%. Gap +13 points, expected return +16% per bet at 1.93."
      ]
     },
@@ -4060,9 +4349,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "n_l10": 10,
+     "opp_rank": 33,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 7.0,
+       "min": 25.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4120,9 +4415,9 @@
      ],
      "reasons": [
       "The model expects 4.5 assists against a line of 4.5 (+0.0).",
-      "Expected minutes: about 22 (normal range 15\u201328), against 23.7 per game this season and 24.1 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 9 games (average 4.2).",
-      "Matchup: Valencia Basket allow 16.6 assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201328), against 23.8 per game this season and 23.6 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 10 games (average 4.5).",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 57%. Gap +12 points, expected return +17% per bet at 2.07."
      ]
     },
@@ -4148,12 +4443,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 7,
-     "opp_rank": 42,
+     "n_l10": 8,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 20.7
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -4199,10 +4500,9 @@
      ],
      "reasons": [
       "The model expects 0.7 assists against a line of 0.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 20.4 per game this season and 21.1 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 2 of his last 7 games (average 0.7).",
-      "Per-minute production is down lately: 0.9 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Unicaja allow 15.9 assists per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: under 0.5 in 1 of his last 5 and 2 of his last 8 games (average 0.9).",
+      "Matchup: Unicaja allow 15.6 assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 54%. Gap +12 points, expected return +17% per bet at 2.15."
      ]
     },
@@ -4228,12 +4528,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 12,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 3.0,
+       "min": 15.1
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4279,9 +4585,10 @@
      ],
      "reasons": [
       "The model expects 6.7 points against a line of 7.5 (-0.8).",
-      "Expected minutes: about 20 (normal range 11\u201324), against 20.1 per game this season and 22.5 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 3 of his last 7 games (average 6.9).",
-      "Matchup: Valencia Basket allow 91.6 points per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 11\u201324), against 19.4 per game this season and 20.6 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 4 of his last 8 games (average 6.4).",
+      "Per-minute production is down lately: 8.3 per 30 minutes over the last 5 games, against 9.7 for the season.",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 61%. Gap +12 points, expected return +14% per bet at 1.87."
      ]
     },
@@ -4309,10 +4616,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 42,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 5.0,
+       "min": 20.7
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -4358,9 +4671,9 @@
      ],
      "reasons": [
       "The model expects 3.3 rebounds against a line of 2.5 (+0.8).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 20.4 per game this season and 21.1 over his last 5.",
-      "Recent form: over 2.5 in 4 of his last 5 and 5 of his last 7 games (average 3.4).",
-      "Matchup: Unicaja allow 30.1 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: over 2.5 in 4 of his last 5 and 6 of his last 8 games (average 3.6).",
+      "Matchup: Unicaja allow 31.3 rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 56%. Gap +12 points, expected return +16% per bet at 2.07."
      ]
     },
@@ -4386,12 +4699,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
+     "hit_l10": 6,
+     "n_l10": 8,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 3.0,
+       "min": 15.1
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4437,9 +4756,9 @@
      ],
      "reasons": [
       "The model expects 8.4 points + assists against a line of 9.5 (-1.1).",
-      "Expected minutes: about 20 (normal range 11\u201324), against 20.1 per game this season and 22.5 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 5 of his last 7 games (average 8.3).",
-      "Matchup: Valencia Basket allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 11\u201324), against 19.4 per game this season and 20.6 over his last 5.",
+      "Recent form: under 9.5 in 4 of his last 5 and 6 of his last 8 games (average 7.6).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 63%. Gap +11 points, expected return +12% per bet at 1.78."
      ]
     },
@@ -4465,12 +4784,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 2,
+     "n_l10": 10,
+     "opp_rank": 4,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 6.0,
+       "min": 22.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4528,9 +4853,9 @@
      ],
      "reasons": [
       "The model expects 4.8 rebounds against a line of 5.5 (-0.7).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 18.2 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 9 games (average 5.9).",
-      "Matchup: Valencia Basket allow 36.1 rebounds per game to opponents, rank 2 of 48 (one of the most generous).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 17.8 per game this season and 19.5 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 5.9).",
+      "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 64%. Gap +11 points, expected return +11% per bet at 1.75."
      ]
     },
@@ -4559,9 +4884,15 @@
      "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 41,
+     "n_l10": 10,
+     "opp_rank": 36,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 32.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -4619,9 +4950,10 @@
      ],
      "reasons": [
       "The model expects 17.0 points + rebounds + assists against a line of 17.5 (-0.5).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 17.5 in 0 of his last 5 and 3 of his last 9 games (average 19.8).",
-      "Matchup: Unicaja allow 128.7 points + rebounds + assists per game to opponents, rank 41 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 17.5 in 0 of his last 5 and 3 of his last 10 games (average 21.0).",
+      "Per-minute production is up lately: 39.0 per 30 minutes over the last 5 games, against 32.8 for the season.",
+      "Matchup: Unicaja allow 131.4 points + rebounds + assists per game to opponents, rank 36 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +11 points, expected return +11% per bet at 1.91."
      ]
     },
@@ -4650,9 +4982,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 12.0,
+       "min": 23.2
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -4710,9 +5048,10 @@
      ],
      "reasons": [
       "The model expects 7.2 points + assists against a line of 7.5 (-0.2).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.1 per game this season and 19.3 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 9 games (average 7.8).",
-      "Matchup: Unicaja allow 98.6 points + assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 8.2).",
+      "Per-minute production is down lately: 10.7 per 30 minutes over the last 5 games, against 13.2 for the season.",
+      "Matchup: Unicaja allow 100.1 points + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 57%. Gap +10 points, expected return +12% per bet at 1.95."
      ]
     },
@@ -4738,12 +5077,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
+     "hit_l10": 5,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 16.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4801,9 +5146,9 @@
      ],
      "reasons": [
       "The model expects 19.4 points + rebounds + assists against a line of 20.5 (-1.1).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: under 20.5 in 2 of his last 5 and 4 of his last 9 games (average 21.1).",
-      "Matchup: Valencia Basket allow 144.2 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: under 20.5 in 3 of his last 5 and 5 of his last 10 games (average 20.6).",
+      "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 62%. Gap +10 points, expected return +10% per bet at 1.78."
      ]
     },
@@ -4829,12 +5174,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 8,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 9,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 16.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4892,9 +5243,9 @@
      ],
      "reasons": [
       "The model expects 18.7 points + rebounds against a line of 19.5 (-0.8).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 4 of his last 9 games (average 20.6).",
-      "Matchup: Valencia Basket allow 127.7 points + rebounds per game to opponents, rank 8 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 10 games (average 20.1).",
+      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +10 points, expected return +11% per bet at 1.90."
      ]
     },
@@ -4922,10 +5273,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 0.0,
+       "min": 22.5
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -4983,10 +5340,10 @@
      ],
      "reasons": [
       "The model expects 1.9 assists against a line of 2.5 (-0.6).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.2 per game this season and 20.3 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 5 of his last 9 games (average 3.0).",
-      "Per-minute production is down lately: 3.1 per 30 minutes over the last 5 games, against 4.2 for the season.",
-      "Matchup: Unicaja allow 15.9 assists per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 6 of his last 10 games (average 2.7).",
+      "Per-minute production is down lately: 2.9 per 30 minutes over the last 5 games, against 3.8 for the season.",
+      "Matchup: Unicaja allow 15.6 assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 59% for this side (margin removed); the model says 69%. Gap +10 points, expected return +7% per bet at 1.55."
      ]
     },
@@ -5012,12 +5369,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 33,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5075,10 +5438,10 @@
      ],
      "reasons": [
       "The model expects 0.7 assists against a line of 0.5 (+0.2).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 4 of his last 9 games (average 0.6).",
-      "Per-minute production is down lately: 0.4 per 30 minutes over the last 5 games, against 0.6 for the season.",
-      "Matchup: Valencia Basket allow 16.6 assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: under 0.5 in 4 of his last 5 and 5 of his last 10 games (average 0.5).",
+      "Per-minute production is down lately: 0.2 per 30 minutes over the last 5 games, against 0.6 for the season.",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 50%. Gap +10 points, expected return +14% per bet at 2.27."
      ]
     },
@@ -5107,9 +5470,15 @@
      "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 36,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 13.3
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5167,10 +5536,10 @@
      ],
      "reasons": [
       "The model expects 7.7 points against a line of 5.5 (+2.2).",
-      "Expected minutes: about 14 (normal range 7\u201321), against 13.3 per game this season and 14.3 over his last 5.",
-      "Recent form: over 5.5 in 4 of his last 5 and 6 of his last 9 games (average 7.1).",
-      "Per-minute production is up lately: 18.8 per 30 minutes over the last 5 games, against 14.4 for the season.",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 7\u201321), against 13.3 per game this season and 15.5 over his last 5.",
+      "Recent form: over 5.5 in 4 of his last 5 and 6 of his last 10 games (average 6.6).",
+      "Per-minute production is up lately: 18.1 per 30 minutes over the last 5 games, against 13.4 for the season.",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +9% per bet at 1.85."
      ]
     },
@@ -5196,12 +5565,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 40,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 30.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5259,10 +5634,10 @@
      ],
      "reasons": [
       "The model expects 15.8 points + rebounds against a line of 16.5 (-0.8).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 16.5 in 1 of his last 5 and 4 of his last 9 games (average 18.1).",
-      "Per-minute production is up lately: 33.8 per 30 minutes over the last 5 games, against 28.9 for the season.",
-      "Matchup: Unicaja allow 112.8 points + rebounds per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 16.5 in 0 of his last 5 and 4 of his last 10 games (average 19.3).",
+      "Per-minute production is up lately: 37.0 per 30 minutes over the last 5 games, against 30.2 for the season.",
+      "Matchup: Unicaja allow 115.8 points + rebounds per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 58%. Gap +9 points, expected return +9% per bet at 1.87."
      ]
     },
@@ -5290,10 +5665,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 0.0,
+       "min": 9.0
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5351,10 +5732,10 @@
      ],
      "reasons": [
       "The model expects 0.6 assists against a line of 0.5 (+0.1).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 19.1 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.8).",
-      "Per-minute production is down lately: 0.6 per 30 minutes over the last 5 games, against 1.3 for the season.",
-      "Matchup: Unicaja allow 15.9 assists per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 16.4 per game this season and 17.7 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.7).",
+      "Per-minute production is down lately: 0.6 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: Unicaja allow 15.6 assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +9 points, expected return +10% per bet at 1.90."
      ]
     },
@@ -5382,10 +5763,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 36,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 9.0
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5443,10 +5830,10 @@
      ],
      "reasons": [
       "The model expects 5.8 points against a line of 6.5 (-0.7).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 19.1 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 9 games (average 7.1).",
-      "Per-minute production is down lately: 9.1 per 30 minutes over the last 5 games, against 13.2 for the season.",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 16.4 per game this season and 17.7 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 6.6).",
+      "Per-minute production is down lately: 10.4 per 30 minutes over the last 5 games, against 12.5 for the season.",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 61%. Gap +9 points, expected return +8% per bet at 1.78."
      ]
     },
@@ -5474,10 +5861,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 9.0
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5535,10 +5928,10 @@
      ],
      "reasons": [
       "The model expects 6.4 points + assists against a line of 7.5 (-1.1).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 19.1 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 3 of his last 9 games (average 7.9).",
-      "Per-minute production is down lately: 9.7 per 30 minutes over the last 5 games, against 14.5 for the season.",
-      "Matchup: Unicaja allow 98.6 points + assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 16.4 per game this season and 17.7 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 7.3).",
+      "Per-minute production is down lately: 11.0 per 30 minutes over the last 5 games, against 13.7 for the season.",
+      "Matchup: Unicaja allow 100.1 points + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 63%. Gap +9 points, expected return +7% per bet at 1.70."
      ]
     },
@@ -5564,12 +5957,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
+     "hit_l10": 5,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 6.0,
+       "min": 16.9
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5627,9 +6026,9 @@
      ],
      "reasons": [
       "The model expects 14.5 points + rebounds + assists against a line of 15.5 (-1.0).",
-      "Expected minutes: about 21 (normal range 13\u201326), against 21.9 per game this season and 20.8 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 9 games (average 14.0).",
-      "Matchup: Valencia Basket allow 144.2 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 13\u201326), against 21.4 per game this season and 19.3 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 13.2).",
+      "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 62%. Gap +9 points, expected return +8% per bet at 1.75."
      ]
     },
@@ -5655,12 +6054,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
-     "n_l5": 2,
-     "hit_l10": 1,
-     "n_l10": 2,
-     "opp_rank": 37,
+     "hit_l5": 2,
+     "n_l5": 3,
+     "hit_l10": 2,
+     "n_l10": 3,
+     "opp_rank": 33,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 15.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5676,9 +6081,9 @@
      ],
      "reasons": [
       "The model expects 2.4 assists against a line of 2.5 (-0.1).",
-      "Expected minutes: about 18 (normal range 8\u201325), against 15.0 per game this season and 15.0 over his last 5.",
-      "Recent form: under 2.5 in 1 of his last 2 and 1 of his last 2 games (average 3.0).",
-      "Matchup: Valencia Basket allow 16.6 assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 8\u201325), against 15.2 per game this season and 15.2 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 3 and 2 of his last 3 games (average 2.3).",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +8% per bet at 1.82."
      ]
     },
@@ -5706,10 +6111,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 40,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 3.0,
+       "min": 9.0
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5767,10 +6178,10 @@
      ],
      "reasons": [
       "The model expects 8.3 points + rebounds against a line of 8.5 (-0.2).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 19.1 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 4 of his last 9 games (average 9.3).",
-      "Per-minute production is down lately: 11.7 per 30 minutes over the last 5 games, against 17.2 for the season.",
-      "Matchup: Unicaja allow 112.8 points + rebounds per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 16.4 per game this season and 17.7 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 10 games (average 8.7).",
+      "Per-minute production is down lately: 12.6 per 30 minutes over the last 5 games, against 16.5 for the season.",
+      "Matchup: Unicaja allow 115.8 points + rebounds per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +9 points, expected return +9% per bet at 1.91."
      ]
     },
@@ -5799,9 +6210,15 @@
      "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 3.0,
+       "min": 13.3
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5859,10 +6276,10 @@
      ],
      "reasons": [
       "The model expects 9.5 points + assists against a line of 7.5 (+2.0).",
-      "Expected minutes: about 14 (normal range 7\u201321), against 13.3 per game this season and 14.3 over his last 5.",
-      "Recent form: over 7.5 in 4 of his last 5 and 5 of his last 9 games (average 9.0).",
-      "Per-minute production is up lately: 22.8 per 30 minutes over the last 5 games, against 18.7 for the season.",
-      "Matchup: Unicaja allow 98.6 points + assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 7\u201321), against 13.3 per game this season and 15.5 over his last 5.",
+      "Recent form: over 7.5 in 4 of his last 5 and 5 of his last 10 games (average 8.4).",
+      "Per-minute production is up lately: 22.5 per 30 minutes over the last 5 games, against 17.5 for the season.",
+      "Matchup: Unicaja allow 100.1 points + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 58%. Gap +9 points, expected return +8% per bet at 1.88."
      ]
     },
@@ -5888,12 +6305,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 30.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -5951,10 +6374,10 @@
      ],
      "reasons": [
       "The model expects 14.5 points + assists against a line of 15.5 (-1.0).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 15.5 in 1 of his last 5 and 4 of his last 9 games (average 17.1).",
-      "Per-minute production is up lately: 33.0 per 30 minutes over the last 5 games, against 27.4 for the season.",
-      "Matchup: Unicaja allow 98.6 points + assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 15.5 in 0 of his last 5 and 4 of his last 10 games (average 18.4).",
+      "Per-minute production is up lately: 36.6 per 30 minutes over the last 5 games, against 28.9 for the season.",
+      "Matchup: Unicaja allow 100.1 points + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 61%. Gap +9 points, expected return +6% per bet at 1.75."
      ]
     },
@@ -5980,12 +6403,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "n_l10": 10,
+     "opp_rank": 33,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 16.9
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6043,10 +6472,10 @@
      ],
      "reasons": [
       "The model expects 2.0 assists against a line of 1.5 (+0.5).",
-      "Expected minutes: about 21 (normal range 13\u201326), against 21.9 per game this season and 20.8 over his last 5.",
-      "Recent form: over 1.5 in 4 of his last 5 and 5 of his last 9 games (average 1.9).",
-      "Per-minute production is up lately: 3.7 per 30 minutes over the last 5 games, against 2.7 for the season.",
-      "Matchup: Valencia Basket allow 16.6 assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 13\u201326), against 21.4 per game this season and 19.3 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 10 games (average 1.7).",
+      "Per-minute production is up lately: 2.9 per 30 minutes over the last 5 games, against 2.4 for the season.",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +9 points, expected return +8% per bet at 1.90."
      ]
     },
@@ -6074,10 +6503,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 36,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 7.0,
+       "min": 16.4
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -6123,9 +6558,9 @@
      ],
      "reasons": [
       "The model expects 7.5 points against a line of 5.5 (+2.0).",
-      "Expected minutes: about 15 (normal range 7\u201321), against 15.6 per game this season and 15.9 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 4 of his last 7 games (average 7.0).",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 7\u201321), against 15.7 per game this season and 16.3 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 8 games (average 7.0).",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +9 points, expected return +8% per bet at 1.90."
      ]
     },
@@ -6151,12 +6586,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 12,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 14.0,
+       "min": 25.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6214,9 +6655,9 @@
      ],
      "reasons": [
       "The model expects 13.1 points against a line of 14.5 (-1.4).",
-      "Expected minutes: about 22 (normal range 15\u201328), against 23.7 per game this season and 24.1 over his last 5.",
-      "Recent form: under 14.5 in 1 of his last 5 and 4 of his last 9 games (average 15.9).",
-      "Matchup: Valencia Basket allow 91.6 points per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201328), against 23.8 per game this season and 23.6 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 5 of his last 10 games (average 15.7).",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 61%. Gap +8 points, expected return +6% per bet at 1.75."
      ]
     },
@@ -6245,9 +6686,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "n_l10": 10,
+     "opp_rank": 33,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 22.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6305,10 +6752,10 @@
      ],
      "reasons": [
       "The model expects 0.5 assists against a line of 0.5 (+0.0).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 18.2 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 7 of his last 9 games (average 0.2).",
-      "Per-minute production is up lately: 0.7 per 30 minutes over the last 5 games, against 0.4 for the season.",
-      "Matchup: Valencia Basket allow 16.6 assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 17.8 per game this season and 19.5 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 7 of his last 10 games (average 0.3).",
+      "Per-minute production is up lately: 0.6 per 30 minutes over the last 5 games, against 0.5 for the season.",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 61%. Gap +8 points, expected return +5% per bet at 1.72."
      ]
     },
@@ -6334,12 +6781,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "n_l10": 10,
+     "opp_rank": 33,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 7.0,
+       "min": 29.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6397,10 +6850,10 @@
      ],
      "reasons": [
       "The model expects 2.2 assists against a line of 2.5 (-0.3).",
-      "Expected minutes: about 23 (normal range 15\u201330), against 26.5 per game this season and 25.0 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 9 games (average 2.3).",
-      "Per-minute production is up lately: 3.2 per 30 minutes over the last 5 games, against 2.5 for the season.",
-      "Matchup: Valencia Basket allow 16.6 assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 23 (normal range 15\u201330), against 26.8 per game this season and 25.3 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 6 of his last 10 games (average 2.8).",
+      "Per-minute production is up lately: 4.2 per 30 minutes over the last 5 games, against 3.0 for the season.",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 61%. Gap +8 points, expected return +6% per bet at 1.72."
      ]
     },
@@ -6429,9 +6882,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 21.0,
+       "min": 25.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6489,9 +6948,9 @@
      ],
      "reasons": [
       "The model expects 17.6 points + assists against a line of 18.5 (-0.9).",
-      "Expected minutes: about 22 (normal range 15\u201328), against 23.7 per game this season and 24.1 over his last 5.",
-      "Recent form: under 18.5 in 1 of his last 5 and 4 of his last 9 games (average 20.1).",
-      "Matchup: Valencia Basket allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201328), against 23.8 per game this season and 23.6 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 4 of his last 10 games (average 20.2).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +8 points, expected return +6% per bet at 1.85."
      ]
     },
@@ -6517,12 +6976,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 36,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 28.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -6580,10 +7045,10 @@
      ],
      "reasons": [
       "The model expects 13.2 points against a line of 13.5 (-0.3).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 13.5 in 1 of his last 5 and 4 of his last 9 games (average 15.4).",
-      "Per-minute production is up lately: 30.9 per 30 minutes over the last 5 games, against 24.8 for the season.",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 13.5 in 0 of his last 5 and 4 of his last 10 games (average 16.7).",
+      "Per-minute production is up lately: 34.5 per 30 minutes over the last 5 games, against 26.3 for the season.",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +5% per bet at 1.85."
      ]
     },
@@ -6609,12 +7074,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 25,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 28,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 25.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6672,10 +7143,9 @@
      ],
      "reasons": [
       "The model expects 1.8 threes against a line of 1.5 (+0.3).",
-      "Expected minutes: about 22 (normal range 15\u201328), against 23.7 per game this season and 24.1 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 9 games (average 2.3).",
-      "Per-minute production is up lately: 3.9 per 30 minutes over the last 5 games, against 2.9 for the season.",
-      "Matchup: Valencia Basket allow 10.0 threes per game to opponents, rank 25 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201328), against 23.8 per game this season and 23.6 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 2.1).",
+      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 28 of 48 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 47%. Gap +7 points, expected return +9% per bet at 2.32."
      ]
     },
@@ -6701,12 +7171,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 8,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 9,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 6.0,
+       "min": 16.9
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6764,9 +7240,9 @@
      ],
      "reasons": [
       "The model expects 12.5 points + rebounds against a line of 13.5 (-1.0).",
-      "Expected minutes: about 21 (normal range 13\u201326), against 21.9 per game this season and 20.8 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 9 games (average 12.1).",
-      "Matchup: Valencia Basket allow 127.7 points + rebounds per game to opponents, rank 8 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 13\u201326), against 21.4 per game this season and 19.3 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 11.5).",
+      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 58%. Gap +7 points, expected return +4% per bet at 1.78."
      ]
     },
@@ -6794,10 +7270,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 36,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 10.0,
+       "min": 22.5
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -6855,10 +7337,10 @@
      ],
      "reasons": [
       "The model expects 11.7 points against a line of 11.5 (+0.2).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.2 per game this season and 20.3 over his last 5.",
-      "Recent form: under 11.5 in 4 of his last 5 and 7 of his last 9 games (average 9.2).",
-      "Per-minute production is up lately: 16.2 per 30 minutes over the last 5 games, against 13.5 for the season.",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: under 11.5 in 4 of his last 5 and 8 of his last 10 games (average 9.3).",
+      "Per-minute production is up lately: 16.9 per 30 minutes over the last 5 games, against 13.4 for the season.",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +5% per bet at 1.90."
      ]
     },
@@ -6884,12 +7366,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 23.2
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -6947,10 +7435,9 @@
      ],
      "reasons": [
       "The model expects 0.6 assists against a line of 0.5 (+0.1).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.1 per game this season and 19.3 over his last 5.",
-      "Recent form: under 0.5 in 4 of his last 5 and 6 of his last 9 games (average 0.3).",
-      "Per-minute production is down lately: 0.3 per 30 minutes over the last 5 games, against 0.6 for the season.",
-      "Matchup: Unicaja allow 15.9 assists per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.5).",
+      "Matchup: Unicaja allow 15.6 assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 58%. Gap +7 points, expected return +4% per bet at 1.80."
      ]
     },
@@ -6976,12 +7463,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 2,
+     "n_l10": 10,
+     "opp_rank": 4,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 3.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7039,10 +7532,10 @@
      ],
      "reasons": [
       "The model expects 6.3 rebounds against a line of 5.5 (+0.8).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: over 5.5 in 2 of his last 5 and 6 of his last 9 games (average 6.6).",
-      "Per-minute production is down lately: 6.3 per 30 minutes over the last 5 games, against 7.9 for the season.",
-      "Matchup: Valencia Basket allow 36.1 rebounds per game to opponents, rank 2 of 48 (one of the most generous).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: over 5.5 in 1 of his last 5 and 6 of his last 10 games (average 6.2).",
+      "Per-minute production is down lately: 5.9 per 30 minutes over the last 5 games, against 7.5 for the season.",
+      "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
     },
@@ -7070,10 +7563,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 2,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 4,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 2.0,
+       "min": 16.9
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7131,10 +7630,10 @@
      ],
      "reasons": [
       "The model expects 5.1 rebounds against a line of 5.5 (-0.4).",
-      "Expected minutes: about 21 (normal range 13\u201326), against 21.9 per game this season and 20.8 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 9 games (average 5.4).",
-      "Per-minute production is up lately: 8.7 per 30 minutes over the last 5 games, against 7.5 for the season.",
-      "Matchup: Valencia Basket allow 36.1 rebounds per game to opponents, rank 2 of 48 (one of the most generous).",
+      "Expected minutes: about 21 (normal range 13\u201326), against 21.4 per game this season and 19.3 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 7 of his last 10 games (average 5.1).",
+      "Per-minute production is up lately: 8.7 per 30 minutes over the last 5 games, against 7.1 for the season.",
+      "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 60%. Gap +6 points, expected return +2% per bet at 1.70."
      ]
     },
@@ -7161,11 +7660,17 @@
      "pick": true,
      "logged": false,
      "hit_l5": 1,
-     "n_l5": 2,
+     "n_l5": 3,
      "hit_l10": 1,
-     "n_l10": 2,
+     "n_l10": 3,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 6.0,
+       "min": 15.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7181,9 +7686,9 @@
      ],
      "reasons": [
       "The model expects 7.2 points + assists against a line of 6.5 (+0.7).",
-      "Expected minutes: about 18 (normal range 8\u201325), against 15.0 per game this season and 15.0 over his last 5.",
-      "Recent form: over 6.5 in 1 of his last 2 and 1 of his last 2 games (average 5.0).",
-      "Matchup: Valencia Basket allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 8\u201325), against 15.2 per game this season and 15.2 over his last 5.",
+      "Recent form: over 6.5 in 1 of his last 3 and 1 of his last 3 games (average 5.3).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +3% per bet at 1.98."
      ]
     },
@@ -7209,12 +7714,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 36,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 7.0,
+       "min": 15.3
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -7272,10 +7783,10 @@
      ],
      "reasons": [
       "The model expects 5.2 points against a line of 5.5 (-0.3).",
-      "Expected minutes: about 14 (normal range 8\u201320), against 16.1 per game this season and 15.2 over his last 5.",
-      "Recent form: under 5.5 in 4 of his last 5 and 5 of his last 9 games (average 5.8).",
-      "Per-minute production is down lately: 7.7 per 30 minutes over the last 5 games, against 10.3 for the season.",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201320), against 16.0 per game this season and 14.9 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 10 games (average 5.9).",
+      "Per-minute production is down lately: 8.6 per 30 minutes over the last 5 games, against 10.7 for the season.",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 58%. Gap +5 points, expected return +1% per bet at 1.75."
      ]
     },
@@ -7301,12 +7812,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 8,
+     "n_l10": 10,
+     "opp_rank": 9,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 17.0,
+       "min": 22.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7364,9 +7881,9 @@
      ],
      "reasons": [
       "The model expects 13.4 points + rebounds against a line of 13.5 (-0.1).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 18.2 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 9 games (average 14.0).",
-      "Matchup: Valencia Basket allow 127.7 points + rebounds per game to opponents, rank 8 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 17.8 per game this season and 19.5 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 5 of his last 10 games (average 14.3).",
+      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +0% per bet at 1.75."
      ]
     },
@@ -7394,10 +7911,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
+     "hit_l10": 7,
+     "n_l10": 10,
      "opp_rank": 15,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 2.0,
+       "min": 16.9
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7455,10 +7978,10 @@
      ],
      "reasons": [
       "The model expects 7.1 rebounds + assists against a line of 6.5 (+0.6).",
-      "Expected minutes: about 21 (normal range 13\u201326), against 21.9 per game this season and 20.8 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 6 of his last 9 games (average 7.3).",
-      "Per-minute production is up lately: 12.4 per 30 minutes over the last 5 games, against 10.2 for the season.",
-      "Matchup: Valencia Basket allow 52.7 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 13\u201326), against 21.4 per game this season and 19.3 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 7 of his last 10 games (average 6.8).",
+      "Per-minute production is up lately: 11.6 per 30 minutes over the last 5 games, against 9.5 for the season.",
+      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +1% per bet at 2.07."
      ]
     },
@@ -7487,9 +8010,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 1.0,
+       "min": 13.3
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -7547,9 +8076,9 @@
      ],
      "reasons": [
       "The model expects 1.8 assists against a line of 1.5 (+0.3).",
-      "Expected minutes: about 14 (normal range 7\u201321), against 13.3 per game this season and 14.3 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 4 of his last 9 games (average 1.9).",
-      "Matchup: Unicaja allow 15.9 assists per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 7\u201321), against 13.3 per game this season and 15.5 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.8).",
+      "Matchup: Unicaja allow 15.6 assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +4 points, expected return -0% per bet at 2.00."
      ]
     },
@@ -7575,12 +8104,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 21.1
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -7638,10 +8173,10 @@
      ],
      "reasons": [
       "The model expects 2.5 rebounds against a line of 2.5 (+0.0).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 19.5 per game this season and 19.5 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 4 of his last 9 games (average 2.7).",
-      "Per-minute production is down lately: 2.9 per 30 minutes over the last 5 games, against 4.0 for the season.",
-      "Matchup: Unicaja allow 30.1 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 5 of his last 10 games (average 2.6).",
+      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.9 for the season.",
+      "Matchup: Unicaja allow 31.3 rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return -2% per bet at 1.75."
      ]
     },
@@ -7670,9 +8205,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 40,
+     "n_l10": 10,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 14.0,
+       "min": 22.5
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -7730,9 +8271,9 @@
      ],
      "reasons": [
       "The model expects 15.5 points + rebounds against a line of 14.5 (+1.0).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.2 per game this season and 20.3 over his last 5.",
-      "Recent form: over 14.5 in 2 of his last 5 and 3 of his last 9 games (average 13.2).",
-      "Matchup: Unicaja allow 112.8 points + rebounds per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: over 14.5 in 2 of his last 5 and 3 of his last 10 games (average 13.3).",
+      "Matchup: Unicaja allow 115.8 points + rebounds per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -2% per bet at 1.91."
      ]
     },
@@ -7761,9 +8302,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 7,
-     "opp_rank": 37,
+     "n_l10": 8,
+     "opp_rank": 33,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 15.1
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7809,10 +8356,10 @@
      ],
      "reasons": [
       "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 11\u201324), against 20.1 per game this season and 22.5 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 2 of his last 7 games (average 1.4).",
-      "Per-minute production is up lately: 2.4 per 30 minutes over the last 5 games, against 2.1 for the season.",
-      "Matchup: Valencia Basket allow 16.6 assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 11\u201324), against 19.4 per game this season and 20.6 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 2 of his last 8 games (average 1.2).",
+      "Per-minute production is up lately: 2.2 per 30 minutes over the last 5 games, against 1.8 for the season.",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +4 points, expected return -1% per bet at 1.98."
      ]
     },
@@ -7838,12 +8385,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 12,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 4.0,
+       "min": 16.9
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7901,9 +8454,10 @@
      ],
      "reasons": [
       "The model expects 7.4 points against a line of 7.5 (-0.1).",
-      "Expected minutes: about 21 (normal range 13\u201326), against 21.9 per game this season and 20.8 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 9 games (average 6.7).",
-      "Matchup: Valencia Basket allow 91.6 points per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 13\u201326), against 21.4 per game this season and 19.3 over his last 5.",
+      "Recent form: under 7.5 in 4 of his last 5 and 6 of his last 10 games (average 6.4).",
+      "Per-minute production is down lately: 7.0 per 30 minutes over the last 5 games, against 8.3 for the season.",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return -2% per bet at 1.75."
      ]
     },
@@ -7931,10 +8485,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 45,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 7.0,
+       "min": 20.7
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -7980,9 +8540,9 @@
      ],
      "reasons": [
       "The model expects 3.9 rebounds + assists against a line of 3.5 (+0.4).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 20.4 per game this season and 21.1 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 4 of his last 7 games (average 4.1).",
-      "Matchup: Unicaja allow 46.0 rebounds + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: over 3.5 in 3 of his last 5 and 5 of his last 8 games (average 4.5).",
+      "Matchup: Unicaja allow 46.9 rebounds + assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -8008,12 +8568,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 12,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 11.0,
+       "min": 22.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -8071,9 +8637,9 @@
      ],
      "reasons": [
       "The model expects 8.6 points against a line of 7.5 (+1.1).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 18.2 over his last 5.",
-      "Recent form: over 7.5 in 2 of his last 5 and 3 of his last 9 games (average 8.1).",
-      "Matchup: Valencia Basket allow 91.6 points per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 17.8 per game this season and 19.5 over his last 5.",
+      "Recent form: over 7.5 in 3 of his last 5 and 4 of his last 10 games (average 8.4).",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
      ]
     },
@@ -8101,10 +8667,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 9,
-     "opp_rank": 39,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 36,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 0.0,
+       "min": 9.0
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -8162,10 +8734,10 @@
      ],
      "reasons": [
       "The model expects 1.1 threes against a line of 0.5 (+0.6).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 19.1 over his last 5.",
-      "Recent form: under 0.5 in 1 of his last 5 and 2 of his last 9 games (average 1.3).",
-      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.6 for the season.",
-      "Matchup: Unicaja allow 8.6 threes per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 16.4 per game this season and 17.7 over his last 5.",
+      "Recent form: under 0.5 in 1 of his last 5 and 3 of his last 10 games (average 1.2).",
+      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.4 for the season.",
+      "Matchup: Unicaja allow 8.8 threes per game to opponents, rank 36 of 48 (about average).",
       "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 41%. Gap +3 points, expected return -1% per bet at 2.42."
      ]
     },
@@ -8191,12 +8763,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 18.0,
+       "min": 22.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -8254,9 +8832,9 @@
      ],
      "reasons": [
       "The model expects 13.9 points + rebounds + assists against a line of 13.5 (+0.4).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 18.2 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 9 games (average 14.2).",
-      "Matchup: Valencia Basket allow 144.2 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 17.8 per game this season and 19.5 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 5 of his last 10 games (average 14.6).",
+      "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -3% per bet at 1.90."
      ]
     },
@@ -8282,12 +8860,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
+     "hit_l10": 7,
+     "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 4.0,
+       "min": 16.9
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -8345,9 +8929,9 @@
      ],
      "reasons": [
       "The model expects 9.4 points + assists against a line of 9.5 (-0.1).",
-      "Expected minutes: about 21 (normal range 13\u201326), against 21.9 per game this season and 20.8 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 6 of his last 9 games (average 8.6).",
-      "Matchup: Valencia Basket allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 13\u201326), against 21.4 per game this season and 19.3 over his last 5.",
+      "Recent form: under 9.5 in 4 of his last 5 and 7 of his last 10 games (average 8.1).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +3 points, expected return -3% per bet at 1.85."
      ]
     },
@@ -8375,10 +8959,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 37,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 10.0,
+       "min": 22.5
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -8436,9 +9026,9 @@
      ],
      "reasons": [
       "The model expects 13.7 points + assists against a line of 13.5 (+0.2).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.2 per game this season and 20.3 over his last 5.",
-      "Recent form: under 13.5 in 4 of his last 5 and 7 of his last 9 games (average 12.2).",
-      "Matchup: Unicaja allow 98.6 points + assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: under 13.5 in 4 of his last 5 and 8 of his last 10 games (average 12.0).",
+      "Matchup: Unicaja allow 100.1 points + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +3 points, expected return -3% per bet at 1.85."
      ]
     },
@@ -8464,12 +9054,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 45,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 1.0,
+       "min": 9.0
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -8527,10 +9123,10 @@
      ],
      "reasons": [
       "The model expects 3.1 rebounds + assists against a line of 2.5 (+0.6).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 19.1 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 6 of his last 9 games (average 3.0).",
-      "Per-minute production is down lately: 3.2 per 30 minutes over the last 5 games, against 5.4 for the season.",
-      "Matchup: Unicaja allow 46.0 rebounds + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 16.4 per game this season and 17.7 over his last 5.",
+      "Recent form: under 2.5 in 5 of his last 5 and 7 of his last 10 games (average 2.8).",
+      "Per-minute production is down lately: 2.8 per 30 minutes over the last 5 games, against 5.2 for the season.",
+      "Matchup: Unicaja allow 46.9 rebounds + assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 44%. Gap +2 points, expected return -3% per bet at 2.22."
      ]
     },
@@ -8556,12 +9152,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 12.0,
+       "min": 22.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -8619,9 +9221,9 @@
      ],
      "reasons": [
       "The model expects 9.1 points + assists against a line of 8.5 (+0.6).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 18.2 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 6 of his last 9 games (average 8.3).",
-      "Matchup: Valencia Basket allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 17.8 per game this season and 19.5 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 6 of his last 10 games (average 8.7).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +2 points, expected return -3% per bet at 1.91."
      ]
     },
@@ -8647,12 +9249,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 37,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 8.0,
+       "min": 20.7
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -8698,10 +9306,10 @@
      ],
      "reasons": [
       "The model expects 7.1 points + assists against a line of 6.5 (+0.6).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 20.4 per game this season and 21.1 over his last 5.",
-      "Recent form: over 6.5 in 3 of his last 5 and 3 of his last 7 games (average 8.3).",
-      "Per-minute production is up lately: 14.1 per 30 minutes over the last 5 games, against 11.9 for the season.",
-      "Matchup: Unicaja allow 98.6 points + assists per game to opponents, rank 37 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: over 6.5 in 4 of his last 5 and 4 of his last 8 games (average 8.2).",
+      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 11.9 for the season.",
+      "Matchup: Unicaja allow 100.1 points + assists per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -5% per bet at 1.83."
      ]
     },
@@ -8729,10 +9337,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 42,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 4.0,
+       "min": 22.5
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -8790,9 +9404,10 @@
      ],
      "reasons": [
       "The model expects 3.8 rebounds against a line of 3.5 (+0.3).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.2 per game this season and 20.3 over his last 5.",
-      "Recent form: over 3.5 in 2 of his last 5 and 5 of his last 9 games (average 4.0).",
-      "Matchup: Unicaja allow 30.1 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: over 3.5 in 2 of his last 5 and 6 of his last 10 games (average 4.0).",
+      "Per-minute production is down lately: 4.6 per 30 minutes over the last 5 games, against 5.6 for the season.",
+      "Matchup: Unicaja allow 31.3 rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.90."
      ]
     },
@@ -8818,12 +9433,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 15,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 3.0,
+       "min": 19.8
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -8881,10 +9502,10 @@
      ],
      "reasons": [
       "The model expects 7.1 rebounds + assists against a line of 6.5 (+0.6).",
-      "Expected minutes: about 24 (normal range 16\u201328), against 24.5 per game this season and 23.4 over his last 5.",
-      "Recent form: over 6.5 in 2 of his last 5 and 6 of his last 9 games (average 7.1).",
-      "Per-minute production is down lately: 6.8 per 30 minutes over the last 5 games, against 8.5 for the season.",
-      "Matchup: Valencia Basket allow 52.7 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 24 (normal range 16\u201328), against 24.0 per game this season and 21.8 over his last 5.",
+      "Recent form: over 6.5 in 1 of his last 5 and 6 of his last 10 games (average 6.7).",
+      "Per-minute production is down lately: 6.2 per 30 minutes over the last 5 games, against 8.1 for the season.",
+      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.85."
      ]
     },
@@ -8912,10 +9533,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 36,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 6.0,
+       "min": 20.7
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -8961,10 +9588,10 @@
      ],
      "reasons": [
       "The model expects 6.4 points against a line of 5.5 (+0.9).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 20.4 per game this season and 21.1 over his last 5.",
-      "Recent form: over 5.5 in 5 of his last 5 and 5 of his last 7 games (average 7.6).",
-      "Per-minute production is up lately: 13.3 per 30 minutes over the last 5 games, against 10.9 for the season.",
-      "Matchup: Unicaja allow 82.7 points per game to opponents, rank 36 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: over 5.5 in 5 of his last 5 and 6 of his last 8 games (average 7.4).",
+      "Per-minute production is up lately: 13.2 per 30 minutes over the last 5 games, against 10.6 for the season.",
+      "Matchup: Unicaja allow 84.5 points per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.80."
      ]
     },
@@ -8992,10 +9619,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
+     "hit_l10": 6,
+     "n_l10": 10,
      "opp_rank": 15,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 7.0,
+       "min": 22.3
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -9053,9 +9686,9 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 5.5 (-0.2).",
-      "Expected minutes: about 16 (normal range 9\u201322), against 17.3 per game this season and 18.2 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 9 games (average 6.1).",
-      "Matchup: Valencia Basket allow 52.7 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 9\u201322), against 17.8 per game this season and 19.5 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 6 of his last 10 games (average 6.2).",
+      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -6% per bet at 2.07."
      ]
     },
@@ -9082,11 +9715,17 @@
      "pick": false,
      "logged": false,
      "hit_l5": 2,
-     "n_l5": 2,
+     "n_l5": 3,
      "hit_l10": 2,
-     "n_l10": 2,
-     "opp_rank": 12,
+     "n_l10": 3,
+     "opp_rank": 13,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 5.0,
+       "min": 15.6
+      },
       {
        "date": "21 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -9102,9 +9741,9 @@
      ],
      "reasons": [
       "The model expects 4.8 points against a line of 4.5 (+0.3).",
-      "Expected minutes: about 18 (normal range 8\u201325), against 15.0 per game this season and 15.0 over his last 5.",
-      "Recent form: under 4.5 in 2 of his last 2 and 2 of his last 2 games (average 2.0).",
-      "Matchup: Valencia Basket allow 91.6 points per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 8\u201325), against 15.2 per game this season and 15.2 over his last 5.",
+      "Recent form: under 4.5 in 2 of his last 3 and 2 of his last 3 games (average 3.0).",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -7% per bet at 1.75."
      ]
     },
@@ -9132,10 +9771,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 6,
-     "opp_rank": 42,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 35,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 4.0,
+       "min": 16.4
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -9175,10 +9820,10 @@
      ],
      "reasons": [
       "The model expects 2.5 rebounds against a line of 2.5 (+0.0).",
-      "Expected minutes: about 15 (normal range 8\u201322), against 15.9 per game this season and 16.4 over his last 5.",
-      "Recent form: over 2.5 in 2 of his last 5 and 3 of his last 6 games (average 3.2).",
-      "Per-minute production is down lately: 5.2 per 30 minutes over the last 5 games, against 6.1 for the season.",
-      "Matchup: Unicaja allow 30.1 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 4 of his last 7 games (average 3.3).",
+      "Per-minute production is down lately: 5.2 per 30 minutes over the last 5 games, against 6.3 for the season.",
+      "Matchup: Unicaja allow 31.3 rebounds per game to opponents, rank 35 of 48 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 44%. Gap +1 points, expected return -7% per bet at 2.12."
      ]
     },
@@ -9206,10 +9851,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 41,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 36,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 14.0,
+       "min": 22.5
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -9267,9 +9918,9 @@
      ],
      "reasons": [
       "The model expects 17.4 points + rebounds + assists against a line of 17.5 (-0.1).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.2 per game this season and 20.3 over his last 5.",
-      "Recent form: under 17.5 in 4 of his last 5 and 7 of his last 9 games (average 16.2).",
-      "Matchup: Unicaja allow 128.7 points + rebounds + assists per game to opponents, rank 41 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: under 17.5 in 4 of his last 5 and 8 of his last 10 games (average 16.0).",
+      "Matchup: Unicaja allow 131.4 points + rebounds + assists per game to opponents, rank 36 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -7% per bet at 1.75."
      ]
     },
@@ -9297,10 +9948,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 40,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 34,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 11.0,
+       "min": 20.7
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -9346,10 +10003,10 @@
      ],
      "reasons": [
       "The model expects 9.7 points + rebounds against a line of 8.5 (+1.2).",
-      "Expected minutes: about 20 (normal range 13\u201325), against 20.4 per game this season and 21.1 over his last 5.",
-      "Recent form: over 8.5 in 5 of his last 5 and 5 of his last 7 games (average 11.0).",
-      "Per-minute production is up lately: 18.8 per 30 minutes over the last 5 games, against 15.9 for the season.",
-      "Matchup: Unicaja allow 112.8 points + rebounds per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: over 8.5 in 5 of his last 5 and 6 of his last 8 games (average 11.0).",
+      "Per-minute production is up lately: 18.5 per 30 minutes over the last 5 games, against 15.9 for the season.",
+      "Matchup: Unicaja allow 115.8 points + rebounds per game to opponents, rank 34 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.80."
      ]
     },
@@ -9375,12 +10032,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 45,
+     "n_l10": 10,
+     "opp_rank": 44,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 4.0,
+       "min": 22.5
+      },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
@@ -9438,10 +10101,10 @@
      ],
      "reasons": [
       "The model expects 5.7 rebounds + assists against a line of 5.5 (+0.2).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.2 per game this season and 20.3 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 6 of his last 9 games (average 7.0).",
-      "Per-minute production is down lately: 8.1 per 30 minutes over the last 5 games, against 9.8 for the season.",
-      "Matchup: Unicaja allow 46.0 rebounds + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: over 5.5 in 2 of his last 5 and 6 of his last 10 games (average 6.7).",
+      "Per-minute production is down lately: 7.4 per 30 minutes over the last 5 games, against 9.4 for the season.",
+      "Matchup: Unicaja allow 46.9 rebounds + assists per game to opponents, rank 44 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -8% per bet at 1.93."
      ]
     }
