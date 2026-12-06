@@ -9,6 +9,7 @@ event_id,team,athlete_id,player,status,detail
 401937097,UTAH,4277961,Jaren Jackson Jr.,OUT,Out
 401937097,MIL,5214640,Kasparas Jakucionis,OUT,Out
 401937097,MIL,3133628,Myles Turner,OUT,Out
+401937098,CLE,5041951,Meleek Thomas,GTD,Day-To-Day
 401937098,CLE,4066328,Jarrett Allen,GTD,Day-To-Day
 401937098,CLE,4702134,Norchad Omier,OUT,Out
 401937098,CLE,5106268,Nae'Qwan Tomlin,OUT,Out
@@ -20,11 +21,12 @@ event_id,team,athlete_id,player,status,detail
 401937099,NY,2528426,Jordan Clarkson,OUT,Out
 401937099,NY,3934719,OG Anunoby,GTD,Day-To-Day
 401937099,NY,4683730,Jaden Akins,GTD,Day-To-Day
-401937099,WSH,4278129,Deandre Ayton,GTD,Day-To-Day
+401937099,WSH,4278129,Deandre Ayton,OUT,Out
 401937099,WSH,4997537,Tristan Vukcevic,OUT,Out
 401937099,WSH,5105841,Felix Okpara,OUT,Suspension
 401937099,WSH,4432907,Justin Champagnie,OUT,Out
 401937099,WSH,4606840,Jamir Watkins,OUT,Out
+401937100,MIN,4431671,Jaden McDaniels,GTD,Day-To-Day
 401937100,MIN,4432816,LaMelo Ball,OUT,Out
 401937100,MIN,4432247,Jaylen Clark,OUT,Out
 401937100,MIN,3934673,Donte DiVincenzo,OUT,Out
