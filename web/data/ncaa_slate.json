@@ -36,12 +36,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 533,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 503,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 7.0,
+       "min": 32.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -99,9 +105,9 @@
      ],
      "reasons": [
       "The model expects 13.6 points against a line of 14.5 (-0.9).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 27.1 per game this season and 29.2 over his last 5.",
-      "Recent form: under 14.5 in 1 of his last 5 and 3 of his last 9 games (average 18.1).",
-      "Matchup: North Carolina Tar Heels allow 69.4 points per game to opponents, rank 533 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 4 of his last 10 games (average 17.0).",
+      "Matchup: North Carolina Tar Heels allow 70.6 points per game to opponents, rank 503 of 653 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 52%. Gap +12 points, expected return +20% per bet at 2.32."
      ]
     },
@@ -129,10 +135,16 @@
      "logged": true,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 517,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 543,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 1.0,
+       "min": 32.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -184,9 +196,9 @@
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 2.5 (-0.3).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.0 per game this season and 29.4 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 5 of his last 8 games (average 2.4).",
-      "Matchup: Butler Bulldogs allow 6.8 threes per game to opponents, rank 517 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.6 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 9 games (average 2.2).",
+      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 543 of 653 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 54%. Gap +8 points, expected return +9% per bet at 2.02."
      ]
     },
@@ -212,12 +224,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 269,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 268,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 1.0,
+       "min": 32.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -275,9 +293,9 @@
      ],
      "reasons": [
       "The model expects 2.1 threes against a line of 2.5 (-0.4).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 27.1 per game this season and 29.2 over his last 5.",
-      "Recent form: under 2.5 in 1 of his last 5 and 3 of his last 9 games (average 3.3).",
-      "Matchup: North Carolina Tar Heels allow 8.8 threes per game to opponents, rank 269 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 4 of his last 10 games (average 3.1).",
+      "Matchup: North Carolina Tar Heels allow 8.8 threes per game to opponents, rank 268 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 56%. Gap +8 points, expected return +8% per bet at 1.91."
      ]
     },
@@ -306,9 +324,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 494,
+     "n_l10": 10,
+     "opp_rank": 480,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 2.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -366,10 +390,10 @@
      ],
      "reasons": [
       "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 23.7 per game this season and 26.4 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 9 games (average 1.4).",
-      "Per-minute production is up lately: 2.6 per 30 minutes over the last 5 games, against 1.8 for the season.",
-      "Matchup: North Carolina Tar Heels allow 12.5 assists per game to opponents, rank 494 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.1 per game this season and 28.0 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.5).",
+      "Per-minute production is up lately: 2.4 per 30 minutes over the last 5 games, against 1.8 for the season.",
+      "Matchup: North Carolina Tar Heels allow 12.8 assists per game to opponents, rank 480 of 653 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 50%. Gap +7 points, expected return +7% per bet at 2.15."
      ]
     },
@@ -395,12 +419,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 533,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 4.0,
+       "min": 29.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -452,10 +482,9 @@
      ],
      "reasons": [
       "The model expects 5.2 rebounds against a line of 6.5 (-1.3).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 24.9 per game this season and 25.2 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 6 of his last 8 games (average 4.8).",
-      "Per-minute production is up lately: 7.6 per 30 minutes over the last 5 games, against 6.2 for the season.",
-      "Matchup: Butler Bulldogs allow 28.7 rebounds per game to opponents, rank 575 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 20\u201334), against 25.3 per game this season and 26.4 over his last 5.",
+      "Recent form: under 6.5 in 4 of his last 5 and 7 of his last 9 games (average 4.7).",
+      "Matchup: Butler Bulldogs allow 29.5 rebounds per game to opponents, rank 533 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 58%. Gap +6 points, expected return +4% per bet at 1.80."
      ]
     },
@@ -481,12 +510,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 269,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 268,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 1.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -544,9 +579,9 @@
      ],
      "reasons": [
       "The model expects 1.7 threes against a line of 1.5 (+0.2).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 29.3 per game this season and 30.0 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 9 games (average 2.3).",
-      "Matchup: North Carolina Tar Heels allow 8.8 threes per game to opponents, rank 269 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 29.4 per game this season and 30.4 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 10 games (average 2.2).",
+      "Matchup: North Carolina Tar Heels allow 8.8 threes per game to opponents, rank 268 of 653 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 51%. Gap +6 points, expected return +5% per bet at 2.07."
      ]
     },
@@ -574,10 +609,16 @@
      "logged": true,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 541,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 525,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 7.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -629,9 +670,10 @@
      ],
      "reasons": [
       "The model expects 7.4 rebounds + assists against a line of 7.5 (-0.1).",
-      "Expected minutes: about 31 (normal range 23\u201335), against 27.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 8 games (average 6.2).",
-      "Matchup: Butler Bulldogs allow 41.8 rebounds + assists per game to opponents, rank 541 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201335), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 7 of his last 9 games (average 6.3).",
+      "Per-minute production is up lately: 7.8 per 30 minutes over the last 5 games, against 6.6 for the season.",
+      "Matchup: Butler Bulldogs allow 42.2 rebounds + assists per game to opponents, rank 525 of 653 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +3% per bet at 1.98."
      ]
     },
@@ -657,12 +699,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 437,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 416,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 12.0,
+       "min": 32.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -720,9 +768,9 @@
      ],
      "reasons": [
       "The model expects 18.3 points + rebounds against a line of 20.5 (-2.2).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 27.1 per game this season and 29.2 over his last 5.",
-      "Recent form: under 20.5 in 1 of his last 5 and 4 of his last 9 games (average 23.1).",
-      "Matchup: North Carolina Tar Heels allow 104.6 points + rebounds per game to opponents, rank 437 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 5 of his last 10 games (average 22.0).",
+      "Matchup: North Carolina Tar Heels allow 106.0 points + rebounds per game to opponents, rank 416 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +1% per bet at 1.78."
      ]
     },
@@ -748,12 +796,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 296,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 293,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 7.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -811,9 +865,9 @@
      ],
      "reasons": [
       "The model expects 7.8 rebounds against a line of 7.5 (+0.3).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 23.7 per game this season and 26.4 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 9 games (average 7.6).",
-      "Matchup: North Carolina Tar Heels allow 35.2 rebounds per game to opponents, rank 296 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.1 per game this season and 28.0 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 7.5).",
+      "Matchup: North Carolina Tar Heels allow 35.4 rebounds per game to opponents, rank 293 of 653 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 51%. Gap +4 points, expected return +1% per bet at 1.98."
      ]
     },
@@ -842,9 +896,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 475,
+     "n_l10": 9,
+     "opp_rank": 449,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 28.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -896,9 +956,9 @@
      ],
      "reasons": [
       "The model expects 18.4 points against a line of 18.5 (-0.1).",
-      "Expected minutes: about 31 (normal range 23\u201335), against 27.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 18.5 in 2 of his last 5 and 4 of his last 8 games (average 16.6).",
-      "Matchup: Butler Bulldogs allow 71.6 points per game to opponents, rank 475 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201335), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 18.5 in 2 of his last 5 and 4 of his last 9 games (average 17.9).",
+      "Matchup: Butler Bulldogs allow 72.8 points per game to opponents, rank 449 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return +1% per bet at 1.90."
      ]
     },
@@ -927,9 +987,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 510,
+     "n_l10": 9,
+     "opp_rank": 482,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 34.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -981,9 +1047,9 @@
      ],
      "reasons": [
       "The model expects 21.5 points + rebounds against a line of 22.5 (-1.0).",
-      "Expected minutes: about 31 (normal range 23\u201335), against 27.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 22.5 in 2 of his last 5 and 5 of his last 8 games (average 20.2).",
-      "Matchup: Butler Bulldogs allow 100.2 points + rebounds per game to opponents, rank 510 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201335), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 22.5 in 2 of his last 5 and 5 of his last 9 games (average 21.8).",
+      "Matchup: Butler Bulldogs allow 102.3 points + rebounds per game to opponents, rank 482 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.80."
      ]
     },
@@ -1009,12 +1075,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 533,
+     "n_l10": 10,
+     "opp_rank": 503,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 15.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -1072,10 +1144,10 @@
      ],
      "reasons": [
       "The model expects 11.0 points against a line of 11.5 (-0.5).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 29.3 per game this season and 30.0 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 3 of his last 9 games (average 12.7).",
-      "Per-minute production is down lately: 10.6 per 30 minutes over the last 5 games, against 13.4 for the season.",
-      "Matchup: North Carolina Tar Heels allow 69.4 points per game to opponents, rank 533 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 29.4 per game this season and 30.4 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 3 of his last 10 games (average 12.9).",
+      "Per-minute production is down lately: 11.2 per 30 minutes over the last 5 games, against 13.5 for the season.",
+      "Matchup: North Carolina Tar Heels allow 70.6 points per game to opponents, rank 503 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.83."
      ]
     },
@@ -1101,12 +1173,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "n_l10": 9,
+     "opp_rank": 533,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 6.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -1158,9 +1236,9 @@
      ],
      "reasons": [
       "The model expects 3.1 rebounds against a line of 3.5 (-0.4).",
-      "Expected minutes: about 31 (normal range 23\u201335), against 27.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 8 games (average 3.6).",
-      "Matchup: Butler Bulldogs allow 28.7 rebounds per game to opponents, rank 575 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201335), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 3.5 in 1 of his last 5 and 3 of his last 9 games (average 3.9).",
+      "Matchup: Butler Bulldogs allow 29.5 rebounds per game to opponents, rank 533 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return -1% per bet at 1.78."
      ]
     },
@@ -1186,12 +1264,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 439,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 484,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 1.0,
+       "min": 32.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -1243,9 +1327,9 @@
      ],
      "reasons": [
       "The model expects 2.1 assists against a line of 2.5 (-0.4).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.0 per game this season and 29.4 over his last 5.",
-      "Recent form: under 2.5 in 1 of his last 5 and 3 of his last 8 games (average 2.4).",
-      "Matchup: Butler Bulldogs allow 13.1 assists per game to opponents, rank 439 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.6 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 4 of his last 9 games (average 2.2).",
+      "Matchup: Butler Bulldogs allow 12.7 assists per game to opponents, rank 484 of 653 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 59%. Gap +4 points, expected return -2% per bet at 1.67."
      ]
     },
@@ -1271,12 +1355,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 477,
+     "n_l10": 9,
+     "opp_rank": 461,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 29.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -1328,9 +1418,9 @@
      ],
      "reasons": [
       "The model expects 22.6 points + assists against a line of 22.5 (+0.1).",
-      "Expected minutes: about 31 (normal range 23\u201335), against 27.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 22.5 in 2 of his last 5 and 5 of his last 8 games (average 19.2).",
-      "Matchup: Butler Bulldogs allow 84.7 points + assists per game to opponents, rank 477 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201335), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 22.5 in 1 of his last 5 and 5 of his last 9 games (average 20.3).",
+      "Matchup: Butler Bulldogs allow 85.5 points + assists per game to opponents, rank 461 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -2% per bet at 1.83."
      ]
     },
@@ -1356,12 +1446,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 541,
+     "n_l10": 9,
+     "opp_rank": 525,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 3.0,
+       "min": 32.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -1413,9 +1509,9 @@
      ],
      "reasons": [
       "The model expects 5.6 rebounds + assists against a line of 4.5 (+1.1).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.0 per game this season and 29.4 over his last 5.",
-      "Recent form: over 4.5 in 3 of his last 5 and 5 of his last 8 games (average 4.6).",
-      "Matchup: Butler Bulldogs allow 41.8 rebounds + assists per game to opponents, rank 541 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.6 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 5 of his last 9 games (average 4.4).",
+      "Matchup: Butler Bulldogs allow 42.2 rebounds + assists per game to opponents, rank 525 of 653 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +3 points, expected return -1% per bet at 1.98."
      ]
     },
@@ -1441,12 +1537,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 494,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 480,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 6.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -1504,9 +1606,9 @@
      ],
      "reasons": [
       "The model expects 4.0 assists against a line of 3.5 (+0.5).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 5 of his last 9 games (average 4.4).",
-      "Matchup: North Carolina Tar Heels allow 12.5 assists per game to opponents, rank 494 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: over 3.5 in 4 of his last 5 and 6 of his last 10 games (average 4.6).",
+      "Matchup: North Carolina Tar Heels allow 12.8 assists per game to opponents, rank 480 of 653 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 47%. Gap +3 points, expected return -1% per bet at 2.12."
      ]
     },
@@ -1532,12 +1634,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 437,
+     "n_l10": 10,
+     "opp_rank": 416,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 9.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -1595,9 +1703,9 @@
      ],
      "reasons": [
       "The model expects 15.0 points + rebounds against a line of 11.5 (+3.5).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 23.7 per game this season and 26.4 over his last 5.",
-      "Recent form: over 11.5 in 3 of his last 5 and 4 of his last 9 games (average 12.3).",
-      "Matchup: North Carolina Tar Heels allow 104.6 points + rebounds per game to opponents, rank 437 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.1 per game this season and 28.0 over his last 5.",
+      "Recent form: over 11.5 in 2 of his last 5 and 4 of his last 10 games (average 12.0).",
+      "Matchup: North Carolina Tar Heels allow 106.0 points + rebounds per game to opponents, rank 416 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -3% per bet at 1.90."
      ]
     },
@@ -1623,12 +1731,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 503,
+     "n_l10": 9,
+     "opp_rank": 486,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 35.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -1680,9 +1794,9 @@
      ],
      "reasons": [
       "The model expects 25.8 points + rebounds + assists against a line of 26.5 (-0.7).",
-      "Expected minutes: about 31 (normal range 23\u201335), against 27.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 26.5 in 2 of his last 5 and 5 of his last 8 games (average 22.9).",
-      "Matchup: Butler Bulldogs allow 113.3 points + rebounds + assists per game to opponents, rank 503 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201335), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 26.5 in 1 of his last 5 and 5 of his last 9 games (average 24.2).",
+      "Matchup: Butler Bulldogs allow 115.0 points + rebounds + assists per game to opponents, rank 486 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +3 points, expected return -4% per bet at 1.75."
      ]
     },
@@ -1711,9 +1825,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 359,
+     "n_l10": 10,
+     "opp_rank": 347,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 8.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -1771,9 +1891,9 @@
      ],
      "reasons": [
       "The model expects 7.9 rebounds + assists against a line of 6.5 (+1.4).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: under 6.5 in 1 of his last 5 and 3 of his last 9 games (average 7.8).",
-      "Matchup: North Carolina Tar Heels allow 47.8 rebounds + assists per game to opponents, rank 359 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: under 6.5 in 1 of his last 5 and 3 of his last 10 games (average 7.8).",
+      "Matchup: North Carolina Tar Heels allow 48.2 rebounds + assists per game to opponents, rank 347 of 653 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 47%. Gap +2 points, expected return -3% per bet at 2.07."
      ]
     },
@@ -1799,12 +1919,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 454,
+     "n_l10": 10,
+     "opp_rank": 432,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 11.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -1862,9 +1988,9 @@
      ],
      "reasons": [
       "The model expects 16.7 points + rebounds + assists against a line of 13.5 (+3.2).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 23.7 per game this season and 26.4 over his last 5.",
-      "Recent form: over 13.5 in 4 of his last 5 and 5 of his last 9 games (average 13.8).",
-      "Matchup: North Carolina Tar Heels allow 117.1 points + rebounds + assists per game to opponents, rank 454 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.1 per game this season and 28.0 over his last 5.",
+      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.5).",
+      "Matchup: North Carolina Tar Heels allow 118.8 points + rebounds + assists per game to opponents, rank 432 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.93."
      ]
     },
@@ -1893,9 +2019,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 533,
+     "n_l10": 10,
+     "opp_rank": 503,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 2.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -1953,9 +2085,9 @@
      ],
      "reasons": [
       "The model expects 7.2 points against a line of 4.5 (+2.7).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 23.7 per game this season and 26.4 over his last 5.",
-      "Recent form: over 4.5 in 3 of his last 5 and 4 of his last 9 games (average 4.8).",
-      "Matchup: North Carolina Tar Heels allow 69.4 points per game to opponents, rank 533 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.1 per game this season and 28.0 over his last 5.",
+      "Recent form: over 4.5 in 3 of his last 5 and 4 of his last 10 games (average 4.5).",
+      "Matchup: North Carolina Tar Heels allow 70.6 points per game to opponents, rank 503 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -3% per bet at 1.82."
      ]
     },
@@ -1981,12 +2113,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 296,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 293,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 5.0,
+       "min": 32.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2044,9 +2182,9 @@
      ],
      "reasons": [
       "The model expects 4.7 rebounds against a line of 5.5 (-0.8).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 27.1 per game this season and 29.2 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 9 games (average 5.0).",
-      "Matchup: North Carolina Tar Heels allow 35.2 rebounds per game to opponents, rank 296 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.6 per game this season and 30.4 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 10 games (average 5.0).",
+      "Matchup: North Carolina Tar Heels allow 35.4 rebounds per game to opponents, rank 293 of 653 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 59%. Gap +2 points, expected return -4% per bet at 1.62."
      ]
     },
@@ -2074,10 +2212,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 454,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 432,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 31.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2135,9 +2279,9 @@
      ],
      "reasons": [
       "The model expects 25.1 points + rebounds + assists against a line of 22.5 (+2.6).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: over 22.5 in 4 of his last 5 and 7 of his last 9 games (average 25.8).",
-      "Matchup: North Carolina Tar Heels allow 117.1 points + rebounds + assists per game to opponents, rank 454 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: over 22.5 in 4 of his last 5 and 8 of his last 10 games (average 26.3).",
+      "Matchup: North Carolina Tar Heels allow 118.8 points + rebounds + assists per game to opponents, rank 432 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -5% per bet at 1.90."
      ]
     },
@@ -2166,9 +2310,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 575,
+     "n_l10": 9,
+     "opp_rank": 533,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 2.0,
+       "min": 32.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -2220,10 +2370,10 @@
      ],
      "reasons": [
       "The model expects 3.5 rebounds against a line of 2.5 (+1.0).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.0 per game this season and 29.4 over his last 5.",
-      "Recent form: over 2.5 in 1 of his last 5 and 3 of his last 8 games (average 2.2).",
-      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.6 for the season.",
-      "Matchup: Butler Bulldogs allow 28.7 rebounds per game to opponents, rank 575 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.6 per game this season and 29.6 over his last 5.",
+      "Recent form: over 2.5 in 1 of his last 5 and 3 of his last 9 games (average 2.2).",
+      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.5 for the season.",
+      "Matchup: Butler Bulldogs allow 29.5 rebounds per game to opponents, rank 533 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.87."
      ]
     },
@@ -2251,10 +2401,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 529,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 503,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 29.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2312,9 +2468,9 @@
      ],
      "reasons": [
       "The model expects 21.2 points + assists against a line of 18.5 (+2.8).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: over 18.5 in 4 of his last 5 and 7 of his last 9 games (average 22.4).",
-      "Matchup: North Carolina Tar Heels allow 81.9 points + assists per game to opponents, rank 529 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: over 18.5 in 4 of his last 5 and 8 of his last 10 games (average 23.1).",
+      "Matchup: North Carolina Tar Heels allow 83.3 points + assists per game to opponents, rank 503 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.85."
      ]
     },
@@ -2342,10 +2498,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 359,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 347,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 9.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2403,10 +2565,9 @@
      ],
      "reasons": [
       "The model expects 9.5 rebounds + assists against a line of 8.5 (+1.0).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 23.7 per game this season and 26.4 over his last 5.",
-      "Recent form: over 8.5 in 4 of his last 5 and 4 of his last 9 games (average 9.0).",
-      "Per-minute production is up lately: 13.0 per 30 minutes over the last 5 games, against 11.2 for the season.",
-      "Matchup: North Carolina Tar Heels allow 47.8 rebounds + assists per game to opponents, rank 359 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.1 per game this season and 28.0 over his last 5.",
+      "Recent form: over 8.5 in 4 of his last 5 and 5 of his last 10 games (average 9.0).",
+      "Matchup: North Carolina Tar Heels allow 48.2 rebounds + assists per game to opponents, rank 347 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.90."
      ]
     },
@@ -2435,9 +2596,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 439,
+     "n_l10": 9,
+     "opp_rank": 484,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "BTLR",
+       "value": 1.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "ARK",
@@ -2489,10 +2656,10 @@
      ],
      "reasons": [
       "The model expects 4.2 assists against a line of 3.5 (+0.7).",
-      "Expected minutes: about 31 (normal range 23\u201335), against 27.6 per game this season and 28.4 over his last 5.",
-      "Recent form: over 3.5 in 2 of his last 5 and 2 of his last 8 games (average 2.6).",
-      "Per-minute production is up lately: 3.4 per 30 minutes over the last 5 games, against 2.8 for the season.",
-      "Matchup: Butler Bulldogs allow 13.1 assists per game to opponents, rank 439 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201335), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: over 3.5 in 2 of his last 5 and 2 of his last 9 games (average 2.4).",
+      "Per-minute production is up lately: 3.4 per 30 minutes over the last 5 games, against 2.6 for the season.",
+      "Matchup: Butler Bulldogs allow 12.7 assists per game to opponents, rank 484 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
      ]
     },
@@ -2520,10 +2687,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 533,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 503,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 23.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2581,9 +2754,9 @@
      ],
      "reasons": [
       "The model expects 17.2 points against a line of 15.5 (+1.7).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: over 15.5 in 3 of his last 5 and 6 of his last 9 games (average 18.0).",
-      "Matchup: North Carolina Tar Heels allow 69.4 points per game to opponents, rank 533 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: over 15.5 in 3 of his last 5 and 7 of his last 10 games (average 18.5).",
+      "Matchup: North Carolina Tar Heels allow 70.6 points per game to opponents, rank 503 of 653 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +1 points, expected return -6% per bet at 1.95."
      ]
     },
@@ -2612,9 +2785,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 269,
+     "n_l10": 10,
+     "opp_rank": 268,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 3.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2672,10 +2851,10 @@
      ],
      "reasons": [
       "The model expects 1.6 threes against a line of 1.5 (+0.1).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.9).",
-      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.0 for the season.",
-      "Matchup: North Carolina Tar Heels allow 8.8 threes per game to opponents, rank 269 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 10 games (average 2.0).",
+      "Per-minute production is down lately: 1.3 per 30 minutes over the last 5 games, against 2.0 for the season.",
+      "Matchup: North Carolina Tar Heels allow 8.8 threes per game to opponents, rank 268 of 653 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 57%. Gap +1 points, expected return -6% per bet at 1.65."
      ]
     },
@@ -2701,12 +2880,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 296,
+     "n_l10": 10,
+     "opp_rank": 293,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 2.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2764,9 +2949,9 @@
      ],
      "reasons": [
       "The model expects 3.9 rebounds against a line of 3.5 (+0.4).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 4 of his last 9 games (average 3.3).",
-      "Matchup: North Carolina Tar Heels allow 35.2 rebounds per game to opponents, rank 296 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: over 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.2).",
+      "Matchup: North Carolina Tar Heels allow 35.4 rebounds per game to opponents, rank 293 of 653 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.95."
      ]
     },
@@ -2792,12 +2977,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 529,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 503,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 4.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2855,9 +3046,9 @@
      ],
      "reasons": [
       "The model expects 8.9 points + assists against a line of 5.5 (+3.4).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 23.7 per game this season and 26.4 over his last 5.",
-      "Recent form: under 5.5 in 1 of his last 5 and 4 of his last 9 games (average 6.2).",
-      "Matchup: North Carolina Tar Heels allow 81.9 points + assists per game to opponents, rank 529 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.1 per game this season and 28.0 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 6.0).",
+      "Matchup: North Carolina Tar Heels allow 83.3 points + assists per game to opponents, rank 503 of 653 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 47%. Gap +0 points, expected return -8% per bet at 1.95."
      ]
     },
@@ -2885,10 +3076,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 437,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 416,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "UNC",
+       "value": 25.0,
+       "min": 36.0
+      },
       {
        "date": "03 Dec",
        "opp": "PRES",
@@ -2946,14 +3143,14 @@
      ],
      "reasons": [
       "The model expects 21.1 points + rebounds against a line of 18.5 (+2.6).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.6 per game this season and 32.2 over his last 5.",
-      "Recent form: over 18.5 in 4 of his last 5 and 6 of his last 9 games (average 21.3).",
-      "Matchup: North Carolina Tar Heels allow 104.6 points + rebounds per game to opponents, rank 437 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 32.0 per game this season and 34.0 over his last 5.",
+      "Recent form: over 18.5 in 4 of his last 5 and 7 of his last 10 games (average 21.7).",
+      "Matchup: North Carolina Tar Heels allow 106.0 points + rebounds per game to opponents, rank 416 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +0 points, expected return -8% per bet at 1.82."
      ]
     }
    ],
-   "n_teams": 650
+   "n_teams": 653
   },
   {
    "id": "aub-eku",
@@ -2990,12 +3187,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 504,
+     "n_l10": 9,
+     "opp_rank": 464,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 5.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3047,9 +3250,10 @@
      ],
      "reasons": [
       "The model expects 2.4 threes against a line of 2.5 (-0.1).",
-      "Expected minutes: about 24 (normal range 15\u201333), against 23.8 per game this season and 24.4 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 3 of his last 8 games (average 2.4).",
-      "Matchup: Eastern Kentucky Colonels allow 6.9 threes per game to opponents, rank 504 of 650 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201333), against 23.3 per game this season and 22.6 over his last 5.",
+      "Recent form: under 2.5 in 1 of his last 5 and 3 of his last 9 games (average 2.7).",
+      "Per-minute production is up lately: 4.1 per 30 minutes over the last 5 games, against 3.4 for the season.",
+      "Matchup: Eastern Kentucky Colonels allow 7.2 threes per game to opponents, rank 464 of 653 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 51%. Gap +11 points, expected return +18% per bet at 2.30."
      ]
     },
@@ -3075,12 +3279,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 432,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 393,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 5.0,
+       "min": 15.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3132,9 +3342,9 @@
      ],
      "reasons": [
       "The model expects 16.5 points against a line of 18.5 (-2.0).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 24.8 per game this season and 25.4 over his last 5.",
-      "Recent form: under 18.5 in 3 of his last 5 and 5 of his last 8 games (average 16.8).",
-      "Matchup: Eastern Kentucky Colonels allow 73.1 points per game to opponents, rank 432 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 20\u201334), against 23.7 per game this season and 22.4 over his last 5.",
+      "Recent form: under 18.5 in 4 of his last 5 and 6 of his last 9 games (average 15.4).",
+      "Matchup: Eastern Kentucky Colonels allow 75.1 points per game to opponents, rank 393 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +2% per bet at 1.82."
      ]
     },
@@ -3162,10 +3372,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 8,
+     "hit_l10": 8,
+     "n_l10": 9,
      "opp_rank": 338,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 2.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3217,9 +3433,10 @@
      ],
      "reasons": [
       "The model expects 2.5 rebounds against a line of 2.5 (+0.0).",
-      "Expected minutes: about 25 (normal range 16\u201332), against 20.8 per game this season and 19.0 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 7 of his last 8 games (average 1.5).",
-      "Matchup: Eastern Kentucky Colonels allow 33.6 rebounds per game to opponents, rank 338 of 650 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201332), against 20.7 per game this season and 19.6 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 8 of his last 9 games (average 1.6).",
+      "Per-minute production is up lately: 2.5 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: Eastern Kentucky Colonels allow 33.7 rebounds per game to opponents, rank 338 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.93."
      ]
     },
@@ -3245,12 +3462,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 405,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 371,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 9.0,
+       "min": 15.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3302,9 +3525,9 @@
      ],
      "reasons": [
       "The model expects 19.5 points + rebounds against a line of 21.5 (-2.0).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 24.8 per game this season and 25.4 over his last 5.",
-      "Recent form: under 21.5 in 2 of his last 5 and 4 of his last 8 games (average 19.1).",
-      "Matchup: Eastern Kentucky Colonels allow 106.7 points + rebounds per game to opponents, rank 405 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 20\u201334), against 23.7 per game this season and 22.4 over his last 5.",
+      "Recent form: under 21.5 in 3 of his last 5 and 5 of his last 9 games (average 18.0).",
+      "Matchup: Eastern Kentucky Colonels allow 108.8 points + rebounds per game to opponents, rank 371 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -2% per bet at 1.78."
      ]
     },
@@ -3330,12 +3553,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 432,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 393,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 18.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3387,9 +3616,9 @@
      ],
      "reasons": [
       "The model expects 10.4 points against a line of 6.5 (+3.9).",
-      "Expected minutes: about 24 (normal range 15\u201333), against 23.8 per game this season and 24.4 over his last 5.",
-      "Recent form: over 6.5 in 3 of his last 5 and 5 of his last 8 games (average 7.9).",
-      "Matchup: Eastern Kentucky Colonels allow 73.1 points per game to opponents, rank 432 of 650 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201333), against 23.3 per game this season and 22.6 over his last 5.",
+      "Recent form: over 6.5 in 4 of his last 5 and 6 of his last 9 games (average 9.0).",
+      "Matchup: Eastern Kentucky Colonels allow 75.1 points per game to opponents, rank 393 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -3% per bet at 1.83."
      ]
     },
@@ -3415,12 +3644,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
+     "n_l10": 9,
      "opp_rank": 338,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 1.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3472,9 +3707,9 @@
      ],
      "reasons": [
       "The model expects 2.8 rebounds against a line of 2.5 (+0.3).",
-      "Expected minutes: about 24 (normal range 15\u201333), against 23.8 per game this season and 24.4 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 5 of his last 8 games (average 2.8).",
-      "Matchup: Eastern Kentucky Colonels allow 33.6 rebounds per game to opponents, rank 338 of 650 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201333), against 23.3 per game this season and 22.6 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 5 of his last 9 games (average 2.6).",
+      "Matchup: Eastern Kentucky Colonels allow 33.7 rebounds per game to opponents, rank 338 of 653 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 45%. Gap +2 points, expected return -2% per bet at 2.18."
      ]
     },
@@ -3500,12 +3735,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
+     "hit_l10": 5,
+     "n_l10": 9,
      "opp_rank": 338,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 4.0,
+       "min": 15.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3557,10 +3798,10 @@
      ],
      "reasons": [
       "The model expects 3.0 rebounds against a line of 2.5 (+0.5).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 24.8 per game this season and 25.4 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 4 of his last 8 games (average 2.4).",
-      "Per-minute production is up lately: 3.5 per 30 minutes over the last 5 games, against 3.0 for the season.",
-      "Matchup: Eastern Kentucky Colonels allow 33.6 rebounds per game to opponents, rank 338 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 20\u201334), against 23.7 per game this season and 22.4 over his last 5.",
+      "Recent form: over 2.5 in 4 of his last 5 and 5 of his last 9 games (average 2.6).",
+      "Per-minute production is up lately: 4.7 per 30 minutes over the last 5 games, against 3.5 for the season.",
+      "Matchup: Eastern Kentucky Colonels allow 33.7 rebounds per game to opponents, rank 338 of 653 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -5% per bet at 2.02."
      ]
     },
@@ -3586,12 +3827,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 432,
+     "n_l10": 9,
+     "opp_rank": 393,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 11.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3643,9 +3890,10 @@
      ],
      "reasons": [
       "The model expects 12.2 points against a line of 10.5 (+1.7).",
-      "Expected minutes: about 25 (normal range 16\u201332), against 20.8 per game this season and 19.0 over his last 5.",
-      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 8 games (average 8.0).",
-      "Matchup: Eastern Kentucky Colonels allow 73.1 points per game to opponents, rank 432 of 650 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201332), against 20.7 per game this season and 19.6 over his last 5.",
+      "Recent form: under 10.5 in 1 of his last 5 and 4 of his last 9 games (average 8.3).",
+      "Per-minute production is up lately: 13.1 per 30 minutes over the last 5 games, against 11.2 for the season.",
+      "Matchup: Eastern Kentucky Colonels allow 75.1 points per game to opponents, rank 393 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +1 points, expected return -5% per bet at 1.88."
      ]
     },
@@ -3671,12 +3919,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 405,
+     "n_l10": 9,
+     "opp_rank": 371,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 19.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3728,9 +3982,9 @@
      ],
      "reasons": [
       "The model expects 13.2 points + rebounds against a line of 10.5 (+2.7).",
-      "Expected minutes: about 24 (normal range 15\u201333), against 23.8 per game this season and 24.4 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 4 of his last 8 games (average 10.6).",
-      "Matchup: Eastern Kentucky Colonels allow 106.7 points + rebounds per game to opponents, rank 405 of 650 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201333), against 23.3 per game this season and 22.6 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 9 games (average 11.6).",
+      "Matchup: Eastern Kentucky Colonels allow 108.8 points + rebounds per game to opponents, rank 371 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -7% per bet at 1.91."
      ]
     },
@@ -3758,10 +4012,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 504,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 464,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 0.0,
+       "min": 15.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3813,10 +4073,10 @@
      ],
      "reasons": [
       "The model expects 1.8 threes against a line of 1.5 (+0.3).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 24.8 per game this season and 25.4 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 8 games (average 1.4).",
-      "Per-minute production is down lately: 1.4 per 30 minutes over the last 5 games, against 1.6 for the season.",
-      "Matchup: Eastern Kentucky Colonels allow 6.9 threes per game to opponents, rank 504 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 20\u201334), against 23.7 per game this season and 22.4 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.2).",
+      "Per-minute production is down lately: 1.2 per 30 minutes over the last 5 games, against 1.5 for the season.",
+      "Matchup: Eastern Kentucky Colonels allow 7.2 threes per game to opponents, rank 464 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.83."
      ]
     },
@@ -3845,9 +4105,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 504,
+     "n_l10": 9,
+     "opp_rank": 464,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 1.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3899,10 +4165,10 @@
      ],
      "reasons": [
       "The model expects 2.1 threes against a line of 1.5 (+0.6).",
-      "Expected minutes: about 25 (normal range 16\u201332), against 20.8 per game this season and 19.0 over his last 5.",
-      "Recent form: over 1.5 in 1 of his last 5 and 2 of his last 8 games (average 1.2).",
-      "Per-minute production is down lately: 1.0 per 30 minutes over the last 5 games, against 1.6 for the season.",
-      "Matchup: Eastern Kentucky Colonels allow 6.9 threes per game to opponents, rank 504 of 650 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201332), against 20.7 per game this season and 19.6 over his last 5.",
+      "Recent form: over 1.5 in 1 of his last 5 and 2 of his last 9 games (average 1.2).",
+      "Per-minute production is down lately: 1.3 per 30 minutes over the last 5 games, against 1.6 for the season.",
+      "Matchup: Eastern Kentucky Colonels allow 7.2 threes per game to opponents, rank 464 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
@@ -3930,10 +4196,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 405,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 371,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "EKU",
+       "value": 13.0,
+       "min": 20.0
+      },
       {
        "date": "02 Dec",
        "opp": "CLEM",
@@ -3985,14 +4257,15 @@
      ],
      "reasons": [
       "The model expects 14.7 points + rebounds against a line of 13.5 (+1.2).",
-      "Expected minutes: about 25 (normal range 16\u201332), against 20.8 per game this season and 19.0 over his last 5.",
-      "Recent form: under 13.5 in 4 of his last 5 and 6 of his last 8 games (average 9.5).",
-      "Matchup: Eastern Kentucky Colonels allow 106.7 points + rebounds per game to opponents, rank 405 of 650 (about average).",
+      "Expected minutes: about 25 (normal range 16\u201332), against 20.7 per game this season and 19.6 over his last 5.",
+      "Recent form: under 13.5 in 4 of his last 5 and 7 of his last 9 games (average 9.9).",
+      "Per-minute production is up lately: 15.6 per 30 minutes over the last 5 games, against 13.3 for the season.",
+      "Matchup: Eastern Kentucky Colonels allow 108.8 points + rebounds per game to opponents, rank 371 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.78."
      ]
     }
    ],
-   "n_teams": 650
+   "n_teams": 653
   },
   {
    "id": "miz-ku",
@@ -4029,12 +4302,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 624,
+     "n_l10": 10,
+     "opp_rank": 587,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "MIZ",
+       "value": 14.0,
+       "min": 28.0
+      },
       {
        "date": "02 Dec",
        "opp": "UNI",
@@ -4092,10 +4371,9 @@
      ],
      "reasons": [
       "The model expects 13.3 points against a line of 13.5 (-0.2).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 27.6 per game this season and 29.2 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 9 games (average 11.7).",
-      "Per-minute production is down lately: 10.8 per 30 minutes over the last 5 games, against 13.0 for the season.",
-      "Matchup: Missouri Tigers allow 63.2 points per game to opponents, rank 624 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 27.6 per game this season and 28.2 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 10 games (average 11.9).",
+      "Matchup: Missouri Tigers allow 66.6 points per game to opponents, rank 587 of 653 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +4% per bet at 1.98."
      ]
     },
@@ -4123,10 +4401,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 575,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 582,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "KU",
+       "value": 17.0,
+       "min": 31.0
+      },
       {
        "date": "02 Dec",
        "opp": "PITT",
@@ -4184,9 +4468,9 @@
      ],
      "reasons": [
       "The model expects 19.0 points against a line of 19.5 (-0.5).",
-      "Expected minutes: about 33 (normal range 25\u201338), against 31.0 per game this season and 30.6 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 4 of his last 9 games (average 21.2).",
-      "Matchup: Kansas Jayhawks allow 67.1 points per game to opponents, rank 575 of 650 (about average).",
+      "Expected minutes: about 33 (normal range 25\u201338), against 31.0 per game this season and 31.2 over his last 5.",
+      "Recent form: under 19.5 in 2 of his last 5 and 5 of his last 10 games (average 20.8).",
+      "Matchup: Kansas Jayhawks allow 66.8 points per game to opponents, rank 582 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.90."
      ]
     },
@@ -4212,12 +4496,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 550,
+     "n_l10": 10,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "KU",
+       "value": 16.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "PITT",
@@ -4275,9 +4565,9 @@
      ],
      "reasons": [
       "The model expects 20.9 points + rebounds against a line of 18.5 (+2.4).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 27.1 per game this season and 26.4 over his last 5.",
-      "Recent form: over 18.5 in 4 of his last 5 and 6 of his last 9 games (average 21.6).",
-      "Matchup: Kansas Jayhawks allow 98.0 points + rebounds per game to opponents, rank 550 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.0 per game this season and 26.6 over his last 5.",
+      "Recent form: over 18.5 in 3 of his last 5 and 6 of his last 10 games (average 21.0).",
+      "Matchup: Kansas Jayhawks allow 97.8 points + rebounds per game to opponents, rank 553 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +1 points, expected return -7% per bet at 1.85."
      ]
     },
@@ -4305,10 +4595,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 455,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 443,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "KU",
+       "value": 10.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "PITT",
@@ -4366,9 +4662,9 @@
      ],
      "reasons": [
       "The model expects 7.5 rebounds against a line of 6.5 (+1.0).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 27.1 per game this season and 26.4 over his last 5.",
-      "Recent form: over 6.5 in 1 of his last 5 and 4 of his last 9 games (average 6.8).",
-      "Matchup: Kansas Jayhawks allow 30.9 rebounds per game to opponents, rank 455 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.0 per game this season and 26.6 over his last 5.",
+      "Recent form: over 6.5 in 1 of his last 5 and 5 of his last 10 games (average 7.1).",
+      "Matchup: Kansas Jayhawks allow 31.0 rebounds per game to opponents, rank 443 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
@@ -4394,12 +4690,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 575,
+     "n_l10": 10,
+     "opp_rank": 582,
      "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "KU",
+       "value": 6.0,
+       "min": 26.0
+      },
       {
        "date": "02 Dec",
        "opp": "PITT",
@@ -4457,15 +4759,14 @@
      ],
      "reasons": [
       "The model expects 13.4 points against a line of 11.5 (+1.9).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 27.1 per game this season and 26.4 over his last 5.",
-      "Recent form: over 11.5 in 4 of his last 5 and 5 of his last 9 games (average 14.8).",
-      "Per-minute production is up lately: 19.2 per 30 minutes over the last 5 games, against 16.1 for the season.",
-      "Matchup: Kansas Jayhawks allow 67.1 points per game to opponents, rank 575 of 650 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.0 per game this season and 26.6 over his last 5.",
+      "Recent form: over 11.5 in 3 of his last 5 and 5 of his last 10 games (average 13.9).",
+      "Matchup: Kansas Jayhawks allow 66.8 points per game to opponents, rank 582 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -7% per bet at 1.91."
      ]
     }
    ],
-   "n_teams": 650
+   "n_teams": 653
   },
   {
    "id": "tenn-ncsu",
@@ -4504,10 +4805,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 9,
-     "opp_rank": 624,
+     "hit_l10": 9,
+     "n_l10": 10,
+     "opp_rank": 620,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 2.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -4565,9 +4872,9 @@
      ],
      "reasons": [
       "The model expects 3.2 rebounds + assists against a line of 3.5 (-0.3).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 8 of his last 9 games (average 2.6).",
-      "Matchup: NC State Wolfpack allow 38.0 rebounds + assists per game to opponents, rank 624 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 9 of his last 10 games (average 2.5).",
+      "Matchup: NC State Wolfpack allow 38.4 rebounds + assists per game to opponents, rank 620 of 653 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 52%. Gap +10 points, expected return +15% per bet at 2.22."
      ]
     },
@@ -4593,12 +4900,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 615,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 599,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 23.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -4656,9 +4969,9 @@
      ],
      "reasons": [
       "The model expects 19.3 points + rebounds + assists against a line of 23.5 (-4.2).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 23.5 in 1 of his last 5 and 3 of his last 9 games (average 26.7).",
-      "Matchup: Tennessee Volunteers allow 104.8 points + rebounds + assists per game to opponents, rank 615 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 23.5 in 2 of his last 5 and 4 of his last 10 games (average 26.3).",
+      "Matchup: Tennessee Volunteers allow 106.6 points + rebounds + assists per game to opponents, rank 599 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +10 points, expected return +10% per bet at 1.91."
      ]
     },
@@ -4687,9 +5000,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 627,
+     "n_l10": 10,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 19.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -4747,9 +5066,9 @@
      ],
      "reasons": [
       "The model expects 14.0 points against a line of 18.5 (-4.5).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 18.5 in 1 of his last 5 and 5 of his last 9 games (average 18.8).",
-      "Matchup: Tennessee Volunteers allow 63.1 points per game to opponents, rank 627 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 5 of his last 10 games (average 18.8).",
+      "Matchup: Tennessee Volunteers allow 64.7 points per game to opponents, rank 613 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 61%. Gap +9 points, expected return +8% per bet at 1.78."
      ]
     },
@@ -4777,10 +5096,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 575,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 557,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 0.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -4838,9 +5163,9 @@
      ],
      "reasons": [
       "The model expects 1.5 assists against a line of 1.5 (+0.0).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 7 of his last 9 games (average 1.3).",
-      "Matchup: NC State Wolfpack allow 11.2 assists per game to opponents, rank 575 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 8 of his last 10 games (average 1.2).",
+      "Matchup: NC State Wolfpack allow 11.6 assists per game to opponents, rank 557 of 653 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 51%. Gap +8 points, expected return +10% per bet at 2.15."
      ]
     },
@@ -4869,9 +5194,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 632,
+     "n_l10": 10,
+     "opp_rank": 618,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 22.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -4929,10 +5260,9 @@
      ],
      "reasons": [
       "The model expects 15.2 points + assists against a line of 19.5 (-4.2).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 19.5 in 1 of his last 5 and 5 of his last 9 games (average 21.1).",
-      "Per-minute production is up lately: 22.6 per 30 minutes over the last 5 games, against 19.2 for the season.",
-      "Matchup: Tennessee Volunteers allow 73.0 points + assists per game to opponents, rank 632 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 19.5 in 1 of his last 5 and 5 of his last 10 games (average 21.2).",
+      "Matchup: Tennessee Volunteers allow 75.4 points + assists per game to opponents, rank 618 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 60%. Gap +8 points, expected return +6% per bet at 1.78."
      ]
     },
@@ -4958,12 +5288,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 593,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 585,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 20.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -5021,9 +5357,9 @@
      ],
      "reasons": [
       "The model expects 18.0 points + rebounds against a line of 22.5 (-4.5).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 22.5 in 1 of his last 5 and 3 of his last 9 games (average 24.3).",
-      "Matchup: Tennessee Volunteers allow 94.9 points + rebounds per game to opponents, rank 593 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 22.5 in 2 of his last 5 and 4 of his last 10 games (average 23.9).",
+      "Matchup: Tennessee Volunteers allow 95.9 points + rebounds per game to opponents, rank 585 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 59%. Gap +7 points, expected return +5% per bet at 1.78."
      ]
     },
@@ -5052,9 +5388,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 507,
+     "n_l10": 10,
+     "opp_rank": 403,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 5.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -5112,9 +5454,9 @@
      ],
      "reasons": [
       "The model expects 3.1 threes against a line of 3.5 (-0.4).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 9 games (average 3.9).",
-      "Matchup: Tennessee Volunteers allow 6.9 threes per game to opponents, rank 507 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 4.0).",
+      "Matchup: Tennessee Volunteers allow 7.6 threes per game to opponents, rank 403 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.85."
      ]
     },
@@ -5140,12 +5482,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 1,
-     "n_l10": 9,
-     "opp_rank": 414,
+     "hit_l10": 2,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 1.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -5203,10 +5551,10 @@
      ],
      "reasons": [
       "The model expects 4.0 rebounds against a line of 3.5 (+0.5).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 3.5 in 1 of his last 5 and 1 of his last 9 games (average 5.6).",
-      "Per-minute production is down lately: 3.4 per 30 minutes over the last 5 games, against 5.4 for the season.",
-      "Matchup: Tennessee Volunteers allow 31.8 rebounds per game to opponents, rank 414 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 2 of his last 10 games (average 5.1).",
+      "Per-minute production is down lately: 2.7 per 30 minutes over the last 5 games, against 4.9 for the season.",
+      "Matchup: Tennessee Volunteers allow 31.2 rebounds per game to opponents, rank 440 of 653 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 48%. Gap +6 points, expected return +4% per bet at 2.15."
      ]
     },
@@ -5235,9 +5583,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 635,
+     "n_l10": 10,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 3.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -5295,10 +5649,9 @@
      ],
      "reasons": [
       "The model expects 1.3 assists against a line of 1.5 (-0.2).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 9 games (average 2.3).",
-      "Per-minute production is up lately: 3.0 per 30 minutes over the last 5 games, against 2.1 for the season.",
-      "Matchup: Tennessee Volunteers allow 9.9 assists per game to opponents, rank 635 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 10 games (average 2.4).",
+      "Matchup: Tennessee Volunteers allow 10.7 assists per game to opponents, rank 613 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +2% per bet at 1.78."
      ]
     },
@@ -5327,9 +5680,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 612,
+     "n_l10": 10,
+     "opp_rank": 616,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 14.0,
+       "min": 33.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -5387,9 +5746,9 @@
      ],
      "reasons": [
       "The model expects 8.7 rebounds against a line of 10.5 (-1.8).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 3 of his last 9 games (average 9.8).",
-      "Matchup: NC State Wolfpack allow 26.8 rebounds per game to opponents, rank 612 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 28.0 per game this season and 32.2 over his last 5.",
+      "Recent form: under 10.5 in 1 of his last 5 and 3 of his last 10 games (average 10.2).",
+      "Matchup: NC State Wolfpack allow 26.8 rebounds per game to opponents, rank 616 of 653 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 59%. Gap +5 points, expected return +1% per bet at 1.72."
      ]
     },
@@ -5418,9 +5777,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 596,
+     "n_l10": 10,
+     "opp_rank": 587,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 24.0,
+       "min": 33.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -5478,9 +5843,9 @@
      ],
      "reasons": [
       "The model expects 20.2 points + rebounds against a line of 20.5 (-0.3).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 20.5 in 2 of his last 5 and 4 of his last 9 games (average 19.9).",
-      "Matchup: NC State Wolfpack allow 94.8 points + rebounds per game to opponents, rank 596 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 28.0 per game this season and 32.2 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 4 of his last 10 games (average 20.3).",
+      "Matchup: NC State Wolfpack allow 95.8 points + rebounds per game to opponents, rank 587 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +5 points, expected return +1% per bet at 1.93."
      ]
     },
@@ -5508,10 +5873,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 551,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 5.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -5569,9 +5940,9 @@
      ],
      "reasons": [
       "The model expects 11.3 points against a line of 11.5 (-0.2).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 6 of his last 9 games (average 11.9).",
-      "Matchup: NC State Wolfpack allow 68.0 points per game to opponents, rank 551 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 7 of his last 10 games (average 11.2).",
+      "Matchup: NC State Wolfpack allow 69.0 points per game to opponents, rank 537 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +4 points, expected return +1% per bet at 1.88."
      ]
     },
@@ -5599,10 +5970,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 612,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 616,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 1.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -5660,9 +6037,9 @@
      ],
      "reasons": [
       "The model expects 5.1 rebounds against a line of 5.5 (-0.4).",
-      "Expected minutes: about 28 (normal range 19\u201334), against 25.6 per game this season and 26.4 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 9 games (average 5.9).",
-      "Matchup: NC State Wolfpack allow 26.8 rebounds per game to opponents, rank 612 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201334), against 25.1 per game this season and 24.8 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 7 of his last 10 games (average 5.4).",
+      "Matchup: NC State Wolfpack allow 26.8 rebounds per game to opponents, rank 616 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -0% per bet at 1.80."
      ]
     },
@@ -5690,10 +6067,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 571,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 5.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -5751,9 +6134,9 @@
      ],
      "reasons": [
       "The model expects 12.8 points + assists against a line of 12.5 (+0.3).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 6 of his last 9 games (average 13.2).",
-      "Matchup: NC State Wolfpack allow 79.2 points + assists per game to opponents, rank 571 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 7 of his last 10 games (average 12.4).",
+      "Matchup: NC State Wolfpack allow 80.6 points + assists per game to opponents, rank 550 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.91."
      ]
     },
@@ -5779,12 +6162,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 612,
+     "n_l10": 10,
+     "opp_rank": 616,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 2.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -5842,9 +6231,10 @@
      ],
      "reasons": [
       "The model expects 1.7 rebounds against a line of 1.5 (+0.2).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.2).",
-      "Matchup: NC State Wolfpack allow 26.8 rebounds per game to opponents, rank 612 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.3).",
+      "Per-minute production is up lately: 2.2 per 30 minutes over the last 5 games, against 1.9 for the season.",
+      "Matchup: NC State Wolfpack allow 26.8 rebounds per game to opponents, rank 616 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -0% per bet at 1.93."
      ]
     },
@@ -5872,10 +6262,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 599,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 587,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 7.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -5933,9 +6329,9 @@
      ],
      "reasons": [
       "The model expects 14.5 points + rebounds + assists against a line of 14.5 (+0.0).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 14.5 in 3 of his last 5 and 6 of his last 9 games (average 14.4).",
-      "Matchup: NC State Wolfpack allow 106.0 points + rebounds + assists per game to opponents, rank 599 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 7 of his last 10 games (average 13.7).",
+      "Matchup: NC State Wolfpack allow 107.4 points + rebounds + assists per game to opponents, rank 587 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -2% per bet at 1.85."
      ]
     },
@@ -5963,10 +6359,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 593,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 585,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 20.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -6024,9 +6426,9 @@
      ],
      "reasons": [
       "The model expects 21.4 points + rebounds against a line of 20.5 (+0.9).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 29.2 per game this season and 31.8 over his last 5.",
-      "Recent form: under 20.5 in 2 of his last 5 and 3 of his last 9 games (average 24.1).",
-      "Matchup: Tennessee Volunteers allow 94.9 points + rebounds per game to opponents, rank 593 of 650 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 29.9 per game this season and 33.0 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 4 of his last 10 games (average 23.7).",
+      "Matchup: Tennessee Volunteers allow 95.9 points + rebounds per game to opponents, rank 585 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -6054,10 +6456,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 596,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 587,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 7.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -6115,9 +6523,9 @@
      ],
      "reasons": [
       "The model expects 13.0 points + rebounds against a line of 13.5 (-0.5).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 6 of his last 9 games (average 13.1).",
-      "Matchup: NC State Wolfpack allow 94.8 points + rebounds per game to opponents, rank 596 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 7 of his last 10 games (average 12.5).",
+      "Matchup: NC State Wolfpack allow 95.8 points + rebounds per game to opponents, rank 587 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +3 points, expected return -3% per bet at 1.78."
      ]
     },
@@ -6143,12 +6551,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 627,
+     "n_l10": 10,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 14.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -6206,9 +6620,9 @@
      ],
      "reasons": [
       "The model expects 13.5 points against a line of 13.5 (+0.0).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 29.2 per game this season and 31.8 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 3 of his last 9 games (average 15.6).",
-      "Matchup: Tennessee Volunteers allow 63.1 points per game to opponents, rank 627 of 650 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 29.9 per game this season and 33.0 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 3 of his last 10 games (average 15.4).",
+      "Matchup: Tennessee Volunteers allow 64.7 points per game to opponents, rank 613 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -3% per bet at 1.78."
      ]
     },
@@ -6234,12 +6648,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 9,
-     "opp_rank": 546,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 539,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 4.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -6297,9 +6717,10 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 5.5 (-0.2).",
-      "Expected minutes: about 34 (normal range 28\u201339), against 32.8 per game this season and 35.6 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 2 of his last 9 games (average 7.9).",
-      "Matchup: Tennessee Volunteers allow 41.7 rebounds + assists per game to opponents, rank 546 of 650 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201339), against 33.1 per game this season and 35.8 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 3 of his last 10 games (average 7.5).",
+      "Per-minute production is down lately: 4.8 per 30 minutes over the last 5 games, against 7.1 for the season.",
+      "Matchup: Tennessee Volunteers allow 41.9 rebounds + assists per game to opponents, rank 539 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +2 points, expected return -4% per bet at 1.75."
      ]
     },
@@ -6327,10 +6748,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 526,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 549,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 0.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -6388,9 +6815,9 @@
      ],
      "reasons": [
       "The model expects 1.7 threes against a line of 1.5 (+0.2).",
-      "Expected minutes: about 28 (normal range 19\u201334), against 25.6 per game this season and 26.4 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.2).",
-      "Matchup: NC State Wolfpack allow 6.7 threes per game to opponents, rank 526 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201334), against 25.1 per game this season and 24.8 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 7 of his last 10 games (average 1.1).",
+      "Matchup: NC State Wolfpack allow 6.5 threes per game to opponents, rank 549 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -3% per bet at 1.82."
      ]
     },
@@ -6416,12 +6843,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 551,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 8.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -6479,9 +6912,9 @@
      ],
      "reasons": [
       "The model expects 13.6 points against a line of 11.5 (+2.1).",
-      "Expected minutes: about 28 (normal range 19\u201334), against 25.6 per game this season and 26.4 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 6 of his last 9 games (average 9.4).",
-      "Matchup: NC State Wolfpack allow 68.0 points per game to opponents, rank 551 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201334), against 25.1 per game this season and 24.8 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 7 of his last 10 games (average 9.3).",
+      "Matchup: NC State Wolfpack allow 69.0 points per game to opponents, rank 537 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.93."
      ]
     },
@@ -6507,12 +6940,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 551,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 10.0,
+       "min": 33.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -6570,9 +7009,10 @@
      ],
      "reasons": [
       "The model expects 11.5 points against a line of 10.5 (+1.0).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 5 of his last 9 games (average 10.1).",
-      "Matchup: NC State Wolfpack allow 68.0 points per game to opponents, rank 551 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 28.0 per game this season and 32.2 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 6 of his last 10 games (average 10.1).",
+      "Per-minute production is down lately: 8.6 per 30 minutes over the last 5 games, against 10.2 for the season.",
+      "Matchup: NC State Wolfpack allow 69.0 points per game to opponents, rank 537 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +1 points, expected return -5% per bet at 1.85."
      ]
     },
@@ -6598,12 +7038,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 596,
+     "n_l10": 10,
+     "opp_rank": 587,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 9.0,
+       "min": 21.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -6661,9 +7107,9 @@
      ],
      "reasons": [
       "The model expects 18.7 points + rebounds against a line of 16.5 (+2.2).",
-      "Expected minutes: about 28 (normal range 19\u201334), against 25.6 per game this season and 26.4 over his last 5.",
-      "Recent form: over 16.5 in 3 of his last 5 and 4 of his last 9 games (average 15.3).",
-      "Matchup: NC State Wolfpack allow 94.8 points + rebounds per game to opponents, rank 596 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201334), against 25.1 per game this season and 24.8 over his last 5.",
+      "Recent form: over 16.5 in 2 of his last 5 and 4 of his last 10 games (average 14.7).",
+      "Matchup: NC State Wolfpack allow 95.8 points + rebounds per game to opponents, rank 587 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.90."
      ]
     },
@@ -6689,12 +7135,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 526,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 549,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "NCSU",
+       "value": 1.0,
+       "min": 16.0
+      },
       {
        "date": "02 Dec",
        "opp": "FSU",
@@ -6752,10 +7204,10 @@
      ],
      "reasons": [
       "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 23 (normal range 16\u201331), against 22.2 per game this season and 25.0 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 4 of his last 9 games (average 1.7).",
-      "Per-minute production is up lately: 2.9 per 30 minutes over the last 5 games, against 2.1 for the season.",
-      "Matchup: NC State Wolfpack allow 6.7 threes per game to opponents, rank 526 of 650 (about average).",
+      "Expected minutes: about 23 (normal range 16\u201331), against 21.6 per game this season and 24.4 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 10 games (average 1.6).",
+      "Per-minute production is up lately: 2.6 per 30 minutes over the last 5 games, against 2.1 for the season.",
+      "Matchup: NC State Wolfpack allow 6.5 threes per game to opponents, rank 549 of 653 (about average).",
       "Market: Stoiximan's odds imply 58% for this side (margin removed); the model says 59%. Gap +1 points, expected return -6% per bet at 1.60."
      ]
     },
@@ -6783,10 +7235,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 414,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "TENN",
+       "value": 6.0,
+       "min": 36.0
+      },
       {
        "date": "02 Dec",
        "opp": "SC",
@@ -6844,15 +7302,14 @@
      ],
      "reasons": [
       "The model expects 7.9 rebounds against a line of 7.5 (+0.4).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 29.2 per game this season and 31.8 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 3 of his last 9 games (average 8.6).",
-      "Per-minute production is down lately: 7.4 per 30 minutes over the last 5 games, against 8.9 for the season.",
-      "Matchup: Tennessee Volunteers allow 31.8 rebounds per game to opponents, rank 414 of 650 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 29.9 per game this season and 33.0 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 8.3).",
+      "Matchup: Tennessee Volunteers allow 31.2 rebounds per game to opponents, rank 440 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +0 points, expected return -7% per bet at 1.78."
      ]
     }
    ],
-   "n_teams": 650
+   "n_teams": 653
   },
   {
    "id": "cal-van",
@@ -6889,12 +7346,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 471,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 4.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -6952,9 +7415,9 @@
      ],
      "reasons": [
       "The model expects 4.2 rebounds against a line of 4.5 (-0.3).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: under 4.5 in 2 of his last 5 and 5 of his last 9 games (average 4.2).",
-      "Matchup: California Golden Bears allow 30.6 rebounds per game to opponents, rank 478 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 10 games (average 4.2).",
+      "Matchup: California Golden Bears allow 30.7 rebounds per game to opponents, rank 471 of 653 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 52%. Gap +9 points, expected return +12% per bet at 2.15."
      ]
     },
@@ -6980,12 +7443,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 635,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 634,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 7.0,
+       "min": 28.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -7043,9 +7512,9 @@
      ],
      "reasons": [
       "The model expects 13.4 points against a line of 17.5 (-4.1).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 26.9 per game this season and 27.8 over his last 5.",
-      "Recent form: under 17.5 in 1 of his last 5 and 3 of his last 9 games (average 17.7).",
-      "Matchup: Vanderbilt Commodores allow 61.6 points per game to opponents, rank 635 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 20\u201334), against 27.0 per game this season and 28.0 over his last 5.",
+      "Recent form: under 17.5 in 2 of his last 5 and 4 of his last 10 games (average 16.6).",
+      "Matchup: Vanderbilt Commodores allow 62.4 points per game to opponents, rank 634 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 60%. Gap +9 points, expected return +9% per bet at 1.80."
      ]
     },
@@ -7073,10 +7542,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 352,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 313,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 3.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -7134,9 +7609,9 @@
      ],
      "reasons": [
       "The model expects 2.5 assists against a line of 1.5 (+1.0).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: over 1.5 in 4 of his last 5 and 7 of his last 9 games (average 2.3).",
-      "Matchup: California Golden Bears allow 14.6 assists per game to opponents, rank 352 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: over 1.5 in 4 of his last 5 and 8 of his last 10 games (average 2.4).",
+      "Matchup: California Golden Bears allow 15.0 assists per game to opponents, rank 313 of 653 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 49%. Gap +8 points, expected return +12% per bet at 2.27."
      ]
     },
@@ -7162,12 +7637,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 352,
+     "n_l10": 10,
+     "opp_rank": 313,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 1.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -7225,9 +7706,10 @@
      ],
      "reasons": [
       "The model expects 2.2 assists against a line of 1.5 (+0.7).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 9 games (average 2.8).",
-      "Matchup: California Golden Bears allow 14.6 assists per game to opponents, rank 352 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 5 of his last 10 games (average 2.6).",
+      "Per-minute production is down lately: 2.6 per 30 minutes over the last 5 games, against 3.2 for the season.",
+      "Matchup: California Golden Bears allow 15.0 assists per game to opponents, rank 313 of 653 (about average).",
       "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 47%. Gap +8 points, expected return +10% per bet at 2.35."
      ]
     },
@@ -7253,12 +7735,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 429,
+     "n_l10": 10,
+     "opp_rank": 412,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 6.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -7316,9 +7804,10 @@
      ],
      "reasons": [
       "The model expects 5.5 rebounds + assists against a line of 5.5 (-0.0).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 9 games (average 5.7).",
-      "Matchup: California Golden Bears allow 45.1 rebounds + assists per game to opponents, rank 429 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 5 of his last 10 games (average 5.7).",
+      "Per-minute production is up lately: 8.1 per 30 minutes over the last 5 games, against 7.0 for the season.",
+      "Matchup: California Golden Bears allow 45.7 rebounds + assists per game to opponents, rank 412 of 653 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 51%. Gap +7 points, expected return +6% per bet at 2.07."
      ]
     },
@@ -7344,12 +7833,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 426,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 370,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 2.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -7407,10 +7902,10 @@
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 2.5 (-0.3).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 4 of his last 9 games (average 2.8).",
-      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.6 for the season.",
-      "Matchup: California Golden Bears allow 7.4 threes per game to opponents, rank 426 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 5 of his last 10 games (average 2.7).",
+      "Per-minute production is down lately: 2.1 per 30 minutes over the last 5 games, against 3.4 for the season.",
+      "Matchup: California Golden Bears allow 7.8 threes per game to opponents, rank 370 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +6% per bet at 1.93."
      ]
     },
@@ -7436,12 +7931,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 521,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 478,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 16.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -7499,9 +8000,9 @@
      ],
      "reasons": [
       "The model expects 18.2 points against a line of 19.5 (-1.3).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 5 of his last 9 games (average 17.9).",
-      "Matchup: California Golden Bears allow 69.8 points per game to opponents, rank 521 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 6 of his last 10 games (average 17.7).",
+      "Matchup: California Golden Bears allow 71.5 points per game to opponents, rank 478 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.91."
      ]
     },
@@ -7527,12 +8028,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 507,
+     "n_l10": 10,
+     "opp_rank": 483,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 20.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -7590,9 +8097,9 @@
      ],
      "reasons": [
       "The model expects 15.0 points + rebounds against a line of 15.5 (-0.5).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 6 of his last 9 games (average 15.8).",
-      "Matchup: California Golden Bears allow 100.3 points + rebounds per game to opponents, rank 507 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 6 of his last 10 games (average 16.2).",
+      "Matchup: California Golden Bears allow 102.2 points + rebounds per game to opponents, rank 483 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.93."
      ]
     },
@@ -7621,9 +8128,15 @@
      "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 8,
-     "n_l10": 9,
-     "opp_rank": 648,
+     "n_l10": 10,
+     "opp_rank": 649,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 6.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -7681,9 +8194,9 @@
      ],
      "reasons": [
       "The model expects 7.8 rebounds + assists against a line of 6.5 (+1.3).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: over 6.5 in 4 of his last 5 and 8 of his last 9 games (average 8.3).",
-      "Matchup: Vanderbilt Commodores allow 33.2 rebounds + assists per game to opponents, rank 648 of 650 (one of the stingiest).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: over 6.5 in 4 of his last 5 and 8 of his last 10 games (average 8.1).",
+      "Matchup: Vanderbilt Commodores allow 34.8 rebounds + assists per game to opponents, rank 649 of 653 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +2% per bet at 2.10."
      ]
     },
@@ -7709,12 +8222,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 564,
+     "n_l10": 10,
+     "opp_rank": 549,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 4.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -7772,9 +8291,10 @@
      ],
      "reasons": [
       "The model expects 0.9 threes against a line of 1.5 (-0.6).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 9 games (average 0.8).",
-      "Matchup: Vanderbilt Commodores allow 6.2 threes per game to opponents, rank 564 of 650 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 7 of his last 10 games (average 1.1).",
+      "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.4 for the season.",
+      "Matchup: Vanderbilt Commodores allow 6.5 threes per game to opponents, rank 549 of 653 (about average).",
       "Market: Stoiximan's odds imply 59% for this side (margin removed); the model says 64%. Gap +5 points, expected return +1% per bet at 1.57."
      ]
     },
@@ -7802,10 +8322,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 642,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 632,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 2.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -7863,9 +8389,9 @@
      ],
      "reasons": [
       "The model expects 4.2 assists against a line of 3.5 (+0.7).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 9 games (average 5.0).",
-      "Matchup: Vanderbilt Commodores allow 9.2 assists per game to opponents, rank 642 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 5 of his last 10 games (average 4.7).",
+      "Matchup: Vanderbilt Commodores allow 10.0 assists per game to opponents, rank 632 of 653 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 47%. Gap +5 points, expected return +3% per bet at 2.18."
      ]
     },
@@ -7894,9 +8420,15 @@
      "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 426,
+     "n_l10": 10,
+     "opp_rank": 370,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 2.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -7954,10 +8486,10 @@
      ],
      "reasons": [
       "The model expects 0.9 threes against a line of 0.5 (+0.4).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: under 0.5 in 0 of his last 5 and 3 of his last 9 games (average 1.0).",
-      "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: California Golden Bears allow 7.4 threes per game to opponents, rank 426 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: under 0.5 in 0 of his last 5 and 3 of his last 10 games (average 1.1).",
+      "Per-minute production is up lately: 1.7 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: California Golden Bears allow 7.8 threes per game to opponents, rank 370 of 653 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 46%. Gap +5 points, expected return +4% per bet at 2.25."
      ]
     },
@@ -7985,10 +8517,16 @@
      "logged": true,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 646,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 647,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 4.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -8046,10 +8584,10 @@
      ],
      "reasons": [
       "The model expects 3.6 rebounds against a line of 2.5 (+1.1).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: over 2.5 in 5 of his last 5 and 6 of his last 9 games (average 3.3).",
-      "Per-minute production is up lately: 4.6 per 30 minutes over the last 5 games, against 3.7 for the season.",
-      "Matchup: Vanderbilt Commodores allow 24.0 rebounds per game to opponents, rank 646 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: over 2.5 in 5 of his last 5 and 7 of his last 10 games (average 3.4).",
+      "Per-minute production is up lately: 4.6 per 30 minutes over the last 5 games, against 3.8 for the season.",
+      "Matchup: Vanderbilt Commodores allow 24.8 rebounds per game to opponents, rank 647 of 653 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 50%. Gap +5 points, expected return +3% per bet at 2.05."
      ]
     },
@@ -8075,12 +8613,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 352,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 313,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 6.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8138,9 +8682,9 @@
      ],
      "reasons": [
       "The model expects 4.3 assists against a line of 3.5 (+0.8).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: over 3.5 in 2 of his last 5 and 4 of his last 9 games (average 3.3).",
-      "Matchup: California Golden Bears allow 14.6 assists per game to opponents, rank 352 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: over 3.5 in 3 of his last 5 and 5 of his last 10 games (average 3.6).",
+      "Matchup: California Golden Bears allow 15.0 assists per game to opponents, rank 313 of 653 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 48%. Gap +5 points, expected return +3% per bet at 2.15."
      ]
     },
@@ -8169,9 +8713,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 507,
+     "n_l10": 10,
+     "opp_rank": 483,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 19.0,
+       "min": 26.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8229,9 +8779,10 @@
      ],
      "reasons": [
       "The model expects 12.8 points + rebounds against a line of 12.5 (+0.3).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 24.0 per game this season and 26.2 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 4 of his last 9 games (average 12.3).",
-      "Matchup: California Golden Bears allow 100.3 points + rebounds per game to opponents, rank 507 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.2 per game this season and 26.8 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 4 of his last 10 games (average 13.0).",
+      "Per-minute production is down lately: 13.1 per 30 minutes over the last 5 games, against 16.2 for the season.",
+      "Matchup: California Golden Bears allow 102.2 points + rebounds per game to opponents, rank 483 of 653 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +5 points, expected return +1% per bet at 1.98."
      ]
     },
@@ -8259,10 +8810,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 483,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 457,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 24.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8320,9 +8877,9 @@
      ],
      "reasons": [
       "The model expects 27.1 points + rebounds + assists against a line of 27.5 (-0.4).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: under 27.5 in 3 of his last 5 and 5 of his last 9 games (average 26.9).",
-      "Matchup: California Golden Bears allow 114.9 points + rebounds + assists per game to opponents, rank 483 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: under 27.5 in 3 of his last 5 and 6 of his last 10 games (average 26.6).",
+      "Matchup: California Golden Bears allow 117.2 points + rebounds + assists per game to opponents, rank 457 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +5 points, expected return +0% per bet at 1.91."
      ]
     },
@@ -8348,12 +8905,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 507,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 483,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 18.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8411,9 +8974,9 @@
      ],
      "reasons": [
       "The model expects 22.9 points + rebounds against a line of 23.5 (-0.6).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: under 23.5 in 2 of his last 5 and 5 of his last 9 games (average 23.6).",
-      "Matchup: California Golden Bears allow 100.3 points + rebounds per game to opponents, rank 507 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: under 23.5 in 3 of his last 5 and 6 of his last 10 games (average 23.0).",
+      "Matchup: California Golden Bears allow 102.2 points + rebounds per game to opponents, rank 483 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +0% per bet at 1.90."
      ]
     },
@@ -8439,12 +9002,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 635,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 634,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 12.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -8502,10 +9071,9 @@
      ],
      "reasons": [
       "The model expects 10.2 points against a line of 7.5 (+2.8).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: over 7.5 in 2 of his last 5 and 5 of his last 9 games (average 8.1).",
-      "Per-minute production is down lately: 7.3 per 30 minutes over the last 5 games, against 9.1 for the season.",
-      "Matchup: Vanderbilt Commodores allow 61.6 points per game to opponents, rank 635 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: over 7.5 in 3 of his last 5 and 6 of his last 10 games (average 8.5).",
+      "Matchup: Vanderbilt Commodores allow 62.4 points per game to opponents, rank 634 of 653 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +4 points, expected return +1% per bet at 2.00."
      ]
     },
@@ -8534,9 +9102,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 486,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 17.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8594,9 +9168,9 @@
      ],
      "reasons": [
       "The model expects 13.0 points + assists against a line of 13.5 (-0.5).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 9 games (average 14.3).",
-      "Matchup: California Golden Bears allow 84.3 points + assists per game to opponents, rank 486 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 14.6).",
+      "Matchup: California Golden Bears allow 86.5 points + assists per game to opponents, rank 440 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +4 points, expected return +0% per bet at 1.90."
      ]
     },
@@ -8622,12 +9196,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 486,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 12.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8685,9 +9265,9 @@
      ],
      "reasons": [
       "The model expects 11.2 points + assists against a line of 10.5 (+0.7).",
-      "Expected minutes: about 29 (normal range 20\u201334), against 24.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 5 of his last 9 games (average 10.8).",
-      "Matchup: California Golden Bears allow 84.3 points + assists per game to opponents, rank 486 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201334), against 25.3 per game this season and 26.6 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 5 of his last 10 games (average 10.9).",
+      "Matchup: California Golden Bears allow 86.5 points + assists per game to opponents, rank 440 of 653 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +4 points, expected return +0% per bet at 1.98."
      ]
     },
@@ -8713,12 +9293,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 507,
+     "n_l10": 10,
+     "opp_rank": 483,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 21.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8776,9 +9362,9 @@
      ],
      "reasons": [
       "The model expects 17.9 points + rebounds against a line of 17.5 (+0.4).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: under 17.5 in 4 of his last 5 and 5 of his last 9 games (average 18.2).",
-      "Matchup: California Golden Bears allow 100.3 points + rebounds per game to opponents, rank 507 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 5 of his last 10 games (average 18.5).",
+      "Matchup: California Golden Bears allow 102.2 points + rebounds per game to opponents, rank 483 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -0% per bet at 1.93."
      ]
     },
@@ -8804,12 +9390,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 521,
+     "n_l10": 10,
+     "opp_rank": 478,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 16.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -8867,9 +9459,9 @@
      ],
      "reasons": [
       "The model expects 10.8 points against a line of 11.5 (-0.7).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 5 of his last 9 games (average 11.6).",
-      "Matchup: California Golden Bears allow 69.8 points per game to opponents, rank 521 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 5 of his last 10 games (average 12.0).",
+      "Matchup: California Golden Bears allow 71.5 points per game to opponents, rank 478 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -0% per bet at 1.82."
      ]
     },
@@ -8895,12 +9487,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 648,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 647,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 16.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -8958,9 +9556,9 @@
      ],
      "reasons": [
       "The model expects 13.9 points + rebounds against a line of 10.5 (+3.4).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: over 10.5 in 3 of his last 5 and 6 of his last 9 games (average 11.4).",
-      "Matchup: Vanderbilt Commodores allow 85.6 points + rebounds per game to opponents, rank 648 of 650 (one of the stingiest).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: over 10.5 in 4 of his last 5 and 7 of his last 10 games (average 11.9).",
+      "Matchup: Vanderbilt Commodores allow 87.2 points + rebounds per game to opponents, rank 647 of 653 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 51%. Gap +4 points, expected return -1% per bet at 1.95."
      ]
     },
@@ -8986,12 +9584,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 486,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 22.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9049,9 +9653,9 @@
      ],
      "reasons": [
       "The model expects 22.5 points + assists against a line of 23.5 (-1.0).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: under 23.5 in 2 of his last 5 and 5 of his last 9 games (average 21.2).",
-      "Matchup: California Golden Bears allow 84.3 points + assists per game to opponents, rank 486 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: under 23.5 in 3 of his last 5 and 6 of his last 10 games (average 21.3).",
+      "Matchup: California Golden Bears allow 86.5 points + assists per game to opponents, rank 440 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.80."
      ]
     },
@@ -9079,10 +9683,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 471,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 2.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9140,9 +9750,9 @@
      ],
      "reasons": [
       "The model expects 6.8 rebounds against a line of 6.5 (+0.3).",
-      "Expected minutes: about 29 (normal range 20\u201334), against 24.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 6.5 in 4 of his last 5 and 6 of his last 9 games (average 6.1).",
-      "Matchup: California Golden Bears allow 30.6 rebounds per game to opponents, rank 478 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201334), against 25.3 per game this season and 26.6 over his last 5.",
+      "Recent form: under 6.5 in 4 of his last 5 and 7 of his last 10 games (average 5.7).",
+      "Matchup: California Golden Bears allow 30.7 rebounds per game to opponents, rank 471 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -0% per bet at 1.93."
      ]
     },
@@ -9168,12 +9778,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 483,
+     "n_l10": 10,
+     "opp_rank": 457,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 24.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9231,9 +9847,9 @@
      ],
      "reasons": [
       "The model expects 20.4 points + rebounds + assists against a line of 19.5 (+0.9).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: under 19.5 in 4 of his last 5 and 5 of his last 9 games (average 20.6).",
-      "Matchup: California Golden Bears allow 114.9 points + rebounds + assists per game to opponents, rank 483 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 10 games (average 20.9).",
+      "Matchup: California Golden Bears allow 117.2 points + rebounds + assists per game to opponents, rank 457 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.91."
      ]
     },
@@ -9262,9 +9878,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 483,
+     "n_l10": 10,
+     "opp_rank": 457,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 21.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9322,9 +9944,9 @@
      ],
      "reasons": [
       "The model expects 17.2 points + rebounds + assists against a line of 18.5 (-1.3).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: under 18.5 in 2 of his last 5 and 5 of his last 9 games (average 18.6).",
-      "Matchup: California Golden Bears allow 114.9 points + rebounds + assists per game to opponents, rank 483 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: under 18.5 in 2 of his last 5 and 5 of his last 10 games (average 18.8).",
+      "Matchup: California Golden Bears allow 117.2 points + rebounds + assists per game to opponents, rank 457 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +3 points, expected return -3% per bet at 1.75."
      ]
     },
@@ -9350,12 +9972,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 429,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 412,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 4.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9413,9 +10041,9 @@
      ],
      "reasons": [
       "The model expects 8.7 rebounds + assists against a line of 8.5 (+0.2).",
-      "Expected minutes: about 29 (normal range 20\u201334), against 24.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 5 and 4 of his last 9 games (average 7.9).",
-      "Matchup: California Golden Bears allow 45.1 rebounds + assists per game to opponents, rank 429 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201334), against 25.3 per game this season and 26.6 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 10 games (average 7.5).",
+      "Matchup: California Golden Bears allow 45.7 rebounds + assists per game to opponents, rank 412 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -9443,10 +10071,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 471,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 4.0,
+       "min": 26.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9504,10 +10138,10 @@
      ],
      "reasons": [
       "The model expects 4.3 rebounds against a line of 4.5 (-0.2).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 24.0 per game this season and 26.2 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 9 games (average 4.3).",
-      "Per-minute production is down lately: 4.1 per 30 minutes over the last 5 games, against 5.5 for the season.",
-      "Matchup: California Golden Bears allow 30.6 rebounds per game to opponents, rank 478 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.2 per game this season and 26.8 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 10 games (average 4.3).",
+      "Per-minute production is down lately: 4.0 per 30 minutes over the last 5 games, against 5.4 for the season.",
+      "Matchup: California Golden Bears allow 30.7 rebounds per game to opponents, rank 471 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +3 points, expected return -3% per bet at 1.78."
      ]
     },
@@ -9536,9 +10170,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 521,
+     "n_l10": 10,
+     "opp_rank": 478,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 15.0,
+       "min": 26.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9596,9 +10236,10 @@
      ],
      "reasons": [
       "The model expects 8.5 points against a line of 7.5 (+1.0).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 24.0 per game this season and 26.2 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 4 of his last 9 games (average 8.0).",
-      "Matchup: California Golden Bears allow 69.8 points per game to opponents, rank 521 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 24.2 per game this season and 26.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 4 of his last 10 games (average 8.7).",
+      "Per-minute production is down lately: 9.1 per 30 minutes over the last 5 games, against 10.8 for the season.",
+      "Matchup: California Golden Bears allow 71.5 points per game to opponents, rank 478 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -9626,10 +10267,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 471,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 2.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9687,9 +10334,9 @@
      ],
      "reasons": [
       "The model expects 4.7 rebounds against a line of 4.5 (+0.2).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: under 4.5 in 2 of his last 5 and 3 of his last 9 games (average 5.7).",
-      "Matchup: California Golden Bears allow 30.6 rebounds per game to opponents, rank 478 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: under 4.5 in 2 of his last 5 and 4 of his last 10 games (average 5.3).",
+      "Matchup: California Golden Bears allow 30.7 rebounds per game to opponents, rank 471 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.85."
      ]
     },
@@ -9718,9 +10365,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 521,
+     "n_l10": 10,
+     "opp_rank": 478,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 18.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -9778,9 +10431,10 @@
      ],
      "reasons": [
       "The model expects 14.9 points against a line of 13.5 (+1.4).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 9 games (average 14.9).",
-      "Matchup: California Golden Bears allow 69.8 points per game to opponents, rank 521 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 10 games (average 15.2).",
+      "Per-minute production is down lately: 16.0 per 30 minutes over the last 5 games, against 18.8 for the season.",
+      "Matchup: California Golden Bears allow 71.5 points per game to opponents, rank 478 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -3% per bet at 1.91."
      ]
     },
@@ -9806,12 +10460,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
+     "hit_l10": 6,
+     "n_l10": 10,
      "opp_rank": 640,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 14.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -9869,10 +10529,9 @@
      ],
      "reasons": [
       "The model expects 14.4 points + assists against a line of 11.5 (+2.9).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: over 11.5 in 2 of his last 5 and 5 of his last 9 games (average 13.1).",
-      "Per-minute production is down lately: 12.4 per 30 minutes over the last 5 games, against 14.8 for the season.",
-      "Matchup: Vanderbilt Commodores allow 70.8 points + assists per game to opponents, rank 640 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: over 11.5 in 3 of his last 5 and 6 of his last 10 games (average 13.2).",
+      "Matchup: Vanderbilt Commodores allow 72.4 points + assists per game to opponents, rank 640 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.88."
      ]
     },
@@ -9898,12 +10557,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
+     "hit_l10": 7,
+     "n_l10": 10,
      "opp_rank": 640,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 21.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -9961,9 +10626,10 @@
      ],
      "reasons": [
       "The model expects 12.6 points + assists against a line of 10.5 (+2.1).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: over 10.5 in 4 of his last 5 and 6 of his last 9 games (average 11.2).",
-      "Matchup: Vanderbilt Commodores allow 70.8 points + assists per game to opponents, rank 640 of 650 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: over 10.5 in 5 of his last 5 and 7 of his last 10 games (average 12.2).",
+      "Per-minute production is up lately: 18.5 per 30 minutes over the last 5 games, against 15.6 for the season.",
+      "Matchup: Vanderbilt Commodores allow 72.4 points + assists per game to opponents, rank 640 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.91."
      ]
     },
@@ -9992,9 +10658,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 486,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 21.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -10052,9 +10724,9 @@
      ],
      "reasons": [
       "The model expects 17.4 points + assists against a line of 15.5 (+1.9).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 9 games (average 17.2).",
-      "Matchup: California Golden Bears allow 84.3 points + assists per game to opponents, rank 486 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 10 games (average 17.6).",
+      "Matchup: California Golden Bears allow 86.5 points + assists per game to opponents, rank 440 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.91."
      ]
     },
@@ -10080,12 +10752,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 649,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 647,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 18.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -10143,9 +10821,9 @@
      ],
      "reasons": [
       "The model expects 18.1 points + rebounds + assists against a line of 14.5 (+3.6).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: over 14.5 in 2 of his last 5 and 5 of his last 9 games (average 16.4).",
-      "Matchup: Vanderbilt Commodores allow 94.8 points + rebounds + assists per game to opponents, rank 649 of 650 (one of the stingiest).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: over 14.5 in 3 of his last 5 and 6 of his last 10 games (average 16.6).",
+      "Matchup: Vanderbilt Commodores allow 97.2 points + rebounds + assists per game to opponents, rank 647 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -5% per bet at 1.90."
      ]
     },
@@ -10174,9 +10852,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 352,
+     "n_l10": 10,
+     "opp_rank": 313,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 2.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -10234,9 +10918,10 @@
      ],
      "reasons": [
       "The model expects 1.9 assists against a line of 1.5 (+0.4).",
-      "Expected minutes: about 29 (normal range 20\u201334), against 24.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.8).",
-      "Matchup: California Golden Bears allow 14.6 assists per game to opponents, rank 352 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201334), against 25.3 per game this season and 26.6 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 10 games (average 1.8).",
+      "Per-minute production is down lately: 1.6 per 30 minutes over the last 5 games, against 2.1 for the season.",
+      "Matchup: California Golden Bears allow 15.0 assists per game to opponents, rank 313 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.91."
      ]
     },
@@ -10262,12 +10947,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 635,
+     "n_l10": 10,
+     "opp_rank": 634,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 18.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -10325,9 +11016,10 @@
      ],
      "reasons": [
       "The model expects 11.5 points against a line of 9.5 (+2.0).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: under 9.5 in 1 of his last 5 and 3 of his last 9 games (average 10.1).",
-      "Matchup: Vanderbilt Commodores allow 61.6 points per game to opponents, rank 635 of 650 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: under 9.5 in 0 of his last 5 and 3 of his last 10 games (average 10.9).",
+      "Per-minute production is up lately: 16.5 per 30 minutes over the last 5 games, against 13.9 for the season.",
+      "Matchup: Vanderbilt Commodores allow 62.4 points per game to opponents, rank 634 of 653 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -4% per bet at 1.98."
      ]
     },
@@ -10353,12 +11045,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 564,
+     "n_l10": 10,
+     "opp_rank": 549,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 0.0,
+       "min": 27.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -10416,10 +11114,10 @@
      ],
      "reasons": [
       "The model expects 0.7 threes against a line of 0.5 (+0.2).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 26.4 over his last 5.",
-      "Recent form: over 0.5 in 2 of his last 5 and 3 of his last 9 games (average 0.3).",
-      "Per-minute production is up lately: 0.5 per 30 minutes over the last 5 games, against 0.4 for the season.",
-      "Matchup: Vanderbilt Commodores allow 6.2 threes per game to opponents, rank 564 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.2 per game this season and 27.8 over his last 5.",
+      "Recent form: over 0.5 in 1 of his last 5 and 3 of his last 10 games (average 0.3).",
+      "Per-minute production is down lately: 0.2 per 30 minutes over the last 5 games, against 0.3 for the season.",
+      "Matchup: Vanderbilt Commodores allow 6.5 threes per game to opponents, rank 549 of 653 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 45%. Gap +2 points, expected return -4% per bet at 2.15."
      ]
     },
@@ -10445,12 +11143,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 521,
+     "n_l10": 10,
+     "opp_rank": 478,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 10.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -10508,9 +11212,9 @@
      ],
      "reasons": [
       "The model expects 9.2 points against a line of 8.5 (+0.7).",
-      "Expected minutes: about 29 (normal range 20\u201334), against 24.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 5 and 4 of his last 9 games (average 9.0).",
-      "Matchup: California Golden Bears allow 69.8 points per game to opponents, rank 521 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201334), against 25.3 per game this season and 26.6 over his last 5.",
+      "Recent form: under 8.5 in 1 of his last 5 and 4 of his last 10 games (average 9.1).",
+      "Matchup: California Golden Bears allow 71.5 points per game to opponents, rank 478 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -5% per bet at 1.78."
      ]
     },
@@ -10536,12 +11240,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 642,
+     "n_l10": 10,
+     "opp_rank": 632,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 3.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -10599,9 +11309,10 @@
      ],
      "reasons": [
       "The model expects 1.1 assists against a line of 0.5 (+0.6).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 3 of his last 9 games (average 1.1).",
-      "Matchup: Vanderbilt Commodores allow 9.2 assists per game to opponents, rank 642 of 650 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: under 0.5 in 1 of his last 5 and 3 of his last 10 games (average 1.3).",
+      "Per-minute production is up lately: 2.0 per 30 minutes over the last 5 games, against 1.7 for the season.",
+      "Matchup: Vanderbilt Commodores allow 10.0 assists per game to opponents, rank 632 of 653 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -5% per bet at 2.10."
      ]
     },
@@ -10630,9 +11341,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 483,
+     "n_l10": 10,
+     "opp_rank": 457,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 14.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -10690,9 +11407,9 @@
      ],
      "reasons": [
       "The model expects 17.9 points + rebounds + assists against a line of 16.5 (+1.4).",
-      "Expected minutes: about 29 (normal range 20\u201334), against 24.8 per game this season and 25.2 over his last 5.",
-      "Recent form: over 16.5 in 3 of his last 5 and 4 of his last 9 games (average 16.9).",
-      "Matchup: California Golden Bears allow 114.9 points + rebounds + assists per game to opponents, rank 483 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201334), against 25.3 per game this season and 26.6 over his last 5.",
+      "Recent form: over 16.5 in 3 of his last 5 and 4 of his last 10 games (average 16.6).",
+      "Matchup: California Golden Bears allow 117.2 points + rebounds + assists per game to opponents, rank 457 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.91."
      ]
     },
@@ -10718,12 +11435,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 429,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 412,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 5.0,
+       "min": 25.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -10781,9 +11504,9 @@
      ],
      "reasons": [
       "The model expects 6.3 rebounds + assists against a line of 6.5 (-0.2).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 26.0 per game this season and 27.8 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 9 games (average 7.0).",
-      "Matchup: California Golden Bears allow 45.1 rebounds + assists per game to opponents, rank 429 of 650 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 25.9 per game this season and 28.4 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 5 of his last 10 games (average 6.8).",
+      "Matchup: California Golden Bears allow 45.7 rebounds + assists per game to opponents, rank 412 of 653 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 55%. Gap +1 points, expected return -6% per bet at 1.70."
      ]
     },
@@ -10812,9 +11535,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 648,
+     "n_l10": 10,
+     "opp_rank": 649,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 7.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -10872,9 +11601,9 @@
      ],
      "reasons": [
       "The model expects 6.1 rebounds + assists against a line of 5.5 (+0.6).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 9 games (average 6.2).",
-      "Matchup: Vanderbilt Commodores allow 33.2 rebounds + assists per game to opponents, rank 648 of 650 (one of the stingiest).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 10 games (average 6.3).",
+      "Matchup: Vanderbilt Commodores allow 34.8 rebounds + assists per game to opponents, rank 649 of 653 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.88."
      ]
     },
@@ -10902,10 +11631,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 648,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 647,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 22.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -10963,9 +11698,9 @@
      ],
      "reasons": [
       "The model expects 16.5 points + rebounds against a line of 14.5 (+2.0).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: over 14.5 in 4 of his last 5 and 6 of his last 9 games (average 15.2).",
-      "Matchup: Vanderbilt Commodores allow 85.6 points + rebounds per game to opponents, rank 648 of 650 (one of the stingiest).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: over 14.5 in 4 of his last 5 and 7 of his last 10 games (average 15.9).",
+      "Matchup: Vanderbilt Commodores allow 87.2 points + rebounds per game to opponents, rank 647 of 653 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.90."
      ]
     },
@@ -10993,10 +11728,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 429,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 412,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 8.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -11054,9 +11795,9 @@
      ],
      "reasons": [
       "The model expects 8.9 rebounds + assists against a line of 8.5 (+0.4).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 9 games (average 9.0).",
-      "Matchup: California Golden Bears allow 45.1 rebounds + assists per game to opponents, rank 429 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 6 of his last 10 games (average 8.9).",
+      "Matchup: California Golden Bears allow 45.7 rebounds + assists per game to opponents, rank 412 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.80."
      ]
     },
@@ -11084,10 +11825,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 478,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 471,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 3.0,
+       "min": 33.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -11145,9 +11892,10 @@
      ],
      "reasons": [
       "The model expects 3.0 rebounds against a line of 3.5 (-0.5).",
-      "Expected minutes: about 28 (normal range 19\u201333), against 23.8 per game this season and 23.4 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 9 games (average 3.3).",
-      "Matchup: California Golden Bears allow 30.6 rebounds per game to opponents, rank 478 of 650 (about average).",
+      "Expected minutes: about 28 (normal range 19\u201333), against 24.7 per game this season and 25.4 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 6 of his last 10 games (average 3.3).",
+      "Per-minute production is up lately: 5.0 per 30 minutes over the last 5 games, against 4.1 for the season.",
+      "Matchup: California Golden Bears allow 30.7 rebounds per game to opponents, rank 471 of 653 (about average).",
       "Market: Stoiximan's odds imply 58% for this side (margin removed); the model says 59%. Gap +1 points, expected return -6% per bet at 1.60."
      ]
     },
@@ -11176,9 +11924,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 426,
+     "n_l10": 10,
+     "opp_rank": 370,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 3.0,
+       "min": 34.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -11236,10 +11990,10 @@
      ],
      "reasons": [
       "The model expects 1.6 threes against a line of 1.5 (+0.1).",
-      "Expected minutes: about 36 (normal range 28\u201339), against 31.6 per game this season and 33.0 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 9 games (average 1.0).",
-      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.0 for the season.",
-      "Matchup: California Golden Bears allow 7.4 threes per game to opponents, rank 426 of 650 (about average).",
+      "Expected minutes: about 36 (normal range 28\u201339), against 31.8 per game this season and 33.8 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.2).",
+      "Per-minute production is up lately: 1.5 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: California Golden Bears allow 7.8 threes per game to opponents, rank 370 of 653 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 54%. Gap +1 points, expected return -6% per bet at 1.75."
      ]
     },
@@ -11267,10 +12021,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 507,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 483,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "CAL",
+       "value": 12.0,
+       "min": 30.0
+      },
       {
        "date": "03 Dec",
        "opp": "ND",
@@ -11328,9 +12088,9 @@
      ],
      "reasons": [
       "The model expects 16.0 points + rebounds against a line of 15.5 (+0.5).",
-      "Expected minutes: about 29 (normal range 20\u201334), against 24.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 6 of his last 9 games (average 15.1).",
-      "Matchup: California Golden Bears allow 100.3 points + rebounds per game to opponents, rank 507 of 650 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201334), against 25.3 per game this season and 26.6 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 7 of his last 10 games (average 14.8).",
+      "Matchup: California Golden Bears allow 102.2 points + rebounds per game to opponents, rank 483 of 653 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.78."
      ]
     },
@@ -11356,12 +12116,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 646,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 647,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 4.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -11419,9 +12185,9 @@
      ],
      "reasons": [
       "The model expects 5.0 rebounds against a line of 4.5 (+0.5).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: under 4.5 in 2 of his last 5 and 4 of his last 9 games (average 5.1).",
-      "Matchup: Vanderbilt Commodores allow 24.0 rebounds per game to opponents, rank 646 of 650 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 10 games (average 5.0).",
+      "Matchup: Vanderbilt Commodores allow 24.8 rebounds per game to opponents, rank 647 of 653 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.80."
      ]
     },
@@ -11447,12 +12213,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 649,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 647,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "VAN",
+       "value": 25.0,
+       "min": 29.0
+      },
       {
        "date": "03 Dec",
        "opp": "UTAH",
@@ -11510,14 +12282,14 @@
      ],
      "reasons": [
       "The model expects 17.6 points + rebounds + assists against a line of 15.5 (+2.1).",
-      "Expected minutes: about 26 (normal range 17\u201332), against 23.3 per game this season and 23.6 over his last 5.",
-      "Recent form: over 15.5 in 3 of his last 5 and 5 of his last 9 games (average 16.3).",
-      "Matchup: Vanderbilt Commodores allow 94.8 points + rebounds + assists per game to opponents, rank 649 of 650 (one of the stingiest).",
+      "Expected minutes: about 26 (normal range 17\u201332), against 23.9 per game this season and 24.2 over his last 5.",
+      "Recent form: over 15.5 in 4 of his last 5 and 6 of his last 10 games (average 17.2).",
+      "Matchup: Vanderbilt Commodores allow 97.2 points + rebounds + assists per game to opponents, rank 647 of 653 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +0 points, expected return -7% per bet at 1.82."
      ]
     }
    ],
-   "n_teams": 650
+   "n_teams": 653
   }
  ]
 }
