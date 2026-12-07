@@ -11,11 +11,10 @@ event_id,team,athlete_id,player,status,detail
 401937104,CHA,5061575,Kon Knueppel,OUT,Out
 401937105,CHI,2595516,Norman Powell,OUT,Out
 401937105,CHI,5095151,Caleb Wilson,OUT,Out
-401937105,BKN,5175643,Egor Demin,GTD,Day-To-Day
 401937105,BKN,3150844,Moritz Wagner,OUT,Out
 401937105,BKN,5279130,Nolan Traore,OUT,Out
-401937106,NO,4683634,Bennedict Mathurin,GTD,Day-To-Day
-401937106,NO,4997538,Karlo Matkovic,GTD,Day-To-Day
+401937106,NO,4997538,Karlo Matkovic,OUT,Out
+401937106,NO,4683634,Bennedict Mathurin,OUT,Out
 401937106,NO,4683742,Julian Reese,GTD,Day-To-Day
 401937106,GS,3134903,Gary Payton II,OUT,Out
 401937106,GS,3975,Stephen Curry,OUT,Out
