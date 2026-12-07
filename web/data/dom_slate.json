@@ -39,10 +39,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
+     "hit_l10": 6,
+     "n_l10": 9,
      "opp_rank": 9,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 2.0,
+       "min": 23.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -94,9 +100,10 @@
      ],
      "reasons": [
       "The model expects 2.7 assists against a line of 3.5 (-0.8).",
-      "Expected minutes: about 22 (normal range 14\u201328), against 22.1 per game this season and 22.4 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 8 games (average 3.2).",
-      "Matchup: Nutribullet Treviso Basket allow 20.2 assists per game to opponents, rank 9 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 14\u201328), against 22.2 per game this season and 24.6 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 6 of his last 9 games (average 3.1).",
+      "Per-minute production is down lately: 3.4 per 30 minutes over the last 5 games, against 4.4 for the season.",
+      "Matchup: Nutribullet Treviso Basket allow 20.4 assists per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 69%. Gap +21 points, expected return +31% per bet at 1.90."
      ]
     },
@@ -124,10 +131,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 14,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 11,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 17.0,
+       "min": 23.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -179,9 +192,9 @@
      ],
      "reasons": [
       "The model expects 14.4 points + assists against a line of 17.5 (-3.1).",
-      "Expected minutes: about 22 (normal range 14\u201328), against 22.1 per game this season and 22.4 over his last 5.",
-      "Recent form: under 17.5 in 1 of his last 5 and 3 of his last 8 games (average 17.2).",
-      "Matchup: Nutribullet Treviso Basket allow 110.1 points + assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 14\u201328), against 22.2 per game this season and 24.6 over his last 5.",
+      "Recent form: under 17.5 in 1 of his last 5 and 4 of his last 9 games (average 17.2).",
+      "Matchup: Nutribullet Treviso Basket allow 111.3 points + assists per game to opponents, rank 11 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 69%. Gap +20 points, expected return +29% per bet at 1.88."
      ]
     },
@@ -209,10 +222,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 6,
+     "hit_l10": 6,
+     "n_l10": 8,
+     "opp_rank": 4,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 1.0,
+       "min": 18.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -258,9 +277,9 @@
      ],
      "reasons": [
       "The model expects 2.8 rebounds against a line of 3.5 (-0.7).",
-      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 7 games (average 2.9).",
-      "Matchup: Nutribullet Treviso Basket allow 35.3 rebounds per game to opponents, rank 6 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201326), against 20.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 6 of his last 8 games (average 2.6).",
+      "Matchup: Nutribullet Treviso Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 68%. Gap +16 points, expected return +21% per bet at 1.78."
      ]
     },
@@ -286,12 +305,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 20,
+     "n_l10": 9,
+     "opp_rank": 15,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 15.0,
+       "min": 23.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -343,9 +368,9 @@
      ],
      "reasons": [
       "The model expects 11.7 points against a line of 13.5 (-1.8).",
-      "Expected minutes: about 22 (normal range 14\u201328), against 22.1 per game this season and 22.4 over his last 5.",
-      "Recent form: under 13.5 in 1 of his last 5 and 2 of his last 8 games (average 14.0).",
-      "Matchup: Nutribullet Treviso Basket allow 89.9 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 14\u201328), against 22.2 per game this season and 24.6 over his last 5.",
+      "Recent form: under 13.5 in 0 of his last 5 and 2 of his last 9 games (average 14.1).",
+      "Matchup: Nutribullet Treviso Basket allow 90.9 points per game to opponents, rank 15 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 65%. Gap +16 points, expected return +22% per bet at 1.87."
      ]
     },
@@ -371,12 +396,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 21,
+     "n_l10": 9,
+     "opp_rank": 10,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 4.0,
+       "min": 23.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -428,10 +459,10 @@
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 2.5 (-0.3).",
-      "Expected minutes: about 22 (normal range 14\u201328), against 22.1 per game this season and 22.4 over his last 5.",
-      "Recent form: under 2.5 in 1 of his last 5 and 4 of his last 8 games (average 2.8).",
-      "Per-minute production is up lately: 5.0 per 30 minutes over the last 5 games, against 3.8 for the season.",
-      "Matchup: Nutribullet Treviso Basket allow 10.2 threes per game to opponents, rank 21 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 14\u201328), against 22.2 per game this season and 24.6 over his last 5.",
+      "Recent form: under 2.5 in 0 of his last 5 and 4 of his last 9 games (average 2.9).",
+      "Per-minute production is up lately: 5.1 per 30 minutes over the last 5 games, against 4.0 for the season.",
+      "Matchup: Nutribullet Treviso Basket allow 11.1 threes per game to opponents, rank 10 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 62%. Gap +14 points, expected return +20% per bet at 1.93."
      ]
     },
@@ -460,9 +491,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 21,
+     "n_l10": 8,
+     "opp_rank": 10,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 2.0,
+       "min": 18.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -508,9 +545,9 @@
      ],
      "reasons": [
       "The model expects 1.1 threes against a line of 1.5 (-0.4).",
-      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 7 games (average 0.9).",
-      "Matchup: Nutribullet Treviso Basket allow 10.2 threes per game to opponents, rank 21 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201326), against 20.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 8 games (average 1.0).",
+      "Matchup: Nutribullet Treviso Basket allow 11.1 threes per game to opponents, rank 10 of 48 (about average).",
       "Market: Stoiximan's odds imply 62% for this side (margin removed); the model says 71%. Gap +9 points, expected return +4% per bet at 1.47."
      ]
     },
@@ -537,11 +574,17 @@
      "pick": false,
      "logged": false,
      "hit_l5": 2,
-     "n_l5": 4,
+     "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 4,
-     "opp_rank": 20,
+     "n_l10": 5,
+     "opp_rank": 15,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 9.0,
+       "min": 17.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -569,9 +612,9 @@
      ],
      "reasons": [
       "The model expects 8.9 points against a line of 8.5 (+0.4).",
-      "Expected minutes: about 18 (normal range 10\u201323), against 19.0 per game this season and 19.0 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 4 and 2 of his last 4 games (average 8.5).",
-      "Matchup: Nutribullet Treviso Basket allow 89.9 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 10\u201323), against 18.6 per game this season and 18.6 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 2 of his last 5 games (average 8.6).",
+      "Matchup: Nutribullet Treviso Basket allow 90.9 points per game to opponents, rank 15 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.82."
      ]
     },
@@ -600,9 +643,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 12,
+     "n_l10": 8,
+     "opp_rank": 10,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 15.0,
+       "min": 18.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -648,9 +697,9 @@
      ],
      "reasons": [
       "The model expects 14.4 points + rebounds against a line of 13.5 (+0.9).",
-      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 7 games (average 14.9).",
-      "Matchup: Nutribullet Treviso Basket allow 125.2 points + rebounds per game to opponents, rank 12 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201326), against 20.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 8 games (average 14.9).",
+      "Matchup: Nutribullet Treviso Basket allow 126.5 points + rebounds per game to opponents, rank 10 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +2 points, expected return -5% per bet at 1.95."
      ]
     },
@@ -678,10 +727,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 7,
-     "opp_rank": 20,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 15,
      "logs": [
+      {
+       "date": "07 Dec",
+       "opp": "LBA:Nutribullet Treviso Basket",
+       "value": 14.0,
+       "min": 18.0
+      },
       {
        "date": "22 Nov",
        "opp": "LBA:BC Roma",
@@ -727,9 +782,9 @@
      ],
      "reasons": [
       "The model expects 11.5 points against a line of 10.5 (+1.0).",
-      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
-      "Recent form: over 10.5 in 2 of his last 5 and 2 of his last 7 games (average 12.0).",
-      "Matchup: Nutribullet Treviso Basket allow 89.9 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201326), against 20.5 per game this season and 20.4 over his last 5.",
+      "Recent form: over 10.5 in 2 of his last 5 and 3 of his last 8 games (average 12.2).",
+      "Matchup: Nutribullet Treviso Basket allow 90.9 points per game to opponents, rank 15 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.85."
      ]
     }
