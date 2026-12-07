@@ -3,10 +3,11 @@ import { pct, gap, ev, mins, side, time, day } from "@/lib";
 export default function TodayView({ lg }) {
   const slate = lg.slate || {}, nba = lg.base !== "";
   const games = slate.games || [];
-  if (!games.length) return (<><h1>No games on the slate</h1><p className="lede">{nba ? `The next ${lg.name} games with Stoiximan player props appear here on game day.` : "The next EuroLeague games appear here on game-day morning, after the 10:15 run."}</p></>);
+  if (!games.length) return (<><h1>No games on the slate</h1><p className="lede">{nba ? `The next ${lg.name} games with Stoiximan player props appear here on game day.` : "The next EuroLeague games appear here on game-day morning, after the 10:07 run."}</p></>);
   const all = games.flatMap((g) => g.lines.filter((l) => l.pick).map((l) => ({ ...l, gid: g.id, game: `${g.home_name} – ${g.away_name}` })));
   const best = all.sort((a, b) => b.edge - a.edge).slice(0, 15);
   return (<>
+    {slate.all_started && <div className="note">These games have been played. This is the last {nba ? "slate" : `round (${slate.round})`}, kept for reference; its results are on the Results page. The next {lg.name} games appear here on game day.</div>}
     <h1>{day(games[0].tipoff)}</h1>
     <p className="lede">{nba ? `${lg.name}.` : `Round ${slate.round}.`} {games.length} games, {all.length} lines where the model's chance beats Stoiximan's by at least 5 points. Pick a game to see the reasoning behind each pick.</p>
     <div className="strip">

@@ -156,6 +156,12 @@ def slate():
     s["odds"] = np.where(s.side == "OVER", s.over_odds, s.under_odds)
     s["model_p"] = np.where(s.side == "OVER", s.model_P_over, 1 - s.model_P_over)
     s["book_p"] = np.where(s.side == "OVER", s.book_P_over_novig, 1 - s.book_P_over_novig)
+    # display only: the raw model is overconfident at the extremes (backtest: "98%" lines won ~56%), so the site shows the
+    # win rate the backtest saw at that confidence. Which lines are picks is unchanged (decided on the raw model).
+    cal = os.path.join(os.path.dirname(os.path.abspath(__file__)), "el_display_calibration.json")
+    if os.path.exists(cal):
+        c = json.load(open(cal))
+        s["model_p"] = np.interp(s.model_p, c["x"], c["y"])
     s["edge"] = s.model_p - s.book_p
     s["ev"] = s.model_p * s.odds - 1
     s["pick"] = s.flag.fillna("").astype(str).isin(["OVER", "UNDER"])
@@ -204,7 +210,8 @@ def slate():
                       "home_name": team_name(home), "away_name": team_name(away),
                       "tipoff": athens(x.tipoff.iloc[0]), "injuries": teams, "lines": rows, "n_teams": nteams})
     games.sort(key=lambda g: g["tipoff"] or "")
-    return {"round": rnd, "games": games}
+    started = [pd.Timestamp(g["tipoff"]) < pd.Timestamp.now(tz="UTC") for g in games if g["tipoff"]]
+    return {"round": rnd, "games": games, "all_started": bool(started) and all(started)}
 
 
 def clv_summary(l):
