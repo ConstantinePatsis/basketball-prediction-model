@@ -107,13 +107,13 @@
      "stat_label": "Pts+Ast",
      "line": 17.5,
      "side": "UNDER",
-     "odds": 1.85,
-     "over_odds": 1.82,
-     "under_odds": 1.85,
+     "odds": 1.88,
+     "over_odds": 1.8,
+     "under_odds": 1.88,
      "model_p": 0.6866,
-     "book_p": 0.4959,
-     "edge": 0.19069999999999998,
-     "ev": 0.27021000000000006,
+     "book_p": 0.4891,
+     "edge": 0.1975,
+     "ev": 0.29080799999999996,
      "tier": "Strong",
      "model_mean": 14.44,
      "expected_minutes": 21.5,
@@ -182,7 +182,86 @@
       "Expected minutes: about 22 (normal range 14\u201328), against 22.1 per game this season and 22.4 over his last 5.",
       "Recent form: under 17.5 in 1 of his last 5 and 3 of his last 8 games (average 17.2).",
       "Matchup: Nutribullet Treviso Basket allow 110.1 points + assists per game to opponents, rank 14 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 69%. Gap +19 points, expected return +27% per bet at 1.85."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 69%. Gap +20 points, expected return +29% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Wendell Moore",
+     "team": "Virtus Costa Bologna",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.9,
+     "under_odds": 1.78,
+     "model_p": 0.6772,
+     "book_p": 0.5163,
+     "edge": 0.16090000000000004,
+     "ev": 0.20541600000000004,
+     "tier": "Strong",
+     "model_mean": 2.84,
+     "expected_minutes": 20.2,
+     "min_low": 13.8,
+     "min_high": 26.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 7,
+     "opp_rank": 6,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "LBA:BC Roma",
+       "value": 1.0,
+       "min": 19.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "LBA:Dolomiti Energia Trentino",
+       "value": 1.0,
+       "min": 19.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "LBA:Tezenis Verona",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "LBA:Pallacanestro Trieste",
+       "value": 7.0,
+       "min": 21.0
+      },
+      {
+       "date": "25 Oct",
+       "opp": "LBA:Armani Olimpia Milano",
+       "value": 2.0,
+       "min": 30.0
+      },
+      {
+       "date": "18 Oct",
+       "opp": "LBA:Longobardi Scafati Basket",
+       "value": 1.0,
+       "min": 12.0
+      },
+      {
+       "date": "04 Oct",
+       "opp": "LBA:Maxima Roma",
+       "value": 5.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.8 rebounds against a line of 3.5 (-0.7).",
+      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 7 games (average 2.9).",
+      "Matchup: Nutribullet Treviso Basket allow 35.3 rebounds per game to opponents, rank 6 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 68%. Gap +16 points, expected return +21% per bet at 1.78."
      ]
     },
     {
@@ -192,13 +271,13 @@
      "stat_label": "Points",
      "line": 13.5,
      "side": "UNDER",
-     "odds": 1.88,
-     "over_odds": 1.78,
-     "under_odds": 1.88,
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
      "model_p": 0.6503,
-     "book_p": 0.48629999999999995,
-     "edge": 0.16400000000000003,
-     "ev": 0.22256399999999998,
+     "book_p": 0.49050000000000005,
+     "edge": 0.15979999999999994,
+     "ev": 0.21606100000000006,
      "tier": "Strong",
      "model_mean": 11.71,
      "expected_minutes": 21.5,
@@ -267,86 +346,7 @@
       "Expected minutes: about 22 (normal range 14\u201328), against 22.1 per game this season and 22.4 over his last 5.",
       "Recent form: under 13.5 in 1 of his last 5 and 2 of his last 8 games (average 14.0).",
       "Matchup: Nutribullet Treviso Basket allow 89.9 points per game to opponents, rank 20 of 48 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 65%. Gap +16 points, expected return +22% per bet at 1.88."
-     ]
-    },
-    {
-     "player": "Wendell Moore",
-     "team": "Virtus Costa Bologna",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.6772,
-     "book_p": 0.5245,
-     "edge": 0.15270000000000006,
-     "ev": 0.18510000000000004,
-     "tier": "Strong",
-     "model_mean": 2.84,
-     "expected_minutes": 20.2,
-     "min_low": 13.8,
-     "min_high": 26.4,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 7,
-     "opp_rank": 6,
-     "logs": [
-      {
-       "date": "22 Nov",
-       "opp": "LBA:BC Roma",
-       "value": 1.0,
-       "min": 19.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "LBA:Dolomiti Energia Trentino",
-       "value": 1.0,
-       "min": 19.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "LBA:Tezenis Verona",
-       "value": 3.0,
-       "min": 25.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "LBA:Pallacanestro Trieste",
-       "value": 7.0,
-       "min": 21.0
-      },
-      {
-       "date": "25 Oct",
-       "opp": "LBA:Armani Olimpia Milano",
-       "value": 2.0,
-       "min": 30.0
-      },
-      {
-       "date": "18 Oct",
-       "opp": "LBA:Longobardi Scafati Basket",
-       "value": 1.0,
-       "min": 12.0
-      },
-      {
-       "date": "04 Oct",
-       "opp": "LBA:Maxima Roma",
-       "value": 5.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 2.8 rebounds against a line of 3.5 (-0.7).",
-      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 7 games (average 2.9).",
-      "Matchup: Nutribullet Treviso Basket allow 35.3 rebounds per game to opponents, rank 6 of 48 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 68%. Gap +15 points, expected return +19% per bet at 1.75."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 65%. Gap +16 points, expected return +22% per bet at 1.87."
      ]
     },
     {
@@ -356,13 +356,13 @@
      "stat_label": "Threes",
      "line": 2.5,
      "side": "UNDER",
-     "odds": 1.91,
-     "over_odds": 1.78,
-     "under_odds": 1.91,
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
      "model_p": 0.6199,
-     "book_p": 0.48240000000000005,
-     "edge": 0.13749999999999996,
-     "ev": 0.18400899999999987,
+     "book_p": 0.47550000000000003,
+     "edge": 0.14439999999999997,
+     "ev": 0.196407,
      "tier": "Good",
      "model_mean": 2.24,
      "expected_minutes": 21.5,
@@ -432,7 +432,7 @@
       "Recent form: under 2.5 in 1 of his last 5 and 4 of his last 8 games (average 2.8).",
       "Per-minute production is up lately: 5.0 per 30 minutes over the last 5 games, against 3.8 for the season.",
       "Matchup: Nutribullet Treviso Basket allow 10.2 threes per game to opponents, rank 21 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 62%. Gap +14 points, expected return +18% per bet at 1.91."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 62%. Gap +14 points, expected return +20% per bet at 1.93."
      ]
     },
     {
@@ -521,13 +521,13 @@
      "stat_label": "Points",
      "line": 8.5,
      "side": "UNDER",
-     "odds": 1.83,
+     "odds": 1.82,
      "over_odds": 1.85,
-     "under_odds": 1.83,
+     "under_odds": 1.82,
      "model_p": 0.5327,
-     "book_p": 0.5026999999999999,
-     "edge": 0.030000000000000027,
-     "ev": -0.025159000000000042,
+     "book_p": 0.5041,
+     "edge": 0.02859999999999996,
+     "ev": -0.030486000000000013,
      "tier": "",
      "model_mean": 8.93,
      "expected_minutes": 17.7,
@@ -572,7 +572,86 @@
       "Expected minutes: about 18 (normal range 10\u201323), against 19.0 per game this season and 19.0 over his last 5.",
       "Recent form: under 8.5 in 2 of his last 4 and 2 of his last 4 games (average 8.5).",
       "Matchup: Nutribullet Treviso Basket allow 89.9 points per game to opponents, rank 20 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.83."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Wendell Moore",
+     "team": "Virtus Costa Bologna",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.95,
+     "over_odds": 1.72,
+     "under_odds": 1.95,
+     "model_p": 0.485,
+     "book_p": 0.4687,
+     "edge": 0.01629999999999998,
+     "ev": -0.05425000000000002,
+     "tier": "",
+     "model_mean": 14.36,
+     "expected_minutes": 20.2,
+     "min_low": 13.8,
+     "min_high": 26.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 12,
+     "logs": [
+      {
+       "date": "22 Nov",
+       "opp": "LBA:BC Roma",
+       "value": 8.0,
+       "min": 19.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "LBA:Dolomiti Energia Trentino",
+       "value": 9.0,
+       "min": 19.0
+      },
+      {
+       "date": "09 Nov",
+       "opp": "LBA:Tezenis Verona",
+       "value": 23.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Nov",
+       "opp": "LBA:Pallacanestro Trieste",
+       "value": 17.0,
+       "min": 21.0
+      },
+      {
+       "date": "25 Oct",
+       "opp": "LBA:Armani Olimpia Milano",
+       "value": 29.0,
+       "min": 30.0
+      },
+      {
+       "date": "18 Oct",
+       "opp": "LBA:Longobardi Scafati Basket",
+       "value": 5.0,
+       "min": 12.0
+      },
+      {
+       "date": "04 Oct",
+       "opp": "LBA:Maxima Roma",
+       "value": 13.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.4 points + rebounds against a line of 13.5 (+0.9).",
+      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 7 games (average 14.9).",
+      "Matchup: Nutribullet Treviso Basket allow 125.2 points + rebounds per game to opponents, rank 12 of 48 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +2 points, expected return -5% per bet at 1.95."
      ]
     },
     {
@@ -652,85 +731,6 @@
       "Recent form: over 10.5 in 2 of his last 5 and 2 of his last 7 games (average 12.0).",
       "Matchup: Nutribullet Treviso Basket allow 89.9 points per game to opponents, rank 20 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.85."
-     ]
-    },
-    {
-     "player": "Wendell Moore",
-     "team": "Virtus Costa Bologna",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 13.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.485,
-     "book_p": 0.47550000000000003,
-     "edge": 0.009499999999999953,
-     "ev": -0.06395000000000006,
-     "tier": "",
-     "model_mean": 14.36,
-     "expected_minutes": 20.2,
-     "min_low": 13.8,
-     "min_high": 26.4,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 12,
-     "logs": [
-      {
-       "date": "22 Nov",
-       "opp": "LBA:BC Roma",
-       "value": 8.0,
-       "min": 19.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "LBA:Dolomiti Energia Trentino",
-       "value": 9.0,
-       "min": 19.0
-      },
-      {
-       "date": "09 Nov",
-       "opp": "LBA:Tezenis Verona",
-       "value": 23.0,
-       "min": 25.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "LBA:Pallacanestro Trieste",
-       "value": 17.0,
-       "min": 21.0
-      },
-      {
-       "date": "25 Oct",
-       "opp": "LBA:Armani Olimpia Milano",
-       "value": 29.0,
-       "min": 30.0
-      },
-      {
-       "date": "18 Oct",
-       "opp": "LBA:Longobardi Scafati Basket",
-       "value": 5.0,
-       "min": 12.0
-      },
-      {
-       "date": "04 Oct",
-       "opp": "LBA:Maxima Roma",
-       "value": 13.0,
-       "min": 20.0
-      }
-     ],
-     "reasons": [
-      "The model expects 14.4 points + rebounds against a line of 13.5 (+0.9).",
-      "Expected minutes: about 20 (normal range 14\u201326), against 20.9 per game this season and 22.8 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 7 games (average 14.9).",
-      "Matchup: Nutribullet Treviso Basket allow 125.2 points + rebounds per game to opponents, rank 12 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +1 points, expected return -6% per bet at 1.93."
      ]
     }
    ],
