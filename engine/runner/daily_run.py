@@ -236,3 +236,4 @@ if __name__ == "__main__":
         sh([sys.executable, "export_ncaa.py"], NCAA)
     if DOM_LIVE:
         sh([sys.executable, "export_dom.py"], DOM)
+    sh([sys.executable, "export_overview.py"], RUN)

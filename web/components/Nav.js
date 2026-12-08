@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 export default function Nav() {
   const path = usePathname() || "/";
+  if (path.startsWith("/overview")) return <nav aria-label="Page"><span className="ov-navlabel">Track record</span></nav>;
   const lg = path.startsWith("/nba") ? "nba" : path.startsWith("/ncaa") ? "ncaa" : path.startsWith("/domestic") ? "domestic" : "el";
   const b = lg === "el" ? "" : `/${lg}`;
   const here = (href) => (path === href || (href !== b && href !== "/" && path.startsWith(href)) ? "on" : undefined);
@@ -18,6 +19,7 @@ export default function Nav() {
       <Link href={`${b}/results`} className={here(`${b}/results`)}>Results</Link>
       <Link href={`${b}/backtest`} className={here(`${b}/backtest`)}>Backtest</Link>
       <Link href="/about" className={here("/about")}>How it works</Link>
+      <Link href="/overview">Track record</Link>
     </nav>
   </>);
 }
