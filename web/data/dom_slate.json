@@ -2,1627 +2,6 @@
  "date": "20261208",
  "games": [
   {
-   "id": "leyma-coru-a-real-madrid",
-   "league": "ACB",
-   "game": "ACB:Leyma Coru\u00f1a vs ACB:Real Madrid",
-   "home": "ACB:Leyma Coru\u00f1a",
-   "away": "ACB:Real Madrid",
-   "home_name": "Leyma Coru\u00f1a",
-   "away_name": "Real Madrid",
-   "tipoff": "2026-12-08T18:00:00+02:00",
-   "injuries": {
-    "ACB:Leyma Coru\u00f1a": [],
-    "ACB:Real Madrid": []
-   },
-   "lines": [
-    {
-     "player": "Andres Feliz",
-     "team": "Real Madrid",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 7.5,
-     "side": "UNDER",
-     "odds": 2.02,
-     "over_odds": 1.67,
-     "under_odds": 2.02,
-     "model_p": 0.7273000000000001,
-     "book_p": 0.4526,
-     "edge": 0.27470000000000006,
-     "ev": 0.46914600000000006,
-     "tier": "Strong",
-     "model_mean": 6.19,
-     "expected_minutes": 18.6,
-     "min_low": 12.6,
-     "min_high": 25.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 8,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 6.0,
-       "min": 14.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 5.0,
-       "min": 26.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 8.0,
-       "min": 24.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 10.0,
-       "min": 20.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 3.0,
-       "min": 22.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 3.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 7.0,
-       "min": 13.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 9.0,
-       "min": 16.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 10.0,
-       "min": 26.9
-      }
-     ],
-     "reasons": [
-      "The model expects 6.2 rebounds + assists against a line of 7.5 (-1.3).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.1 per game this season and 21.5 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 9 games (average 6.8).",
-      "Matchup: Leyma Coru\u00f1a allow 54.0 rebounds + assists per game to opponents, rank 8 of 48 (about average).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 73%. Gap +27 points, expected return +47% per bet at 2.02."
-     ]
-    },
-    {
-     "player": "Andres Feliz",
-     "team": "Real Madrid",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 15.5,
-     "side": "UNDER",
-     "odds": 1.88,
-     "over_odds": 1.78,
-     "under_odds": 1.88,
-     "model_p": 0.6667000000000001,
-     "book_p": 0.48629999999999995,
-     "edge": 0.18040000000000012,
-     "ev": 0.25339599999999995,
-     "tier": "Strong",
-     "model_mean": 13.25,
-     "expected_minutes": 18.6,
-     "min_low": 12.6,
-     "min_high": 25.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 2,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 13.0,
-       "min": 14.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 25.0,
-       "min": 26.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 21.0,
-       "min": 24.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 16.0,
-       "min": 20.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 5.0,
-       "min": 22.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 16.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 18.0,
-       "min": 13.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 13.0,
-       "min": 16.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 11.0,
-       "min": 26.9
-      }
-     ],
-     "reasons": [
-      "The model expects 13.2 points + assists against a line of 15.5 (-2.2).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.1 per game this season and 21.5 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 9 games (average 15.3).",
-      "Matchup: Leyma Coru\u00f1a allow 122.7 points + assists per game to opponents, rank 2 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 67%. Gap +18 points, expected return +25% per bet at 1.88."
-     ]
-    },
-    {
-     "player": "Andres Feliz",
-     "team": "Real Madrid",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 19.5,
-     "side": "UNDER",
-     "odds": 1.88,
-     "over_odds": 1.78,
-     "under_odds": 1.88,
-     "model_p": 0.6667000000000001,
-     "book_p": 0.48629999999999995,
-     "edge": 0.18040000000000012,
-     "ev": 0.25339599999999995,
-     "tier": "Strong",
-     "model_mean": 16.44,
-     "expected_minutes": 18.6,
-     "min_low": 12.6,
-     "min_high": 25.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 2,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 17.0,
-       "min": 14.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 28.0,
-       "min": 26.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 26.0,
-       "min": 24.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 21.0,
-       "min": 20.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 7.0,
-       "min": 22.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 18.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 21.0,
-       "min": 13.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 18.0,
-       "min": 16.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 16.0,
-       "min": 26.9
-      }
-     ],
-     "reasons": [
-      "The model expects 16.4 points + rebounds + assists against a line of 19.5 (-3.1).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.1 per game this season and 21.5 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 5 of his last 9 games (average 19.1).",
-      "Matchup: Leyma Coru\u00f1a allow 155.4 points + rebounds + assists per game to opponents, rank 2 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 67%. Gap +18 points, expected return +25% per bet at 1.88."
-     ]
-    },
-    {
-     "player": "Jaime Pradilla",
-     "team": "Real Madrid",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 2.5,
-     "side": "UNDER",
-     "odds": 1.5,
-     "over_odds": 2.37,
-     "under_odds": 1.5,
-     "model_p": 0.7726,
-     "book_p": 0.6124,
-     "edge": 0.1601999999999999,
-     "ev": 0.15890000000000004,
-     "tier": "Strong",
-     "model_mean": 1.77,
-     "expected_minutes": 19.2,
-     "min_low": 13.4,
-     "min_high": 25.2,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 10,
-     "opp_rank": 4,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 1.0,
-       "min": 17.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 3.0,
-       "min": 28.2
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 2.0,
-       "min": 16.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 0.0,
-       "min": 24.9
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 3.0,
-       "min": 20.6
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 2.0,
-       "min": 16.2
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 0.0,
-       "min": 22.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 1.0,
-       "min": 17.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 1.0,
-       "min": 20.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 1.0,
-       "min": 20.4
-      }
-     ],
-     "reasons": [
-      "The model expects 1.8 assists against a line of 2.5 (-0.7).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.5 per game this season and 21.6 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 8 of his last 10 games (average 1.4).",
-      "Per-minute production is up lately: 2.6 per 30 minutes over the last 5 games, against 2.1 for the season.",
-      "Matchup: Leyma Coru\u00f1a allow 21.3 assists per game to opponents, rank 4 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 61% for this side (margin removed); the model says 77%. Gap +16 points, expected return +16% per bet at 1.50."
-     ]
-    },
-    {
-     "player": "Facundo Campazzo",
-     "team": "Real Madrid",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 9.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.6557999999999999,
-     "book_p": 0.5041,
-     "edge": 0.15169999999999995,
-     "ev": 0.19355599999999984,
-     "tier": "Strong",
-     "model_mean": 7.84,
-     "expected_minutes": 17.6,
-     "min_low": 10.9,
-     "min_high": 23.6,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 6,
-     "opp_rank": 3,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 13.0,
-       "min": 18.0
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 7.0,
-       "min": 12.2
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 6.0,
-       "min": 17.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 6.0,
-       "min": 22.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 8.0,
-       "min": 21.1
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 15.0,
-       "min": 20.8
-      }
-     ],
-     "reasons": [
-      "The model expects 7.8 points against a line of 9.5 (-1.7).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 18.2 over his last 5.",
-      "Recent form: under 9.5 in 4 of his last 5 and 4 of his last 6 games (average 9.2).",
-      "Matchup: Leyma Coru\u00f1a allow 101.4 points per game to opponents, rank 3 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 66%. Gap +15 points, expected return +19% per bet at 1.82."
-     ]
-    },
-    {
-     "player": "Andres Feliz",
-     "team": "Real Madrid",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 15.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.6535,
-     "book_p": 0.5095000000000001,
-     "edge": 0.1439999999999999,
-     "ev": 0.1762999999999999,
-     "tier": "Good",
-     "model_mean": 13.45,
-     "expected_minutes": 18.6,
-     "min_low": 12.6,
-     "min_high": 25.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 2,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 15.0,
-       "min": 14.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 26.0,
-       "min": 26.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 23.0,
-       "min": 24.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 16.0,
-       "min": 20.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 6.0,
-       "min": 22.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 17.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 17.0,
-       "min": 13.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 14.0,
-       "min": 16.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 11.0,
-       "min": 26.9
-      }
-     ],
-     "reasons": [
-      "The model expects 13.4 points + rebounds against a line of 15.5 (-2.1).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.1 per game this season and 21.5 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 9 games (average 16.1).",
-      "Matchup: Leyma Coru\u00f1a allow 134.1 points + rebounds per game to opponents, rank 2 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 65%. Gap +14 points, expected return +18% per bet at 1.80."
-     ]
-    },
-    {
-     "player": "Andres Feliz",
-     "team": "Real Madrid",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.6414,
-     "book_p": 0.5245,
-     "edge": 0.1169,
-     "ev": 0.12244999999999995,
-     "tier": "Good",
-     "model_mean": 2.99,
-     "expected_minutes": 18.6,
-     "min_low": 12.6,
-     "min_high": 25.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 4,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 2.0,
-       "min": 14.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 2.0,
-       "min": 26.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 3.0,
-       "min": 24.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 5.0,
-       "min": 20.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 1.0,
-       "min": 22.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 1.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 4.0,
-       "min": 13.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 4.0,
-       "min": 16.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 5.0,
-       "min": 26.9
-      }
-     ],
-     "reasons": [
-      "The model expects 3.0 assists against a line of 3.5 (-0.5).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.1 per game this season and 21.5 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 5 of his last 9 games (average 3.0).",
-      "Per-minute production is down lately: 3.8 per 30 minutes over the last 5 games, against 4.7 for the season.",
-      "Matchup: Leyma Coru\u00f1a allow 21.3 assists per game to opponents, rank 4 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 64%. Gap +12 points, expected return +12% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Nick Smith Jr",
-     "team": "Real Madrid",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 10.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.6122000000000001,
-     "book_p": 0.5041,
-     "edge": 0.10810000000000008,
-     "ev": 0.1142040000000002,
-     "tier": "Good",
-     "model_mean": 9.4,
-     "expected_minutes": 17.0,
-     "min_low": 7.6,
-     "min_high": 22.8,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 5,
-     "opp_rank": 3,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 18.0,
-       "min": 20.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 7.0,
-       "min": 15.4
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 7.0,
-       "min": 16.8
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 14.0,
-       "min": 16.7
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 10.0,
-       "min": 18.6
-      }
-     ],
-     "reasons": [
-      "The model expects 9.4 points against a line of 10.5 (-1.1).",
-      "Expected minutes: about 17 (normal range 8\u201323), against 17.5 per game this season and 17.5 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 3 of his last 5 games (average 11.2).",
-      "Matchup: Leyma Coru\u00f1a allow 101.4 points per game to opponents, rank 3 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 61%. Gap +11 points, expected return +11% per bet at 1.82."
-     ]
-    },
-    {
-     "player": "Facundo Campazzo",
-     "team": "Real Madrid",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 14.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.63,
-     "book_p": 0.5245,
-     "edge": 0.10550000000000004,
-     "ev": 0.10250000000000004,
-     "tier": "Good",
-     "model_mean": 12.97,
-     "expected_minutes": 17.6,
-     "min_low": 10.9,
-     "min_high": 23.6,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 6,
-     "opp_rank": 2,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 21.0,
-       "min": 18.0
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 9.0,
-       "min": 12.2
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 13.0,
-       "min": 17.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 20.0,
-       "min": 22.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 16.0,
-       "min": 21.1
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 20.0,
-       "min": 20.8
-      }
-     ],
-     "reasons": [
-      "The model expects 13.0 points + assists against a line of 14.5 (-1.5).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 18.2 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 2 of his last 6 games (average 16.5).",
-      "Matchup: Leyma Coru\u00f1a allow 122.7 points + assists per game to opponents, rank 2 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 63%. Gap +11 points, expected return +10% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Andres Feliz",
-     "team": "Real Madrid",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 11.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.6095999999999999,
-     "book_p": 0.5245,
-     "edge": 0.08509999999999995,
-     "ev": 0.06679999999999975,
-     "tier": "Lean",
-     "model_mean": 10.25,
-     "expected_minutes": 18.6,
-     "min_low": 12.6,
-     "min_high": 25.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 3,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 11.0,
-       "min": 14.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 23.0,
-       "min": 26.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 18.0,
-       "min": 24.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 11.0,
-       "min": 20.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 4.0,
-       "min": 22.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 15.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 14.0,
-       "min": 13.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 9.0,
-       "min": 16.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 6.0,
-       "min": 26.9
-      }
-     ],
-     "reasons": [
-      "The model expects 10.2 points against a line of 11.5 (-1.2).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.1 per game this season and 21.5 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 5 of his last 9 games (average 12.3).",
-      "Matchup: Leyma Coru\u00f1a allow 101.4 points per game to opponents, rank 3 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 61%. Gap +9 points, expected return +7% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Facundo Campazzo",
-     "team": "Real Madrid",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 5.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.6095999999999999,
-     "book_p": 0.5245,
-     "edge": 0.08509999999999995,
-     "ev": 0.06679999999999975,
-     "tier": "Lean",
-     "model_mean": 5.13,
-     "expected_minutes": 17.6,
-     "min_low": 10.9,
-     "min_high": 23.6,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 6,
-     "opp_rank": 4,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 8.0,
-       "min": 18.0
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 2.0,
-       "min": 12.2
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 7.0,
-       "min": 17.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 14.0,
-       "min": 22.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 8.0,
-       "min": 21.1
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 5.0,
-       "min": 20.8
-      }
-     ],
-     "reasons": [
-      "The model expects 5.1 assists against a line of 5.5 (-0.4).",
-      "Expected minutes: about 18 (normal range 11\u201324), against 18.6 per game this season and 18.2 over his last 5.",
-      "Recent form: under 5.5 in 1 of his last 5 and 2 of his last 6 games (average 7.3).",
-      "Matchup: Leyma Coru\u00f1a allow 21.3 assists per game to opponents, rank 4 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 61%. Gap +9 points, expected return +7% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Andres Feliz",
-     "team": "Real Madrid",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.7,
-     "over_odds": 2.0,
-     "under_odds": 1.7,
-     "model_p": 0.6058,
-     "book_p": 0.5405,
-     "edge": 0.06530000000000002,
-     "ev": 0.029859999999999998,
-     "tier": "Lean",
-     "model_mean": 3.19,
-     "expected_minutes": 18.6,
-     "min_low": 12.6,
-     "min_high": 25.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 27,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 4.0,
-       "min": 14.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 3.0,
-       "min": 26.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 5.0,
-       "min": 24.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 5.0,
-       "min": 20.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 2.0,
-       "min": 22.1
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 2.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 3.0,
-       "min": 13.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 5.0,
-       "min": 16.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 5.0,
-       "min": 26.9
-      }
-     ],
-     "reasons": [
-      "The model expects 3.2 rebounds against a line of 3.5 (-0.3).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.1 per game this season and 21.5 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 9 games (average 3.8).",
-      "Matchup: Leyma Coru\u00f1a allow 32.7 rebounds per game to opponents, rank 27 of 48 (about average).",
-      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 61%. Gap +7 points, expected return +3% per bet at 1.70."
-     ]
-    },
-    {
-     "player": "Jaime Pradilla",
-     "team": "Real Madrid",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 11.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.5719000000000001,
-     "book_p": 0.5095000000000001,
-     "edge": 0.06240000000000001,
-     "ev": 0.029420000000000224,
-     "tier": "Lean",
-     "model_mean": 11.05,
-     "expected_minutes": 19.2,
-     "min_low": 13.4,
-     "min_high": 25.2,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 2,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 12.0,
-       "min": 17.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 14.0,
-       "min": 28.2
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 6.0,
-       "min": 16.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 15.0,
-       "min": 24.9
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 12.0,
-       "min": 20.6
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 9.0,
-       "min": 16.2
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 7.0,
-       "min": 22.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 11.0,
-       "min": 17.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 9.0,
-       "min": 20.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 8.0,
-       "min": 20.4
-      }
-     ],
-     "reasons": [
-      "The model expects 11.1 points + assists against a line of 11.5 (-0.4).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.5 per game this season and 21.6 over his last 5.",
-      "Recent form: under 11.5 in 1 of his last 5 and 6 of his last 10 games (average 10.3).",
-      "Matchup: Leyma Coru\u00f1a allow 122.7 points + assists per game to opponents, rank 2 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 57%. Gap +6 points, expected return +3% per bet at 1.80."
-     ]
-    },
-    {
-     "player": "Jaime Pradilla",
-     "team": "Real Madrid",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 7.5,
-     "side": "UNDER",
-     "odds": 1.85,
-     "over_odds": 1.82,
-     "under_odds": 1.85,
-     "model_p": 0.5464,
-     "book_p": 0.4959,
-     "edge": 0.05049999999999999,
-     "ev": 0.01083999999999996,
-     "tier": "Lean",
-     "model_mean": 7.22,
-     "expected_minutes": 19.2,
-     "min_low": 13.4,
-     "min_high": 25.2,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 8,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 6.0,
-       "min": 17.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 11.0,
-       "min": 28.2
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 6.0,
-       "min": 16.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 7.0,
-       "min": 24.9
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 12.0,
-       "min": 20.6
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 7.0,
-       "min": 16.2
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 9.0,
-       "min": 22.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 10.0,
-       "min": 17.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 8.0,
-       "min": 20.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 4.0,
-       "min": 20.4
-      }
-     ],
-     "reasons": [
-      "The model expects 7.2 rebounds + assists against a line of 7.5 (-0.3).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.5 per game this season and 21.6 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 10 games (average 8.0).",
-      "Matchup: Leyma Coru\u00f1a allow 54.0 rebounds + assists per game to opponents, rank 8 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +1% per bet at 1.85."
-     ]
-    },
-    {
-     "player": "Jaime Pradilla",
-     "team": "Real Madrid",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 9.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.5680000000000001,
-     "book_p": 0.5245,
-     "edge": 0.043500000000000094,
-     "ev": -0.005999999999999894,
-     "tier": "",
-     "model_mean": 9.28,
-     "expected_minutes": 19.2,
-     "min_low": 13.4,
-     "min_high": 25.2,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 3,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 11.0,
-       "min": 17.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 11.0,
-       "min": 28.2
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 4.0,
-       "min": 16.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 15.0,
-       "min": 24.9
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 9.0,
-       "min": 20.6
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 7.0,
-       "min": 16.2
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 7.0,
-       "min": 22.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 10.0,
-       "min": 17.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 8.0,
-       "min": 20.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 7.0,
-       "min": 20.4
-      }
-     ],
-     "reasons": [
-      "The model expects 9.3 points against a line of 9.5 (-0.2).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.5 per game this season and 21.6 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 6 of his last 10 games (average 8.9).",
-      "Matchup: Leyma Coru\u00f1a allow 101.4 points per game to opponents, rank 3 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +4 points, expected return -1% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Jaime Pradilla",
-     "team": "Real Madrid",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 5.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.5602,
-     "book_p": 0.5245,
-     "edge": 0.035700000000000065,
-     "ev": -0.019649999999999945,
-     "tier": "",
-     "model_mean": 5.45,
-     "expected_minutes": 19.2,
-     "min_low": 13.4,
-     "min_high": 25.2,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 10,
-     "opp_rank": 27,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 5.0,
-       "min": 17.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 8.0,
-       "min": 28.2
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 4.0,
-       "min": 16.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 7.0,
-       "min": 24.9
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 9.0,
-       "min": 20.6
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 5.0,
-       "min": 16.2
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 9.0,
-       "min": 22.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 9.0,
-       "min": 17.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 7.0,
-       "min": 20.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 3.0,
-       "min": 20.4
-      }
-     ],
-     "reasons": [
-      "The model expects 5.5 rebounds against a line of 5.5 (-0.0).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.5 per game this season and 21.6 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 10 games (average 6.6).",
-      "Matchup: Leyma Coru\u00f1a allow 32.7 rebounds per game to opponents, rank 27 of 48 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return -2% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Jaime Pradilla",
-     "team": "Real Madrid",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 16.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.91,
-     "under_odds": 1.75,
-     "model_p": 0.5286,
-     "book_p": 0.5219,
-     "edge": 0.006699999999999928,
-     "ev": -0.07495000000000007,
-     "tier": "",
-     "model_mean": 16.5,
-     "expected_minutes": 19.2,
-     "min_low": 13.4,
-     "min_high": 25.2,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 2,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 17.0,
-       "min": 17.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 22.0,
-       "min": 28.2
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 10.0,
-       "min": 16.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 22.0,
-       "min": 24.9
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 21.0,
-       "min": 20.6
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 14.0,
-       "min": 16.2
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 16.0,
-       "min": 22.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 20.0,
-       "min": 17.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 16.0,
-       "min": 20.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 11.0,
-       "min": 20.4
-      }
-     ],
-     "reasons": [
-      "The model expects 16.5 points + rebounds + assists against a line of 16.5 (+0.0).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.5 per game this season and 21.6 over his last 5.",
-      "Recent form: under 16.5 in 1 of his last 5 and 5 of his last 10 games (average 16.9).",
-      "Matchup: Leyma Coru\u00f1a allow 155.4 points + rebounds + assists per game to opponents, rank 2 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -7% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Jaime Pradilla",
-     "team": "Real Madrid",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 14.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.5096,
-     "book_p": 0.5095000000000001,
-     "edge": 9.999999999998899e-05,
-     "ev": -0.0827199999999999,
-     "tier": "",
-     "model_mean": 14.73,
-     "expected_minutes": 19.2,
-     "min_low": 13.4,
-     "min_high": 25.2,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 10,
-     "opp_rank": 2,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 16.0,
-       "min": 17.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Asisa Joventut",
-       "value": 19.0,
-       "min": 28.2
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 8.0,
-       "min": 16.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:UCAM Murcia",
-       "value": 22.0,
-       "min": 24.9
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 18.0,
-       "min": 20.6
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 12.0,
-       "min": 16.2
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Surne Bilbao",
-       "value": 16.0,
-       "min": 22.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kids&Us Manresa",
-       "value": 19.0,
-       "min": 17.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Monbus Obradoiro",
-       "value": 15.0,
-       "min": 20.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:Unicaja",
-       "value": 10.0,
-       "min": 20.4
-      }
-     ],
-     "reasons": [
-      "The model expects 14.7 points + rebounds against a line of 14.5 (+0.2).",
-      "Expected minutes: about 19 (normal range 13\u201325), against 20.5 per game this season and 21.6 over his last 5.",
-      "Recent form: under 14.5 in 1 of his last 5 and 3 of his last 10 games (average 15.5).",
-      "Matchup: Leyma Coru\u00f1a allow 134.1 points + rebounds per game to opponents, rank 2 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +0 points, expected return -8% per bet at 1.80."
-     ]
-    }
-   ],
-   "n_teams": 48
-  },
-  {
    "id": "asisa-joventut-valencia-basket",
    "league": "ACB",
    "game": "ACB:Asisa Joventut vs ACB:Valencia Basket",
@@ -1651,10 +30,10 @@
      "edge": 0.3459,
      "ev": 0.6610899999999997,
      "tier": "Strong",
-     "model_mean": 0.99,
-     "expected_minutes": 17.8,
+     "model_mean": 0.98,
+     "expected_minutes": 17.7,
      "min_low": 10.8,
-     "min_high": 22.7,
+     "min_high": 22.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
@@ -1728,103 +107,6 @@
      ]
     },
     {
-     "player": "Alvaro Cardenas",
-     "team": "Valencia Basket",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.7632,
-     "book_p": 0.47550000000000003,
-     "edge": 0.28769999999999996,
-     "ev": 0.47297599999999984,
-     "tier": "Strong",
-     "model_mean": 2.58,
-     "expected_minutes": 14.1,
-     "min_low": 8.2,
-     "min_high": 20.6,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 10,
-     "opp_rank": 14,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 2.0,
-       "min": 15.3
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 4.0,
-       "min": 15.1
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 4.0,
-       "min": 17.8
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 3.0,
-       "min": 12.8
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 5.0,
-       "min": 13.5
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 2.0,
-       "min": 16.8
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 4.0,
-       "min": 18.6
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 1.0,
-       "min": 15.6
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 5.0,
-       "min": 19.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 5.0,
-       "min": 15.8
-      }
-     ],
-     "reasons": [
-      "The model expects 2.6 assists against a line of 3.5 (-0.9).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.5).",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 76%. Gap +29 points, expected return +47% per bet at 1.93."
-     ]
-    },
-    {
      "player": "Yannick Kraag",
      "team": "Asisa Joventut",
      "stat": "reb",
@@ -1839,10 +121,10 @@
      "edge": 0.2715,
      "ev": 0.47682,
      "tier": "Strong",
-     "model_mean": 4.16,
-     "expected_minutes": 19.6,
+     "model_mean": 4.09,
+     "expected_minutes": 19.5,
      "min_low": 12.2,
-     "min_high": 24.7,
+     "min_high": 24.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
@@ -1890,202 +172,12 @@
       }
      ],
      "reasons": [
-      "The model expects 4.2 rebounds against a line of 2.5 (+1.7).",
+      "The model expects 4.1 rebounds against a line of 2.5 (+1.6).",
       "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
       "Recent form: over 2.5 in 3 of his last 5 and 3 of his last 6 games (average 2.5).",
       "Per-minute production is up lately: 4.8 per 30 minutes over the last 5 games, against 4.0 for the season.",
       "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 72%. Gap +27 points, expected return +48% per bet at 2.05."
-     ]
-    },
-    {
-     "player": "Kameron Taylor",
-     "team": "Valencia Basket",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 1.5,
-     "side": "OVER",
-     "odds": 2.37,
-     "over_odds": 2.37,
-     "under_odds": 1.5,
-     "model_p": 0.5962,
-     "book_p": 0.3876,
-     "edge": 0.20859999999999995,
-     "ev": 0.41299399999999986,
-     "tier": "Strong",
-     "model_mean": 2.08,
-     "expected_minutes": 22.1,
-     "min_low": 16.0,
-     "min_high": 27.8,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 10,
-     "opp_rank": 14,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 0.0,
-       "min": 22.5
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 3.0,
-       "min": 18.8
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 2.0,
-       "min": 15.3
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 2.0,
-       "min": 23.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 2.0,
-       "min": 19.3
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 1.0,
-       "min": 24.4
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 4.0,
-       "min": 19.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 5.0,
-       "min": 23.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 2.0,
-       "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 6.0,
-       "min": 25.8
-      }
-     ],
-     "reasons": [
-      "The model expects 2.1 assists against a line of 1.5 (+0.6).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 1.5 in 4 of his last 5 and 8 of his last 10 games (average 2.7).",
-      "Per-minute production is down lately: 2.9 per 30 minutes over the last 5 games, against 3.8 for the season.",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
-      "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 60%. Gap +21 points, expected return +41% per bet at 2.37."
-     ]
-    },
-    {
-     "player": "Emir Sulejmanovic",
-     "team": "Asisa Joventut",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 7.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.91,
-     "under_odds": 1.75,
-     "model_p": 0.7273000000000001,
-     "book_p": 0.5219,
-     "edge": 0.20540000000000003,
-     "ev": 0.2727750000000002,
-     "tier": "Strong",
-     "model_mean": 6.27,
-     "expected_minutes": 17.8,
-     "min_low": 10.8,
-     "min_high": 22.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 15,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 13.0,
-       "min": 19.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 7.0,
-       "min": 20.7
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 13.0,
-       "min": 23.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 7.0,
-       "min": 16.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 6.0,
-       "min": 14.9
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 5.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 5.0,
-       "min": 20.1
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 6.0,
-       "min": 18.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 7.0,
-       "min": 16.5
-      }
-     ],
-     "reasons": [
-      "The model expects 6.3 rebounds + assists against a line of 7.5 (-1.2).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 7 of his last 9 games (average 7.7).",
-      "Per-minute production is up lately: 14.2 per 30 minutes over the last 5 games, against 12.3 for the season.",
-      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 73%. Gap +21 points, expected return +27% per bet at 1.75."
      ]
     },
     {
@@ -2098,12 +190,12 @@
      "odds": 1.95,
      "over_odds": 1.72,
      "under_odds": 1.95,
-     "model_p": 0.6738999999999999,
+     "model_p": 0.7273000000000001,
      "book_p": 0.4687,
-     "edge": 0.20519999999999994,
-     "ev": 0.31410499999999986,
+     "edge": 0.25860000000000005,
+     "ev": 0.41823500000000013,
      "tier": "Strong",
-     "model_mean": 7.22,
+     "model_mean": 7.18,
      "expected_minutes": 19.0,
      "min_low": 12.8,
      "min_high": 26.5,
@@ -2183,7 +275,294 @@
       "Recent form: under 8.5 in 2 of his last 5 and 6 of his last 10 games (average 8.4).",
       "Per-minute production is up lately: 15.3 per 30 minutes over the last 5 games, against 13.1 for the season.",
       "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 67%. Gap +21 points, expected return +31% per bet at 1.95."
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 73%. Gap +26 points, expected return +42% per bet at 1.95."
+     ]
+    },
+    {
+     "player": "Alvaro Cardenas",
+     "team": "Valencia Basket",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.7335,
+     "book_p": 0.47550000000000003,
+     "edge": 0.258,
+     "ev": 0.4156550000000001,
+     "tier": "Strong",
+     "model_mean": 2.63,
+     "expected_minutes": 14.1,
+     "min_low": 8.2,
+     "min_high": 20.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 14,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 2.0,
+       "min": 15.3
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 4.0,
+       "min": 15.1
+      },
+      {
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 4.0,
+       "min": 17.8
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 3.0,
+       "min": 12.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 5.0,
+       "min": 13.5
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 2.0,
+       "min": 16.8
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:UCAM Murcia",
+       "value": 4.0,
+       "min": 18.6
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 1.0,
+       "min": 15.6
+      },
+      {
+       "date": "04 Oct",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 5.0,
+       "min": 19.2
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:iLERNA Lleida",
+       "value": 5.0,
+       "min": 15.8
+      }
+     ],
+     "reasons": [
+      "The model expects 2.6 assists against a line of 3.5 (-0.9).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.5).",
+      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 73%. Gap +26 points, expected return +42% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Kameron Taylor",
+     "team": "Valencia Basket",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.37,
+     "over_odds": 2.37,
+     "under_odds": 1.5,
+     "model_p": 0.5962,
+     "book_p": 0.3876,
+     "edge": 0.20859999999999995,
+     "ev": 0.41299399999999986,
+     "tier": "Strong",
+     "model_mean": 2.05,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 27.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 14,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 0.0,
+       "min": 22.5
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 3.0,
+       "min": 18.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 2.0,
+       "min": 15.3
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 2.0,
+       "min": 23.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 2.0,
+       "min": 19.3
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 1.0,
+       "min": 24.4
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:UCAM Murcia",
+       "value": 4.0,
+       "min": 19.4
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 5.0,
+       "min": 23.9
+      },
+      {
+       "date": "04 Oct",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 2.0,
+       "min": 19.9
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:iLERNA Lleida",
+       "value": 6.0,
+       "min": 25.8
+      }
+     ],
+     "reasons": [
+      "The model expects 2.0 assists against a line of 1.5 (+0.5).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: over 1.5 in 4 of his last 5 and 8 of his last 10 games (average 2.7).",
+      "Per-minute production is down lately: 2.9 per 30 minutes over the last 5 games, against 3.8 for the season.",
+      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 60%. Gap +21 points, expected return +41% per bet at 2.37."
+     ]
+    },
+    {
+     "player": "Emir Sulejmanovic",
+     "team": "Asisa Joventut",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.91,
+     "under_odds": 1.75,
+     "model_p": 0.7273000000000001,
+     "book_p": 0.5219,
+     "edge": 0.20540000000000003,
+     "ev": 0.2727750000000002,
+     "tier": "Strong",
+     "model_mean": 6.26,
+     "expected_minutes": 17.7,
+     "min_low": 10.8,
+     "min_high": 22.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 15,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 13.0,
+       "min": 19.8
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 7.0,
+       "min": 20.7
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 13.0,
+       "min": 23.4
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 7.0,
+       "min": 16.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 6.0,
+       "min": 14.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 5.0,
+       "min": 16.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 5.0,
+       "min": 20.1
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 6.0,
+       "min": 18.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 7.0,
+       "min": 16.5
+      }
+     ],
+     "reasons": [
+      "The model expects 6.3 rebounds + assists against a line of 7.5 (-1.2).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 7 of his last 9 games (average 7.7).",
+      "Per-minute production is up lately: 14.2 per 30 minutes over the last 5 games, against 12.3 for the season.",
+      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 73%. Gap +21 points, expected return +27% per bet at 1.75."
      ]
     },
     {
@@ -2196,15 +575,15 @@
      "odds": 1.75,
      "over_odds": 1.93,
      "under_odds": 1.75,
-     "model_p": 0.7168,
+     "model_p": 0.7152000000000001,
      "book_p": 0.5245,
-     "edge": 0.19230000000000003,
-     "ev": 0.25439999999999996,
+     "edge": 0.1907000000000001,
+     "ev": 0.25160000000000005,
      "tier": "Strong",
      "model_mean": 5.28,
-     "expected_minutes": 17.8,
+     "expected_minutes": 17.7,
      "min_low": 10.8,
-     "min_high": 22.7,
+     "min_high": 22.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
@@ -2293,10 +672,10 @@
      "edge": 0.1886000000000001,
      "ev": 0.2733970000000001,
      "tier": "Strong",
-     "model_mean": 14.88,
-     "expected_minutes": 17.8,
+     "model_mean": 14.82,
+     "expected_minutes": 17.7,
      "min_low": 10.8,
-     "min_high": 22.7,
+     "min_high": 22.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
@@ -2362,7 +741,7 @@
       }
      ],
      "reasons": [
-      "The model expects 14.9 points + rebounds + assists against a line of 17.5 (-2.6).",
+      "The model expects 14.8 points + rebounds + assists against a line of 17.5 (-2.7).",
       "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
       "Recent form: under 17.5 in 3 of his last 5 and 5 of his last 9 games (average 16.8).",
       "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
@@ -2384,7 +763,7 @@
      "edge": 0.1845000000000001,
      "ev": 0.24075000000000024,
      "tier": "Strong",
-     "model_mean": 12.36,
+     "model_mean": 12.32,
      "expected_minutes": 15.6,
      "min_low": 8.1,
      "min_high": 22.0,
@@ -2441,7 +820,7 @@
       }
      ],
      "reasons": [
-      "The model expects 12.4 points + rebounds + assists against a line of 15.5 (-3.1).",
+      "The model expects 12.3 points + rebounds + assists against a line of 15.5 (-3.2).",
       "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
       "Recent form: under 15.5 in 3 of his last 5 and 3 of his last 7 games (average 15.6).",
       "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
@@ -2528,6 +907,98 @@
      ]
     },
     {
+     "player": "Emir Sulejmanovic",
+     "team": "Asisa Joventut",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 11.5,
+     "side": "UNDER",
+     "odds": 1.82,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.6866,
+     "book_p": 0.5041,
+     "edge": 0.1825,
+     "ev": 0.24961199999999995,
+     "tier": "Strong",
+     "model_mean": 9.54,
+     "expected_minutes": 17.7,
+     "min_low": 10.8,
+     "min_high": 22.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 19,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 8.0,
+       "min": 19.8
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 7.0,
+       "min": 20.7
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 20.0,
+       "min": 23.4
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 5.0,
+       "min": 16.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 5.0,
+       "min": 14.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 4.0,
+       "min": 16.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 17.0,
+       "min": 20.1
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 12.0,
+       "min": 18.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 14.0,
+       "min": 16.5
+      }
+     ],
+     "reasons": [
+      "The model expects 9.5 points + assists against a line of 11.5 (-2.0).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
+      "Recent form: under 11.5 in 4 of his last 5 and 5 of his last 9 games (average 10.2).",
+      "Per-minute production is down lately: 13.4 per 30 minutes over the last 5 games, against 16.1 for the season.",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 69%. Gap +18 points, expected return +25% per bet at 1.82."
+     ]
+    },
+    {
      "player": "Neal Sako",
      "team": "Valencia Basket",
      "stat": "reb",
@@ -2542,7 +1013,7 @@
      "edge": 0.17990000000000006,
      "ev": 0.25282000000000004,
      "tier": "Strong",
-     "model_mean": 6.41,
+     "model_mean": 6.38,
      "expected_minutes": 19.0,
      "min_low": 12.8,
      "min_high": 26.5,
@@ -2640,7 +1111,7 @@
      "edge": 0.17620000000000002,
      "ev": 0.2467290000000002,
      "tier": "Strong",
-     "model_mean": 9.56,
+     "model_mean": 9.57,
      "expected_minutes": 15.6,
      "min_low": 8.1,
      "min_high": 22.0,
@@ -2719,10 +1190,10 @@
      "edge": 0.17600000000000005,
      "ev": 0.24560500000000007,
      "tier": "Strong",
-     "model_mean": 13.89,
-     "expected_minutes": 17.8,
+     "model_mean": 13.83,
+     "expected_minutes": 17.7,
      "min_low": 10.8,
-     "min_high": 22.7,
+     "min_high": 22.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
@@ -2788,7 +1259,7 @@
       }
      ],
      "reasons": [
-      "The model expects 13.9 points + rebounds against a line of 16.5 (-2.6).",
+      "The model expects 13.8 points + rebounds against a line of 16.5 (-2.7).",
       "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
       "Recent form: under 16.5 in 3 of his last 5 and 5 of his last 9 games (average 15.7).",
       "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
@@ -2810,7 +1281,7 @@
      "edge": 0.17479999999999996,
      "ev": 0.25507899999999983,
      "tier": "Strong",
-     "model_mean": 8.96,
+     "model_mean": 8.99,
      "expected_minutes": 15.6,
      "min_low": 8.1,
      "min_high": 22.0,
@@ -2889,7 +1360,7 @@
      "edge": 0.16589999999999994,
      "ev": 0.23790199999999984,
      "tier": "Strong",
-     "model_mean": 1.23,
+     "model_mean": 1.22,
      "expected_minutes": 19.1,
      "min_low": 12.5,
      "min_high": 23.8,
@@ -2972,98 +1443,6 @@
      ]
     },
     {
-     "player": "Emir Sulejmanovic",
-     "team": "Asisa Joventut",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 11.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.6667000000000001,
-     "book_p": 0.5041,
-     "edge": 0.16260000000000008,
-     "ev": 0.21339400000000008,
-     "tier": "Strong",
-     "model_mean": 9.6,
-     "expected_minutes": 17.8,
-     "min_low": 10.8,
-     "min_high": 22.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 19,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 8.0,
-       "min": 19.8
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 7.0,
-       "min": 20.7
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 20.0,
-       "min": 23.4
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 5.0,
-       "min": 16.7
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 5.0,
-       "min": 14.9
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 4.0,
-       "min": 16.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 17.0,
-       "min": 20.1
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 12.0,
-       "min": 18.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 14.0,
-       "min": 16.5
-      }
-     ],
-     "reasons": [
-      "The model expects 9.6 points + assists against a line of 11.5 (-1.9).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 11.5 in 4 of his last 5 and 5 of his last 9 games (average 10.2).",
-      "Per-minute production is down lately: 13.4 per 30 minutes over the last 5 games, against 16.1 for the season.",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 67%. Gap +16 points, expected return +21% per bet at 1.82."
-     ]
-    },
-    {
      "player": "Nikola Mirotic",
      "team": "Valencia Basket",
      "stat": "fg3m",
@@ -3143,6 +1522,86 @@
      ]
     },
     {
+     "player": "Nikola Mirotic",
+     "team": "Valencia Basket",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 1.65,
+     "over_odds": 2.07,
+     "under_odds": 1.65,
+     "model_p": 0.7135,
+     "book_p": 0.5565,
+     "edge": 0.15700000000000003,
+     "ev": 0.17727500000000007,
+     "tier": "Strong",
+     "model_mean": 2.75,
+     "expected_minutes": 15.6,
+     "min_low": 8.1,
+     "min_high": 22.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 26,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 4.0,
+       "min": 16.4
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 3.0,
+       "min": 12.4
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 2.0,
+       "min": 15.4
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:UCAM Murcia",
+       "value": 2.0,
+       "min": 13.4
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 2.0,
+       "min": 19.7
+      },
+      {
+       "date": "04 Oct",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 5.0,
+       "min": 21.1
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:iLERNA Lleida",
+       "value": 5.0,
+       "min": 13.6
+      }
+     ],
+     "reasons": [
+      "The model expects 2.8 rebounds against a line of 3.5 (-0.8).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
+      "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 7 games (average 3.3).",
+      "Per-minute production is down lately: 5.2 per 30 minutes over the last 5 games, against 6.3 for the season.",
+      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
+      "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 71%. Gap +16 points, expected return +18% per bet at 1.65."
+     ]
+    },
+    {
      "player": "Neal Sako",
      "team": "Valencia Basket",
      "stat": "pr",
@@ -3157,7 +1616,7 @@
      "edge": 0.13280000000000003,
      "ev": 0.15539799999999993,
      "tier": "Good",
-     "model_mean": 13.97,
+     "model_mean": 13.88,
      "expected_minutes": 19.0,
      "min_low": 12.8,
      "min_high": 26.5,
@@ -3232,7 +1691,7 @@
       }
      ],
      "reasons": [
-      "The model expects 14.0 points + rebounds against a line of 15.5 (-1.5).",
+      "The model expects 13.9 points + rebounds against a line of 15.5 (-1.6).",
       "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
       "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 10 games (average 15.6).",
       "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
@@ -3240,95 +1699,100 @@
      ]
     },
     {
-     "player": "Emir Sulejmanovic",
-     "team": "Asisa Joventut",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 0.5,
+     "player": "Neal Sako",
+     "team": "Valencia Basket",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 15.5,
      "side": "UNDER",
-     "odds": 2.47,
-     "over_odds": 1.45,
-     "under_odds": 2.47,
-     "model_p": 0.49860000000000004,
-     "book_p": 0.3699,
-     "edge": 0.12870000000000004,
-     "ev": 0.23154200000000014,
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.6006,
+     "book_p": 0.47550000000000003,
+     "edge": 0.1251,
+     "ev": 0.1591579999999999,
      "tier": "Good",
-     "model_mean": 0.72,
-     "expected_minutes": 17.8,
-     "min_low": 10.8,
-     "min_high": 22.7,
+     "model_mean": 14.68,
+     "expected_minutes": 19.0,
+     "min_low": 12.8,
+     "min_high": 26.5,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 27,
+     "n_l10": 10,
+     "opp_rank": 17,
      "logs": [
       {
        "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 2.0,
-       "min": 19.8
+       "opp": "ACB:Unicaja",
+       "value": 24.0,
+       "min": 23.2
       },
       {
        "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 0.0,
-       "min": 20.7
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 10.0,
+       "min": 19.6
       },
       {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 3.0,
-       "min": 23.4
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 22.0,
+       "min": 19.6
       },
       {
        "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 0.0,
-       "min": 16.7
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 10.0,
+       "min": 16.2
       },
       {
        "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 0.0,
-       "min": 14.9
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 19.0,
+       "min": 20.6
       },
       {
        "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 0.0,
-       "min": 16.6
+       "opp": "ACB:Kosner Baskonia",
+       "value": 25.0,
+       "min": 20.5
       },
       {
        "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 1.0,
-       "min": 20.1
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 0.0,
-       "min": 18.1
+       "opp": "ACB:UCAM Murcia",
+       "value": 19.0,
+       "min": 18.7
       },
       {
        "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 1.0,
-       "min": 16.5
+       "opp": "ACB:Bar\u00e7a",
+       "value": 10.0,
+       "min": 12.9
+      },
+      {
+       "date": "04 Oct",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 9.0,
+       "min": 18.3
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:iLERNA Lleida",
+       "value": 13.0,
+       "min": 16.2
       }
      ],
      "reasons": [
-      "The model expects 0.7 threes against a line of 0.5 (+0.2).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.8).",
-      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 27 of 48 (about average).",
-      "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 50%. Gap +13 points, expected return +23% per bet at 2.47."
+      "The model expects 14.7 points + rebounds + assists against a line of 15.5 (-0.8).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 10 games (average 16.1).",
+      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 60%. Gap +13 points, expected return +16% per bet at 1.93."
      ]
     },
     {
@@ -3346,10 +1810,10 @@
      "edge": 0.12449999999999994,
      "ev": 0.12797599999999987,
      "tier": "Good",
-     "model_mean": 8.61,
-     "expected_minutes": 17.8,
+     "model_mean": 8.55,
+     "expected_minutes": 17.7,
      "min_low": 10.8,
-     "min_high": 22.7,
+     "min_high": 22.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
@@ -3421,86 +1885,6 @@
       "Per-minute production is down lately: 11.4 per 30 minutes over the last 5 games, against 14.2 for the season.",
       "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 66%. Gap +12 points, expected return +13% per bet at 1.72."
-     ]
-    },
-    {
-     "player": "Nikola Mirotic",
-     "team": "Valencia Basket",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.65,
-     "over_odds": 2.07,
-     "under_odds": 1.65,
-     "model_p": 0.6772,
-     "book_p": 0.5565,
-     "edge": 0.12070000000000003,
-     "ev": 0.11738000000000004,
-     "tier": "Good",
-     "model_mean": 2.8,
-     "expected_minutes": 15.6,
-     "min_low": 8.1,
-     "min_high": 22.0,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 26,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 4.0,
-       "min": 16.4
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 3.0,
-       "min": 12.4
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 2.0,
-       "min": 15.4
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 2.0,
-       "min": 13.4
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 2.0,
-       "min": 19.7
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 5.0,
-       "min": 21.1
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 5.0,
-       "min": 13.6
-      }
-     ],
-     "reasons": [
-      "The model expects 2.8 rebounds against a line of 3.5 (-0.7).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 7 games (average 3.3).",
-      "Per-minute production is down lately: 5.2 per 30 minutes over the last 5 games, against 6.3 for the season.",
-      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
-      "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 68%. Gap +12 points, expected return +12% per bet at 1.65."
      ]
     },
     {
@@ -3611,12 +1995,12 @@
      "odds": 1.93,
      "over_odds": 1.75,
      "under_odds": 1.93,
-     "model_p": 0.5947,
+     "model_p": 0.5827,
      "book_p": 0.47550000000000003,
-     "edge": 0.11919999999999997,
-     "ev": 0.14777099999999987,
+     "edge": 0.10719999999999996,
+     "ev": 0.12461100000000003,
      "tier": "Good",
-     "model_mean": 1.55,
+     "model_mean": 1.54,
      "expected_minutes": 19.9,
      "min_low": 13.5,
      "min_high": 25.0,
@@ -3691,109 +2075,360 @@
       }
      ],
      "reasons": [
-      "The model expects 1.6 assists against a line of 1.5 (+0.1).",
+      "The model expects 1.5 assists against a line of 1.5 (+0.0).",
       "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
       "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.7).",
       "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.6 for the season.",
       "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 59%. Gap +12 points, expected return +15% per bet at 1.93."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +11 points, expected return +12% per bet at 1.93."
      ]
     },
     {
-     "player": "Neal Sako",
-     "team": "Valencia Basket",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 15.5,
+     "player": "Yannick Kraag",
+     "team": "Asisa Joventut",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 6.5,
      "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.5942000000000001,
-     "book_p": 0.47550000000000003,
-     "edge": 0.11870000000000003,
-     "ev": 0.146806,
+     "odds": 1.67,
+     "over_odds": 2.02,
+     "under_odds": 1.67,
+     "model_p": 0.6503,
+     "book_p": 0.5474,
+     "edge": 0.10289999999999999,
+     "ev": 0.086001,
      "tier": "Good",
-     "model_mean": 14.78,
-     "expected_minutes": 19.0,
-     "min_low": 12.8,
-     "min_high": 26.5,
+     "model_mean": 5.57,
+     "expected_minutes": 19.5,
+     "min_low": 12.2,
+     "min_high": 24.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
+     "hit_l10": 4,
+     "n_l10": 6,
+     "opp_rank": 13,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 4.0,
+       "min": 23.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 16.0,
+       "min": 23.1
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 0.0,
+       "min": 22.1
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 9.0,
+       "min": 21.3
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 0.0,
+       "min": 9.3
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 5.0,
+       "min": 7.2
+      }
+     ],
+     "reasons": [
+      "The model expects 5.6 points against a line of 6.5 (-0.9).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 6 games (average 5.7).",
+      "Per-minute production is down lately: 7.7 per 30 minutes over the last 5 games, against 9.9 for the season.",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
+      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 65%. Gap +10 points, expected return +9% per bet at 1.67."
+     ]
+    },
+    {
+     "player": "Gonzalo Corbalan",
+     "team": "Valencia Basket",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 6.5,
+     "side": "OVER",
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.5986,
+     "book_p": 0.4959,
+     "edge": 0.10270000000000001,
+     "ev": 0.10741,
+     "tier": "Good",
+     "model_mean": 8.84,
+     "expected_minutes": 14.5,
+     "min_low": 7.6,
+     "min_high": 20.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 8,
      "opp_rank": 17,
      "logs": [
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
-       "value": 24.0,
-       "min": 23.2
+       "value": 7.0,
+       "min": 16.4
       },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 10.0,
-       "min": 19.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 22.0,
-       "min": 19.6
+       "value": 19.0,
+       "min": 17.0
       },
       {
        "date": "08 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 10.0,
-       "min": 16.2
+       "value": 5.0,
+       "min": 16.3
       },
       {
        "date": "01 Nov",
        "opp": "ACB:MoraBanc Andorra",
-       "value": 19.0,
-       "min": 20.6
+       "value": 10.0,
+       "min": 16.7
       },
       {
        "date": "25 Oct",
        "opp": "ACB:Kosner Baskonia",
-       "value": 25.0,
-       "min": 20.5
+       "value": 3.0,
+       "min": 14.8
       },
       {
        "date": "18 Oct",
        "opp": "ACB:UCAM Murcia",
-       "value": 19.0,
-       "min": 18.7
+       "value": 6.0,
+       "min": 14.5
+      },
+      {
+       "date": "04 Oct",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 5.0,
+       "min": 14.1
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:iLERNA Lleida",
+       "value": 7.0,
+       "min": 15.5
+      }
+     ],
+     "reasons": [
+      "The model expects 8.8 points + assists against a line of 6.5 (+2.3).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 15.7 per game this season and 16.3 over his last 5.",
+      "Recent form: over 6.5 in 3 of his last 5 and 4 of his last 8 games (average 7.8).",
+      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 60%. Gap +10 points, expected return +11% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Emir Sulejmanovic",
+     "team": "Asisa Joventut",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 0.5,
+     "side": "UNDER",
+     "odds": 2.47,
+     "over_odds": 1.45,
+     "under_odds": 2.47,
+     "model_p": 0.4686,
+     "book_p": 0.3699,
+     "edge": 0.09870000000000001,
+     "ev": 0.15744200000000008,
+     "tier": "Lean",
+     "model_mean": 0.75,
+     "expected_minutes": 17.7,
+     "min_low": 10.8,
+     "min_high": 22.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 27,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 2.0,
+       "min": 19.8
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 0.0,
+       "min": 20.7
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 3.0,
+       "min": 23.4
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 0.0,
+       "min": 16.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 0.0,
+       "min": 14.9
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 0.0,
+       "min": 16.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 1.0,
+       "min": 20.1
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 0.0,
+       "min": 18.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 1.0,
+       "min": 16.5
+      }
+     ],
+     "reasons": [
+      "The model expects 0.8 threes against a line of 0.5 (+0.2).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.8).",
+      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 27 of 48 (about average).",
+      "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 47%. Gap +10 points, expected return +16% per bet at 2.47."
+     ]
+    },
+    {
+     "player": "Kameron Taylor",
+     "team": "Valencia Basket",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 13.5,
+     "side": "OVER",
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.5946,
+     "book_p": 0.4959,
+     "edge": 0.09870000000000001,
+     "ev": 0.10001000000000015,
+     "tier": "Lean",
+     "model_mean": 16.29,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 27.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 19,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 14.0,
+       "min": 22.5
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 16.0,
+       "min": 18.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 12.0,
+       "min": 15.3
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 13.0,
+       "min": 23.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 15.0,
+       "min": 19.3
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 14.0,
+       "min": 24.4
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:UCAM Murcia",
+       "value": 9.0,
+       "min": 19.4
       },
       {
        "date": "11 Oct",
        "opp": "ACB:Bar\u00e7a",
        "value": 10.0,
-       "min": 12.9
+       "min": 23.9
       },
       {
        "date": "04 Oct",
        "opp": "ACB:Casademont Zaragoza",
-       "value": 9.0,
-       "min": 18.3
+       "value": 12.0,
+       "min": 19.9
       },
       {
        "date": "27 Sep",
        "opp": "ACB:iLERNA Lleida",
-       "value": 13.0,
-       "min": 16.2
+       "value": 18.0,
+       "min": 25.8
       }
      ],
      "reasons": [
-      "The model expects 14.8 points + rebounds + assists against a line of 15.5 (-0.7).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 10 games (average 16.1).",
-      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 59%. Gap +12 points, expected return +15% per bet at 1.93."
+      "The model expects 16.3 points + rebounds against a line of 13.5 (+2.8).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.3).",
+      "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +10 points, expected return +10% per bet at 1.85."
      ]
     },
     {
@@ -3806,14 +2441,14 @@
      "odds": 1.98,
      "over_odds": 1.98,
      "under_odds": 1.72,
-     "model_p": 0.5765,
+     "model_p": 0.5621,
      "book_p": 0.4649,
-     "edge": 0.11160000000000003,
-     "ev": 0.14146999999999998,
-     "tier": "Good",
-     "model_mean": 5.35,
+     "edge": 0.09720000000000006,
+     "ev": 0.11295800000000011,
+     "tier": "Lean",
+     "model_mean": 5.29,
      "expected_minutes": 24.8,
-     "min_low": 19.0,
+     "min_low": 18.5,
      "min_high": 29.7,
      "status": "AVAILABLE",
      "pick": true,
@@ -3881,169 +2516,10 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 4.5 (+0.8).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
       "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 9 games (average 4.1).",
       "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 58%. Gap +11 points, expected return +14% per bet at 1.98."
-     ]
-    },
-    {
-     "player": "Gonzalo Corbalan",
-     "team": "Valencia Basket",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 6.5,
-     "side": "OVER",
-     "odds": 1.85,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5986,
-     "book_p": 0.4959,
-     "edge": 0.10270000000000001,
-     "ev": 0.10741,
-     "tier": "Good",
-     "model_mean": 8.88,
-     "expected_minutes": 14.5,
-     "min_low": 7.6,
-     "min_high": 20.8,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 17,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 7.0,
-       "min": 16.4
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 19.0,
-       "min": 17.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 5.0,
-       "min": 16.3
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 10.0,
-       "min": 16.7
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 3.0,
-       "min": 14.8
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 6.0,
-       "min": 14.5
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 5.0,
-       "min": 14.1
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 7.0,
-       "min": 15.5
-      }
-     ],
-     "reasons": [
-      "The model expects 8.9 points + assists against a line of 6.5 (+2.4).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 15.7 per game this season and 16.3 over his last 5.",
-      "Recent form: over 6.5 in 3 of his last 5 and 4 of his last 8 games (average 7.8).",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 60%. Gap +10 points, expected return +11% per bet at 1.85."
-     ]
-    },
-    {
-     "player": "Yannick Kraag",
-     "team": "Asisa Joventut",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 6.5,
-     "side": "UNDER",
-     "odds": 1.67,
-     "over_odds": 2.02,
-     "under_odds": 1.67,
-     "model_p": 0.6456,
-     "book_p": 0.5474,
-     "edge": 0.09819999999999995,
-     "ev": 0.07815199999999978,
-     "tier": "Lean",
-     "model_mean": 5.63,
-     "expected_minutes": 19.6,
-     "min_low": 12.2,
-     "min_high": 24.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 6,
-     "opp_rank": 13,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 4.0,
-       "min": 23.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 16.0,
-       "min": 23.1
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 0.0,
-       "min": 22.1
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 9.0,
-       "min": 21.3
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 0.0,
-       "min": 9.3
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 5.0,
-       "min": 7.2
-      }
-     ],
-     "reasons": [
-      "The model expects 5.6 points against a line of 6.5 (-0.9).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 6 games (average 5.7).",
-      "Per-minute production is down lately: 7.7 per 30 minutes over the last 5 games, against 9.9 for the season.",
-      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
-      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 65%. Gap +10 points, expected return +8% per bet at 1.67."
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 56%. Gap +10 points, expected return +11% per bet at 1.98."
      ]
     },
     {
@@ -4056,12 +2532,12 @@
      "odds": 1.85,
      "over_odds": 1.85,
      "under_odds": 1.82,
-     "model_p": 0.5924,
+     "model_p": 0.5909,
      "book_p": 0.4959,
-     "edge": 0.09650000000000003,
-     "ev": 0.09594000000000014,
+     "edge": 0.09499999999999997,
+     "ev": 0.09316499999999994,
      "tier": "Lean",
-     "model_mean": 7.66,
+     "model_mean": 7.62,
      "expected_minutes": 14.5,
      "min_low": 7.6,
      "min_high": 20.8,
@@ -4124,11 +2600,11 @@
       }
      ],
      "reasons": [
-      "The model expects 7.7 points against a line of 5.5 (+2.2).",
+      "The model expects 7.6 points against a line of 5.5 (+2.1).",
       "Expected minutes: about 14 (normal range 8\u201321), against 15.7 per game this season and 16.3 over his last 5.",
       "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 8 games (average 7.0).",
       "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +10 points, expected return +10% per bet at 1.85."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +9% per bet at 1.85."
      ]
     },
     {
@@ -4146,7 +2622,7 @@
      "edge": 0.09340000000000004,
      "ev": 0.09609500000000004,
      "tier": "Lean",
-     "model_mean": 6.28,
+     "model_mean": 6.32,
      "expected_minutes": 22.1,
      "min_low": 16.0,
      "min_high": 27.8,
@@ -4244,7 +2720,7 @@
      "edge": 0.09230000000000005,
      "ev": 0.07485000000000008,
      "tier": "Lean",
-     "model_mean": 2.34,
+     "model_mean": 2.39,
      "expected_minutes": 19.9,
      "min_low": 13.5,
      "min_high": 25.0,
@@ -4319,7 +2795,7 @@
       }
      ],
      "reasons": [
-      "The model expects 2.3 threes against a line of 2.5 (-0.2).",
+      "The model expects 2.4 threes against a line of 2.5 (-0.1).",
       "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
       "Recent form: under 2.5 in 0 of his last 5 and 2 of his last 10 games (average 3.4).",
       "Per-minute production is up lately: 7.1 per 30 minutes over the last 5 games, against 5.3 for the season.",
@@ -4342,7 +2818,7 @@
      "edge": 0.09060000000000001,
      "ev": 0.08235400000000004,
      "tier": "Lean",
-     "model_mean": 0.6,
+     "model_mean": 0.58,
      "expected_minutes": 15.6,
      "min_low": 8.1,
      "min_high": 22.0,
@@ -4407,100 +2883,101 @@
      ]
     },
     {
-     "player": "Kameron Taylor",
+     "player": "Neal Sako",
      "team": "Valencia Basket",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 13.5,
-     "side": "OVER",
-     "odds": 1.85,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5846,
-     "book_p": 0.4959,
-     "edge": 0.0887,
-     "ev": 0.08150999999999997,
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 8.5,
+     "side": "UNDER",
+     "odds": 1.9,
+     "over_odds": 1.78,
+     "under_odds": 1.9,
+     "model_p": 0.5719000000000001,
+     "book_p": 0.4837,
+     "edge": 0.08820000000000006,
+     "ev": 0.08661000000000008,
      "tier": "Lean",
-     "model_mean": 16.09,
-     "expected_minutes": 22.1,
-     "min_low": 16.0,
-     "min_high": 27.8,
+     "model_mean": 8.29,
+     "expected_minutes": 19.0,
+     "min_low": 12.8,
+     "min_high": 26.5,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 19,
+     "opp_rank": 17,
      "logs": [
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
-       "value": 14.0,
-       "min": 22.5
+       "value": 12.0,
+       "min": 23.2
       },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 16.0,
-       "min": 18.8
+       "value": 2.0,
+       "min": 19.6
       },
       {
        "date": "15 Nov",
        "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 12.0,
-       "min": 15.3
+       "value": 8.0,
+       "min": 19.6
       },
       {
        "date": "08 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 13.0,
-       "min": 23.7
+       "value": 6.0,
+       "min": 16.2
       },
       {
        "date": "01 Nov",
        "opp": "ACB:MoraBanc Andorra",
-       "value": 15.0,
-       "min": 19.3
+       "value": 8.0,
+       "min": 20.6
       },
       {
        "date": "25 Oct",
        "opp": "ACB:Kosner Baskonia",
-       "value": 14.0,
-       "min": 24.4
+       "value": 15.0,
+       "min": 20.5
       },
       {
        "date": "18 Oct",
        "opp": "ACB:UCAM Murcia",
-       "value": 9.0,
-       "min": 19.4
+       "value": 13.0,
+       "min": 18.7
       },
       {
        "date": "11 Oct",
        "opp": "ACB:Bar\u00e7a",
-       "value": 10.0,
-       "min": 23.9
+       "value": 6.0,
+       "min": 12.9
       },
       {
        "date": "04 Oct",
        "opp": "ACB:Casademont Zaragoza",
-       "value": 12.0,
-       "min": 19.9
+       "value": 4.0,
+       "min": 18.3
       },
       {
        "date": "27 Sep",
        "opp": "ACB:iLERNA Lleida",
-       "value": 18.0,
-       "min": 25.8
+       "value": 8.0,
+       "min": 16.2
       }
      ],
      "reasons": [
-      "The model expects 16.1 points + rebounds against a line of 13.5 (+2.6).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.3).",
-      "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +9 points, expected return +8% per bet at 1.85."
+      "The model expects 8.3 points + assists against a line of 8.5 (-0.2).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
+      "Recent form: under 8.5 in 4 of his last 5 and 7 of his last 10 games (average 8.2).",
+      "Per-minute production is down lately: 10.7 per 30 minutes over the last 5 games, against 13.2 for the season.",
+      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +9 points, expected return +9% per bet at 1.90."
      ]
     },
     {
@@ -4602,100 +3079,169 @@
      ]
     },
     {
-     "player": "Kameron Taylor",
-     "team": "Valencia Basket",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 11.5,
-     "side": "OVER",
-     "odds": 1.78,
-     "over_odds": 1.78,
-     "under_odds": 1.91,
-     "model_p": 0.5986,
-     "book_p": 0.5176,
-     "edge": 0.08100000000000007,
-     "ev": 0.06550800000000012,
+     "player": "Alejandro Reyes",
+     "team": "Asisa Joventut",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 0.5,
+     "side": "UNDER",
+     "odds": 2.3,
+     "over_odds": 1.53,
+     "under_odds": 2.3,
+     "model_p": 0.478,
+     "book_p": 0.39949999999999997,
+     "edge": 0.07850000000000001,
+     "ev": 0.09939999999999993,
      "tier": "Lean",
-     "model_mean": 13.97,
-     "expected_minutes": 22.1,
-     "min_low": 16.0,
-     "min_high": 27.8,
+     "model_mean": 0.81,
+     "expected_minutes": 24.8,
+     "min_low": 18.5,
+     "min_high": 29.7,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 17,
+     "n_l10": 9,
+     "opp_rank": 33,
      "logs": [
       {
        "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 10.0,
-       "min": 22.5
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 0.0,
+       "min": 30.6
       },
       {
        "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 16.0,
-       "min": 18.8
+       "opp": "ACB:Real Madrid",
+       "value": 0.0,
+       "min": 21.7
       },
       {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 12.0,
-       "min": 15.3
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 13.0,
-       "min": 23.7
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 1.0,
+       "min": 23.2
       },
       {
        "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 13.0,
-       "min": 19.3
+       "opp": "ACB:Surne Bilbao",
+       "value": 1.0,
+       "min": 29.2
       },
       {
        "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 9.0,
-       "min": 24.4
+       "opp": "ACB:FIATC Girona",
+       "value": 0.0,
+       "min": 31.0
       },
       {
        "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 8.0,
-       "min": 19.4
+       "opp": "ACB:Bar\u00e7a",
+       "value": 0.0,
+       "min": 21.6
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 0.0,
+       "min": 26.1
       },
       {
        "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 9.0,
-       "min": 23.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 11.0,
-       "min": 19.9
+       "opp": "ACB:Kosner Baskonia",
+       "value": 1.0,
+       "min": 22.7
       },
       {
        "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 19.0,
-       "min": 25.8
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 2.0,
+       "min": 23.3
       }
      ],
      "reasons": [
-      "The model expects 14.0 points + assists against a line of 11.5 (+2.5).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 11.5 in 4 of his last 5 and 5 of his last 10 games (average 12.0).",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 60%. Gap +8 points, expected return +7% per bet at 1.78."
+      "The model expects 0.8 assists against a line of 0.5 (+0.3).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.6).",
+      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 0.7 for the season.",
+      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
+      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 48%. Gap +8 points, expected return +10% per bet at 2.30."
+     ]
+    },
+    {
+     "player": "Yannick Kraag",
+     "team": "Asisa Joventut",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 3.5,
+     "side": "OVER",
+     "odds": 1.82,
+     "over_odds": 1.82,
+     "under_odds": 1.85,
+     "model_p": 0.5824,
+     "book_p": 0.5041,
+     "edge": 0.07830000000000004,
+     "ev": 0.05996800000000002,
+     "tier": "Lean",
+     "model_mean": 4.82,
+     "expected_minutes": 19.5,
+     "min_low": 12.2,
+     "min_high": 24.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 6,
+     "opp_rank": 15,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 2.0,
+       "min": 23.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 5.0,
+       "min": 23.1
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 4.0,
+       "min": 22.1
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 4.0,
+       "min": 21.3
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 2.0,
+       "min": 9.3
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 0.0,
+       "min": 7.2
+      }
+     ],
+     "reasons": [
+      "The model expects 4.8 rebounds + assists against a line of 3.5 (+1.3).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
+      "Recent form: over 3.5 in 3 of his last 5 and 3 of his last 6 games (average 2.8).",
+      "Per-minute production is up lately: 5.3 per 30 minutes over the last 5 games, against 4.4 for the season.",
+      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +8 points, expected return +6% per bet at 1.82."
      ]
     },
     {
@@ -4708,12 +3254,12 @@
      "odds": 1.85,
      "over_odds": 1.83,
      "under_odds": 1.85,
-     "model_p": 0.5759000000000001,
+     "model_p": 0.5720000000000001,
      "book_p": 0.49729999999999996,
-     "edge": 0.07860000000000011,
-     "ev": 0.06541500000000022,
+     "edge": 0.0747000000000001,
+     "ev": 0.05820000000000025,
      "tier": "Lean",
-     "model_mean": 16.51,
+     "model_mean": 16.52,
      "expected_minutes": 25.0,
      "min_low": 18.7,
      "min_high": 29.6,
@@ -4792,173 +3338,104 @@
       "Expected minutes: about 25 (normal range 19\u201330), against 26.9 per game this season and 29.1 over his last 5.",
       "Recent form: under 17.5 in 1 of his last 5 and 5 of his last 10 games (average 19.1).",
       "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +8 points, expected return +7% per bet at 1.85."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +6% per bet at 1.85."
      ]
     },
     {
-     "player": "Yannick Kraag",
-     "team": "Asisa Joventut",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 3.5,
+     "player": "Kameron Taylor",
+     "team": "Valencia Basket",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 11.5,
      "side": "OVER",
-     "odds": 1.82,
-     "over_odds": 1.82,
-     "under_odds": 1.85,
-     "model_p": 0.5824,
-     "book_p": 0.5041,
-     "edge": 0.07830000000000004,
-     "ev": 0.05996800000000002,
+     "odds": 1.78,
+     "over_odds": 1.78,
+     "under_odds": 1.91,
+     "model_p": 0.5906,
+     "book_p": 0.5176,
+     "edge": 0.07300000000000006,
+     "ev": 0.05126800000000009,
      "tier": "Lean",
-     "model_mean": 4.88,
-     "expected_minutes": 19.6,
-     "min_low": 12.2,
-     "min_high": 24.7,
+     "model_mean": 14.08,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 27.8,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 6,
-     "opp_rank": 15,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 17,
      "logs": [
       {
        "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 2.0,
-       "min": 23.0
+       "opp": "ACB:Unicaja",
+       "value": 10.0,
+       "min": 22.5
       },
       {
        "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 5.0,
-       "min": 23.1
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 16.0,
+       "min": 18.8
       },
       {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 4.0,
-       "min": 22.1
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 12.0,
+       "min": 15.3
       },
       {
        "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 4.0,
-       "min": 21.3
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 2.0,
-       "min": 9.3
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 0.0,
-       "min": 7.2
-      }
-     ],
-     "reasons": [
-      "The model expects 4.9 rebounds + assists against a line of 3.5 (+1.4).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 3 of his last 6 games (average 2.8).",
-      "Per-minute production is up lately: 5.3 per 30 minutes over the last 5 games, against 4.4 for the season.",
-      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +8 points, expected return +6% per bet at 1.82."
-     ]
-    },
-    {
-     "player": "Alejandro Reyes",
-     "team": "Asisa Joventut",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 0.5,
-     "side": "UNDER",
-     "odds": 2.3,
-     "over_odds": 1.53,
-     "under_odds": 2.3,
-     "model_p": 0.473,
-     "book_p": 0.39949999999999997,
-     "edge": 0.07350000000000001,
-     "ev": 0.08789999999999987,
-     "tier": "Lean",
-     "model_mean": 0.82,
-     "expected_minutes": 24.8,
-     "min_low": 19.0,
-     "min_high": 29.7,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 33,
-     "logs": [
-      {
-       "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 0.0,
-       "min": 30.6
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 0.0,
-       "min": 21.7
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 1.0,
-       "min": 23.2
+       "value": 13.0,
+       "min": 23.7
       },
       {
        "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 1.0,
-       "min": 29.2
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 13.0,
+       "min": 19.3
       },
       {
        "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 0.0,
-       "min": 31.0
+       "opp": "ACB:Kosner Baskonia",
+       "value": 9.0,
+       "min": 24.4
       },
       {
        "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 0.0,
-       "min": 21.6
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 0.0,
-       "min": 26.1
+       "opp": "ACB:UCAM Murcia",
+       "value": 8.0,
+       "min": 19.4
       },
       {
        "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 1.0,
-       "min": 22.7
+       "opp": "ACB:Bar\u00e7a",
+       "value": 9.0,
+       "min": 23.9
+      },
+      {
+       "date": "04 Oct",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 11.0,
+       "min": 19.9
       },
       {
        "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 2.0,
-       "min": 23.3
+       "opp": "ACB:iLERNA Lleida",
+       "value": 19.0,
+       "min": 25.8
       }
      ],
      "reasons": [
-      "The model expects 0.8 assists against a line of 0.5 (+0.3).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.6).",
-      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 0.7 for the season.",
-      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
-      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 47%. Gap +7 points, expected return +9% per bet at 2.30."
+      "The model expects 14.1 points + assists against a line of 11.5 (+2.6).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: over 11.5 in 4 of his last 5 and 5 of his last 10 games (average 12.0).",
+      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 59%. Gap +7 points, expected return +5% per bet at 1.78."
      ]
     },
     {
@@ -4976,9 +3453,9 @@
      "edge": 0.07210000000000005,
      "ev": 0.03456499999999996,
      "tier": "Lean",
-     "model_mean": 4.53,
+     "model_mean": 4.48,
      "expected_minutes": 24.8,
-     "min_low": 19.0,
+     "min_low": 18.5,
      "min_high": 29.7,
      "status": "AVAILABLE",
      "pick": true,
@@ -5046,7 +3523,7 @@
      ],
      "reasons": [
       "The model expects 4.5 rebounds against a line of 3.5 (+1.0).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
       "Recent form: over 3.5 in 3 of his last 5 and 5 of his last 9 games (average 3.6).",
       "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 62%. Gap +7 points, expected return +3% per bet at 1.67."
@@ -5067,7 +3544,7 @@
      "edge": 0.0716,
      "ev": 0.058883999999999936,
      "tier": "Lean",
-     "model_mean": 7.43,
+     "model_mean": 7.34,
      "expected_minutes": 21.4,
      "min_low": 14.1,
      "min_high": 27.0,
@@ -5130,7 +3607,7 @@
       }
      ],
      "reasons": [
-      "The model expects 7.4 points against a line of 6.5 (+0.9).",
+      "The model expects 7.3 points against a line of 6.5 (+0.8).",
       "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
       "Recent form: over 6.5 in 3 of his last 5 and 3 of his last 8 games (average 7.4).",
       "Per-minute production is up lately: 13.2 per 30 minutes over the last 5 games, against 10.6 for the season.",
@@ -5153,7 +3630,7 @@
      "edge": 0.06940000000000002,
      "ev": 0.04377000000000009,
      "tier": "Lean",
-     "model_mean": 18.17,
+     "model_mean": 18.35,
      "expected_minutes": 22.1,
      "min_low": 16.0,
      "min_high": 27.8,
@@ -5228,11 +3705,97 @@
       }
      ],
      "reasons": [
-      "The model expects 18.2 points + rebounds + assists against a line of 15.5 (+2.7).",
+      "The model expects 18.4 points + rebounds + assists against a line of 15.5 (+2.9).",
       "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
       "Recent form: over 15.5 in 2 of his last 5 and 3 of his last 10 games (average 16.0).",
       "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +4% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Dylan Osetkowski",
+     "team": "Valencia Basket",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 7.5,
+     "side": "OVER",
+     "odds": 2.0,
+     "over_odds": 2.0,
+     "under_odds": 1.7,
+     "model_p": 0.5206,
+     "book_p": 0.4595,
+     "edge": 0.06109999999999993,
+     "ev": 0.0411999999999999,
+     "tier": "Lean",
+     "model_mean": 8.43,
+     "expected_minutes": 21.4,
+     "min_low": 14.1,
+     "min_high": 27.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 17,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 8.0,
+       "min": 20.7
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 12.0,
+       "min": 18.9
+      },
+      {
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 10.0,
+       "min": 19.8
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 16.0,
+       "min": 25.4
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 6.0,
+       "min": 20.8
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 6.0,
+       "min": 20.3
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:UCAM Murcia",
+       "value": 4.0,
+       "min": 16.0
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 4.0,
+       "min": 21.7
+      }
+     ],
+     "reasons": [
+      "The model expects 8.4 points + assists against a line of 7.5 (+0.9).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: over 7.5 in 4 of his last 5 and 4 of his last 8 games (average 8.2).",
+      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 11.9 for the season.",
+      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +4% per bet at 2.00."
      ]
     },
     {
@@ -5245,12 +3808,12 @@
      "odds": 1.83,
      "over_odds": 1.83,
      "under_odds": 1.83,
-     "model_p": 0.5680000000000001,
+     "model_p": 0.5605,
      "book_p": 0.5,
-     "edge": 0.06800000000000006,
-     "ev": 0.03944000000000014,
+     "edge": 0.0605,
+     "ev": 0.025714999999999932,
      "tier": "Lean",
-     "model_mean": 5.5,
+     "model_mean": 5.54,
      "expected_minutes": 14.7,
      "min_low": 7.8,
      "min_high": 21.8,
@@ -5330,93 +3893,7 @@
       "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 6.6).",
       "Per-minute production is down lately: 10.4 per 30 minutes over the last 5 games, against 12.5 for the season.",
       "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +4% per bet at 1.83."
-     ]
-    },
-    {
-     "player": "Dylan Osetkowski",
-     "team": "Valencia Basket",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 7.5,
-     "side": "OVER",
-     "odds": 2.0,
-     "over_odds": 2.0,
-     "under_odds": 1.7,
-     "model_p": 0.5206,
-     "book_p": 0.4595,
-     "edge": 0.06109999999999993,
-     "ev": 0.0411999999999999,
-     "tier": "Lean",
-     "model_mean": 8.52,
-     "expected_minutes": 21.4,
-     "min_low": 14.1,
-     "min_high": 27.0,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 17,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 8.0,
-       "min": 20.7
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 12.0,
-       "min": 18.9
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 10.0,
-       "min": 19.8
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 16.0,
-       "min": 25.4
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 6.0,
-       "min": 20.8
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 6.0,
-       "min": 20.3
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 4.0,
-       "min": 16.0
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 4.0,
-       "min": 21.7
-      }
-     ],
-     "reasons": [
-      "The model expects 8.5 points + assists against a line of 7.5 (+1.0).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 7.5 in 4 of his last 5 and 4 of his last 8 games (average 8.2).",
-      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 11.9 for the season.",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +4% per bet at 2.00."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
     },
     {
@@ -5434,7 +3911,7 @@
      "edge": 0.0605,
      "ev": 0.025714999999999932,
      "tier": "Lean",
-     "model_mean": 7.56,
+     "model_mean": 7.5,
      "expected_minutes": 19.0,
      "min_low": 12.8,
      "min_high": 26.5,
@@ -5509,7 +3986,7 @@
       }
      ],
      "reasons": [
-      "The model expects 7.6 points against a line of 7.5 (+0.1).",
+      "The model expects 7.5 points against a line of 7.5 (+0.0).",
       "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
       "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 7.7).",
       "Per-minute production is down lately: 9.9 per 30 minutes over the last 5 games, against 12.4 for the season.",
@@ -5532,7 +4009,7 @@
      "edge": 0.06040000000000001,
      "ev": 0.03174499999999991,
      "tier": "Lean",
-     "model_mean": 18.18,
+     "model_mean": 18.34,
      "expected_minutes": 19.9,
      "min_low": 13.5,
      "min_high": 25.0,
@@ -5607,7 +4084,7 @@
       }
      ],
      "reasons": [
-      "The model expects 18.2 points + rebounds + assists against a line of 18.5 (-0.3).",
+      "The model expects 18.3 points + rebounds + assists against a line of 18.5 (-0.2).",
       "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
       "Recent form: under 18.5 in 0 of his last 5 and 4 of his last 10 games (average 21.0).",
       "Per-minute production is up lately: 39.0 per 30 minutes over the last 5 games, against 32.8 for the season.",
@@ -5630,7 +4107,7 @@
      "edge": 0.0595,
      "ev": 0.0242,
      "tier": "Lean",
-     "model_mean": 11.89,
+     "model_mean": 12.02,
      "expected_minutes": 22.1,
      "min_low": 16.0,
      "min_high": 27.8,
@@ -5705,7 +4182,7 @@
       }
      ],
      "reasons": [
-      "The model expects 11.9 points against a line of 9.5 (+2.4).",
+      "The model expects 12.0 points against a line of 9.5 (+2.5).",
       "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
       "Recent form: over 9.5 in 5 of his last 5 and 6 of his last 10 games (average 9.3).",
       "Per-minute production is up lately: 16.9 per 30 minutes over the last 5 games, against 13.4 for the season.",
@@ -5728,7 +4205,7 @@
      "edge": 0.058499999999999996,
      "ev": 0.015700000000000047,
      "tier": "Lean",
-     "model_mean": 11.2,
+     "model_mean": 11.11,
      "expected_minutes": 21.4,
      "min_low": 14.1,
      "min_high": 27.0,
@@ -5791,12 +4268,109 @@
       }
      ],
      "reasons": [
-      "The model expects 11.2 points + rebounds against a line of 9.5 (+1.7).",
+      "The model expects 11.1 points + rebounds against a line of 9.5 (+1.6).",
       "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
       "Recent form: over 9.5 in 4 of his last 5 and 5 of his last 8 games (average 11.0).",
       "Per-minute production is up lately: 18.5 per 30 minutes over the last 5 games, against 15.9 for the season.",
       "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 58%. Gap +6 points, expected return +2% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Simon Birgander",
+     "team": "Asisa Joventut",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "OVER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.85,
+     "model_p": 0.5612,
+     "book_p": 0.5027,
+     "edge": 0.058499999999999996,
+     "ev": 0.02699600000000002,
+     "tier": "Lean",
+     "model_mean": 5.12,
+     "expected_minutes": 19.1,
+     "min_low": 12.5,
+     "min_high": 23.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 4,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 3.0,
+       "min": 20.4
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 4.0,
+       "min": 15.3
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 2.0,
+       "min": 16.6
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 4.0,
+       "min": 23.2
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 6.0,
+       "min": 16.7
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 4.0,
+       "min": 21.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 2.0,
+       "min": 15.8
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 11.0,
+       "min": 21.9
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 6.0,
+       "min": 22.2
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 3.0,
+       "min": 21.2
+      }
+     ],
+     "reasons": [
+      "The model expects 5.1 rebounds against a line of 4.5 (+0.6).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
+      "Recent form: over 4.5 in 1 of his last 5 and 3 of his last 10 games (average 4.5).",
+      "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
     },
     {
@@ -5814,7 +4388,7 @@
      "edge": 0.05820000000000003,
      "ev": 0.017982000000000165,
      "tier": "Lean",
-     "model_mean": 21.5,
+     "model_mean": 21.43,
      "expected_minutes": 25.0,
      "min_low": 18.7,
      "min_high": 29.6,
@@ -5889,7 +4463,7 @@
       }
      ],
      "reasons": [
-      "The model expects 21.5 points + assists against a line of 22.5 (-1.0).",
+      "The model expects 21.4 points + assists against a line of 22.5 (-1.1).",
       "Expected minutes: about 25 (normal range 19\u201330), against 26.9 per game this season and 29.1 over his last 5.",
       "Recent form: under 22.5 in 0 of his last 5 and 3 of his last 10 games (average 24.4).",
       "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
@@ -5911,7 +4485,7 @@
      "edge": 0.05719999999999992,
      "ev": 0.028110999999999775,
      "tier": "Lean",
-     "model_mean": 13.97,
+     "model_mean": 14.14,
      "expected_minutes": 19.9,
      "min_low": 13.5,
      "min_high": 25.0,
@@ -5986,7 +4560,7 @@
       }
      ],
      "reasons": [
-      "The model expects 14.0 points against a line of 13.5 (+0.5).",
+      "The model expects 14.1 points against a line of 13.5 (+0.6).",
       "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
       "Recent form: under 13.5 in 0 of his last 5 and 4 of his last 10 games (average 16.7).",
       "Per-minute production is up lately: 34.5 per 30 minutes over the last 5 games, against 26.3 for the season.",
@@ -5995,147 +4569,61 @@
      ]
     },
     {
-     "player": "Dylan Osetkowski",
-     "team": "Valencia Basket",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 10.5,
-     "side": "OVER",
-     "odds": 1.8,
-     "over_odds": 1.8,
-     "under_odds": 1.88,
-     "model_p": 0.5631,
-     "book_p": 0.5109,
-     "edge": 0.052200000000000024,
-     "ev": 0.013580000000000148,
-     "tier": "Lean",
-     "model_mean": 12.29,
-     "expected_minutes": 21.4,
-     "min_low": 14.1,
-     "min_high": 27.0,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 17,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 13.0,
-       "min": 20.7
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 15.0,
-       "min": 18.9
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 15.0,
-       "min": 19.8
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 18.0,
-       "min": 25.4
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 9.0,
-       "min": 20.8
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 12.0,
-       "min": 20.3
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 5.0,
-       "min": 16.0
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 8.0,
-       "min": 21.7
-      }
-     ],
-     "reasons": [
-      "The model expects 12.3 points + rebounds + assists against a line of 10.5 (+1.8).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 10.5 in 4 of his last 5 and 5 of his last 8 games (average 11.9).",
-      "Per-minute production is up lately: 19.9 per 30 minutes over the last 5 games, against 17.2 for the season.",
-      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +1% per bet at 1.80."
-     ]
-    },
-    {
      "player": "Yannick Kraag",
      "team": "Asisa Joventut",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 9.5,
-     "side": "OVER",
-     "odds": 1.98,
-     "over_odds": 1.98,
-     "under_odds": 1.7,
-     "model_p": 0.5139,
-     "book_p": 0.462,
-     "edge": 0.0519,
-     "ev": 0.017522000000000038,
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 6.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.91,
+     "under_odds": 1.78,
+     "model_p": 0.5719000000000001,
+     "book_p": 0.5176000000000001,
+     "edge": 0.054300000000000015,
+     "ev": 0.017982000000000165,
      "tier": "Lean",
-     "model_mean": 9.79,
-     "expected_minutes": 19.6,
+     "model_mean": 6.29,
+     "expected_minutes": 19.5,
      "min_low": 12.2,
-     "min_high": 24.7,
+     "min_high": 24.6,
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
+     "hit_l10": 4,
      "n_l10": 6,
-     "opp_rank": 9,
+     "opp_rank": 19,
      "logs": [
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 6.0,
+       "value": 4.0,
        "min": 23.0
       },
       {
        "date": "22 Nov",
        "opp": "ACB:Real Madrid",
-       "value": 20.0,
+       "value": 17.0,
        "min": 23.1
       },
       {
        "date": "14 Nov",
        "opp": "ACB:Casademont Zaragoza",
-       "value": 3.0,
+       "value": 1.0,
        "min": 22.1
       },
       {
        "date": "08 Nov",
        "opp": "ACB:La Laguna Tenerife",
-       "value": 13.0,
+       "value": 9.0,
        "min": 21.3
       },
       {
        "date": "01 Nov",
        "opp": "ACB:Surne Bilbao",
-       "value": 2.0,
+       "value": 0.0,
        "min": 9.3
       },
       {
@@ -6146,11 +4634,12 @@
       }
      ],
      "reasons": [
-      "The model expects 9.8 points + rebounds against a line of 9.5 (+0.3).",
+      "The model expects 6.3 points + assists against a line of 6.5 (-0.2).",
       "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: over 9.5 in 2 of his last 5 and 2 of his last 6 games (average 8.2).",
-      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +5 points, expected return +2% per bet at 1.98."
+      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 6 games (average 6.0).",
+      "Per-minute production is down lately: 8.3 per 30 minutes over the last 5 games, against 10.4 for the season.",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +2% per bet at 1.78."
      ]
     },
     {
@@ -6168,7 +4657,7 @@
      "edge": 0.05030000000000001,
      "ev": 0.010160000000000169,
      "tier": "Lean",
-     "model_mean": 4.2,
+     "model_mean": 4.27,
      "expected_minutes": 22.1,
      "min_low": 16.0,
      "min_high": 27.8,
@@ -6243,7 +4732,7 @@
       }
      ],
      "reasons": [
-      "The model expects 4.2 rebounds against a line of 3.5 (+0.7).",
+      "The model expects 4.3 rebounds against a line of 3.5 (+0.8).",
       "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
       "Recent form: over 3.5 in 2 of his last 5 and 6 of his last 10 games (average 4.0).",
       "Per-minute production is down lately: 4.6 per 30 minutes over the last 5 games, against 5.6 for the season.",
@@ -6266,7 +4755,7 @@
      "edge": 0.04740000000000011,
      "ev": -0.004995999999999778,
      "tier": "",
-     "model_mean": 4.99,
+     "model_mean": 4.9,
      "expected_minutes": 25.0,
      "min_low": 18.7,
      "min_high": 29.6,
@@ -6341,7 +4830,7 @@
       }
      ],
      "reasons": [
-      "The model expects 5.0 assists against a line of 5.5 (-0.5).",
+      "The model expects 4.9 assists against a line of 5.5 (-0.6).",
       "Expected minutes: about 25 (normal range 19\u201330), against 26.9 per game this season and 29.1 over his last 5.",
       "Recent form: under 5.5 in 1 of his last 5 and 5 of his last 10 games (average 5.3).",
       "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
@@ -6363,7 +4852,7 @@
      "edge": 0.04610000000000003,
      "ev": -0.005999999999999894,
      "tier": "",
-     "model_mean": 5.39,
+     "model_mean": 5.46,
      "expected_minutes": 14.1,
      "min_low": 8.2,
      "min_high": 20.6,
@@ -6438,7 +4927,7 @@
       }
      ],
      "reasons": [
-      "The model expects 5.4 points against a line of 5.5 (-0.1).",
+      "The model expects 5.5 points against a line of 5.5 (-0.0).",
       "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
       "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 10 games (average 5.9).",
       "Per-minute production is down lately: 8.6 per 30 minutes over the last 5 games, against 10.7 for the season.",
@@ -6447,100 +4936,88 @@
      ]
     },
     {
-     "player": "Simon Birgander",
-     "team": "Asisa Joventut",
-     "stat": "reb",
-     "stat_label": "Rebounds",
+     "player": "Dylan Osetkowski",
+     "team": "Valencia Basket",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
      "line": 4.5,
-     "side": "OVER",
-     "odds": 1.83,
-     "over_odds": 1.83,
-     "under_odds": 1.85,
-     "model_p": 0.5478,
-     "book_p": 0.5027,
-     "edge": 0.04509999999999992,
-     "ev": 0.002473999999999865,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.5196000000000001,
+     "book_p": 0.47550000000000003,
+     "edge": 0.04410000000000003,
+     "ev": 0.0028280000000000527,
      "tier": "",
-     "model_mean": 5.06,
-     "expected_minutes": 19.1,
-     "min_low": 12.5,
-     "min_high": 23.8,
+     "model_mean": 4.86,
+     "expected_minutes": 21.4,
+     "min_low": 14.1,
+     "min_high": 27.0,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 10,
-     "opp_rank": 4,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 18,
      "logs": [
       {
        "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 3.0,
-       "min": 20.4
+       "opp": "ACB:Unicaja",
+       "value": 7.0,
+       "min": 20.7
       },
       {
        "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
        "value": 4.0,
-       "min": 15.3
+       "min": 18.9
       },
       {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 2.0,
-       "min": 16.6
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 6.0,
+       "min": 19.8
       },
       {
        "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 4.0,
-       "min": 23.2
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 3.0,
+       "min": 25.4
       },
       {
        "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 6.0,
-       "min": 16.7
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 3.0,
+       "min": 20.8
       },
       {
        "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 4.0,
-       "min": 21.6
+       "opp": "ACB:Kosner Baskonia",
+       "value": 6.0,
+       "min": 20.3
       },
       {
        "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
+       "opp": "ACB:UCAM Murcia",
        "value": 2.0,
-       "min": 15.8
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 11.0,
-       "min": 21.9
+       "min": 16.0
       },
       {
        "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 6.0,
-       "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 3.0,
-       "min": 21.2
+       "opp": "ACB:Bar\u00e7a",
+       "value": 5.0,
+       "min": 21.7
       }
      ],
      "reasons": [
-      "The model expects 5.1 rebounds against a line of 4.5 (+0.6).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: over 4.5 in 1 of his last 5 and 3 of his last 10 games (average 4.5).",
-      "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +0% per bet at 1.83."
+      "The model expects 4.9 rebounds + assists against a line of 4.5 (+0.4).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 8 games (average 4.5).",
+      "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return +0% per bet at 1.93."
      ]
     },
     {
@@ -6631,80 +5108,6 @@
     {
      "player": "Yannick Kraag",
      "team": "Asisa Joventut",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 6.5,
-     "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.91,
-     "under_odds": 1.78,
-     "model_p": 0.5596,
-     "book_p": 0.5176000000000001,
-     "edge": 0.041999999999999926,
-     "ev": -0.003912000000000027,
-     "tier": "",
-     "model_mean": 6.35,
-     "expected_minutes": 19.6,
-     "min_low": 12.2,
-     "min_high": 24.7,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 6,
-     "opp_rank": 19,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 4.0,
-       "min": 23.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 17.0,
-       "min": 23.1
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 1.0,
-       "min": 22.1
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 9.0,
-       "min": 21.3
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 0.0,
-       "min": 9.3
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 5.0,
-       "min": 7.2
-      }
-     ],
-     "reasons": [
-      "The model expects 6.3 points + assists against a line of 6.5 (-0.2).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 6 games (average 6.0).",
-      "Per-minute production is down lately: 8.3 per 30 minutes over the last 5 games, against 10.4 for the season.",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return -0% per bet at 1.78."
-     ]
-    },
-    {
-     "player": "Yannick Kraag",
-     "team": "Asisa Joventut",
      "stat": "fg3m",
      "stat_label": "Threes",
      "line": 0.5,
@@ -6717,10 +5120,10 @@
      "edge": 0.04090000000000016,
      "ev": -0.01727999999999985,
      "tier": "",
-     "model_mean": 0.57,
-     "expected_minutes": 19.6,
+     "model_mean": 0.55,
+     "expected_minutes": 19.5,
      "min_low": 12.2,
-     "min_high": 24.7,
+     "min_high": 24.6,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
@@ -6777,6 +5180,103 @@
      ]
     },
     {
+     "player": "Simon Birgander",
+     "team": "Asisa Joventut",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 9.5,
+     "side": "UNDER",
+     "odds": 1.72,
+     "over_odds": 1.95,
+     "under_odds": 1.72,
+     "model_p": 0.5719000000000001,
+     "book_p": 0.5313,
+     "edge": 0.04060000000000008,
+     "ev": -0.016331999999999902,
+     "tier": "",
+     "model_mean": 9.25,
+     "expected_minutes": 19.1,
+     "min_low": 12.5,
+     "min_high": 23.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 19,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 12.0,
+       "min": 20.4
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 12.0,
+       "min": 15.3
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 3.0,
+       "min": 16.6
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 9.0,
+       "min": 23.2
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 10.0,
+       "min": 16.7
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 9.0,
+       "min": 21.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 8.0,
+       "min": 15.8
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 7.0,
+       "min": 21.9
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 10.0,
+       "min": 22.2
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 9.0,
+       "min": 21.2
+      }
+     ],
+     "reasons": [
+      "The model expects 9.2 points + assists against a line of 9.5 (-0.2).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 6 of his last 10 games (average 8.9).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -2% per bet at 1.72."
+     ]
+    },
+    {
      "player": "Alvaro Cardenas",
      "team": "Valencia Basket",
      "stat": "pa",
@@ -6791,7 +5291,7 @@
      "edge": 0.04060000000000008,
      "ev": -0.016331999999999902,
      "tier": "",
-     "model_mean": 7.97,
+     "model_mean": 8.09,
      "expected_minutes": 14.1,
      "min_low": 8.2,
      "min_high": 20.6,
@@ -6866,7 +5366,7 @@
       }
      ],
      "reasons": [
-      "The model expects 8.0 points + assists against a line of 8.5 (-0.5).",
+      "The model expects 8.1 points + assists against a line of 8.5 (-0.4).",
       "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
       "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 10 games (average 9.4).",
       "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
@@ -6874,192 +5374,186 @@
      ]
     },
     {
-     "player": "Neal Sako",
+     "player": "Dylan Osetkowski",
      "team": "Valencia Basket",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 8.5,
-     "side": "UNDER",
-     "odds": 1.9,
-     "over_odds": 1.78,
-     "under_odds": 1.9,
-     "model_p": 0.5227999999999999,
-     "book_p": 0.4837,
-     "edge": 0.03909999999999991,
-     "ev": -0.00668000000000013,
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 10.5,
+     "side": "OVER",
+     "odds": 1.8,
+     "over_odds": 1.8,
+     "under_odds": 1.88,
+     "model_p": 0.5449,
+     "book_p": 0.5109,
+     "edge": 0.03400000000000003,
+     "ev": -0.019179999999999864,
      "tier": "",
-     "model_mean": 8.37,
-     "expected_minutes": 19.0,
-     "min_low": 12.8,
-     "min_high": 26.5,
+     "model_mean": 12.2,
+     "expected_minutes": 21.4,
+     "min_low": 14.1,
+     "min_high": 27.0,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
+     "hit_l10": 5,
+     "n_l10": 8,
      "opp_rank": 17,
      "logs": [
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
-       "value": 12.0,
-       "min": 23.2
+       "value": 13.0,
+       "min": 20.7
       },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 2.0,
-       "min": 19.6
+       "value": 15.0,
+       "min": 18.9
       },
       {
        "date": "15 Nov",
        "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 8.0,
-       "min": 19.6
+       "value": 15.0,
+       "min": 19.8
       },
       {
        "date": "08 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 6.0,
-       "min": 16.2
+       "value": 18.0,
+       "min": 25.4
       },
       {
        "date": "01 Nov",
        "opp": "ACB:MoraBanc Andorra",
-       "value": 8.0,
-       "min": 20.6
+       "value": 9.0,
+       "min": 20.8
       },
       {
        "date": "25 Oct",
        "opp": "ACB:Kosner Baskonia",
-       "value": 15.0,
-       "min": 20.5
+       "value": 12.0,
+       "min": 20.3
       },
       {
        "date": "18 Oct",
        "opp": "ACB:UCAM Murcia",
-       "value": 13.0,
-       "min": 18.7
+       "value": 5.0,
+       "min": 16.0
       },
       {
        "date": "11 Oct",
        "opp": "ACB:Bar\u00e7a",
-       "value": 6.0,
-       "min": 12.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 4.0,
-       "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
        "value": 8.0,
-       "min": 16.2
+       "min": 21.7
       }
      ],
      "reasons": [
-      "The model expects 8.4 points + assists against a line of 8.5 (-0.1).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 8.5 in 4 of his last 5 and 7 of his last 10 games (average 8.2).",
-      "Per-minute production is down lately: 10.7 per 30 minutes over the last 5 games, against 13.2 for the season.",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.90."
+      "The model expects 12.2 points + rebounds + assists against a line of 10.5 (+1.7).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
+      "Recent form: over 10.5 in 4 of his last 5 and 5 of his last 8 games (average 11.9).",
+      "Per-minute production is up lately: 19.9 per 30 minutes over the last 5 games, against 17.2 for the season.",
+      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.80."
      ]
     },
     {
-     "player": "Alejandro Reyes",
+     "player": "Simon Birgander",
      "team": "Asisa Joventut",
      "stat": "pts",
      "stat_label": "Points",
-     "line": 11.5,
-     "side": "OVER",
-     "odds": 1.87,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.5242,
-     "book_p": 0.4905,
-     "edge": 0.03370000000000001,
-     "ev": -0.01974599999999993,
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.5327,
+     "book_p": 0.5,
+     "edge": 0.03269999999999995,
+     "ev": -0.025159000000000042,
      "tier": "",
-     "model_mean": 12.5,
-     "expected_minutes": 24.8,
-     "min_low": 19.0,
-     "min_high": 29.7,
+     "model_mean": 8.02,
+     "expected_minutes": 19.1,
+     "min_low": 12.5,
+     "min_high": 23.8,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
+     "hit_l10": 5,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 15.0,
-       "min": 30.6
+       "value": 12.0,
+       "min": 20.4
       },
       {
        "date": "22 Nov",
        "opp": "ACB:Real Madrid",
-       "value": 8.0,
-       "min": 21.7
+       "value": 10.0,
+       "min": 15.3
       },
       {
        "date": "14 Nov",
        "opp": "ACB:Casademont Zaragoza",
-       "value": 9.0,
+       "value": 2.0,
+       "min": 16.6
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 6.0,
        "min": 23.2
       },
       {
        "date": "01 Nov",
        "opp": "ACB:Surne Bilbao",
-       "value": 6.0,
-       "min": 29.2
+       "value": 9.0,
+       "min": 16.7
       },
       {
        "date": "25 Oct",
        "opp": "ACB:FIATC Girona",
-       "value": 21.0,
-       "min": 31.0
+       "value": 6.0,
+       "min": 21.6
       },
       {
        "date": "18 Oct",
        "opp": "ACB:Bar\u00e7a",
-       "value": 9.0,
-       "min": 21.6
+       "value": 4.0,
+       "min": 15.8
       },
       {
        "date": "14 Oct",
        "opp": "ACB:MoraBanc Andorra",
-       "value": 17.0,
-       "min": 26.1
+       "value": 6.0,
+       "min": 21.9
       },
       {
        "date": "11 Oct",
        "opp": "ACB:Kosner Baskonia",
-       "value": 11.0,
-       "min": 22.7
+       "value": 10.0,
+       "min": 22.2
       },
       {
        "date": "27 Sep",
        "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 13.0,
-       "min": 23.3
+       "value": 8.0,
+       "min": 21.2
       }
      ],
      "reasons": [
-      "The model expects 12.5 points against a line of 11.5 (+1.0).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 11.5 in 2 of his last 5 and 4 of his last 9 games (average 12.1).",
+      "The model expects 8.0 points against a line of 7.5 (+0.5).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 10 games (average 7.3).",
       "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.83."
      ]
     },
     {
@@ -7077,7 +5571,7 @@
      "edge": 0.03180000000000005,
      "ev": -0.029305000000000025,
      "tier": "",
-     "model_mean": 3.4,
+     "model_mean": 3.33,
      "expected_minutes": 15.6,
      "min_low": 8.1,
      "min_high": 22.0,
@@ -7134,12 +5628,85 @@
       }
      ],
      "reasons": [
-      "The model expects 3.4 rebounds + assists against a line of 3.5 (-0.1).",
+      "The model expects 3.3 rebounds + assists against a line of 3.5 (-0.2).",
       "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
       "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 7 games (average 3.7).",
       "Per-minute production is down lately: 5.9 per 30 minutes over the last 5 games, against 7.0 for the season.",
       "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 59%. Gap +3 points, expected return -3% per bet at 1.65."
+     ]
+    },
+    {
+     "player": "Yannick Kraag",
+     "team": "Asisa Joventut",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 9.5,
+     "side": "OVER",
+     "odds": 1.98,
+     "over_odds": 1.98,
+     "under_odds": 1.7,
+     "model_p": 0.4904,
+     "book_p": 0.462,
+     "edge": 0.02839999999999998,
+     "ev": -0.029008000000000034,
+     "tier": "",
+     "model_mean": 9.66,
+     "expected_minutes": 19.5,
+     "min_low": 12.2,
+     "min_high": 24.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 6,
+     "opp_rank": 9,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 6.0,
+       "min": 23.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 20.0,
+       "min": 23.1
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 3.0,
+       "min": 22.1
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:La Laguna Tenerife",
+       "value": 13.0,
+       "min": 21.3
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 2.0,
+       "min": 9.3
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 5.0,
+       "min": 7.2
+      }
+     ],
+     "reasons": [
+      "The model expects 9.7 points + rebounds against a line of 9.5 (+0.2).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
+      "Recent form: over 9.5 in 2 of his last 5 and 2 of his last 6 games (average 8.2).",
+      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -3% per bet at 1.98."
      ]
     },
     {
@@ -7157,7 +5724,7 @@
      "edge": 0.02629999999999999,
      "ev": -0.033929999999999905,
      "tier": "",
-     "model_mean": 15.52,
+     "model_mean": 15.68,
      "expected_minutes": 19.9,
      "min_low": 13.5,
      "min_high": 25.0,
@@ -7232,7 +5799,7 @@
       }
      ],
      "reasons": [
-      "The model expects 15.5 points + assists against a line of 15.5 (+0.0).",
+      "The model expects 15.7 points + assists against a line of 15.5 (+0.2).",
       "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
       "Recent form: under 15.5 in 0 of his last 5 and 4 of his last 10 games (average 18.4).",
       "Per-minute production is up lately: 36.6 per 30 minutes over the last 5 games, against 28.9 for the season.",
@@ -7255,9 +5822,9 @@
      "edge": 0.01749999999999996,
      "ev": -0.05020999999999998,
      "tier": "",
-     "model_mean": 17.84,
+     "model_mean": 17.69,
      "expected_minutes": 24.8,
-     "min_low": 19.0,
+     "min_low": 18.5,
      "min_high": 29.7,
      "status": "AVAILABLE",
      "pick": false,
@@ -7324,8 +5891,8 @@
       }
      ],
      "reasons": [
-      "The model expects 17.8 points + rebounds + assists against a line of 16.5 (+1.3).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "The model expects 17.7 points + rebounds + assists against a line of 16.5 (+1.2).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
       "Recent form: over 16.5 in 2 of his last 5 and 4 of his last 9 games (average 16.2).",
       "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +2 points, expected return -5% per bet at 1.85."
@@ -7432,7 +5999,7 @@
      "edge": 0.015600000000000058,
      "ev": -0.0548249999999999,
      "tier": "",
-     "model_mean": 16.63,
+     "model_mean": 16.8,
      "expected_minutes": 19.9,
      "min_low": 13.5,
      "min_high": 25.0,
@@ -7507,7 +6074,7 @@
       }
      ],
      "reasons": [
-      "The model expects 16.6 points + rebounds against a line of 16.5 (+0.1).",
+      "The model expects 16.8 points + rebounds against a line of 16.5 (+0.3).",
       "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
       "Recent form: under 16.5 in 0 of his last 5 and 4 of his last 10 games (average 19.3).",
       "Per-minute production is up lately: 37.0 per 30 minutes over the last 5 games, against 30.2 for the season.",
@@ -7516,88 +6083,185 @@
      ]
     },
     {
-     "player": "Dylan Osetkowski",
-     "team": "Valencia Basket",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 4.5,
+     "player": "Alejandro Reyes",
+     "team": "Asisa Joventut",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 12.5,
      "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.4898,
-     "book_p": 0.47550000000000003,
-     "edge": 0.01429999999999998,
-     "ev": -0.05468600000000001,
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5059,
+     "book_p": 0.49050000000000005,
+     "edge": 0.01539999999999997,
+     "ev": -0.053966999999999876,
      "tier": "",
-     "model_mean": 4.86,
-     "expected_minutes": 21.4,
-     "min_low": 14.1,
-     "min_high": 27.0,
+     "model_mean": 13.21,
+     "expected_minutes": 24.8,
+     "min_low": 18.5,
+     "min_high": 29.7,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 18,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 19,
      "logs": [
       {
        "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 7.0,
-       "min": 20.7
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 15.0,
+       "min": 30.6
       },
       {
        "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 4.0,
-       "min": 18.9
+       "opp": "ACB:Real Madrid",
+       "value": 8.0,
+       "min": 21.7
       },
       {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 6.0,
-       "min": 19.8
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 3.0,
-       "min": 25.4
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 10.0,
+       "min": 23.2
       },
       {
        "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 3.0,
-       "min": 20.8
+       "opp": "ACB:Surne Bilbao",
+       "value": 7.0,
+       "min": 29.2
       },
       {
        "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 6.0,
-       "min": 20.3
+       "opp": "ACB:FIATC Girona",
+       "value": 21.0,
+       "min": 31.0
       },
       {
        "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 2.0,
-       "min": 16.0
+       "opp": "ACB:Bar\u00e7a",
+       "value": 9.0,
+       "min": 21.6
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 17.0,
+       "min": 26.1
       },
       {
        "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 5.0,
-       "min": 21.7
+       "opp": "ACB:Kosner Baskonia",
+       "value": 12.0,
+       "min": 22.7
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 15.0,
+       "min": 23.3
       }
      ],
      "reasons": [
-      "The model expects 4.9 rebounds + assists against a line of 4.5 (+0.4).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 8 games (average 4.5).",
-      "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -5% per bet at 1.93."
+      "The model expects 13.2 points + assists against a line of 12.5 (+0.7).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 5 of his last 9 games (average 12.7).",
+      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -5% per bet at 1.87."
+     ]
+    },
+    {
+     "player": "Alejandro Reyes",
+     "team": "Asisa Joventut",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 11.5,
+     "side": "OVER",
+     "odds": 1.87,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5057,
+     "book_p": 0.4905,
+     "edge": 0.015200000000000047,
+     "ev": -0.05434099999999986,
+     "tier": "",
+     "model_mean": 12.4,
+     "expected_minutes": 24.8,
+     "min_low": 18.5,
+     "min_high": 29.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 13,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 15.0,
+       "min": 30.6
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:Real Madrid",
+       "value": 8.0,
+       "min": 21.7
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 9.0,
+       "min": 23.2
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:Surne Bilbao",
+       "value": 6.0,
+       "min": 29.2
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:FIATC Girona",
+       "value": 21.0,
+       "min": 31.0
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 9.0,
+       "min": 21.6
+      },
+      {
+       "date": "14 Oct",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 17.0,
+       "min": 26.1
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 11.0,
+       "min": 22.7
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 13.0,
+       "min": 23.3
+      }
+     ],
+     "reasons": [
+      "The model expects 12.4 points against a line of 11.5 (+0.9).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "Recent form: over 11.5 in 2 of his last 5 and 4 of his last 9 games (average 12.1).",
+      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -5% per bet at 1.87."
      ]
     },
     {
@@ -7700,10 +6364,10 @@
      "edge": 0.011399999999999966,
      "ev": -0.06144699999999992,
      "tier": "",
-     "model_mean": 0.72,
-     "expected_minutes": 19.6,
+     "model_mean": 0.73,
+     "expected_minutes": 19.5,
      "min_low": 12.2,
-     "min_high": 24.7,
+     "min_high": 24.6,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
@@ -7760,97 +6424,6 @@
      ]
     },
     {
-     "player": "Alejandro Reyes",
-     "team": "Asisa Joventut",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 12.5,
-     "side": "OVER",
-     "odds": 1.8,
-     "over_odds": 1.8,
-     "under_odds": 1.87,
-     "model_p": 0.5206,
-     "book_p": 0.5095,
-     "edge": 0.011099999999999999,
-     "ev": -0.06292000000000009,
-     "tier": "",
-     "model_mean": 13.31,
-     "expected_minutes": 24.8,
-     "min_low": 19.0,
-     "min_high": 29.7,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 19,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 15.0,
-       "min": 30.6
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 8.0,
-       "min": 21.7
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 10.0,
-       "min": 23.2
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 7.0,
-       "min": 29.2
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 21.0,
-       "min": 31.0
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 9.0,
-       "min": 21.6
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 17.0,
-       "min": 26.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 12.0,
-       "min": 22.7
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 15.0,
-       "min": 23.3
-      }
-     ],
-     "reasons": [
-      "The model expects 13.3 points + assists against a line of 12.5 (+0.8).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 12.5 in 2 of his last 5 and 4 of his last 9 games (average 12.7).",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.80."
-     ]
-    },
-    {
      "player": "Simon Birgander",
      "team": "Asisa Joventut",
      "stat": "ra",
@@ -7865,7 +6438,7 @@
      "edge": 0.010099999999999998,
      "ev": -0.0610480000000001,
      "tier": "",
-     "model_mean": 6.3,
+     "model_mean": 6.34,
      "expected_minutes": 19.1,
      "min_low": 12.5,
      "min_high": 23.8,
@@ -7948,6 +6521,103 @@
      ]
     },
     {
+     "player": "Kameron Taylor",
+     "team": "Valencia Basket",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.52,
+     "over_odds": 2.32,
+     "under_odds": 1.52,
+     "model_p": 0.6142000000000001,
+     "book_p": 0.6042000000000001,
+     "edge": 0.010000000000000009,
+     "ev": -0.06641599999999992,
+     "tier": "",
+     "model_mean": 1.47,
+     "expected_minutes": 22.1,
+     "min_low": 16.0,
+     "min_high": 27.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 7,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "ACB:Unicaja",
+       "value": 1.0,
+       "min": 22.5
+      },
+      {
+       "date": "22 Nov",
+       "opp": "ACB:R\u00edo Breog\u00e1n",
+       "value": 1.0,
+       "min": 18.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "ACB:Leyma Coru\u00f1a",
+       "value": 0.0,
+       "min": 15.3
+      },
+      {
+       "date": "08 Nov",
+       "opp": "ACB:Recoletas Salud San Pablo Burgos",
+       "value": 2.0,
+       "min": 23.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "ACB:MoraBanc Andorra",
+       "value": 1.0,
+       "min": 19.3
+      },
+      {
+       "date": "25 Oct",
+       "opp": "ACB:Kosner Baskonia",
+       "value": 0.0,
+       "min": 24.4
+      },
+      {
+       "date": "18 Oct",
+       "opp": "ACB:UCAM Murcia",
+       "value": 0.0,
+       "min": 19.4
+      },
+      {
+       "date": "11 Oct",
+       "opp": "ACB:Bar\u00e7a",
+       "value": 0.0,
+       "min": 23.9
+      },
+      {
+       "date": "04 Oct",
+       "opp": "ACB:Casademont Zaragoza",
+       "value": 2.0,
+       "min": 19.9
+      },
+      {
+       "date": "27 Sep",
+       "opp": "ACB:iLERNA Lleida",
+       "value": 2.0,
+       "min": 25.8
+      }
+     ],
+     "reasons": [
+      "The model expects 1.5 threes against a line of 1.5 (-0.0).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 10 games (average 0.9).",
+      "Matchup: Asisa Joventut allow 11.6 threes per game to opponents, rank 7 of 48 (about average).",
+      "Market: Stoiximan's odds imply 60% for this side (margin removed); the model says 61%. Gap +1 points, expected return -7% per bet at 1.52."
+     ]
+    },
+    {
      "player": "Nicolas Laprovittola",
      "team": "Asisa Joventut",
      "stat": "fg3m",
@@ -7962,7 +6632,7 @@
      "edge": 0.008699999999999986,
      "ev": -0.06394600000000006,
      "tier": "",
-     "model_mean": 2.64,
+     "model_mean": 2.61,
      "expected_minutes": 25.0,
      "min_low": 18.7,
      "min_high": 29.6,
@@ -8045,103 +6715,6 @@
      ]
     },
     {
-     "player": "Simon Birgander",
-     "team": "Asisa Joventut",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 9.5,
-     "side": "OVER",
-     "odds": 1.95,
-     "over_odds": 1.95,
-     "under_odds": 1.72,
-     "model_p": 0.4772,
-     "book_p": 0.4687,
-     "edge": 0.008500000000000008,
-     "ev": -0.06945999999999997,
-     "tier": "",
-     "model_mean": 9.38,
-     "expected_minutes": 19.1,
-     "min_low": 12.5,
-     "min_high": 23.8,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 10,
-     "opp_rank": 19,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 12.0,
-       "min": 20.4
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 12.0,
-       "min": 15.3
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 3.0,
-       "min": 16.6
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 9.0,
-       "min": 23.2
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 10.0,
-       "min": 16.7
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 9.0,
-       "min": 21.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 8.0,
-       "min": 15.8
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 7.0,
-       "min": 21.9
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 10.0,
-       "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 9.0,
-       "min": 21.2
-      }
-     ],
-     "reasons": [
-      "The model expects 9.4 points + assists against a line of 9.5 (-0.1).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: over 9.5 in 3 of his last 5 and 4 of his last 10 games (average 8.9).",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +1 points, expected return -7% per bet at 1.95."
-     ]
-    },
-    {
      "player": "Neal Sako",
      "team": "Valencia Basket",
      "stat": "ast",
@@ -8156,7 +6729,7 @@
      "edge": 0.008299999999999974,
      "ev": -0.0708399999999999,
      "tier": "",
-     "model_mean": 0.81,
+     "model_mean": 0.79,
      "expected_minutes": 19.0,
      "min_low": 12.8,
      "min_high": 26.5,
@@ -8253,9 +6826,9 @@
      "edge": 0.00550000000000006,
      "ev": -0.07299999999999995,
      "tier": "",
-     "model_mean": 17.03,
+     "model_mean": 16.89,
      "expected_minutes": 24.8,
-     "min_low": 19.0,
+     "min_low": 18.5,
      "min_high": 29.7,
      "status": "AVAILABLE",
      "pick": false,
@@ -8322,108 +6895,109 @@
       }
      ],
      "reasons": [
-      "The model expects 17.0 points + rebounds against a line of 15.5 (+1.5).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "The model expects 16.9 points + rebounds against a line of 15.5 (+1.4).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
       "Recent form: over 15.5 in 2 of his last 5 and 3 of his last 9 games (average 15.7).",
       "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.80."
      ]
     },
     {
-     "player": "Kameron Taylor",
+     "player": "Armoni Brooks",
      "team": "Valencia Basket",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 1.5,
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 2.5,
      "side": "OVER",
-     "odds": 2.32,
-     "over_odds": 2.32,
-     "under_odds": 1.52,
-     "model_p": 0.4013,
-     "book_p": 0.3958,
-     "edge": 0.005500000000000005,
-     "ev": -0.06898400000000005,
+     "odds": 2.02,
+     "over_odds": 2.02,
+     "under_odds": 1.67,
+     "model_p": 0.4579,
+     "book_p": 0.4526,
+     "edge": 0.005299999999999971,
+     "ev": -0.07504200000000005,
      "tier": "",
-     "model_mean": 1.47,
-     "expected_minutes": 22.1,
-     "min_low": 16.0,
-     "min_high": 27.8,
+     "model_mean": 2.67,
+     "expected_minutes": 19.9,
+     "min_low": 13.5,
+     "min_high": 25.0,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 7,
+     "opp_rank": 26,
      "logs": [
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
-       "value": 1.0,
-       "min": 22.5
+       "value": 2.0,
+       "min": 21.1
       },
       {
        "date": "22 Nov",
        "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 1.0,
-       "min": 18.8
+       "value": 0.0,
+       "min": 19.6
       },
       {
        "date": "15 Nov",
        "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 0.0,
-       "min": 15.3
+       "value": 1.0,
+       "min": 18.9
       },
       {
        "date": "08 Nov",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 2.0,
-       "min": 23.7
+       "value": 5.0,
+       "min": 24.5
       },
       {
        "date": "01 Nov",
        "opp": "ACB:MoraBanc Andorra",
        "value": 1.0,
-       "min": 19.3
+       "min": 16.2
       },
       {
        "date": "25 Oct",
        "opp": "ACB:Kosner Baskonia",
-       "value": 0.0,
-       "min": 24.4
+       "value": 3.0,
+       "min": 18.1
       },
       {
        "date": "18 Oct",
        "opp": "ACB:UCAM Murcia",
-       "value": 0.0,
-       "min": 19.4
+       "value": 4.0,
+       "min": 16.1
       },
       {
        "date": "11 Oct",
        "opp": "ACB:Bar\u00e7a",
-       "value": 0.0,
-       "min": 23.9
+       "value": 4.0,
+       "min": 21.9
       },
       {
        "date": "04 Oct",
        "opp": "ACB:Casademont Zaragoza",
-       "value": 2.0,
-       "min": 19.9
+       "value": 4.0,
+       "min": 22.9
       },
       {
        "date": "27 Sep",
        "opp": "ACB:iLERNA Lleida",
        "value": 2.0,
-       "min": 25.8
+       "min": 17.2
       }
      ],
      "reasons": [
-      "The model expects 1.5 threes against a line of 1.5 (-0.0).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 1.5 in 1 of his last 5 and 3 of his last 10 games (average 0.9).",
-      "Matchup: Asisa Joventut allow 11.6 threes per game to opponents, rank 7 of 48 (about average).",
-      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 40%. Gap +1 points, expected return -7% per bet at 2.32."
+      "The model expects 2.7 rebounds against a line of 2.5 (+0.2).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
+      "Recent form: over 2.5 in 1 of his last 5 and 5 of his last 10 games (average 2.6).",
+      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.9 for the season.",
+      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 46%. Gap +1 points, expected return -8% per bet at 2.02."
      ]
     },
     {
@@ -8441,7 +7015,7 @@
      "edge": 0.0029000000000000137,
      "ev": -0.07545999999999997,
      "tier": "",
-     "model_mean": 14.44,
+     "model_mean": 14.37,
      "expected_minutes": 19.1,
      "min_low": 12.5,
      "min_high": 23.8,
@@ -8526,103 +7100,6 @@
     {
      "player": "Simon Birgander",
      "team": "Asisa Joventut",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 7.5,
-     "side": "OVER",
-     "odds": 1.83,
-     "over_odds": 1.83,
-     "under_odds": 1.83,
-     "model_p": 0.5017,
-     "book_p": 0.5,
-     "edge": 0.0017000000000000348,
-     "ev": -0.08188899999999988,
-     "tier": "",
-     "model_mean": 8.15,
-     "expected_minutes": 19.1,
-     "min_low": 12.5,
-     "min_high": 23.8,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 13,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 12.0,
-       "min": 20.4
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:Real Madrid",
-       "value": 10.0,
-       "min": 15.3
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 2.0,
-       "min": 16.6
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:La Laguna Tenerife",
-       "value": 6.0,
-       "min": 23.2
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:Surne Bilbao",
-       "value": 9.0,
-       "min": 16.7
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:FIATC Girona",
-       "value": 6.0,
-       "min": 21.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 4.0,
-       "min": 15.8
-      },
-      {
-       "date": "14 Oct",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 6.0,
-       "min": 21.9
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 10.0,
-       "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 8.0,
-       "min": 21.2
-      }
-     ],
-     "reasons": [
-      "The model expects 8.2 points against a line of 7.5 (+0.7).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: over 7.5 in 3 of his last 5 and 5 of his last 10 games (average 7.3).",
-      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +0 points, expected return -8% per bet at 1.83."
-     ]
-    },
-    {
-     "player": "Simon Birgander",
-     "team": "Asisa Joventut",
      "stat": "pr",
      "stat_label": "Pts+Reb",
      "line": 12.5,
@@ -8635,7 +7112,7 @@
      "edge": 0.0012999999999999678,
      "ev": -0.07850000000000001,
      "tier": "",
-     "model_mean": 13.21,
+     "model_mean": 13.14,
      "expected_minutes": 19.1,
      "min_low": 12.5,
      "min_high": 23.8,
@@ -8710,109 +7187,11 @@
       }
      ],
      "reasons": [
-      "The model expects 13.2 points + rebounds against a line of 12.5 (+0.7).",
+      "The model expects 13.1 points + rebounds against a line of 12.5 (+0.6).",
       "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
       "Recent form: under 12.5 in 2 of his last 5 and 5 of his last 10 games (average 11.8).",
       "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -8% per bet at 1.90."
-     ]
-    },
-    {
-     "player": "Armoni Brooks",
-     "team": "Valencia Basket",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 2.5,
-     "side": "UNDER",
-     "odds": 1.67,
-     "over_odds": 2.02,
-     "under_odds": 1.67,
-     "model_p": 0.5484,
-     "book_p": 0.5474,
-     "edge": 0.0010000000000000009,
-     "ev": -0.08417200000000002,
-     "tier": "",
-     "model_mean": 2.66,
-     "expected_minutes": 19.9,
-     "min_low": 13.5,
-     "min_high": 25.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 26,
-     "logs": [
-      {
-       "date": "06 Dec",
-       "opp": "ACB:Unicaja",
-       "value": 2.0,
-       "min": 21.1
-      },
-      {
-       "date": "22 Nov",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 0.0,
-       "min": 19.6
-      },
-      {
-       "date": "15 Nov",
-       "opp": "ACB:Leyma Coru\u00f1a",
-       "value": 1.0,
-       "min": 18.9
-      },
-      {
-       "date": "08 Nov",
-       "opp": "ACB:Recoletas Salud San Pablo Burgos",
-       "value": 5.0,
-       "min": 24.5
-      },
-      {
-       "date": "01 Nov",
-       "opp": "ACB:MoraBanc Andorra",
-       "value": 1.0,
-       "min": 16.2
-      },
-      {
-       "date": "25 Oct",
-       "opp": "ACB:Kosner Baskonia",
-       "value": 3.0,
-       "min": 18.1
-      },
-      {
-       "date": "18 Oct",
-       "opp": "ACB:UCAM Murcia",
-       "value": 4.0,
-       "min": 16.1
-      },
-      {
-       "date": "11 Oct",
-       "opp": "ACB:Bar\u00e7a",
-       "value": 4.0,
-       "min": 21.9
-      },
-      {
-       "date": "04 Oct",
-       "opp": "ACB:Casademont Zaragoza",
-       "value": 4.0,
-       "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 2.0,
-       "min": 17.2
-      }
-     ],
-     "reasons": [
-      "The model expects 2.7 rebounds against a line of 2.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 5 of his last 10 games (average 2.6).",
-      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.9 for the season.",
-      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
-      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 55%. Gap +0 points, expected return -8% per bet at 1.67."
      ]
     },
     {
@@ -8832,7 +7211,7 @@
      "tier": "",
      "model_mean": 2.24,
      "expected_minutes": 24.8,
-     "min_low": 19.0,
+     "min_low": 18.5,
      "min_high": 29.7,
      "status": "AVAILABLE",
      "pick": false,
@@ -8900,7 +7279,7 @@
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 1.5 (+0.7).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 25.5 per game this season and 27.2 over his last 5.",
+      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
       "Recent form: over 1.5 in 3 of his last 5 and 7 of his last 9 games (average 2.3).",
       "Per-minute production is down lately: 1.9 per 30 minutes over the last 5 games, against 2.7 for the season.",
       "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 27 of 48 (about average).",
