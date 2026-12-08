@@ -48,6 +48,8 @@ def main_lines(fixtures):
         mk = fx.get("bookmakerOdds", {}).get("stoiximan", {}).get("markets", {})
         for m, v in mk.items():
             d = mm.get(m, {})
+            if d.get("period", "result") != "result":   # full-game markets only (Stoiximan also lists 1st-quarter props)
+                continue
             st = STAT.get(d.get("marketType"))
             if not st:
                 continue
@@ -103,7 +105,8 @@ def refresh_data(now):
 
 def has_props(f):
     mm = {str(x["marketId"]): x for x in json.load(open(f"{ODDS}/markets_basketball.json"))}
-    return any(STAT.get(mm.get(m, {}).get("marketType")) for m in f.get("bookmakerOdds", {}).get("stoiximan", {}).get("markets", {}))
+    return any(STAT.get(mm.get(m, {}).get("marketType")) and mm.get(m, {}).get("period", "result") == "result"
+               for m in f.get("bookmakerOdds", {}).get("stoiximan", {}).get("markets", {}))
 
 
 def picks():

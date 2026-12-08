@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:42+00:00",
+ "generated": "2026-12-08T10:15+00:00",
  "leagues": {
   "EuroLeague": {
    "since": "2026-11-24",
@@ -20,14 +20,14 @@
   "NBA": {
    "since": "2026-11-28",
    "priced_picks": 571,
-   "graded": 560,
+   "graded": 534,
    "games": 58,
-   "win_pct": 60.4,
-   "breakeven_pct": 47.4,
-   "roi_pct": 28.3,
-   "profit_eur": 1585.3,
-   "brier_model": 0.2409,
-   "brier_book": 0.2666,
+   "win_pct": 58.6,
+   "breakeven_pct": 47.1,
+   "roi_pct": 25.8,
+   "profit_eur": 1377.9,
+   "brier_model": 0.2487,
+   "brier_book": 0.2671,
    "clv_n": 315,
    "clv_avg_pts": 0.87,
    "clv_toward_pct": 53,
@@ -151,13 +151,13 @@
   },
   {
    "date": "2026-12-08",
-   "profit_eur": 4027.5
+   "profit_eur": 3820.1
   }
  ],
  "totals": {
-  "graded": 1874,
-  "profit_eur": 4027.5,
-  "roi_pct": 21.5,
+  "graded": 1848,
+  "profit_eur": 3820.1,
+  "roi_pct": 20.7,
   "priced_lines": 6953,
   "clv_n": 800,
   "clv_avg_pts": 0.59,

@@ -49,6 +49,8 @@ for p in glob.glob(O + "ncaa_hist/*.json"):
     bet_t = tip - pd.Timedelta(hours=6)
     for m, v in mk.items():
         d = mm.get(m, {})
+        if d.get("period", "result") != "result":   # full-game markets only (Stoiximan also lists 1st-quarter props)
+            continue
         st = STAT.get(d.get("marketType"))
         if not st:
             continue

@@ -34,6 +34,8 @@ def main_lines(fixtures):
     for fx in fixtures:
         for m, v in fx.get("bookmakerOdds", {}).get("stoiximan", {}).get("markets", {}).items():
             d = mm.get(m, {})
+            if d.get("period", "result") != "result":   # full-game markets only (Stoiximan also lists 1st-quarter props)
+                continue
             st = STAT.get(d.get("marketType"))
             if not st:
                 continue

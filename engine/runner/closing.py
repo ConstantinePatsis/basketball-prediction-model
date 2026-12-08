@@ -37,6 +37,8 @@ def history(fid):
     for bk in BOOKS:
         for m, v in ((j.get("bookmakers") or {}).get(bk, {}).get("markets", {}) or {}).items():
             d = mm.get(m, {})
+            if d.get("period", "result") != "result":   # full-game markets only (Stoiximan also lists 1st-quarter props)
+                continue
             st = STAT.get(d.get("marketType"))
             if not st:
                 continue
