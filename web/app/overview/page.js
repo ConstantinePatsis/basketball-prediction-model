@@ -126,8 +126,8 @@ export default function Overview() {
         <div>
           <h2 id="verify">How to check it</h2>
           <ol className="ov-steps">
-            <li><b>Timestamped before the game.</b> Each run commits its prices to a Git repository before tip-off, so the
-              commit history shows exactly what was known and when.{o.repo && <> The repository is <a href={o.repo}>on GitHub</a>.</>}</li>
+            <li><b>Public and timestamped before the game.</b> Every pick is committed to a <a href={o.repo}>public GitHub repository</a> before
+              tip-off. The commit history shows exactly what the model said and when, and anyone can check it.</li>
             <li><b>Graded from the official box score.</b> A pick is won or lost on the player's actual stat line; players who
               don't play are void, never counted as wins.</li>
             <li><b>Closing prices from the same feed.</b> Stoiximan's price one minute before tip-off is recorded for every pick,
@@ -183,7 +183,7 @@ export default function Overview() {
       <section className="ov-contact">
         <h2>Contact</h2>
         <p className="ov-text"><b>Konstantinos Patsis</b>, Economics and Computer Science, New York University.
-          {" "}<a href="mailto:constantine.patsis@gmail.com">constantine.patsis@gmail.com</a>. Detailed results by market and the daily price files are available under NDA.</p>
+          {" "}<a href="mailto:constantine.patsis@gmail.com">constantine.patsis@gmail.com</a>. Happy to walk a trading or pricing team through the record, or run a pilot on markets you choose.</p>
         <p className="ov-stamp">Figures update automatically after every run. Last updated {o.generated ? new Date(o.generated).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Athens" }) : "–"} (Athens).</p>
       </section>
     </div>
