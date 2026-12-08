@@ -183,7 +183,7 @@ export default function Overview() {
       <section className="ov-contact">
         <h2>Contact</h2>
         <p className="ov-text"><b>Konstantinos Patsis</b>, Economics and Computer Science, New York University.
-          {" "}<a href="mailto:kp4129@nyu.edu">kp4129@nyu.edu</a>. Detailed results by market and the daily price files are available under NDA.</p>
+          {" "}<a href="mailto:constantine.patsis@gmail.com">constantine.patsis@gmail.com</a>. Detailed results by market and the daily price files are available under NDA.</p>
         <p className="ov-stamp">Figures update automatically after every run. Last updated {o.generated ? new Date(o.generated).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Athens" }) : "–"} (Athens).</p>
       </section>
     </div>
