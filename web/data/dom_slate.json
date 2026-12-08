@@ -37,12 +37,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 33,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 25,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -100,9 +106,10 @@
      ],
      "reasons": [
       "The model expects 1.0 assists against a line of 1.5 (-0.5).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.1).",
-      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 10 games (average 1.0).",
+      "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.7 for the season.",
+      "Matchup: Valencia Basket allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 77%. Gap +35 points, expected return +66% per bet at 2.15."
      ]
     },
@@ -128,12 +135,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 6,
+     "hit_l10": 4,
+     "n_l10": 7,
      "opp_rank": 4,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 9.0,
+       "min": 28.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -173,9 +186,8 @@
      ],
      "reasons": [
       "The model expects 4.1 rebounds against a line of 2.5 (+1.6).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 3 of his last 6 games (average 2.5).",
-      "Per-minute production is up lately: 4.8 per 30 minutes over the last 5 games, against 4.0 for the season.",
+      "Expected minutes: about 20 (normal range 12\u201325), against 19.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 2.5 in 4 of his last 5 and 4 of his last 7 games (average 3.4).",
       "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 72%. Gap +27 points, expected return +48% per bet at 2.05."
      ]
@@ -204,10 +216,16 @@
      "logged": true,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 18,
+     "opp_rank": 20,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 10.0,
+       "min": 21.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -261,20 +279,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 5.0,
        "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 6.0,
-       "min": 16.2
       }
      ],
      "reasons": [
       "The model expects 7.2 rebounds + assists against a line of 8.5 (-1.3).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 5 and 6 of his last 10 games (average 8.4).",
-      "Per-minute production is up lately: 15.3 per 30 minutes over the last 5 games, against 13.1 for the season.",
-      "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.8 per game this season and 20.0 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 5 of his last 10 games (average 8.8).",
+      "Matchup: Asisa Joventut allow 51.9 rebounds + assists per game to opponents, rank 20 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 73%. Gap +26 points, expected return +42% per bet at 1.95."
      ]
     },
@@ -300,12 +311,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 14,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 2.0,
+       "min": 18.1
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -359,19 +376,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 5.0,
        "min": 19.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 5.0,
-       "min": 15.8
       }
      ],
      "reasons": [
       "The model expects 2.6 assists against a line of 3.5 (-0.9).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.5).",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 16.2 per game this season and 15.8 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 5 of his last 10 games (average 3.2).",
+      "Matchup: Asisa Joventut allow 18.6 assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 73%. Gap +26 points, expected return +42% per bet at 1.93."
      ]
     },
@@ -397,12 +408,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 14,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 1.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -456,20 +473,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 2.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 6.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 2.0 assists against a line of 1.5 (+0.5).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 1.5 in 4 of his last 5 and 8 of his last 10 games (average 2.7).",
-      "Per-minute production is down lately: 2.9 per 30 minutes over the last 5 games, against 3.8 for the season.",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 7 of his last 10 games (average 2.2).",
+      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.2 for the season.",
+      "Matchup: Asisa Joventut allow 18.6 assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 60%. Gap +21 points, expected return +41% per bet at 2.37."
      ]
     },
@@ -497,10 +508,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 15,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 12,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -558,10 +575,9 @@
      ],
      "reasons": [
       "The model expects 6.3 rebounds + assists against a line of 7.5 (-1.2).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 7 of his last 9 games (average 7.7).",
-      "Per-minute production is up lately: 14.2 per 30 minutes over the last 5 games, against 12.3 for the season.",
-      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 8 of his last 10 games (average 7.0).",
+      "Matchup: Valencia Basket allow 53.5 rebounds + assists per game to opponents, rank 12 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 73%. Gap +21 points, expected return +27% per bet at 1.75."
      ]
     },
@@ -589,10 +605,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
+     "hit_l10": 7,
+     "n_l10": 10,
      "opp_rank": 4,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -650,9 +672,9 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds against a line of 6.5 (-1.2).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 6 of his last 9 games (average 6.6).",
-      "Per-minute production is up lately: 12.2 per 30 minutes over the last 5 games, against 10.4 for the season.",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 7 of his last 10 games (average 6.0).",
+      "Per-minute production is up lately: 11.5 per 30 minutes over the last 5 games, against 9.6 for the season.",
       "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 72%. Gap +19 points, expected return +25% per bet at 1.75."
      ]
@@ -681,10 +703,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
+     "hit_l10": 6,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 7.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -742,9 +770,9 @@
      ],
      "reasons": [
       "The model expects 14.8 points + rebounds + assists against a line of 17.5 (-2.7).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 5 of his last 9 games (average 16.8).",
-      "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 6 of his last 10 games (average 15.8).",
+      "Matchup: Valencia Basket allow 144.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 67%. Gap +19 points, expected return +27% per bet at 1.91."
      ]
     },
@@ -772,10 +800,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 17,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 10.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -821,9 +855,9 @@
      ],
      "reasons": [
       "The model expects 12.3 points + rebounds + assists against a line of 15.5 (-3.2).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 3 of his last 7 games (average 15.6).",
-      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 8 games (average 14.9).",
+      "Matchup: Asisa Joventut allow 141.4 points + rebounds + assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 71%. Gap +18 points, expected return +24% per bet at 1.75."
      ]
     },
@@ -851,10 +885,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
+     "hit_l10": 4,
+     "n_l10": 8,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 10.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -900,9 +940,9 @@
      ],
      "reasons": [
       "The model expects 11.8 points + rebounds against a line of 14.5 (-2.8).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 14.5 in 3 of his last 5 and 3 of his last 7 games (average 15.1).",
-      "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 4 of his last 8 games (average 14.5).",
+      "Matchup: Asisa Joventut allow 122.7 points + rebounds per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 67%. Gap +18 points, expected return +26% per bet at 1.87."
      ]
     },
@@ -930,10 +970,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 19,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 17,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 6.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -991,10 +1037,9 @@
      ],
      "reasons": [
       "The model expects 9.5 points + assists against a line of 11.5 (-2.0).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 11.5 in 4 of his last 5 and 5 of his last 9 games (average 10.2).",
-      "Per-minute production is down lately: 13.4 per 30 minutes over the last 5 games, against 16.1 for the season.",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 11.5 in 4 of his last 5 and 6 of his last 10 games (average 9.8).",
+      "Matchup: Valencia Basket allow 109.0 points + assists per game to opponents, rank 17 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 69%. Gap +18 points, expected return +25% per bet at 1.82."
      ]
     },
@@ -1022,10 +1067,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 26,
+     "opp_rank": 24,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 10.0,
+       "min": 21.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1079,20 +1130,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 5.0,
        "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 5.0,
-       "min": 16.2
       }
      ],
      "reasons": [
       "The model expects 6.4 rebounds against a line of 7.5 (-1.1).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 7.5 in 1 of his last 5 and 5 of his last 10 games (average 7.9).",
-      "Per-minute production is up lately: 14.5 per 30 minutes over the last 5 games, against 12.4 for the season.",
-      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.8 per game this season and 20.0 over his last 5.",
+      "Recent form: under 7.5 in 1 of his last 5 and 4 of his last 10 games (average 8.4).",
+      "Matchup: Asisa Joventut allow 33.3 rebounds per game to opponents, rank 24 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 68%. Gap +18 points, expected return +25% per bet at 1.85."
      ]
     },
@@ -1120,10 +1164,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 17,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1169,9 +1219,9 @@
      ],
      "reasons": [
       "The model expects 9.6 points + assists against a line of 11.5 (-1.9).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 3 of his last 7 games (average 12.3).",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 4 of his last 8 games (average 11.4).",
+      "Matchup: Asisa Joventut allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 67%. Gap +18 points, expected return +25% per bet at 1.87."
      ]
     },
@@ -1199,10 +1249,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
+     "hit_l10": 6,
+     "n_l10": 10,
      "opp_rank": 9,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 7.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -1260,9 +1316,9 @@
      ],
      "reasons": [
       "The model expects 13.8 points + rebounds against a line of 16.5 (-2.7).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 5 of his last 9 games (average 15.7).",
-      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 6 of his last 10 games (average 14.8).",
+      "Matchup: Valencia Basket allow 126.8 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 67%. Gap +18 points, expected return +25% per bet at 1.85."
      ]
     },
@@ -1290,10 +1346,16 @@
      "logged": true,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
-     "opp_rank": 20,
+     "hit_l10": 4,
+     "n_l10": 8,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1339,9 +1401,9 @@
      ],
      "reasons": [
       "The model expects 9.0 points against a line of 10.5 (-1.5).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 3 of his last 7 games (average 11.9).",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 10.5 in 3 of his last 5 and 4 of his last 8 games (average 11.0).",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 65%. Gap +17 points, expected return +26% per bet at 1.93."
      ]
     },
@@ -1371,8 +1433,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 33,
+     "opp_rank": 25,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 25.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -1426,19 +1494,14 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 0.0,
        "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 1.0,
-       "min": 21.2
       }
      ],
      "reasons": [
       "The model expects 1.2 assists against a line of 1.5 (-0.3).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
+      "Expected minutes: about 19 (normal range 12\u201324), against 20.1 per game this season and 20.3 over his last 5.",
       "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 10 games (average 1.6).",
-      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
+      "Per-minute production is down lately: 2.2 per 30 minutes over the last 5 games, against 2.6 for the season.",
+      "Matchup: Valencia Basket allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 64%. Gap +17 points, expected return +24% per bet at 1.93."
      ]
     },
@@ -1466,10 +1529,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
+     "hit_l10": 5,
+     "n_l10": 8,
      "opp_rank": 7,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 1.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1515,9 +1584,10 @@
      ],
      "reasons": [
       "The model expects 1.3 threes against a line of 1.5 (-0.2).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 7 games (average 1.9).",
-      "Matchup: Asisa Joventut allow 11.6 threes per game to opponents, rank 7 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 8 games (average 1.8).",
+      "Per-minute production is up lately: 4.3 per 30 minutes over the last 5 games, against 3.5 for the season.",
+      "Matchup: Asisa Joventut allow 11.5 threes per game to opponents, rank 7 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 65%. Gap +16 points, expected return +21% per bet at 1.85."
      ]
     },
@@ -1543,12 +1613,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 26,
+     "n_l10": 8,
+     "opp_rank": 24,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1594,10 +1670,9 @@
      ],
      "reasons": [
       "The model expects 2.8 rebounds against a line of 3.5 (-0.8).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 7 games (average 3.3).",
-      "Per-minute production is down lately: 5.2 per 30 minutes over the last 5 games, against 6.3 for the season.",
-      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 8 games (average 3.5).",
+      "Matchup: Asisa Joventut allow 33.3 rebounds per game to opponents, rank 24 of 48 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 71%. Gap +16 points, expected return +18% per bet at 1.65."
      ]
     },
@@ -1623,12 +1698,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 12.0,
+       "min": 21.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1682,19 +1763,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 9.0,
        "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 12.0,
-       "min": 16.2
       }
      ],
      "reasons": [
       "The model expects 13.9 points + rebounds against a line of 15.5 (-1.6).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 10 games (average 15.6).",
-      "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.8 per game this season and 20.0 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 15.6).",
+      "Matchup: Asisa Joventut allow 122.7 points + rebounds per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 65%. Gap +13 points, expected return +16% per bet at 1.78."
      ]
     },
@@ -1720,12 +1795,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 17,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 12.0,
+       "min": 21.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1779,19 +1860,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 9.0,
        "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 13.0,
-       "min": 16.2
       }
      ],
      "reasons": [
       "The model expects 14.7 points + rebounds + assists against a line of 15.5 (-0.8).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 10 games (average 16.1).",
-      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.8 per game this season and 20.0 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 16.0).",
+      "Matchup: Asisa Joventut allow 141.4 points + rebounds + assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 60%. Gap +13 points, expected return +16% per bet at 1.93."
      ]
     },
@@ -1819,10 +1894,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
+     "hit_l10": 6,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 6.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -1880,10 +1961,9 @@
      ],
      "reasons": [
       "The model expects 8.6 points against a line of 10.5 (-1.9).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 10.5 in 4 of his last 5 and 5 of his last 9 games (average 9.1).",
-      "Per-minute production is down lately: 11.4 per 30 minutes over the last 5 games, against 14.2 for the season.",
-      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 6 of his last 10 games (average 8.8).",
+      "Matchup: Valencia Basket allow 91.2 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 66%. Gap +12 points, expected return +13% per bet at 1.72."
      ]
     },
@@ -1909,12 +1989,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 18,
+     "opp_rank": 20,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 7.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -1968,20 +2054,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 8.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 2.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 4.2 rebounds + assists against a line of 4.5 (-0.3).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 4.5 in 4 of his last 5 and 5 of his last 10 games (average 4.3).",
-      "Per-minute production is down lately: 4.5 per 30 minutes over the last 5 games, against 6.5 for the season.",
-      "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 10 games (average 4.8).",
+      "Per-minute production is down lately: 6.1 per 30 minutes over the last 5 games, against 7.3 for the season.",
+      "Matchup: Asisa Joventut allow 51.9 rebounds + assists per game to opponents, rank 20 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 59%. Gap +12 points, expected return +15% per bet at 1.95."
      ]
     },
@@ -2007,12 +2087,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 14,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 4.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2066,20 +2152,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 4.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 0.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 1.5 assists against a line of 1.5 (+0.0).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.7).",
-      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.6 for the season.",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 10 games (average 2.1).",
+      "Matchup: Asisa Joventut allow 18.6 assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +11 points, expected return +12% per bet at 1.93."
      ]
     },
@@ -2105,12 +2184,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 6,
+     "n_l10": 7,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 7.0,
+       "min": 28.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -2150,10 +2235,9 @@
      ],
      "reasons": [
       "The model expects 5.6 points against a line of 6.5 (-0.9).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 6 games (average 5.7).",
-      "Per-minute production is down lately: 7.7 per 30 minutes over the last 5 games, against 9.9 for the season.",
-      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 19.3 per game this season and 23.7 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 7 games (average 5.9).",
+      "Matchup: Valencia Basket allow 91.2 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 65%. Gap +10 points, expected return +9% per bet at 1.67."
      ]
     },
@@ -2182,9 +2266,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 17,
+     "n_l10": 9,
+     "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 16.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2236,9 +2326,10 @@
      ],
      "reasons": [
       "The model expects 8.8 points + assists against a line of 6.5 (+2.3).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 15.7 per game this season and 16.3 over his last 5.",
-      "Recent form: over 6.5 in 3 of his last 5 and 4 of his last 8 games (average 7.8).",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 15.8 per game this season and 16.6 over his last 5.",
+      "Recent form: over 6.5 in 3 of his last 5 and 4 of his last 9 games (average 7.4).",
+      "Per-minute production is up lately: 16.5 per 30 minutes over the last 5 games, against 13.9 for the season.",
+      "Matchup: Asisa Joventut allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 60%. Gap +10 points, expected return +11% per bet at 1.85."
      ]
     },
@@ -2266,10 +2357,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 27,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 28,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 11.2
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -2327,10 +2424,10 @@
      ],
      "reasons": [
       "The model expects 0.8 threes against a line of 0.5 (+0.2).",
-      "Expected minutes: about 18 (normal range 11\u201323), against 18.5 per game this season and 19.1 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.8).",
-      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 27 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 11\u201323), against 17.8 per game this season and 18.4 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.7).",
+      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.0 for the season.",
+      "Matchup: Valencia Basket allow 9.5 threes per game to opponents, rank 28 of 48 (about average).",
       "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 47%. Gap +10 points, expected return +16% per bet at 2.47."
      ]
     },
@@ -2362,6 +2459,12 @@
      "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 19.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2415,19 +2518,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 12.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 18.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 16.3 points + rebounds against a line of 13.5 (+2.8).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.3).",
-      "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
+      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.4).",
+      "Matchup: Asisa Joventut allow 122.7 points + rebounds per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +10 points, expected return +10% per bet at 1.85."
      ]
     },
@@ -2456,9 +2553,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 15,
+     "n_l10": 10,
+     "opp_rank": 12,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -2516,9 +2619,9 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 4.5 (+0.8).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 9 games (average 4.1).",
-      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 10 games (average 3.8).",
+      "Matchup: Valencia Basket allow 53.5 rebounds + assists per game to opponents, rank 12 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 56%. Gap +10 points, expected return +11% per bet at 1.98."
      ]
     },
@@ -2547,9 +2650,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 20,
+     "n_l10": 9,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 16.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2601,9 +2710,10 @@
      ],
      "reasons": [
       "The model expects 7.6 points against a line of 5.5 (+2.1).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 15.7 per game this season and 16.3 over his last 5.",
-      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 8 games (average 7.0).",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 15.8 per game this season and 16.6 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 9 games (average 6.8).",
+      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 12.7 for the season.",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +9% per bet at 1.85."
      ]
     },
@@ -2633,8 +2743,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 18,
+     "opp_rank": 20,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 6.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2688,20 +2804,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 5.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 11.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 6.3 rebounds + assists against a line of 5.5 (+0.8).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 5.5 in 2 of his last 5 and 6 of his last 10 games (average 6.7).",
-      "Per-minute production is down lately: 7.4 per 30 minutes over the last 5 games, against 9.4 for the season.",
-      "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
+      "Recent form: over 5.5 in 2 of his last 5 and 6 of his last 10 games (average 6.2).",
+      "Per-minute production is down lately: 7.2 per 30 minutes over the last 5 games, against 8.9 for the season.",
+      "Matchup: Asisa Joventut allow 51.9 rebounds + assists per game to opponents, rank 20 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 56%. Gap +9 points, expected return +10% per bet at 1.95."
      ]
     },
@@ -2727,12 +2837,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 2,
+     "hit_l10": 3,
      "n_l10": 10,
      "opp_rank": 7,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 1.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2786,20 +2902,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 0.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 3.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 2.4 threes against a line of 2.5 (-0.1).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 2.5 in 0 of his last 5 and 2 of his last 10 games (average 3.4).",
-      "Per-minute production is up lately: 7.1 per 30 minutes over the last 5 games, against 5.3 for the season.",
-      "Matchup: Asisa Joventut allow 11.6 threes per game to opponents, rank 7 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 2.5 in 1 of his last 5 and 3 of his last 10 games (average 3.2).",
+      "Matchup: Asisa Joventut allow 11.5 threes per game to opponents, rank 7 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 61%. Gap +9 points, expected return +7% per bet at 1.75."
      ]
     },
@@ -2825,12 +2934,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 14,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 0.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2876,9 +2991,10 @@
      ],
      "reasons": [
       "The model expects 0.6 assists against a line of 0.5 (+0.1).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 4 of his last 7 games (average 0.4).",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 0.5 in 4 of his last 5 and 5 of his last 8 games (average 0.4).",
+      "Per-minute production is down lately: 0.4 per 30 minutes over the last 5 games, against 0.6 for the season.",
+      "Matchup: Asisa Joventut allow 18.6 assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +8% per bet at 1.82."
      ]
     },
@@ -2908,8 +3024,14 @@
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 17,
+     "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 2.0,
+       "min": 21.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -2963,20 +3085,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 4.0,
        "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 8.0,
-       "min": 16.2
       }
      ],
      "reasons": [
       "The model expects 8.3 points + assists against a line of 8.5 (-0.2).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 8.5 in 4 of his last 5 and 7 of his last 10 games (average 8.2).",
-      "Per-minute production is down lately: 10.7 per 30 minutes over the last 5 games, against 13.2 for the season.",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.8 per game this season and 20.0 over his last 5.",
+      "Recent form: under 8.5 in 4 of his last 5 and 7 of his last 10 games (average 7.6).",
+      "Per-minute production is down lately: 8.9 per 30 minutes over the last 5 games, against 12.0 for the season.",
+      "Matchup: Asisa Joventut allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +9 points, expected return +9% per bet at 1.90."
      ]
     },
@@ -3002,12 +3118,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
      "opp_rank": 7,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 2.0,
+       "min": 18.1
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -3061,20 +3183,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 3.0,
        "min": 19.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 0.0,
-       "min": 15.8
       }
      ],
      "reasons": [
       "The model expects 1.0 threes against a line of 0.5 (+0.5).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
-      "Recent form: over 0.5 in 2 of his last 5 and 5 of his last 10 games (average 0.9).",
-      "Per-minute production is down lately: 0.9 per 30 minutes over the last 5 games, against 1.6 for the season.",
-      "Matchup: Asisa Joventut allow 11.6 threes per game to opponents, rank 7 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 16.2 per game this season and 15.8 over his last 5.",
+      "Recent form: over 0.5 in 3 of his last 5 and 6 of his last 10 games (average 1.1).",
+      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 1.9 for the season.",
+      "Matchup: Asisa Joventut allow 11.5 threes per game to opponents, rank 7 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 57%. Gap +8 points, expected return +7% per bet at 1.87."
      ]
     },
@@ -3102,10 +3218,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 33,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 25,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 0.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3163,10 +3285,10 @@
      ],
      "reasons": [
       "The model expects 0.8 assists against a line of 0.5 (+0.3).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.6).",
-      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 0.7 for the season.",
-      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.5).",
+      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 0.6 for the season.",
+      "Matchup: Valencia Basket allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 48%. Gap +8 points, expected return +10% per bet at 2.30."
      ]
     },
@@ -3192,12 +3314,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 6,
-     "opp_rank": 15,
+     "hit_l10": 4,
+     "n_l10": 7,
+     "opp_rank": 12,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 10.0,
+       "min": 28.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3237,10 +3365,10 @@
      ],
      "reasons": [
       "The model expects 4.8 rebounds + assists against a line of 3.5 (+1.3).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 3 of his last 6 games (average 2.8).",
-      "Per-minute production is up lately: 5.3 per 30 minutes over the last 5 games, against 4.4 for the season.",
-      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 19.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 3.5 in 4 of his last 5 and 4 of his last 7 games (average 3.9).",
+      "Per-minute production is up lately: 6.1 per 30 minutes over the last 5 games, against 5.3 for the season.",
+      "Matchup: Valencia Basket allow 53.5 rebounds + assists per game to opponents, rank 12 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +8 points, expected return +6% per bet at 1.82."
      ]
     },
@@ -3266,12 +3394,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 15.0,
+       "min": 25.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3325,19 +3459,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 15.0,
        "min": 27.8
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 22.0,
-       "min": 23.6
       }
      ],
      "reasons": [
       "The model expects 16.5 points against a line of 17.5 (-1.0).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 26.9 per game this season and 29.1 over his last 5.",
-      "Recent form: under 17.5 in 1 of his last 5 and 5 of his last 10 games (average 19.1).",
-      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 19\u201330), against 26.8 per game this season and 27.8 over his last 5.",
+      "Recent form: under 17.5 in 2 of his last 5 and 6 of his last 10 games (average 18.4).",
+      "Matchup: Valencia Basket allow 91.2 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +6% per bet at 1.85."
      ]
     },
@@ -3367,8 +3495,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 17,
+     "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 15.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -3422,19 +3556,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 11.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 19.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 14.1 points + assists against a line of 11.5 (+2.6).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 11.5 in 4 of his last 5 and 5 of his last 10 games (average 12.0).",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
+      "Recent form: over 11.5 in 4 of his last 5 and 5 of his last 10 games (average 11.6).",
+      "Per-minute production is up lately: 20.0 per 30 minutes over the last 5 games, against 17.1 for the season.",
+      "Matchup: Asisa Joventut allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 59%. Gap +7 points, expected return +5% per bet at 1.78."
      ]
     },
@@ -3460,12 +3589,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 4,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -3523,8 +3658,8 @@
      ],
      "reasons": [
       "The model expects 4.5 rebounds against a line of 3.5 (+1.0).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 5 of his last 9 games (average 3.6).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 3.5 in 2 of his last 5 and 5 of his last 10 games (average 3.3).",
       "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 62%. Gap +7 points, expected return +3% per bet at 1.67."
      ]
@@ -3551,12 +3686,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 20,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 9.0,
+       "min": 20.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -3608,10 +3749,10 @@
      ],
      "reasons": [
       "The model expects 7.3 points against a line of 6.5 (+0.8).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 6.5 in 3 of his last 5 and 3 of his last 8 games (average 7.4).",
-      "Per-minute production is up lately: 13.2 per 30 minutes over the last 5 games, against 10.6 for the season.",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.2 over his last 5.",
+      "Recent form: over 6.5 in 4 of his last 5 and 4 of his last 9 games (average 7.6).",
+      "Per-minute production is up lately: 14.1 per 30 minutes over the last 5 games, against 10.9 for the season.",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 52%. Gap +7 points, expected return +6% per bet at 2.02."
      ]
     },
@@ -3641,8 +3782,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 17,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 20.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -3696,19 +3843,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 14.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 24.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 18.4 points + rebounds + assists against a line of 15.5 (+2.9).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 15.5 in 2 of his last 5 and 3 of his last 10 games (average 16.0).",
-      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
+      "Recent form: over 15.5 in 2 of his last 5 and 3 of his last 10 games (average 15.6).",
+      "Matchup: Asisa Joventut allow 141.4 points + rebounds + assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +4% per bet at 1.82."
      ]
     },
@@ -3734,12 +3875,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 17,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 11.0,
+       "min": 20.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -3791,10 +3938,10 @@
      ],
      "reasons": [
       "The model expects 8.4 points + assists against a line of 7.5 (+0.9).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 7.5 in 4 of his last 5 and 4 of his last 8 games (average 8.2).",
-      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 11.9 for the season.",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.2 over his last 5.",
+      "Recent form: over 7.5 in 5 of his last 5 and 5 of his last 9 games (average 8.6).",
+      "Per-minute production is up lately: 16.1 per 30 minutes over the last 5 games, against 12.3 for the season.",
+      "Matchup: Asisa Joventut allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +4% per bet at 2.00."
      ]
     },
@@ -3820,12 +3967,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 20,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 3.0,
+       "min": 11.3
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -3879,20 +4032,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 16.0,
        "min": 13.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 9.0,
-       "min": 11.9
       }
      ],
      "reasons": [
       "The model expects 5.5 points against a line of 5.5 (+0.0).",
-      "Expected minutes: about 15 (normal range 8\u201322), against 16.4 per game this season and 17.7 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 6.6).",
-      "Per-minute production is down lately: 10.4 per 30 minutes over the last 5 games, against 12.5 for the season.",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 8\u201322), against 16.0 per game this season and 15.2 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 10 games (average 6.0).",
+      "Per-minute production is down lately: 8.8 per 30 minutes over the last 5 games, against 11.0 for the season.",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
     },
@@ -3918,12 +4065,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 20,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 2.0,
+       "min": 21.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -3977,20 +4130,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 4.0,
        "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 7.0,
-       "min": 16.2
       }
      ],
      "reasons": [
       "The model expects 7.5 points against a line of 7.5 (+0.0).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 7.7).",
-      "Per-minute production is down lately: 9.9 per 30 minutes over the last 5 games, against 12.4 for the season.",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.8 per game this season and 20.0 over his last 5.",
+      "Recent form: under 7.5 in 4 of his last 5 and 6 of his last 10 games (average 7.2).",
+      "Per-minute production is down lately: 8.1 per 30 minutes over the last 5 games, against 11.4 for the season.",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
     },
@@ -4018,10 +4165,16 @@
      "logged": false,
      "hit_l5": 0,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 17,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 19.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -4075,20 +4228,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 12.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 13.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 18.3 points + rebounds + assists against a line of 18.5 (-0.2).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 18.5 in 0 of his last 5 and 4 of his last 10 games (average 21.0).",
-      "Per-minute production is up lately: 39.0 per 30 minutes over the last 5 games, against 32.8 for the season.",
-      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 18.5 in 0 of his last 5 and 3 of his last 10 games (average 21.6).",
+      "Matchup: Asisa Joventut allow 141.4 points + rebounds + assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.85."
      ]
     },
@@ -4118,8 +4264,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 20,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 14.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -4173,20 +4325,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 9.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 13.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 12.0 points against a line of 9.5 (+2.5).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: over 9.5 in 5 of his last 5 and 6 of his last 10 games (average 9.3).",
-      "Per-minute production is up lately: 16.9 per 30 minutes over the last 5 games, against 13.4 for the season.",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
+      "Recent form: over 9.5 in 5 of his last 5 and 6 of his last 10 games (average 9.4).",
+      "Per-minute production is up lately: 17.4 per 30 minutes over the last 5 games, against 13.9 for the season.",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 57%. Gap +6 points, expected return +2% per bet at 1.80."
      ]
     },
@@ -4212,12 +4358,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
+     "hit_l10": 6,
+     "n_l10": 9,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 12.0,
+       "min": 20.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -4269,10 +4421,10 @@
      ],
      "reasons": [
       "The model expects 11.1 points + rebounds against a line of 9.5 (+1.6).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 9.5 in 4 of his last 5 and 5 of his last 8 games (average 11.0).",
-      "Per-minute production is up lately: 18.5 per 30 minutes over the last 5 games, against 15.9 for the season.",
-      "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.2 over his last 5.",
+      "Recent form: over 9.5 in 5 of his last 5 and 6 of his last 9 games (average 11.1).",
+      "Per-minute production is up lately: 19.3 per 30 minutes over the last 5 games, against 16.1 for the season.",
+      "Matchup: Asisa Joventut allow 122.7 points + rebounds per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 58%. Gap +6 points, expected return +2% per bet at 1.75."
      ]
     },
@@ -4300,10 +4452,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
      "opp_rank": 4,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 11.0,
+       "min": 25.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4357,18 +4515,12 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 6.0,
        "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 3.0,
-       "min": 21.2
       }
      ],
      "reasons": [
       "The model expects 5.1 rebounds against a line of 4.5 (+0.6).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: over 4.5 in 1 of his last 5 and 3 of his last 10 games (average 4.5).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 20.1 per game this season and 20.3 over his last 5.",
+      "Recent form: over 4.5 in 1 of his last 5 and 4 of his last 10 games (average 5.3).",
       "Matchup: Valencia Basket allow 35.6 rebounds per game to opponents, rank 4 of 48 (one of the most generous).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
@@ -4399,8 +4551,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 19,
+     "opp_rank": 17,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 24.0,
+       "min": 25.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4454,19 +4612,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 20.0,
        "min": 27.8
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 26.0,
-       "min": 23.6
       }
      ],
      "reasons": [
       "The model expects 21.4 points + assists against a line of 22.5 (-1.1).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 26.9 per game this season and 29.1 over his last 5.",
-      "Recent form: under 22.5 in 0 of his last 5 and 3 of his last 10 games (average 24.4).",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 19\u201330), against 26.8 per game this season and 27.8 over his last 5.",
+      "Recent form: under 22.5 in 0 of his last 5 and 3 of his last 10 games (average 24.2).",
+      "Matchup: Valencia Basket allow 109.0 points + assists per game to opponents, rank 17 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 57%. Gap +6 points, expected return +2% per bet at 1.78."
      ]
     },
@@ -4492,12 +4644,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 20,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 12.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -4551,20 +4709,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 4.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 11.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 14.1 points against a line of 13.5 (+0.6).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 13.5 in 0 of his last 5 and 4 of his last 10 games (average 16.7).",
-      "Per-minute production is up lately: 34.5 per 30 minutes over the last 5 games, against 26.3 for the season.",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 4 of his last 10 games (average 16.8).",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +6 points, expected return +3% per bet at 1.93."
      ]
     },
@@ -4590,12 +4741,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 6,
-     "opp_rank": 19,
+     "n_l10": 7,
+     "opp_rank": 17,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 8.0,
+       "min": 28.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4635,10 +4792,9 @@
      ],
      "reasons": [
       "The model expects 6.3 points + assists against a line of 6.5 (-0.2).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 6 games (average 6.0).",
-      "Per-minute production is down lately: 8.3 per 30 minutes over the last 5 games, against 10.4 for the season.",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 19.3 per game this season and 23.7 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 7 games (average 6.3).",
+      "Matchup: Valencia Basket allow 109.0 points + assists per game to opponents, rank 17 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +2% per bet at 1.78."
      ]
     },
@@ -4668,8 +4824,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 26,
+     "opp_rank": 24,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -4723,20 +4885,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 3.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 5.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 4.3 rebounds against a line of 3.5 (+0.8).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
       "Recent form: over 3.5 in 2 of his last 5 and 6 of his last 10 games (average 4.0).",
-      "Per-minute production is down lately: 4.6 per 30 minutes over the last 5 games, against 5.6 for the season.",
-      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
+      "Per-minute production is down lately: 4.7 per 30 minutes over the last 5 games, against 5.7 for the season.",
+      "Matchup: Asisa Joventut allow 33.3 rebounds per game to opponents, rank 24 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +1% per bet at 1.80."
      ]
     },
@@ -4762,12 +4918,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 33,
+     "opp_rank": 25,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 9.0,
+       "min": 25.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -4821,19 +4983,14 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 5.0,
        "min": 27.8
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 4.0,
-       "min": 23.6
       }
      ],
      "reasons": [
       "The model expects 4.9 assists against a line of 5.5 (-0.6).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 26.9 per game this season and 29.1 over his last 5.",
-      "Recent form: under 5.5 in 1 of his last 5 and 5 of his last 10 games (average 5.3).",
-      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 19\u201330), against 26.8 per game this season and 27.8 over his last 5.",
+      "Recent form: under 5.5 in 0 of his last 5 and 4 of his last 10 games (average 5.8).",
+      "Per-minute production is up lately: 7.6 per 30 minutes over the last 5 games, against 6.4 for the season.",
+      "Matchup: Valencia Basket allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 61%. Gap +5 points, expected return -0% per bet at 1.62."
      ]
     },
@@ -4859,12 +5016,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 20,
+     "opp_rank": 21,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 8.0,
+       "min": 18.1
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -4918,20 +5081,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 9.0,
        "min": 19.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 7.0,
-       "min": 15.8
       }
      ],
      "reasons": [
       "The model expects 5.5 points against a line of 5.5 (-0.0).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 10 games (average 5.9).",
-      "Per-minute production is down lately: 8.6 per 30 minutes over the last 5 games, against 10.7 for the season.",
-      "Matchup: Asisa Joventut allow 90.0 points per game to opponents, rank 20 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 16.2 per game this season and 15.8 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 6.0).",
+      "Matchup: Asisa Joventut allow 89.5 points per game to opponents, rank 21 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return -1% per bet at 1.75."
      ]
     },
@@ -4957,12 +5113,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 18,
+     "n_l10": 9,
+     "opp_rank": 20,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 20.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -5014,9 +5176,9 @@
      ],
      "reasons": [
       "The model expects 4.9 rebounds + assists against a line of 4.5 (+0.4).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 8 games (average 4.5).",
-      "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.2 over his last 5.",
+      "Recent form: under 4.5 in 2 of his last 5 and 4 of his last 9 games (average 4.6).",
+      "Matchup: Asisa Joventut allow 51.9 rebounds + assists per game to opponents, rank 20 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return +0% per bet at 1.93."
      ]
     },
@@ -5042,12 +5204,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
-     "opp_rank": 14,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 2.0,
+       "min": 20.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -5099,9 +5267,10 @@
      ],
      "reasons": [
       "The model expects 1.1 assists against a line of 0.5 (+0.6).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 0.5 in 4 of his last 5 and 6 of his last 8 games (average 0.9).",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.2 over his last 5.",
+      "Recent form: over 0.5 in 5 of his last 5 and 7 of his last 9 games (average 1.0).",
+      "Per-minute production is up lately: 2.0 per 30 minutes over the last 5 games, against 1.5 for the season.",
+      "Matchup: Asisa Joventut allow 18.6 assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 62%. Gap +4 points, expected return -1% per bet at 1.60."
      ]
     },
@@ -5127,12 +5296,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 6,
-     "opp_rank": 27,
+     "n_l10": 7,
+     "opp_rank": 28,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 28.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5172,10 +5347,10 @@
      ],
      "reasons": [
       "The model expects 0.6 threes against a line of 0.5 (+0.1).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: under 0.5 in 4 of his last 5 and 4 of his last 6 games (average 0.5).",
-      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 27 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 19.3 per game this season and 23.7 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 4 of his last 7 games (average 0.6).",
+      "Per-minute production is down lately: 0.7 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: Valencia Basket allow 9.5 threes per game to opponents, rank 28 of 48 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 61%. Gap +4 points, expected return -2% per bet at 1.60."
      ]
     },
@@ -5203,10 +5378,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 19,
+     "opp_rank": 17,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 21.0,
+       "min": 25.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5260,19 +5441,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 10.0,
        "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 9.0,
-       "min": 21.2
       }
      ],
      "reasons": [
       "The model expects 9.2 points + assists against a line of 9.5 (-0.2).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 6 of his last 10 games (average 8.9).",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 20.1 per game this season and 20.3 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 10 games (average 10.1).",
+      "Matchup: Valencia Basket allow 109.0 points + assists per game to opponents, rank 17 of 48 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -2% per bet at 1.72."
      ]
     },
@@ -5298,12 +5473,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 17,
+     "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 10.0,
+       "min": 18.1
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -5357,19 +5538,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 14.0,
        "min": 19.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 12.0,
-       "min": 15.8
       }
      ],
      "reasons": [
       "The model expects 8.1 points + assists against a line of 8.5 (-0.4).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 16.0 per game this season and 14.9 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 10 games (average 9.4).",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 16.2 per game this season and 15.8 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 5 of his last 10 games (average 9.2).",
+      "Matchup: Asisa Joventut allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -2% per bet at 1.72."
      ]
     },
@@ -5395,12 +5570,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 17,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 14.0,
+       "min": 20.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -5452,10 +5633,10 @@
      ],
      "reasons": [
       "The model expects 12.2 points + rebounds + assists against a line of 10.5 (+1.7).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 10.5 in 4 of his last 5 and 5 of his last 8 games (average 11.9).",
-      "Per-minute production is up lately: 19.9 per 30 minutes over the last 5 games, against 17.2 for the season.",
-      "Matchup: Asisa Joventut allow 142.1 points + rebounds + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.2 over his last 5.",
+      "Recent form: over 10.5 in 5 of his last 5 and 6 of his last 9 games (average 12.1).",
+      "Per-minute production is up lately: 21.3 per 30 minutes over the last 5 games, against 17.5 for the season.",
+      "Matchup: Asisa Joventut allow 141.4 points + rebounds + assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.80."
      ]
     },
@@ -5487,6 +5668,12 @@
      "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 20.0,
+       "min": 25.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5540,19 +5727,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 10.0,
        "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 8.0,
-       "min": 21.2
       }
      ],
      "reasons": [
       "The model expects 8.0 points against a line of 7.5 (+0.5).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 10 games (average 7.3).",
-      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 20.1 per game this season and 20.3 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 10 games (average 8.5).",
+      "Matchup: Valencia Basket allow 91.2 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.83."
      ]
     },
@@ -5578,12 +5759,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 18,
+     "n_l10": 8,
+     "opp_rank": 20,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 5.0,
+       "min": 18.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -5629,10 +5816,9 @@
      ],
      "reasons": [
       "The model expects 3.3 rebounds + assists against a line of 3.5 (-0.2).",
-      "Expected minutes: about 16 (normal range 8\u201322), against 16.0 per game this season and 15.5 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 7 games (average 3.7).",
-      "Per-minute production is down lately: 5.9 per 30 minutes over the last 5 games, against 7.0 for the season.",
-      "Matchup: Asisa Joventut allow 52.1 rebounds + assists per game to opponents, rank 18 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201322), against 16.3 per game this season and 15.3 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 8 games (average 3.9).",
+      "Matchup: Asisa Joventut allow 51.9 rebounds + assists per game to opponents, rank 20 of 48 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 59%. Gap +3 points, expected return -3% per bet at 1.65."
      ]
     },
@@ -5658,12 +5844,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 6,
+     "hit_l10": 3,
+     "n_l10": 7,
      "opp_rank": 9,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 16.0,
+       "min": 28.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5703,9 +5895,9 @@
      ],
      "reasons": [
       "The model expects 9.7 points + rebounds against a line of 9.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: over 9.5 in 2 of his last 5 and 2 of his last 6 games (average 8.2).",
-      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 19.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 9.5 in 3 of his last 5 and 3 of his last 7 games (average 9.3).",
+      "Matchup: Valencia Basket allow 126.8 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -3% per bet at 1.98."
      ]
     },
@@ -5733,10 +5925,16 @@
      "logged": false,
      "hit_l5": 0,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 17,
+     "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 16.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -5790,20 +5988,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 8.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 11.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 15.7 points + assists against a line of 15.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 15.5 in 0 of his last 5 and 4 of his last 10 games (average 18.4).",
-      "Per-minute production is up lately: 36.6 per 30 minutes over the last 5 games, against 28.9 for the season.",
-      "Matchup: Asisa Joventut allow 109.3 points + assists per game to opponents, rank 17 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 15.5 in 0 of his last 5 and 3 of his last 10 games (average 18.9).",
+      "Matchup: Asisa Joventut allow 108.1 points + assists per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +3 points, expected return -3% per bet at 1.85."
      ]
     },
@@ -5829,12 +6020,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 11.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -5892,9 +6089,9 @@
      ],
      "reasons": [
       "The model expects 17.7 points + rebounds + assists against a line of 16.5 (+1.2).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 16.5 in 2 of his last 5 and 4 of his last 9 games (average 16.2).",
-      "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 16.5 in 1 of his last 5 and 4 of his last 10 games (average 15.7).",
+      "Matchup: Valencia Basket allow 144.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +2 points, expected return -5% per bet at 1.85."
      ]
     },
@@ -5920,12 +6117,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 14,
+     "n_l10": 9,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 0.0,
+       "min": 16.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -5977,10 +6180,10 @@
      ],
      "reasons": [
       "The model expects 1.2 assists against a line of 0.5 (+0.7).",
-      "Expected minutes: about 14 (normal range 8\u201321), against 15.7 per game this season and 16.3 over his last 5.",
-      "Recent form: over 0.5 in 4 of his last 5 and 4 of his last 8 games (average 0.8).",
-      "Per-minute production is up lately: 2.2 per 30 minutes over the last 5 games, against 1.4 for the season.",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 14 (normal range 8\u201321), against 15.8 per game this season and 16.6 over his last 5.",
+      "Recent form: over 0.5 in 3 of his last 5 and 4 of his last 9 games (average 0.7).",
+      "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: Asisa Joventut allow 18.6 assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 63% for this side (margin removed); the model says 65%. Gap +2 points, expected return -6% per bet at 1.45."
      ]
     },
@@ -6006,12 +6209,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
      "opp_rank": 19,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 15.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -6065,20 +6274,13 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 8.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 13.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 16.8 points + rebounds against a line of 16.5 (+0.3).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: under 16.5 in 0 of his last 5 and 4 of his last 10 games (average 19.3).",
-      "Per-minute production is up lately: 37.0 per 30 minutes over the last 5 games, against 30.2 for the season.",
-      "Matchup: Asisa Joventut allow 122.8 points + rebounds per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: under 16.5 in 1 of his last 5 and 4 of his last 10 games (average 19.5).",
+      "Matchup: Asisa Joventut allow 122.7 points + rebounds per game to opponents, rank 19 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -5% per bet at 1.75."
      ]
     },
@@ -6104,12 +6306,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 19,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 17,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 10.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6167,9 +6375,9 @@
      ],
      "reasons": [
       "The model expects 13.2 points + assists against a line of 12.5 (+0.7).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 5 of his last 9 games (average 12.7).",
-      "Matchup: Valencia Basket allow 108.0 points + assists per game to opponents, rank 19 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: under 12.5 in 4 of his last 5 and 6 of his last 10 games (average 12.4).",
+      "Matchup: Valencia Basket allow 109.0 points + assists per game to opponents, rank 17 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -5% per bet at 1.87."
      ]
     },
@@ -6195,12 +6403,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 10.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6258,9 +6472,9 @@
      ],
      "reasons": [
       "The model expects 12.4 points against a line of 11.5 (+0.9).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 11.5 in 2 of his last 5 and 4 of his last 9 games (average 12.1).",
-      "Matchup: Valencia Basket allow 91.1 points per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 11.5 in 1 of his last 5 and 4 of his last 10 games (average 11.9).",
+      "Matchup: Valencia Basket allow 91.2 points per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -5% per bet at 1.87."
      ]
     },
@@ -6289,9 +6503,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 26,
+     "n_l10": 9,
+     "opp_rank": 24,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 3.0,
+       "min": 20.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -6343,9 +6563,9 @@
      ],
      "reasons": [
       "The model expects 3.8 rebounds against a line of 3.5 (+0.3).",
-      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.1 over his last 5.",
-      "Recent form: over 3.5 in 2 of his last 5 and 4 of his last 8 games (average 3.6).",
-      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201327), against 20.5 per game this season and 21.2 over his last 5.",
+      "Recent form: over 3.5 in 2 of his last 5 and 4 of his last 9 games (average 3.6).",
+      "Matchup: Asisa Joventut allow 33.3 rebounds per game to opponents, rank 24 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
@@ -6371,12 +6591,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 6,
-     "opp_rank": 33,
+     "n_l10": 7,
+     "opp_rank": 25,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 1.0,
+       "min": 28.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6416,10 +6642,10 @@
      ],
      "reasons": [
       "The model expects 0.7 assists against a line of 0.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 17.6 per game this season and 19.7 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 4 of his last 6 games (average 0.3).",
-      "Per-minute production is up lately: 0.5 per 30 minutes over the last 5 games, against 0.4 for the season.",
-      "Matchup: Valencia Basket allow 16.9 assists per game to opponents, rank 33 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 19.3 per game this season and 23.7 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 7 games (average 0.4).",
+      "Per-minute production is up lately: 0.7 per 30 minutes over the last 5 games, against 0.5 for the season.",
+      "Matchup: Valencia Basket allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
@@ -6447,10 +6673,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 15,
+     "opp_rank": 12,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 12.0,
+       "min": 25.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6504,19 +6736,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 6.0,
        "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 4.0,
-       "min": 21.2
       }
      ],
      "reasons": [
       "The model expects 6.3 rebounds + assists against a line of 6.5 (-0.2).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: over 6.5 in 2 of his last 5 and 4 of his last 10 games (average 6.1).",
-      "Matchup: Valencia Basket allow 52.5 rebounds + assists per game to opponents, rank 15 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 20.1 per game this season and 20.3 over his last 5.",
+      "Recent form: over 6.5 in 2 of his last 5 and 5 of his last 10 games (average 6.9).",
+      "Matchup: Valencia Basket allow 53.5 rebounds + assists per game to opponents, rank 12 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -6% per bet at 2.07."
      ]
     },
@@ -6544,10 +6770,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 8,
      "n_l10": 10,
      "opp_rank": 7,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 1.0,
+       "min": 21.5
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -6601,19 +6833,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 2.0,
        "min": 19.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 2.0,
-       "min": 25.8
       }
      ],
      "reasons": [
       "The model expects 1.5 threes against a line of 1.5 (-0.0).",
-      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 19.9 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 10 games (average 0.9).",
-      "Matchup: Asisa Joventut allow 11.6 threes per game to opponents, rank 7 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 16\u201328), against 21.3 per game this season and 20.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 8 of his last 10 games (average 0.8).",
+      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: Asisa Joventut allow 11.5 threes per game to opponents, rank 7 of 48 (about average).",
       "Market: Stoiximan's odds imply 60% for this side (margin removed); the model says 61%. Gap +1 points, expected return -7% per bet at 1.52."
      ]
     },
@@ -6639,12 +6866,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 5,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 27,
+     "opp_rank": 28,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 2.0,
+       "min": 25.8
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6698,19 +6931,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 3.0,
        "min": 27.8
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 2.0,
-       "min": 23.6
       }
      ],
      "reasons": [
       "The model expects 2.6 threes against a line of 2.5 (+0.1).",
-      "Expected minutes: about 25 (normal range 19\u201330), against 26.9 per game this season and 29.1 over his last 5.",
-      "Recent form: over 2.5 in 5 of his last 5 and 7 of his last 10 games (average 3.3).",
-      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 27 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 19\u201330), against 26.8 per game this season and 27.8 over his last 5.",
+      "Recent form: over 2.5 in 4 of his last 5 and 7 of his last 10 games (average 3.3).",
+      "Matchup: Valencia Basket allow 9.5 threes per game to opponents, rank 28 of 48 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -6% per bet at 2.07."
      ]
     },
@@ -6738,10 +6965,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 14,
+     "opp_rank": 18,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 0.0,
+       "min": 21.6
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -6795,19 +7028,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 0.0,
        "min": 18.3
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 1.0,
-       "min": 16.2
       }
      ],
      "reasons": [
       "The model expects 0.8 assists against a line of 0.5 (+0.3).",
-      "Expected minutes: about 19 (normal range 13\u201326), against 18.6 per game this season and 19.8 over his last 5.",
-      "Recent form: over 0.5 in 2 of his last 5 and 4 of his last 10 games (average 0.5).",
-      "Matchup: Asisa Joventut allow 19.3 assists per game to opponents, rank 14 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 13\u201326), against 18.8 per game this season and 20.0 over his last 5.",
+      "Recent form: over 0.5 in 2 of his last 5 and 3 of his last 10 games (average 0.4).",
+      "Per-minute production is up lately: 0.8 per 30 minutes over the last 5 games, against 0.6 for the season.",
+      "Matchup: Asisa Joventut allow 18.6 assists per game to opponents, rank 18 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.78."
      ]
     },
@@ -6833,12 +7061,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 9,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 11.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -6896,9 +7130,9 @@
      ],
      "reasons": [
       "The model expects 16.9 points + rebounds against a line of 15.5 (+1.4).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 15.5 in 2 of his last 5 and 3 of his last 9 games (average 15.7).",
-      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 15.5 in 1 of his last 5 and 3 of his last 10 games (average 15.2).",
+      "Matchup: Valencia Basket allow 126.8 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.80."
      ]
     },
@@ -6924,12 +7158,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 26,
+     "opp_rank": 24,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Asisa Joventut",
+       "value": 3.0,
+       "min": 17.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Unicaja",
@@ -6983,20 +7223,14 @@
        "opp": "ACB:Casademont Zaragoza",
        "value": 4.0,
        "min": 22.9
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:iLERNA Lleida",
-       "value": 2.0,
-       "min": 17.2
       }
      ],
      "reasons": [
       "The model expects 2.7 rebounds against a line of 2.5 (+0.2).",
-      "Expected minutes: about 20 (normal range 14\u201325), against 19.7 per game this season and 20.1 over his last 5.",
-      "Recent form: over 2.5 in 1 of his last 5 and 5 of his last 10 games (average 2.6).",
-      "Per-minute production is down lately: 2.5 per 30 minutes over the last 5 games, against 3.9 for the season.",
-      "Matchup: Asisa Joventut allow 32.8 rebounds per game to opponents, rank 26 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 14\u201325), against 19.5 per game this season and 20.4 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 6 of his last 10 games (average 2.7).",
+      "Per-minute production is down lately: 3.1 per 30 minutes over the last 5 games, against 4.1 for the season.",
+      "Matchup: Asisa Joventut allow 33.3 rebounds per game to opponents, rank 24 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 46%. Gap +1 points, expected return -8% per bet at 2.02."
      ]
     },
@@ -7024,10 +7258,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
      "opp_rank": 13,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 32.0,
+       "min": 25.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7081,19 +7321,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 16.0,
        "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 12.0,
-       "min": 21.2
       }
      ],
      "reasons": [
       "The model expects 14.4 points + rebounds + assists against a line of 13.5 (+0.9).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 10 games (average 13.4).",
-      "Matchup: Valencia Basket allow 143.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 20.1 per game this season and 20.3 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 15.4).",
+      "Matchup: Valencia Basket allow 144.6 points + rebounds + assists per game to opponents, rank 13 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.90."
      ]
     },
@@ -7121,10 +7355,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
      "opp_rank": 9,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 31.0,
+       "min": 25.9
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7178,19 +7418,13 @@
        "opp": "ACB:Kosner Baskonia",
        "value": 16.0,
        "min": 22.2
-      },
-      {
-       "date": "27 Sep",
-       "opp": "ACB:R\u00edo Breog\u00e1n",
-       "value": 11.0,
-       "min": 21.2
       }
      ],
      "reasons": [
       "The model expects 13.1 points + rebounds against a line of 12.5 (+0.6).",
-      "Expected minutes: about 19 (normal range 12\u201324), against 19.5 per game this season and 18.4 over his last 5.",
-      "Recent form: under 12.5 in 2 of his last 5 and 5 of his last 10 games (average 11.8).",
-      "Matchup: Valencia Basket allow 126.7 points + rebounds per game to opponents, rank 9 of 48 (about average).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 20.1 per game this season and 20.3 over his last 5.",
+      "Recent form: under 12.5 in 2 of his last 5 and 4 of his last 10 games (average 13.8).",
+      "Matchup: Valencia Basket allow 126.8 points + rebounds per game to opponents, rank 9 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -8% per bet at 1.90."
      ]
     },
@@ -7218,10 +7452,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 27,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 28,
      "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "ACB:Valencia Basket",
+       "value": 2.0,
+       "min": 13.7
+      },
       {
        "date": "06 Dec",
        "opp": "ACB:Recoletas Salud San Pablo Burgos",
@@ -7279,10 +7519,10 @@
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 1.5 (+0.7).",
-      "Expected minutes: about 25 (normal range 18\u201330), against 25.5 per game this season and 27.2 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 7 of his last 9 games (average 2.3).",
-      "Per-minute production is down lately: 1.9 per 30 minutes over the last 5 games, against 2.7 for the season.",
-      "Matchup: Valencia Basket allow 9.7 threes per game to opponents, rank 27 of 48 (about average).",
+      "Expected minutes: about 25 (normal range 18\u201330), against 24.3 per game this season and 23.7 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 8 of his last 10 games (average 2.3).",
+      "Per-minute production is down lately: 2.2 per 30 minutes over the last 5 games, against 2.9 for the season.",
+      "Matchup: Valencia Basket allow 9.5 threes per game to opponents, rank 28 of 48 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 57%. Gap +0 points, expected return -8% per bet at 1.60."
      ]
     }
