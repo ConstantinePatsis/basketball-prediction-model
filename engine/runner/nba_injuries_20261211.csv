@@ -7,12 +7,13 @@ event_id,team,athlete_id,player,status,detail
 401937108,ORL,5214637,Noah Penda,OUT,Out
 401937108,ORL,4065654,Jonathan Isaac,OUT,Out
 401937108,ORL,4432573,Paolo Banchero,OUT,Out
-401937108,CHI,4871145,Josh Giddey,GTD,Day-To-Day
 401937108,CHI,5095151,Caleb Wilson,OUT,Out
+401937109,WSH,5142718,AJ Dybantsa,GTD,Day-To-Day
 401937109,WSH,4997537,Tristan Vukcevic,OUT,Out
 401937109,WSH,5105841,Felix Okpara,OUT,Suspension
 401937109,WSH,4432907,Justin Champagnie,OUT,Out
 401937109,WSH,4606840,Jamir Watkins,OUT,Out
+401937109,IND,5157066,Johnny Furphy,OUT,Out
 401937109,IND,4592829,Quenton Jackson,OUT,Out
 401937109,IND,4433076,Ben Sheppard,OUT,Out
 401938680,PHI,3912848,Dean Wade,OUT,Out
@@ -30,10 +31,9 @@ event_id,team,athlete_id,player,status,detail
 401937110,NO,4997538,Karlo Matkovic,GTD,Day-To-Day
 401937110,NO,4683634,Bennedict Mathurin,GTD,Day-To-Day
 401937110,NO,4683742,Julian Reese,GTD,Day-To-Day
-401937111,MIA,6475,Klay Thompson,GTD,Day-To-Day
 401937111,MIA,3032977,Giannis Antetokounmpo,GTD,Day-To-Day
-401937111,CLE,4701233,Craig Porter Jr.,OUT,Out
 401937111,CLE,5041951,Meleek Thomas,GTD,Day-To-Day
+401937111,CLE,4701233,Craig Porter Jr.,OUT,Out
 401937111,CLE,4432158,Evan Mobley,OUT,Out
 401937111,CLE,4702134,Norchad Omier,OUT,Out
 401937111,CLE,5106268,Nae'Qwan Tomlin,OUT,Out
