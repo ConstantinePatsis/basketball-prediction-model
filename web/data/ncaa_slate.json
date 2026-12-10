@@ -1,4 +1,4222 @@
 {
- "date": null,
- "games": []
+ "date": "20261210",
+ "games": [
+  {
+   "id": "iowa-isu",
+   "game": "IOWA vs ISU",
+   "home": "IOWA",
+   "away": "ISU",
+   "home_name": "Iowa Hawkeyes",
+   "away_name": "Iowa State Cyclones",
+   "tipoff": "2026-12-11T02:00:00+02:00",
+   "injuries": {
+    "IOWA": [],
+    "ISU": []
+   },
+   "lines": [
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "UNDER",
+     "odds": 2.2,
+     "over_odds": 1.6,
+     "under_odds": 2.2,
+     "model_p": 0.5415,
+     "book_p": 0.42110000000000003,
+     "edge": 0.12039999999999995,
+     "ev": 0.19130000000000003,
+     "tier": "Good",
+     "model_mean": 3.49,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 519,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 2.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 7.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 5.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 2.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 5.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 5.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 2.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.5 rebounds against a line of 4.5 (-1.0).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 4.5 in 2 of his last 5 and 5 of his last 9 games (average 3.3).",
+      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 54%. Gap +12 points, expected return +19% per bet at 2.20."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 2.0,
+     "over_odds": 1.7,
+     "under_odds": 2.0,
+     "model_p": 0.5731999999999999,
+     "book_p": 0.4595,
+     "edge": 0.11369999999999991,
+     "ev": 0.14639999999999986,
+     "tier": "Good",
+     "model_mean": 5.73,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 535,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 4.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 6.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 9.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 6.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 10.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 11.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 8.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 4.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 6.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 5.7 rebounds + assists against a line of 7.5 (-1.8).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 9 games (average 7.1).",
+      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 57%. Gap +11 points, expected return +15% per bet at 2.00."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 18.5,
+     "side": "UNDER",
+     "odds": 1.91,
+     "over_odds": 1.75,
+     "under_odds": 1.91,
+     "model_p": 0.5846,
+     "book_p": 0.47809999999999997,
+     "edge": 0.10650000000000004,
+     "ev": 0.11658600000000008,
+     "tier": "Good",
+     "model_mean": 14.34,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 640,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 11.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 14.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 22.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 21.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 15.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 26.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 32.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 10.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 13.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.3 points + rebounds against a line of 18.5 (-4.2).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 18.5 in 3 of his last 5 and 5 of his last 9 games (average 18.2).",
+      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +11 points, expected return +12% per bet at 1.91."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 20.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.82,
+     "under_odds": 1.85,
+     "model_p": 0.6005,
+     "book_p": 0.4959,
+     "edge": 0.10460000000000003,
+     "ev": 0.11092500000000016,
+     "tier": "Good",
+     "model_mean": 15.76,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 637,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 12.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 17.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 22.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 23.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 18.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 27.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 34.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 10.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 15.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 15.8 points + rebounds + assists against a line of 20.5 (-4.7).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 20.5 in 3 of his last 5 and 5 of his last 9 games (average 19.8).",
+      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 60%. Gap +10 points, expected return +11% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 2.5,
+     "side": "UNDER",
+     "odds": 2.25,
+     "over_odds": 1.57,
+     "under_odds": 2.25,
+     "model_p": 0.5149,
+     "book_p": 0.41100000000000003,
+     "edge": 0.10389999999999999,
+     "ev": 0.15852500000000003,
+     "tier": "Good",
+     "model_mean": 2.29,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 519,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 0.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 0.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 1.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 2.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 5.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 0.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 1.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 3.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.3 rebounds against a line of 2.5 (-0.2).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 6 of his last 9 games (average 1.8).",
+      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.3 for the season.",
+      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 51%. Gap +10 points, expected return +16% per bet at 2.25."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.78,
+     "under_odds": 1.93,
+     "model_p": 0.5688,
+     "book_p": 0.4798,
+     "edge": 0.08899999999999997,
+     "ev": 0.09778399999999987,
+     "tier": "Lean",
+     "model_mean": 4.31,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 519,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 3.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 3.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 9.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 7.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 10.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 6.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 4.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 4.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 4.3 rebounds against a line of 5.5 (-1.2).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 9 games (average 5.6).",
+      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +9 points, expected return +10% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.3,
+     "over_odds": 2.3,
+     "under_odds": 1.55,
+     "model_p": 0.4909,
+     "book_p": 0.4026,
+     "edge": 0.08829999999999999,
+     "ev": 0.12907000000000002,
+     "tier": "Lean",
+     "model_mean": 2.41,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 534,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 3.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 1.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 6.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 1.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 5.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 3.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 0.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 0.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 0.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.4 assists against a line of 1.5 (+0.9).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 4 of his last 9 games (average 2.1).",
+      "Per-minute production is up lately: 3.5 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 49%. Gap +9 points, expected return +13% per bet at 2.30."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 14.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.5845,
+     "book_p": 0.5,
+     "edge": 0.08450000000000002,
+     "ev": 0.06963500000000011,
+     "tier": "Lean",
+     "model_mean": 11.46,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 653,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 9.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 14.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 13.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 19.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 11.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 17.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 28.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 6.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 11.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 11.5 points + assists against a line of 14.5 (-3.0).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 14.5 in 4 of his last 5 and 6 of his last 9 games (average 14.2).",
+      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +8 points, expected return +7% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 2.5,
+     "side": "UNDER",
+     "odds": 2.0,
+     "over_odds": 1.72,
+     "under_odds": 2.0,
+     "model_p": 0.5447,
+     "book_p": 0.46240000000000003,
+     "edge": 0.08229999999999993,
+     "ev": 0.08939999999999992,
+     "tier": "Lean",
+     "model_mean": 2.15,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 419,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 0.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 3.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 3.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 5.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 2.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 2.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 1.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 3.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.1 threes against a line of 2.5 (-0.4).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 5 of his last 9 games (average 2.2).",
+      "Per-minute production is up lately: 2.6 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 54%. Gap +8 points, expected return +9% per bet at 2.00."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.07,
+     "over_odds": 1.67,
+     "under_odds": 2.07,
+     "model_p": 0.5274,
+     "book_p": 0.4465,
+     "edge": 0.08089999999999997,
+     "ev": 0.09171799999999997,
+     "tier": "Lean",
+     "model_mean": 1.42,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 534,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 3.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 0.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 2.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 3.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 2.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 0.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 2.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.4 assists against a line of 1.5 (-0.1).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 9 games (average 1.6).",
+      "Per-minute production is up lately: 1.6 per 30 minutes over the last 5 games, against 1.4 for the season.",
+      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 53%. Gap +8 points, expected return +9% per bet at 2.07."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 10.5,
+     "side": "UNDER",
+     "odds": 1.98,
+     "over_odds": 1.72,
+     "under_odds": 1.98,
+     "model_p": 0.5348999999999999,
+     "book_p": 0.4649,
+     "edge": 0.06999999999999995,
+     "ev": 0.059101999999999766,
+     "tier": "Lean",
+     "model_mean": 9.65,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 653,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 16.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 12.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 8.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 6.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 16.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 8.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 13.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 5.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 12.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 9.7 points + assists against a line of 10.5 (-0.8).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 9 games (average 10.7).",
+      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 53%. Gap +7 points, expected return +6% per bet at 1.98."
+     ]
+    },
+    {
+     "player": "Tre Singleton",
+     "team": "ISU",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 17.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.78,
+     "under_odds": 1.88,
+     "model_p": 0.5513,
+     "book_p": 0.48629999999999995,
+     "edge": 0.06500000000000006,
+     "ev": 0.03644399999999992,
+     "tier": "Lean",
+     "model_mean": 15.51,
+     "expected_minutes": 33.7,
+     "min_low": 25.7,
+     "min_high": 37.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 625,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 18.0,
+       "min": 37.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 24.0,
+       "min": 26.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 26.0,
+       "min": 34.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 8.0,
+       "min": 30.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 24.0,
+       "min": 36.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 15.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 22.0,
+       "min": 21.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 29.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 12.0,
+       "min": 28.0
+      }
+     ],
+     "reasons": [
+      "The model expects 15.5 points + assists against a line of 17.5 (-2.0).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
+      "Recent form: under 17.5 in 1 of his last 5 and 3 of his last 9 games (average 19.8).",
+      "Matchup: Iowa Hawkeyes allow 76.6 points + assists per game to opponents, rank 625 of 666 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +7 points, expected return +4% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Tre Singleton",
+     "team": "ISU",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 21.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.83,
+     "under_odds": 1.85,
+     "model_p": 0.5615,
+     "book_p": 0.49729999999999996,
+     "edge": 0.06420000000000003,
+     "ev": 0.038775000000000004,
+     "tier": "Lean",
+     "model_mean": 19.23,
+     "expected_minutes": 33.7,
+     "min_low": 25.7,
+     "min_high": 37.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 639,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 21.0,
+       "min": 37.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 28.0,
+       "min": 26.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 27.0,
+       "min": 34.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 16.0,
+       "min": 30.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 27.0,
+       "min": 36.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 16.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 22.0,
+       "min": 21.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 37.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 22.0,
+       "min": 28.0
+      }
+     ],
+     "reasons": [
+      "The model expects 19.2 points + rebounds against a line of 21.5 (-2.3).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
+      "Recent form: under 21.5 in 2 of his last 5 and 3 of his last 9 games (average 24.0).",
+      "Matchup: Iowa Hawkeyes allow 90.8 points + rebounds per game to opponents, rank 639 of 666 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +4% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.82,
+     "under_odds": 1.88,
+     "model_p": 0.5554,
+     "book_p": 0.4919,
+     "edge": 0.0635,
+     "ev": 0.04415199999999997,
+     "tier": "Lean",
+     "model_mean": 6.6,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 659,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 13.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 12.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 5.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 9.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 7.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 10.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 2.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 7.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 6.6 points against a line of 7.5 (-0.9).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 9 games (average 7.7).",
+      "Per-minute production is up lately: 13.2 per 30 minutes over the last 5 games, against 11.0 for the season.",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 56%. Gap +6 points, expected return +4% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Tre Singleton",
+     "team": "ISU",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 2.12,
+     "over_odds": 1.65,
+     "under_odds": 2.12,
+     "model_p": 0.5001,
+     "book_p": 0.4377,
+     "edge": 0.06240000000000001,
+     "ev": 0.06021199999999993,
+     "tier": "Lean",
+     "model_mean": 5.7,
+     "expected_minutes": 33.7,
+     "min_low": 25.7,
+     "min_high": 37.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 642,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 6.0,
+       "min": 37.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 9.0,
+       "min": 26.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 2.0,
+       "min": 34.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 8.0,
+       "min": 30.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 5.0,
+       "min": 36.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 3.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 3.0,
+       "min": 21.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 9.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 11.0,
+       "min": 28.0
+      }
+     ],
+     "reasons": [
+      "The model expects 5.7 rebounds against a line of 5.5 (+0.2).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 9 games (average 6.2).",
+      "Matchup: Iowa Hawkeyes allow 26.2 rebounds per game to opponents, rank 642 of 666 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 50%. Gap +6 points, expected return +6% per bet at 2.12."
+     ]
+    },
+    {
+     "player": "Tre Singleton",
+     "team": "ISU",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 15.5,
+     "side": "UNDER",
+     "odds": 1.82,
+     "over_odds": 1.88,
+     "under_odds": 1.82,
+     "model_p": 0.5638000000000001,
+     "book_p": 0.5081,
+     "edge": 0.05570000000000008,
+     "ev": 0.02611600000000025,
+     "tier": "Lean",
+     "model_mean": 13.53,
+     "expected_minutes": 33.7,
+     "min_low": 25.7,
+     "min_high": 37.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 630,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 15.0,
+       "min": 37.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 19.0,
+       "min": 26.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 25.0,
+       "min": 34.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 8.0,
+       "min": 30.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 22.0,
+       "min": 36.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 13.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 19.0,
+       "min": 21.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 28.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 11.0,
+       "min": 28.0
+      }
+     ],
+     "reasons": [
+      "The model expects 13.5 points against a line of 15.5 (-2.0).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 9 games (average 17.8).",
+      "Matchup: Iowa Hawkeyes allow 64.6 points per game to opponents, rank 630 of 666 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 9.5,
+     "side": "UNDER",
+     "odds": 1.9,
+     "over_odds": 1.78,
+     "under_odds": 1.9,
+     "model_p": 0.5391,
+     "book_p": 0.4837,
+     "edge": 0.055400000000000005,
+     "ev": 0.024289999999999923,
+     "tier": "Lean",
+     "model_mean": 8.89,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 640,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 13.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 12.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 6.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 8.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 11.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 12.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 10.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 3.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 10.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 8.9 points + rebounds against a line of 9.5 (-0.6).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 9 games (average 9.4).",
+      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +2% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Ryan Prather Jr.",
+     "team": "ISU",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 2.5,
+     "side": "OVER",
+     "odds": 2.15,
+     "over_odds": 2.15,
+     "under_odds": 1.62,
+     "model_p": 0.4776,
+     "book_p": 0.4297,
+     "edge": 0.0479,
+     "ev": 0.026839999999999975,
+     "tier": "",
+     "model_mean": 3.13,
+     "expected_minutes": 33.2,
+     "min_low": 26.1,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 642,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 3.0,
+       "min": 27.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 1.0,
+       "min": 30.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 31.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 7.0,
+       "min": 34.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 4.0,
+       "min": 34.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 2.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 3.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 1.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.1 rebounds against a line of 2.5 (+0.6).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
+      "Recent form: over 2.5 in 3 of his last 5 and 5 of his last 9 games (average 2.8).",
+      "Matchup: Iowa Hawkeyes allow 26.2 rebounds per game to opponents, rank 642 of 666 (about average).",
+      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 48%. Gap +5 points, expected return +3% per bet at 2.15."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 12.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.98,
+     "under_odds": 1.75,
+     "model_p": 0.5785,
+     "book_p": 0.5307999999999999,
+     "edge": 0.047700000000000076,
+     "ev": 0.012375000000000025,
+     "tier": "",
+     "model_mean": 10.04,
+     "expected_minutes": 34.7,
+     "min_low": 27.1,
+     "min_high": 39.0,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 659,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 8.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 11.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 13.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 17.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 8.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 16.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 26.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 6.0,
+       "min": 26.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 9.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 10.0 points against a line of 12.5 (-2.5).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 5 of his last 9 games (average 12.7).",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 58%. Gap +5 points, expected return +1% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.78,
+     "under_odds": 1.88,
+     "model_p": 0.5329999999999999,
+     "book_p": 0.48629999999999995,
+     "edge": 0.046699999999999964,
+     "ev": 0.0020399999999998197,
+     "tier": "",
+     "model_mean": 13.14,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 640,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 13.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 14.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 19.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 16.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 14.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 10.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 15.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 11.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 13.1 points + rebounds against a line of 13.5 (-0.4).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 4 of his last 9 games (average 12.6).",
+      "Per-minute production is up lately: 19.6 per 30 minutes over the last 5 games, against 16.6 for the season.",
+      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +5 points, expected return +0% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 12.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5366,
+     "book_p": 0.49050000000000005,
+     "edge": 0.04609999999999992,
+     "ev": 0.003441999999999945,
+     "tier": "",
+     "model_mean": 11.93,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 637,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 16.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 12.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 9.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 10.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 18.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 13.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 13.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 6.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 15.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 11.9 points + rebounds + assists against a line of 12.5 (-0.6).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 4 of his last 9 games (average 12.4).",
+      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +0% per bet at 1.87."
+     ]
+    },
+    {
+     "player": "Tre Singleton",
+     "team": "ISU",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 23.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.85,
+     "under_odds": 1.83,
+     "model_p": 0.5482,
+     "book_p": 0.5026999999999999,
+     "edge": 0.045500000000000096,
+     "ev": 0.003206000000000042,
+     "tier": "",
+     "model_mean": 21.21,
+     "expected_minutes": 33.7,
+     "min_low": 25.7,
+     "min_high": 37.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 637,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 24.0,
+       "min": 37.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 33.0,
+       "min": 26.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 28.0,
+       "min": 34.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 16.0,
+       "min": 30.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 29.0,
+       "min": 36.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 18.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 25.0,
+       "min": 21.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 38.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 23.0,
+       "min": 28.0
+      }
+     ],
+     "reasons": [
+      "The model expects 21.2 points + rebounds + assists against a line of 23.5 (-2.3).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
+      "Recent form: under 23.5 in 1 of his last 5 and 3 of his last 9 games (average 26.0).",
+      "Matchup: Iowa Hawkeyes allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +0% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.95,
+     "over_odds": 1.75,
+     "under_odds": 1.95,
+     "model_p": 0.5184,
+     "book_p": 0.473,
+     "edge": 0.045399999999999996,
+     "ev": 0.01088,
+     "tier": "",
+     "model_mean": 8.01,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 659,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 9.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 2.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 6.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 3.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 24.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 6.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 13.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 7.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 2.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 8.0 points against a line of 7.5 (+0.5).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 9 games (average 8.0).",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +1% per bet at 1.95."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 15.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.82,
+     "under_odds": 1.85,
+     "model_p": 0.5387,
+     "book_p": 0.4959,
+     "edge": 0.04279999999999995,
+     "ev": -0.0034049999999999914,
+     "tier": "",
+     "model_mean": 14.68,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 637,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 15.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 19.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 23.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 18.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 16.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 10.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 17.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 11.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.7 points + rebounds + assists against a line of 15.5 (-0.8).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 15.5 in 1 of his last 5 and 4 of his last 9 games (average 14.4).",
+      "Per-minute production is up lately: 23.2 per 30 minutes over the last 5 games, against 19.0 for the season.",
+      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -0% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Ryan Prather Jr.",
+     "team": "ISU",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 4.5,
+     "side": "OVER",
+     "odds": 2.02,
+     "over_odds": 2.02,
+     "under_odds": 1.67,
+     "model_p": 0.4938,
+     "book_p": 0.4526,
+     "edge": 0.041200000000000014,
+     "ev": -0.0025239999999999707,
+     "tier": "",
+     "model_mean": 5.51,
+     "expected_minutes": 33.2,
+     "min_low": 26.1,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 635,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 5.0,
+       "min": 27.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 2.0,
+       "min": 30.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 5.0,
+       "min": 31.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 8.0,
+       "min": 34.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 8.0,
+       "min": 34.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 6.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 4.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 4.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 2.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 5.5 rebounds + assists against a line of 4.5 (+1.0).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
+      "Recent form: over 4.5 in 4 of his last 5 and 5 of his last 9 games (average 4.9).",
+      "Matchup: Iowa Hawkeyes allow 38.2 rebounds + assists per game to opponents, rank 635 of 666 (about average).",
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 49%. Gap +4 points, expected return -0% per bet at 2.02."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 9.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.85,
+     "model_p": 0.5359,
+     "book_p": 0.5,
+     "edge": 0.03590000000000004,
+     "ev": -0.008584999999999843,
+     "tier": "",
+     "model_mean": 9.65,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 659,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 11.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 7.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 14.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 14.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 9.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 0.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 9.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 10.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 9.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 9.7 points against a line of 9.5 (+0.2).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 9 games (average 9.2).",
+      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 12.3 for the season.",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Tre Singleton",
+     "team": "ISU",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.12,
+     "over_odds": 2.12,
+     "under_odds": 1.65,
+     "model_p": 0.4721,
+     "book_p": 0.4377,
+     "edge": 0.03440000000000004,
+     "ev": 0.0008520000000000749,
+     "tier": "",
+     "model_mean": 1.98,
+     "expected_minutes": 33.7,
+     "min_low": 25.7,
+     "min_high": 37.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 549,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 3.0,
+       "min": 37.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 5.0,
+       "min": 26.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 1.0,
+       "min": 34.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 0.0,
+       "min": 30.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 2.0,
+       "min": 36.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 2.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 3.0,
+       "min": 21.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 1.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 1.0,
+       "min": 28.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.0 assists against a line of 1.5 (+0.5).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 5 of his last 9 games (average 2.0).",
+      "Matchup: Iowa Hawkeyes allow 12.0 assists per game to opponents, rank 549 of 666 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 47%. Gap +3 points, expected return +0% per bet at 2.12."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 11.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5384,
+     "book_p": 0.5095000000000001,
+     "edge": 0.028899999999999926,
+     "ev": -0.03088000000000002,
+     "tier": "",
+     "model_mean": 11.19,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 653,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 13.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 18.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 16.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 11.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 0.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 9.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 12.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 9.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 11.2 points + assists against a line of 11.5 (-0.3).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 11.5 in 1 of his last 5 and 4 of his last 9 games (average 11.1).",
+      "Per-minute production is up lately: 18.3 per 30 minutes over the last 5 games, against 14.7 for the season.",
+      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -3% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.7,
+     "over_odds": 2.0,
+     "under_odds": 1.7,
+     "model_p": 0.5659000000000001,
+     "book_p": 0.5405,
+     "edge": 0.02540000000000009,
+     "ev": -0.03796999999999995,
+     "tier": "",
+     "model_mean": 5.03,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 535,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 4.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 9.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 7.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 7.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 2.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 5.0 rebounds + assists against a line of 5.5 (-0.5).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 9 games (average 5.2).",
+      "Per-minute production is up lately: 8.4 per 30 minutes over the last 5 games, against 6.6 for the season.",
+      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 57%. Gap +3 points, expected return -4% per bet at 1.70."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 4.5,
+     "side": "OVER",
+     "odds": 1.98,
+     "over_odds": 1.98,
+     "under_odds": 1.72,
+     "model_p": 0.4877,
+     "book_p": 0.4649,
+     "edge": 0.022800000000000042,
+     "ev": -0.034353999999999996,
+     "tier": "",
+     "model_mean": 5.33,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 535,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 3.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 0.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 4.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 6.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 9.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 6.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 4.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 8.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 5.3 rebounds + assists against a line of 4.5 (+0.8).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 9 games (average 4.8).",
+      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +2 points, expected return -3% per bet at 1.98."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.72,
+     "over_odds": 2.0,
+     "under_odds": 1.72,
+     "model_p": 0.5539000000000001,
+     "book_p": 0.5376000000000001,
+     "edge": 0.01629999999999998,
+     "ev": -0.04729199999999989,
+     "tier": "",
+     "model_mean": 1.54,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 0,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 534,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 2.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 5.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 4.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 2.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 2.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 0.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 0.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 2.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 0.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.5 assists against a line of 1.5 (+0.0).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 1.5 in 0 of his last 5 and 3 of his last 9 games (average 1.9).",
+      "Per-minute production is up lately: 3.6 per 30 minutes over the last 5 games, against 2.4 for the season.",
+      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 55%. Gap +2 points, expected return -5% per bet at 1.72."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 11.5,
+     "side": "OVER",
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.4912,
+     "book_p": 0.4755,
+     "edge": 0.015700000000000047,
+     "ev": -0.05198400000000003,
+     "tier": "",
+     "model_mean": 13.0,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 640,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 13.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 3.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 8.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 6.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 32.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 16.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 28.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 12.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 5.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 13.0 points + rebounds against a line of 11.5 (+1.5).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: over 11.5 in 2 of his last 5 and 5 of his last 9 games (average 13.7).",
+      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.67,
+     "over_odds": 2.67,
+     "under_odds": 1.42,
+     "model_p": 0.3603,
+     "book_p": 0.3472,
+     "edge": 0.0131,
+     "ev": -0.037999000000000005,
+     "tier": "",
+     "model_mean": 1.03,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 9,
+     "opp_rank": 419,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 0.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 0.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 0.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 0.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 5.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 3.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 1.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 0.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.0 threes against a line of 1.5 (-0.5).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: over 1.5 in 1 of his last 5 and 2 of his last 9 games (average 1.1).",
+      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 36%. Gap +1 points, expected return -4% per bet at 2.67."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.95,
+     "over_odds": 1.72,
+     "under_odds": 1.95,
+     "model_p": 0.4808,
+     "book_p": 0.4687,
+     "edge": 0.0121,
+     "ev": -0.06244000000000005,
+     "tier": "",
+     "model_mean": 15.41,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 637,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 16.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 4.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 14.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 7.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 37.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 19.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 28.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 12.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 5.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 15.4 points + rebounds + assists against a line of 13.5 (+1.9).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 9 games (average 15.8).",
+      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +1 points, expected return -6% per bet at 1.95."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.62,
+     "over_odds": 2.18,
+     "under_odds": 1.62,
+     "model_p": 0.5851,
+     "book_p": 0.5737,
+     "edge": 0.011399999999999966,
+     "ev": -0.05213800000000002,
+     "tier": "",
+     "model_mean": 1.36,
+     "expected_minutes": 26.5,
+     "min_low": 18.0,
+     "min_high": 33.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 419,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 2.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 1.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 1.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 1.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 0.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 2.0,
+       "min": 18.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 0.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.4 threes against a line of 1.5 (-0.1).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.3).",
+      "Per-minute production is up lately: 2.6 per 30 minutes over the last 5 games, against 2.0 for the season.",
+      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 59%. Gap +1 points, expected return -5% per bet at 1.62."
+     ]
+    },
+    {
+     "player": "Ryan Prather Jr.",
+     "team": "ISU",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.48640000000000005,
+     "book_p": 0.47550000000000003,
+     "edge": 0.01090000000000002,
+     "ev": -0.06124799999999997,
+     "tier": "",
+     "model_mean": 16.54,
+     "expected_minutes": 33.2,
+     "min_low": 26.1,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 639,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 9.0,
+       "min": 27.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 21.0,
+       "min": 30.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 12.0,
+       "min": 31.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 24.0,
+       "min": 34.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 20.0,
+       "min": 34.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 6.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 13.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 12.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 20.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 16.5 points + rebounds against a line of 13.5 (+3.0).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 9 games (average 15.2).",
+      "Matchup: Iowa Hawkeyes allow 90.8 points + rebounds per game to opponents, rank 639 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.87,
+     "under_odds": 1.83,
+     "model_p": 0.5162,
+     "book_p": 0.5054000000000001,
+     "edge": 0.01079999999999992,
+     "ev": -0.055354000000000014,
+     "tier": "",
+     "model_mean": 4.99,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 519,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 1.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 2.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 3.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 8.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 10.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 15.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 5.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 3.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 5.0 rebounds against a line of 4.5 (+0.5).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: under 4.5 in 4 of his last 5 and 5 of his last 9 games (average 5.7).",
+      "Per-minute production is down lately: 3.8 per 30 minutes over the last 5 games, against 5.9 for the season.",
+      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Ryan Prather Jr.",
+     "team": "ISU",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.07,
+     "over_odds": 1.67,
+     "under_odds": 2.07,
+     "model_p": 0.45699999999999996,
+     "book_p": 0.4465,
+     "edge": 0.010499999999999954,
+     "ev": -0.054010000000000113,
+     "tier": "",
+     "model_mean": 2.31,
+     "expected_minutes": 33.2,
+     "min_low": 26.1,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 9,
+     "opp_rank": 538,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 0.0,
+       "min": 27.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 4.0,
+       "min": 30.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 3.0,
+       "min": 31.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 4.0,
+       "min": 34.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 3.0,
+       "min": 34.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 0.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 2.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 2.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 3.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.3 threes against a line of 1.5 (+0.8).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 2 of his last 9 games (average 2.3).",
+      "Matchup: Iowa Hawkeyes allow 6.8 threes per game to opponents, rank 538 of 666 (about average).",
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 46%. Gap +1 points, expected return -5% per bet at 2.07."
+     ]
+    },
+    {
+     "player": "Tre Singleton",
+     "team": "ISU",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 7.5,
+     "side": "OVER",
+     "odds": 2.0,
+     "over_odds": 2.0,
+     "under_odds": 1.7,
+     "model_p": 0.469,
+     "book_p": 0.4595,
+     "edge": 0.009499999999999953,
+     "ev": -0.062000000000000055,
+     "tier": "",
+     "model_mean": 7.68,
+     "expected_minutes": 33.7,
+     "min_low": 25.7,
+     "min_high": 37.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 635,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 9.0,
+       "min": 37.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 14.0,
+       "min": 26.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 3.0,
+       "min": 34.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 8.0,
+       "min": 30.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 7.0,
+       "min": 36.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 5.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 6.0,
+       "min": 21.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 10.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 12.0,
+       "min": 28.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.7 rebounds + assists against a line of 7.5 (+0.2).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
+      "Recent form: over 7.5 in 3 of his last 5 and 5 of his last 9 games (average 8.2).",
+      "Matchup: Iowa Hawkeyes allow 38.2 rebounds + assists per game to opponents, rank 635 of 666 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -6% per bet at 2.00."
+     ]
+    },
+    {
+     "player": "Ryan Prather Jr.",
+     "team": "ISU",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 10.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.78,
+     "under_odds": 1.93,
+     "model_p": 0.4868,
+     "book_p": 0.4798,
+     "edge": 0.007000000000000006,
+     "ev": -0.060475999999999974,
+     "tier": "",
+     "model_mean": 13.41,
+     "expected_minutes": 33.2,
+     "min_low": 26.1,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 630,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 6.0,
+       "min": 27.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 20.0,
+       "min": 30.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 12.0,
+       "min": 31.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 17.0,
+       "min": 34.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 16.0,
+       "min": 34.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 2.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 11.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 9.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 19.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 13.4 points against a line of 10.5 (+2.9).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
+      "Recent form: under 10.5 in 1 of his last 5 and 3 of his last 9 games (average 12.4).",
+      "Matchup: Iowa Hawkeyes allow 64.6 points per game to opponents, rank 630 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 0.5,
+     "side": "UNDER",
+     "odds": 1.62,
+     "over_odds": 2.18,
+     "under_odds": 1.62,
+     "model_p": 0.579,
+     "book_p": 0.5737,
+     "edge": 0.005299999999999971,
+     "ev": -0.062019999999999964,
+     "tier": "",
+     "model_mean": 0.54,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 419,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 1.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 2.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 1.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 0.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 0.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 0.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 0.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 0.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 0.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 0.5 threes against a line of 0.5 (+0.0).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 6 of his last 9 games (average 0.4).",
+      "Per-minute production is up lately: 1.5 per 30 minutes over the last 5 games, against 0.8 for the season.",
+      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 58%. Gap +1 points, expected return -6% per bet at 1.62."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 6.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.4952,
+     "book_p": 0.49050000000000005,
+     "edge": 0.0046999999999999265,
+     "ev": -0.07397600000000004,
+     "tier": "",
+     "model_mean": 7.4,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 535,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 7.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 2.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 8.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 13.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 13.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 15.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 5.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 3.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.4 rebounds + assists against a line of 6.5 (+0.9).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 9 games (average 7.8).",
+      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +0 points, expected return -7% per bet at 1.87."
+     ]
+    },
+    {
+     "player": "Ryan Prather Jr.",
+     "team": "ISU",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 12.5,
+     "side": "OVER",
+     "odds": 1.78,
+     "over_odds": 1.78,
+     "under_odds": 1.9,
+     "model_p": 0.5203,
+     "book_p": 0.5163,
+     "edge": 0.0040000000000000036,
+     "ev": -0.07386599999999999,
+     "tier": "",
+     "model_mean": 15.78,
+     "expected_minutes": 33.2,
+     "min_low": 26.1,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 625,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 8.0,
+       "min": 27.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 21.0,
+       "min": 30.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 17.0,
+       "min": 31.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 18.0,
+       "min": 34.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 20.0,
+       "min": 34.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 13.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 10.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 20.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 15.8 points + assists against a line of 12.5 (+3.3).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
+      "Recent form: over 12.5 in 4 of his last 5 and 6 of his last 9 games (average 14.6).",
+      "Matchup: Iowa Hawkeyes allow 76.6 points + assists per game to opponents, rank 625 of 666 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +0 points, expected return -7% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Ryan Prather Jr.",
+     "team": "ISU",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 15.5,
+     "side": "UNDER",
+     "odds": 1.9,
+     "over_odds": 1.78,
+     "under_odds": 1.9,
+     "model_p": 0.48660000000000003,
+     "book_p": 0.4837,
+     "edge": 0.0029000000000000137,
+     "ev": -0.07545999999999997,
+     "tier": "",
+     "model_mean": 18.92,
+     "expected_minutes": 33.2,
+     "min_low": 26.1,
+     "min_high": 37.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 637,
+     "logs": [
+      {
+       "date": "06 Dec",
+       "opp": "PUR",
+       "value": 11.0,
+       "min": 27.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "ALCN",
+       "value": 22.0,
+       "min": 30.0
+      },
+      {
+       "date": "27 Nov",
+       "opp": "SJU",
+       "value": 17.0,
+       "min": 31.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "TENN",
+       "value": 25.0,
+       "min": 34.0
+      },
+      {
+       "date": "24 Nov",
+       "opp": "SDSU",
+       "value": 24.0,
+       "min": 34.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "NIA",
+       "value": 8.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "SOU",
+       "value": 15.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "USM",
+       "value": 13.0,
+       "min": 30.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "MEM",
+       "value": 21.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 18.9 points + rebounds + assists against a line of 15.5 (+3.4).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
+      "Recent form: under 15.5 in 1 of his last 5 and 4 of his last 9 games (average 17.3).",
+      "Matchup: Iowa Hawkeyes allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Isaia Howard",
+     "team": "IOWA",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 9.5,
+     "side": "OVER",
+     "odds": 1.9,
+     "over_odds": 1.9,
+     "under_odds": 1.78,
+     "model_p": 0.4854,
+     "book_p": 0.4837,
+     "edge": 0.0016999999999999793,
+     "ev": -0.07774000000000003,
+     "tier": "",
+     "model_mean": 10.42,
+     "expected_minutes": 31.5,
+     "min_low": 23.1,
+     "min_high": 36.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 653,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 3.0,
+       "min": 36.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 12.0,
+       "min": 22.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 18.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 29.0,
+       "min": 35.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 9.0,
+       "min": 36.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 13.0,
+       "min": 41.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 7.0,
+       "min": 20.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 2.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 10.4 points + assists against a line of 9.5 (+0.9).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
+      "Recent form: over 9.5 in 3 of his last 5 and 4 of his last 9 games (average 10.1).",
+      "Per-minute production is up lately: 12.3 per 30 minutes over the last 5 games, against 10.4 for the season.",
+      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Kael Combs",
+     "team": "IOWA",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 2.5,
+     "side": "OVER",
+     "odds": 1.9,
+     "over_odds": 1.9,
+     "under_odds": 1.8,
+     "model_p": 0.4867,
+     "book_p": 0.4865,
+     "edge": 0.00020000000000003348,
+     "ev": -0.07526999999999995,
+     "tier": "",
+     "model_mean": 3.04,
+     "expected_minutes": 25.9,
+     "min_low": 17.3,
+     "min_high": 33.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 534,
+     "logs": [
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 3.0,
+       "min": 30.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 0.0,
+       "min": 12.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 3.0,
+       "min": 19.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 2.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 7.0,
+       "min": 31.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 31.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 3.0,
+       "min": 16.0
+      },
+      {
+       "date": "04 Nov",
+       "opp": "LIP",
+       "value": 5.0,
+       "min": 20.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.0 assists against a line of 2.5 (+0.5).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
+      "Recent form: over 2.5 in 3 of his last 5 and 6 of his last 9 games (average 3.0).",
+      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.90."
+     ]
+    }
+   ],
+   "n_teams": 666
+  }
+ ]
 }
