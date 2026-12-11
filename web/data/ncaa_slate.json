@@ -36,12 +36,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 535,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 542,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 3.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -99,9 +105,9 @@
      ],
      "reasons": [
       "The model expects 5.7 rebounds + assists against a line of 7.5 (-1.8).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 9 games (average 7.1).",
-      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 7.5 in 4 of his last 5 and 6 of his last 10 games (average 6.7).",
+      "Matchup: Iowa State Cyclones allow 42.1 rebounds + assists per game to opponents, rank 542 of 668 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 58%. Gap +11 points, expected return +12% per bet at 1.95."
      ]
     },
@@ -129,10 +135,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 637,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 640,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 18.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -190,9 +202,9 @@
      ],
      "reasons": [
       "The model expects 15.7 points + rebounds + assists against a line of 20.5 (-4.8).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 20.5 in 3 of his last 5 and 5 of his last 9 games (average 19.8).",
-      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 20.5 in 3 of his last 5 and 6 of his last 10 games (average 19.6).",
+      "Matchup: Iowa State Cyclones allow 102.7 points + rebounds + assists per game to opponents, rank 640 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 60%. Gap +10 points, expected return +11% per bet at 1.85."
      ]
     },
@@ -220,10 +232,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 519,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 517,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 2.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -281,10 +299,9 @@
      ],
      "reasons": [
       "The model expects 2.3 rebounds against a line of 2.5 (-0.2).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 6 of his last 9 games (average 1.8).",
-      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.3 for the season.",
-      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 7 of his last 10 games (average 1.8).",
+      "Matchup: Iowa State Cyclones allow 30.1 rebounds per game to opponents, rank 517 of 668 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 51%. Gap +10 points, expected return +16% per bet at 2.25."
      ]
     },
@@ -312,10 +329,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 640,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 642,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 18.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -373,9 +396,9 @@
      ],
      "reasons": [
       "The model expects 14.3 points + rebounds against a line of 18.5 (-4.2).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 18.5 in 3 of his last 5 and 5 of his last 9 games (average 18.2).",
-      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 18.5 in 3 of his last 5 and 6 of his last 10 games (average 18.2).",
+      "Matchup: Iowa State Cyclones allow 90.7 points + rebounds per game to opponents, rank 642 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 59%. Gap +10 points, expected return +11% per bet at 1.90."
      ]
     },
@@ -401,12 +424,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 534,
+     "n_l10": 10,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 0.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -464,10 +493,10 @@
      ],
      "reasons": [
       "The model expects 2.4 assists against a line of 1.5 (+0.9).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 4 of his last 9 games (average 2.1).",
-      "Per-minute production is up lately: 3.5 per 30 minutes over the last 5 games, against 2.2 for the season.",
-      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.9).",
+      "Per-minute production is up lately: 2.7 per 30 minutes over the last 5 games, against 2.0 for the season.",
+      "Matchup: Iowa State Cyclones allow 12.0 assists per game to opponents, rank 553 of 668 (about average).",
       "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 49%. Gap +10 points, expected return +15% per bet at 2.37."
      ]
     },
@@ -493,12 +522,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 637,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 639,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 20.0,
+       "min": 24.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -556,9 +591,9 @@
      ],
      "reasons": [
       "The model expects 21.3 points + rebounds + assists against a line of 24.5 (-3.2).",
-      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
-      "Recent form: under 24.5 in 2 of his last 5 and 4 of his last 9 games (average 26.0).",
-      "Matchup: Iowa Hawkeyes allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 24.5 in 3 of his last 5 and 5 of his last 10 games (average 25.4).",
+      "Matchup: Iowa Hawkeyes allow 103.3 points + rebounds + assists per game to opponents, rank 639 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 56%. Gap +9 points, expected return +8% per bet at 1.91."
      ]
     },
@@ -587,9 +622,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 519,
+     "n_l10": 10,
+     "opp_rank": 517,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 7.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -647,9 +688,9 @@
      ],
      "reasons": [
       "The model expects 3.5 rebounds against a line of 3.5 (-0.0).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 9 games (average 3.3).",
-      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 10 games (average 3.7).",
+      "Matchup: Iowa State Cyclones allow 30.1 rebounds per game to opponents, rank 517 of 668 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 50%. Gap +8 points, expected return +11% per bet at 2.20."
      ]
     },
@@ -675,12 +716,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 653,
+     "n_l10": 10,
+     "opp_rank": 655,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 15.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -738,9 +785,9 @@
      ],
      "reasons": [
       "The model expects 11.4 points + assists against a line of 14.5 (-3.1).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 14.5 in 4 of his last 5 and 6 of his last 9 games (average 14.2).",
-      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 6 of his last 10 games (average 14.3).",
+      "Matchup: Iowa State Cyclones allow 72.6 points + assists per game to opponents, rank 655 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +8 points, expected return +7% per bet at 1.82."
      ]
     },
@@ -766,12 +813,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
+     "hit_l10": 6,
+     "n_l10": 10,
      "opp_rank": 639,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 19.0,
+       "min": 24.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -829,9 +882,9 @@
      ],
      "reasons": [
       "The model expects 19.3 points + rebounds against a line of 22.5 (-3.2).",
-      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
-      "Recent form: under 22.5 in 2 of his last 5 and 5 of his last 9 games (average 24.0).",
-      "Matchup: Iowa Hawkeyes allow 90.8 points + rebounds per game to opponents, rank 639 of 666 (about average).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 22.5 in 3 of his last 5 and 6 of his last 10 games (average 23.5).",
+      "Matchup: Iowa Hawkeyes allow 91.2 points + rebounds per game to opponents, rank 639 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 57%. Gap +8 points, expected return +6% per bet at 1.87."
      ]
     },
@@ -859,10 +912,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 419,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 1.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -920,10 +979,10 @@
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 2.5 (-0.3).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 5 of his last 9 games (average 2.2).",
-      "Per-minute production is up lately: 2.6 per 30 minutes over the last 5 games, against 2.2 for the season.",
-      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 6 of his last 10 games (average 2.1).",
+      "Per-minute production is up lately: 2.4 per 30 minutes over the last 5 games, against 2.0 for the season.",
+      "Matchup: Iowa State Cyclones allow 7.4 threes per game to opponents, rank 440 of 668 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 55%. Gap +8 points, expected return +8% per bet at 1.98."
      ]
     },
@@ -949,12 +1008,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 659,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 661,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 6.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -1012,10 +1077,10 @@
      ],
      "reasons": [
       "The model expects 6.7 points against a line of 7.5 (-0.8).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 9 games (average 7.7).",
-      "Per-minute production is up lately: 13.2 per 30 minutes over the last 5 games, against 11.0 for the season.",
-      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 7.5).",
+      "Per-minute production is up lately: 12.6 per 30 minutes over the last 5 games, against 10.5 for the season.",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 661 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +6% per bet at 1.93."
      ]
     },
@@ -1041,12 +1106,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 534,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 0.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -1104,10 +1175,9 @@
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 1.5 (-0.1).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 9 games (average 1.6).",
-      "Per-minute production is up lately: 1.6 per 30 minutes over the last 5 games, against 1.4 for the season.",
-      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 10 games (average 1.4).",
+      "Matchup: Iowa State Cyclones allow 12.0 assists per game to opponents, rank 553 of 668 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 54%. Gap +7 points, expected return +6% per bet at 1.98."
      ]
     },
@@ -1133,12 +1203,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 625,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 14.0,
+       "min": 24.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -1196,9 +1272,9 @@
      ],
      "reasons": [
       "The model expects 15.5 points + assists against a line of 18.5 (-3.0).",
-      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
-      "Recent form: under 18.5 in 2 of his last 5 and 4 of his last 9 games (average 19.8).",
-      "Matchup: Iowa Hawkeyes allow 76.6 points + assists per game to opponents, rank 625 of 666 (about average).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 18.5 in 3 of his last 5 and 5 of his last 10 games (average 19.2).",
+      "Matchup: Iowa Hawkeyes allow 77.5 points + assists per game to opponents, rank 613 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +4% per bet at 1.85."
      ]
     },
@@ -1226,10 +1302,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 635,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 644,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 7.0,
+       "min": 24.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -1287,9 +1369,9 @@
      ],
      "reasons": [
       "The model expects 7.7 rebounds + assists against a line of 8.5 (-0.8).",
-      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 9 games (average 8.2).",
-      "Matchup: Iowa Hawkeyes allow 38.2 rebounds + assists per game to opponents, rank 635 of 666 (about average).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 6 of his last 10 games (average 8.1).",
+      "Matchup: Iowa Hawkeyes allow 37.9 rebounds + assists per game to opponents, rank 644 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +6 points, expected return +3% per bet at 1.87."
      ]
     },
@@ -1315,12 +1397,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 630,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 622,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 13.0,
+       "min": 24.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -1378,9 +1466,9 @@
      ],
      "reasons": [
       "The model expects 13.5 points against a line of 16.5 (-3.0).",
-      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
-      "Recent form: under 16.5 in 2 of his last 5 and 4 of his last 9 games (average 17.8).",
-      "Matchup: Iowa Hawkeyes allow 64.6 points per game to opponents, rank 630 of 666 (about average).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 5 of his last 10 games (average 17.3).",
+      "Matchup: Iowa Hawkeyes allow 65.4 points per game to opponents, rank 622 of 668 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +2% per bet at 1.78."
      ]
     },
@@ -1409,9 +1497,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 653,
+     "n_l10": 10,
+     "opp_rank": 655,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 10.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -1469,9 +1563,9 @@
      ],
      "reasons": [
       "The model expects 9.7 points + assists against a line of 9.5 (+0.2).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 4 of his last 9 games (average 10.7).",
-      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 4 of his last 10 games (average 10.6).",
+      "Matchup: Iowa State Cyclones allow 72.6 points + assists per game to opponents, rank 655 of 668 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +2% per bet at 1.95."
      ]
     },
@@ -1497,12 +1591,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 637,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 640,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 12.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -1560,9 +1660,9 @@
      ],
      "reasons": [
       "The model expects 12.0 points + rebounds + assists against a line of 12.5 (-0.5).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 4 of his last 9 games (average 12.4).",
-      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: under 12.5 in 4 of his last 5 and 5 of his last 10 games (average 12.4).",
+      "Matchup: Iowa State Cyclones allow 102.7 points + rebounds + assists per game to opponents, rank 640 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.91."
      ]
     },
@@ -1591,9 +1691,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 640,
+     "n_l10": 10,
+     "opp_rank": 642,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 17.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -1651,10 +1757,10 @@
      ],
      "reasons": [
       "The model expects 13.1 points + rebounds against a line of 13.5 (-0.4).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 13.5 in 1 of his last 5 and 4 of his last 9 games (average 12.6).",
-      "Per-minute production is up lately: 19.6 per 30 minutes over the last 5 games, against 16.6 for the season.",
-      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 4 of his last 10 games (average 13.0).",
+      "Per-minute production is up lately: 19.5 per 30 minutes over the last 5 games, against 16.3 for the season.",
+      "Matchup: Iowa State Cyclones allow 90.7 points + rebounds per game to opponents, rank 642 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +1% per bet at 1.90."
      ]
     },
@@ -1680,12 +1786,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 659,
+     "n_l10": 10,
+     "opp_rank": 661,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 15.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -1743,9 +1855,9 @@
      ],
      "reasons": [
       "The model expects 10.0 points against a line of 12.5 (-2.5).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 5 of his last 9 games (average 12.7).",
-      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 12.5 in 2 of his last 5 and 5 of his last 10 games (average 12.9).",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 661 of 668 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 58%. Gap +5 points, expected return +1% per bet at 1.75."
      ]
     },
@@ -1771,12 +1883,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 642,
+     "n_l10": 10,
+     "opp_rank": 650,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 2.0,
+       "min": 28.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -1834,9 +1952,9 @@
      ],
      "reasons": [
       "The model expects 3.1 rebounds against a line of 2.5 (+0.6).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 5 of his last 9 games (average 2.8).",
-      "Matchup: Iowa Hawkeyes allow 26.2 rebounds per game to opponents, rank 642 of 666 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.0 per game this season and 30.0 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 5 of his last 10 games (average 2.7).",
+      "Matchup: Iowa Hawkeyes allow 25.8 rebounds per game to opponents, rank 650 of 668 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 48%. Gap +5 points, expected return +3% per bet at 2.12."
      ]
     },
@@ -1865,9 +1983,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 637,
+     "n_l10": 10,
+     "opp_rank": 640,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 19.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -1925,10 +2049,10 @@
      ],
      "reasons": [
       "The model expects 14.7 points + rebounds + assists against a line of 15.5 (-0.8).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 15.5 in 1 of his last 5 and 4 of his last 9 games (average 14.4).",
-      "Per-minute production is up lately: 23.2 per 30 minutes over the last 5 games, against 19.0 for the season.",
-      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 15.5 in 1 of his last 5 and 4 of his last 10 games (average 14.9).",
+      "Per-minute production is up lately: 23.0 per 30 minutes over the last 5 games, against 18.6 for the season.",
+      "Matchup: Iowa State Cyclones allow 102.7 points + rebounds + assists per game to opponents, rank 640 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +0% per bet at 1.87."
      ]
     },
@@ -1954,12 +2078,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 635,
+     "n_l10": 10,
+     "opp_rank": 644,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 3.0,
+       "min": 28.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -2017,9 +2147,9 @@
      ],
      "reasons": [
       "The model expects 5.5 rebounds + assists against a line of 4.5 (+1.0).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: over 4.5 in 4 of his last 5 and 5 of his last 9 games (average 4.9).",
-      "Matchup: Iowa Hawkeyes allow 38.2 rebounds + assists per game to opponents, rank 635 of 666 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.0 per game this season and 30.0 over his last 5.",
+      "Recent form: over 4.5 in 3 of his last 5 and 5 of his last 10 games (average 4.7).",
+      "Matchup: Iowa Hawkeyes allow 37.9 rebounds + assists per game to opponents, rank 644 of 668 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 49%. Gap +5 points, expected return +1% per bet at 2.05."
      ]
     },
@@ -2045,12 +2175,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 640,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 642,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 8.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -2108,9 +2244,9 @@
      ],
      "reasons": [
       "The model expects 9.0 points + rebounds against a line of 9.5 (-0.5).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 9 games (average 9.4).",
-      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: under 9.5 in 3 of his last 5 and 4 of his last 10 games (average 9.3).",
+      "Matchup: Iowa State Cyclones allow 90.7 points + rebounds per game to opponents, rank 642 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +4 points, expected return -0% per bet at 1.83."
      ]
     },
@@ -2136,12 +2272,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 519,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 517,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 3.0,
+       "min": 35.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -2199,9 +2341,9 @@
      ],
      "reasons": [
       "The model expects 4.3 rebounds against a line of 5.5 (-1.2).",
-      "Expected minutes: about 35 (normal range 27\u201339), against 32.4 per game this season and 31.4 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 9 games (average 5.6).",
-      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Expected minutes: about 35 (normal range 27\u201339), against 32.7 per game this season and 31.0 over his last 5.",
+      "Recent form: under 5.5 in 4 of his last 5 and 6 of his last 10 games (average 5.3).",
+      "Matchup: Iowa State Cyclones allow 30.1 rebounds per game to opponents, rank 517 of 668 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 60%. Gap +4 points, expected return -0% per bet at 1.67."
      ]
     },
@@ -2230,9 +2372,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 659,
+     "n_l10": 10,
+     "opp_rank": 661,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 12.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -2290,9 +2438,10 @@
      ],
      "reasons": [
       "The model expects 8.1 points against a line of 7.5 (+0.6).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 9 games (average 8.0).",
-      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 8.4).",
+      "Per-minute production is down lately: 6.7 per 30 minutes over the last 5 games, against 8.4 for the season.",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 661 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return +1% per bet at 1.93."
      ]
     },
@@ -2320,10 +2469,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 642,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 650,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 6.0,
+       "min": 24.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -2381,9 +2536,9 @@
      ],
      "reasons": [
       "The model expects 5.7 rebounds against a line of 6.5 (-0.8).",
-      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 5 of his last 9 games (average 6.2).",
-      "Matchup: Iowa Hawkeyes allow 26.2 rebounds per game to opponents, rank 642 of 666 (about average).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 6 of his last 10 games (average 6.2).",
+      "Matchup: Iowa Hawkeyes allow 25.8 rebounds per game to opponents, rank 650 of 668 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -0% per bet at 1.75."
      ]
     },
@@ -2409,12 +2564,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 659,
+     "n_l10": 10,
+     "opp_rank": 661,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 10.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -2472,10 +2633,10 @@
      ],
      "reasons": [
       "The model expects 9.6 points against a line of 9.5 (+0.1).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 9 games (average 9.2).",
-      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 12.3 for the season.",
-      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 659 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 9.5 in 1 of his last 5 and 5 of his last 10 games (average 9.3).",
+      "Per-minute production is up lately: 14.5 per 30 minutes over the last 5 games, against 11.9 for the season.",
+      "Matchup: Iowa State Cyclones allow 60.6 points per game to opponents, rank 661 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.87."
      ]
     },
@@ -2504,9 +2665,15 @@
      "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 9,
-     "opp_rank": 538,
+     "n_l10": 10,
+     "opp_rank": 528,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 2.0,
+       "min": 28.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -2564,9 +2731,9 @@
      ],
      "reasons": [
       "The model expects 2.3 threes against a line of 1.5 (+0.8).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 2 of his last 9 games (average 2.3).",
-      "Matchup: Iowa Hawkeyes allow 6.8 threes per game to opponents, rank 538 of 666 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.0 per game this season and 30.0 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 2 of his last 10 games (average 2.3).",
+      "Matchup: Iowa Hawkeyes allow 6.9 threes per game to opponents, rank 528 of 668 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 46%. Gap +4 points, expected return +0% per bet at 2.20."
      ]
     },
@@ -2592,12 +2759,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 653,
+     "n_l10": 10,
+     "opp_rank": 655,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 12.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -2655,10 +2828,10 @@
      ],
      "reasons": [
       "The model expects 11.2 points + assists against a line of 11.5 (-0.3).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 11.5 in 1 of his last 5 and 4 of his last 9 games (average 11.1).",
-      "Per-minute production is up lately: 18.3 per 30 minutes over the last 5 games, against 14.7 for the season.",
-      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 11.5 in 0 of his last 5 and 4 of his last 10 games (average 11.2).",
+      "Per-minute production is up lately: 18.1 per 30 minutes over the last 5 games, against 14.2 for the season.",
+      "Matchup: Iowa State Cyclones allow 72.6 points + assists per game to opponents, rank 655 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.82."
      ]
     },
@@ -2687,9 +2860,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 535,
+     "n_l10": 10,
+     "opp_rank": 542,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 9.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -2747,10 +2926,10 @@
      ],
      "reasons": [
       "The model expects 5.1 rebounds + assists against a line of 5.5 (-0.4).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 9 games (average 5.2).",
-      "Per-minute production is up lately: 8.4 per 30 minutes over the last 5 games, against 6.6 for the season.",
-      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 5.6).",
+      "Per-minute production is up lately: 8.5 per 30 minutes over the last 5 games, against 6.7 for the season.",
+      "Matchup: Iowa State Cyclones allow 42.1 rebounds + assists per game to opponents, rank 542 of 668 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 57%. Gap +3 points, expected return -4% per bet at 1.70."
      ]
     },
@@ -2776,12 +2955,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 625,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 613,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 14.0,
+       "min": 28.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -2839,9 +3024,9 @@
      ],
      "reasons": [
       "The model expects 15.7 points + assists against a line of 14.5 (+1.2).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 14.5 in 1 of his last 5 and 4 of his last 9 games (average 14.6).",
-      "Matchup: Iowa Hawkeyes allow 76.6 points + assists per game to opponents, rank 625 of 666 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.0 per game this season and 30.0 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 5 of his last 10 games (average 14.5).",
+      "Matchup: Iowa Hawkeyes allow 77.5 points + assists per game to opponents, rank 613 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -3% per bet at 1.93."
      ]
     },
@@ -2869,10 +3054,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 535,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 542,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 6.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -2930,9 +3121,10 @@
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 4.5 (+0.8).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 9 games (average 4.8).",
-      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 5 of his last 10 games (average 4.9).",
+      "Per-minute production is down lately: 4.9 per 30 minutes over the last 5 games, against 6.2 for the season.",
+      "Matchup: Iowa State Cyclones allow 42.1 rebounds + assists per game to opponents, rank 542 of 668 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +2 points, expected return -4% per bet at 1.98."
      ]
     },
@@ -2961,9 +3153,15 @@
      "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 519,
+     "n_l10": 10,
+     "opp_rank": 517,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 9.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3021,10 +3219,10 @@
      ],
      "reasons": [
       "The model expects 5.0 rebounds against a line of 4.5 (+0.5).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: under 4.5 in 4 of his last 5 and 5 of his last 9 games (average 5.7).",
-      "Per-minute production is down lately: 3.8 per 30 minutes over the last 5 games, against 5.9 for the season.",
-      "Matchup: Iowa State Cyclones allow 30.0 rebounds per game to opponents, rank 519 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: under 4.5 in 4 of his last 5 and 5 of his last 10 games (average 6.0).",
+      "Per-minute production is down lately: 4.0 per 30 minutes over the last 5 games, against 6.1 for the season.",
+      "Matchup: Iowa State Cyclones allow 30.1 rebounds per game to opponents, rank 517 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.87."
      ]
     },
@@ -3052,10 +3250,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 640,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 642,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 21.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3113,9 +3317,10 @@
      ],
      "reasons": [
       "The model expects 13.1 points + rebounds against a line of 11.5 (+1.6).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: over 11.5 in 2 of his last 5 and 5 of his last 9 games (average 13.7).",
-      "Matchup: Iowa State Cyclones allow 90.6 points + rebounds per game to opponents, rank 640 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: over 11.5 in 2 of his last 5 and 6 of his last 10 games (average 14.4).",
+      "Per-minute production is down lately: 10.8 per 30 minutes over the last 5 games, against 14.5 for the season.",
+      "Matchup: Iowa State Cyclones allow 90.7 points + rebounds per game to opponents, rank 642 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -3141,12 +3346,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 419,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 1.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3204,10 +3415,10 @@
      ],
      "reasons": [
       "The model expects 0.5 threes against a line of 0.5 (+0.0).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 6 of his last 9 games (average 0.4).",
-      "Per-minute production is up lately: 1.5 per 30 minutes over the last 5 games, against 0.8 for the season.",
-      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: under 0.5 in 1 of his last 5 and 6 of his last 10 games (average 0.5).",
+      "Per-minute production is up lately: 1.7 per 30 minutes over the last 5 games, against 0.9 for the season.",
+      "Matchup: Iowa State Cyclones allow 7.4 threes per game to opponents, rank 440 of 668 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 58%. Gap +1 points, expected return -5% per bet at 1.62."
      ]
     },
@@ -3233,12 +3444,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 419,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 2.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3296,10 +3513,10 @@
      ],
      "reasons": [
       "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.3).",
-      "Per-minute production is up lately: 2.6 per 30 minutes over the last 5 games, against 2.0 for the season.",
-      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.4).",
+      "Per-minute production is up lately: 2.8 per 30 minutes over the last 5 games, against 1.9 for the season.",
+      "Matchup: Iowa State Cyclones allow 7.4 threes per game to opponents, rank 440 of 668 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 58%. Gap +1 points, expected return -5% per bet at 1.62."
      ]
     },
@@ -3327,10 +3544,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 637,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 640,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 21.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3388,9 +3611,10 @@
      ],
      "reasons": [
       "The model expects 15.5 points + rebounds + assists against a line of 14.5 (+1.0).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: over 14.5 in 2 of his last 5 and 4 of his last 9 games (average 15.8).",
-      "Matchup: Iowa State Cyclones allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: over 14.5 in 2 of his last 5 and 5 of his last 10 games (average 16.3).",
+      "Per-minute production is down lately: 13.4 per 30 minutes over the last 5 games, against 16.5 for the season.",
+      "Matchup: Iowa State Cyclones allow 102.7 points + rebounds + assists per game to opponents, rank 640 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
      ]
     },
@@ -3416,12 +3640,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 637,
+     "n_l10": 10,
+     "opp_rank": 639,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 16.0,
+       "min": 28.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -3479,9 +3709,9 @@
      ],
      "reasons": [
       "The model expects 18.8 points + rebounds + assists against a line of 17.5 (+1.3).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: over 17.5 in 3 of his last 5 and 4 of his last 9 games (average 17.3).",
-      "Matchup: Iowa Hawkeyes allow 102.8 points + rebounds + assists per game to opponents, rank 637 of 666 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.0 per game this season and 30.0 over his last 5.",
+      "Recent form: over 17.5 in 2 of his last 5 and 4 of his last 10 games (average 17.2).",
+      "Matchup: Iowa Hawkeyes allow 103.3 points + rebounds + assists per game to opponents, rank 639 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
      ]
     },
@@ -3509,10 +3739,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 630,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 622,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 13.0,
+       "min": 28.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -3570,9 +3806,9 @@
      ],
      "reasons": [
       "The model expects 13.3 points against a line of 11.5 (+1.8).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: over 11.5 in 4 of his last 5 and 5 of his last 9 games (average 12.4).",
-      "Matchup: Iowa Hawkeyes allow 64.6 points per game to opponents, rank 630 of 666 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.0 per game this season and 30.0 over his last 5.",
+      "Recent form: over 11.5 in 4 of his last 5 and 6 of his last 10 games (average 12.5).",
+      "Matchup: Iowa Hawkeyes allow 65.4 points per game to opponents, rank 622 of 668 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +1 points, expected return -5% per bet at 1.98."
      ]
     },
@@ -3601,9 +3837,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 534,
+     "n_l10": 10,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 4.0,
+       "min": 31.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3661,9 +3903,10 @@
      ],
      "reasons": [
       "The model expects 3.0 assists against a line of 2.5 (+0.5).",
-      "Expected minutes: about 26 (normal range 17\u201334), against 22.6 per game this season and 22.2 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 3 of his last 9 games (average 3.0).",
-      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201334), against 23.4 per game this season and 22.2 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 3 of his last 10 games (average 3.1).",
+      "Per-minute production is down lately: 3.0 per 30 minutes over the last 5 games, against 3.9 for the season.",
+      "Matchup: Iowa State Cyclones allow 12.0 assists per game to opponents, rank 553 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -5% per bet at 1.87."
      ]
     },
@@ -3691,10 +3934,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 9,
-     "opp_rank": 419,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 440,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 2.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3752,9 +4001,10 @@
      ],
      "reasons": [
       "The model expects 1.0 threes against a line of 1.5 (-0.5).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: over 1.5 in 1 of his last 5 and 2 of his last 9 games (average 1.1).",
-      "Matchup: Iowa State Cyclones allow 7.6 threes per game to opponents, rank 419 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: over 1.5 in 1 of his last 5 and 3 of his last 10 games (average 1.2).",
+      "Per-minute production is down lately: 0.4 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: Iowa State Cyclones allow 7.4 threes per game to opponents, rank 440 of 668 (about average).",
       "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 36%. Gap +1 points, expected return -5% per bet at 2.60."
      ]
     },
@@ -3783,9 +4033,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 653,
+     "n_l10": 10,
+     "opp_rank": 655,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 12.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3843,10 +4099,9 @@
      ],
      "reasons": [
       "The model expects 10.4 points + assists against a line of 9.5 (+0.9).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 9 games (average 10.1).",
-      "Per-minute production is up lately: 12.3 per 30 minutes over the last 5 games, against 10.4 for the season.",
-      "Matchup: Iowa State Cyclones allow 72.8 points + assists per game to opponents, rank 653 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 10 games (average 10.3).",
+      "Matchup: Iowa State Cyclones allow 72.6 points + assists per game to opponents, rank 655 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -7% per bet at 1.82."
      ]
     },
@@ -3875,9 +4130,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 535,
+     "n_l10": 10,
+     "opp_rank": 542,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 9.0,
+       "min": 34.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -3935,9 +4196,10 @@
      ],
      "reasons": [
       "The model expects 7.4 rebounds + assists against a line of 6.5 (+0.9).",
-      "Expected minutes: about 32 (normal range 23\u201336), against 28.2 per game this season and 28.8 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 9 games (average 7.8).",
-      "Matchup: Iowa State Cyclones allow 42.2 rebounds + assists per game to opponents, rank 535 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 23\u201336), against 28.8 per game this season and 28.6 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 10 games (average 7.9).",
+      "Per-minute production is down lately: 6.7 per 30 minutes over the last 5 games, against 8.1 for the season.",
+      "Matchup: Iowa State Cyclones allow 42.1 rebounds + assists per game to opponents, rank 542 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +1 points, expected return -7% per bet at 1.88."
      ]
     },
@@ -3966,9 +4228,15 @@
      "hit_l5": 0,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 9,
-     "opp_rank": 534,
+     "n_l10": 10,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 2.0,
+       "min": 37.0
+      },
       {
        "date": "08 Dec",
        "opp": "IU",
@@ -4026,10 +4294,10 @@
      ],
      "reasons": [
       "The model expects 1.6 assists against a line of 1.5 (+0.1).",
-      "Expected minutes: about 26 (normal range 18\u201334), against 23.2 per game this season and 25.2 over his last 5.",
-      "Recent form: under 1.5 in 0 of his last 5 and 3 of his last 9 games (average 1.9).",
-      "Per-minute production is up lately: 3.6 per 30 minutes over the last 5 games, against 2.4 for the season.",
-      "Matchup: Iowa State Cyclones allow 12.2 assists per game to opponents, rank 534 of 666 (about average).",
+      "Expected minutes: about 26 (normal range 18\u201334), against 24.6 per game this season and 26.6 over his last 5.",
+      "Recent form: under 1.5 in 0 of his last 5 and 3 of his last 10 games (average 1.9).",
+      "Per-minute production is up lately: 3.5 per 30 minutes over the last 5 games, against 2.3 for the season.",
+      "Matchup: Iowa State Cyclones allow 12.0 assists per game to opponents, rank 553 of 668 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 55%. Gap +0 points, expected return -6% per bet at 1.70."
      ]
     },
@@ -4057,10 +4325,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 549,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 547,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 1.0,
+       "min": 24.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -4118,9 +4392,9 @@
      ],
      "reasons": [
       "The model expects 2.0 assists against a line of 2.5 (-0.5).",
-      "Expected minutes: about 34 (normal range 26\u201338), against 30.1 per game this season and 32.6 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 9 games (average 2.0).",
-      "Matchup: Iowa Hawkeyes allow 12.0 assists per game to opponents, rank 549 of 666 (about average).",
+      "Expected minutes: about 34 (normal range 26\u201338), against 29.5 per game this season and 30.2 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 7 of his last 10 games (average 1.9).",
+      "Matchup: Iowa Hawkeyes allow 12.1 assists per game to opponents, rank 547 of 668 (about average).",
       "Market: Stoiximan's odds imply 62% for this side (margin removed); the model says 62%. Gap +0 points, expected return -7% per bet at 1.50."
      ]
     },
@@ -4146,12 +4420,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
+     "hit_l10": 6,
+     "n_l10": 10,
      "opp_rank": 639,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "IOWA",
+       "value": 15.0,
+       "min": 28.0
+      },
       {
        "date": "06 Dec",
        "opp": "PUR",
@@ -4209,14 +4489,14 @@
      ],
      "reasons": [
       "The model expects 16.4 points + rebounds against a line of 15.5 (+0.9).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 5 of his last 9 games (average 15.2).",
-      "Matchup: Iowa Hawkeyes allow 90.8 points + rebounds per game to opponents, rank 639 of 666 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 30.0 per game this season and 30.0 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 6 of his last 10 games (average 15.2).",
+      "Matchup: Iowa Hawkeyes allow 91.2 points + rebounds per game to opponents, rank 639 of 668 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +0 points, expected return -8% per bet at 1.75."
      ]
     }
    ],
-   "n_teams": 666
+   "n_teams": 668
   },
   {
    "id": "apsu-af",
@@ -4253,12 +4533,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 246,
+     "opp_rank": 254,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 5.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4312,19 +4598,13 @@
        "opp": "CSJ",
        "value": 4.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 4.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 3.5 rebounds against a line of 5.5 (-2.0).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: under 5.5 in 1 of his last 5 and 5 of his last 10 games (average 5.2).",
-      "Matchup: Austin Peay Governors allow 38.0 rebounds per game to opponents, rank 246 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 5.3).",
+      "Matchup: Austin Peay Governors allow 37.7 rebounds per game to opponents, rank 254 of 668 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 65%. Gap +10 points, expected return +9% per bet at 1.67."
      ]
     },
@@ -4350,12 +4630,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 377,
+     "opp_rank": 325,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 4.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4409,20 +4695,14 @@
        "opp": "CSJ",
        "value": 3.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 0.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 2.3 threes against a line of 2.5 (-0.2).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 7 of his last 10 games (average 2.3).",
-      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.4 for the season.",
-      "Matchup: Austin Peay Governors allow 7.9 threes per game to opponents, rank 377 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 10 games (average 2.7).",
+      "Per-minute production is down lately: 2.4 per 30 minutes over the last 5 games, against 2.8 for the season.",
+      "Matchup: Austin Peay Governors allow 8.2 threes per game to opponents, rank 325 of 668 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 54%. Gap +8 points, expected return +9% per bet at 2.02."
      ]
     },
@@ -4448,12 +4728,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 299,
+     "opp_rank": 300,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 17.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4507,19 +4793,14 @@
        "opp": "CSJ",
        "value": 8.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 5.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 7.9 rebounds + assists against a line of 8.5 (-0.6).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 8.5 in 1 of his last 5 and 5 of his last 10 games (average 8.5).",
-      "Matchup: Austin Peay Governors allow 51.9 rebounds + assists per game to opponents, rank 299 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 8.5 in 0 of his last 5 and 4 of his last 10 games (average 9.7).",
+      "Per-minute production is up lately: 13.8 per 30 minutes over the last 5 games, against 10.4 for the season.",
+      "Matchup: Austin Peay Governors allow 51.8 rebounds + assists per game to opponents, rank 300 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +7 points, expected return +4% per bet at 1.93."
      ]
     },
@@ -4547,10 +4828,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 299,
+     "opp_rank": 300,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 6.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4604,19 +4891,13 @@
        "opp": "CSJ",
        "value": 5.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 4.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 4.3 rebounds + assists against a line of 5.5 (-1.2).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: under 5.5 in 1 of his last 5 and 5 of his last 10 games (average 5.7).",
-      "Matchup: Austin Peay Governors allow 51.9 rebounds + assists per game to opponents, rank 299 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 4 of his last 10 games (average 5.9).",
+      "Matchup: Austin Peay Governors allow 51.8 rebounds + assists per game to opponents, rank 300 of 668 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 60%. Gap +6 points, expected return +3% per bet at 1.72."
      ]
     },
@@ -4644,10 +4925,16 @@
      "logged": true,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 9,
-     "opp_rank": 423,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 400,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 1.0,
+       "min": 38.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4705,9 +4992,10 @@
      ],
      "reasons": [
       "The model expects 1.6 assists against a line of 1.5 (+0.1).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 31.0 per game this season and 33.4 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 9 games (average 1.3).",
-      "Matchup: Austin Peay Governors allow 13.9 assists per game to opponents, rank 423 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 31.7 per game this season and 34.2 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.3).",
+      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: Austin Peay Governors allow 14.1 assists per game to opponents, rank 400 of 668 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 53%. Gap +6 points, expected return +5% per bet at 2.00."
      ]
     },
@@ -4737,8 +5025,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 400,
+     "opp_rank": 417,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 18.0,
+       "min": 34.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4792,19 +5086,13 @@
        "opp": "CSJ",
        "value": 21.0,
        "min": 24.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 17.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 19.3 points against a line of 20.5 (-1.2).",
-      "Expected minutes: about 32 (normal range 25\u201337), against 30.4 per game this season and 31.6 over his last 5.",
-      "Recent form: under 20.5 in 2 of his last 5 and 5 of his last 10 games (average 21.7).",
-      "Matchup: Austin Peay Governors allow 75.1 points per game to opponents, rank 400 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201337), against 30.7 per game this season and 31.4 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 5 of his last 10 games (average 21.8).",
+      "Matchup: Austin Peay Governors allow 74.4 points per game to opponents, rank 417 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +6 points, expected return +4% per bet at 1.88."
      ]
     },
@@ -4832,10 +5120,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 2,
+     "hit_l10": 1,
      "n_l10": 10,
-     "opp_rank": 330,
+     "opp_rank": 337,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 23.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4889,19 +5183,13 @@
        "opp": "CSJ",
        "value": 24.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 6.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 16.6 points + rebounds against a line of 18.5 (-1.9).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: under 18.5 in 1 of his last 5 and 2 of his last 10 games (average 20.4).",
-      "Matchup: Austin Peay Governors allow 113.1 points + rebounds per game to opponents, rank 330 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 1 of his last 10 games (average 22.1).",
+      "Matchup: Austin Peay Governors allow 112.1 points + rebounds per game to opponents, rank 337 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.91."
      ]
     },
@@ -4931,8 +5219,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 330,
+     "opp_rank": 337,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 24.0,
+       "min": 34.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -4986,19 +5280,13 @@
        "opp": "CSJ",
        "value": 27.0,
        "min": 24.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 22.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 23.5 points + rebounds against a line of 24.5 (-1.0).",
-      "Expected minutes: about 32 (normal range 25\u201337), against 30.4 per game this season and 31.6 over his last 5.",
-      "Recent form: under 24.5 in 3 of his last 5 and 6 of his last 10 games (average 25.6).",
-      "Matchup: Austin Peay Governors allow 113.1 points + rebounds per game to opponents, rank 330 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201337), against 30.7 per game this season and 31.4 over his last 5.",
+      "Recent form: under 24.5 in 3 of his last 5 and 6 of his last 10 games (average 25.8).",
+      "Matchup: Austin Peay Governors allow 112.1 points + rebounds per game to opponents, rank 337 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.91."
      ]
     },
@@ -5026,10 +5314,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 395,
+     "opp_rank": 413,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 19.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5083,19 +5377,14 @@
        "opp": "CSJ",
        "value": 21.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 2.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 14.0 points + assists against a line of 14.5 (-0.5).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: under 14.5 in 3 of his last 5 and 4 of his last 10 games (average 15.7).",
-      "Matchup: Austin Peay Governors allow 89.0 points + assists per game to opponents, rank 395 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 3 of his last 10 games (average 17.4).",
+      "Per-minute production is down lately: 14.8 per 30 minutes over the last 5 games, against 18.2 for the season.",
+      "Matchup: Austin Peay Governors allow 88.5 points + assists per game to opponents, rank 413 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +1% per bet at 1.91."
      ]
     },
@@ -5123,10 +5412,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 337,
+     "opp_rank": 345,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 24.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5180,19 +5475,13 @@
        "opp": "CSJ",
        "value": 25.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 6.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 17.4 points + rebounds + assists against a line of 19.5 (-2.1).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 4 of his last 10 games (average 20.9).",
-      "Matchup: Austin Peay Governors allow 127.0 points + rebounds + assists per game to opponents, rank 337 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: under 19.5 in 2 of his last 5 and 3 of his last 10 games (average 22.7).",
+      "Matchup: Austin Peay Governors allow 126.2 points + rebounds + assists per game to opponents, rank 345 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +0% per bet at 1.83."
      ]
     },
@@ -5218,12 +5507,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 246,
+     "opp_rank": 254,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 10.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5277,20 +5572,14 @@
        "opp": "CSJ",
        "value": 5.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 2.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 5.5 rebounds against a line of 5.5 (-0.0).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 6 of his last 10 games (average 5.7).",
-      "Per-minute production is up lately: 7.1 per 30 minutes over the last 5 games, against 6.0 for the season.",
-      "Matchup: Austin Peay Governors allow 38.0 rebounds per game to opponents, rank 246 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 5 of his last 10 games (average 6.5).",
+      "Per-minute production is up lately: 9.1 per 30 minutes over the last 5 games, against 7.0 for the season.",
+      "Matchup: Austin Peay Governors allow 37.7 rebounds per game to opponents, rank 254 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.93."
      ]
     },
@@ -5316,12 +5605,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 423,
+     "opp_rank": 400,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 7.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5375,19 +5670,14 @@
        "opp": "CSJ",
        "value": 3.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 3.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 2.4 assists against a line of 2.5 (-0.1).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 3 of his last 10 games (average 2.8).",
-      "Matchup: Austin Peay Governors allow 13.9 assists per game to opponents, rank 423 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 2.5 in 1 of his last 5 and 3 of his last 10 games (average 3.2).",
+      "Per-minute production is up lately: 4.7 per 30 minutes over the last 5 games, against 3.4 for the season.",
+      "Matchup: Austin Peay Governors allow 14.1 assists per game to opponents, rank 400 of 668 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return +0% per bet at 1.82."
      ]
     },
@@ -5415,10 +5705,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 246,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 254,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 6.0,
+       "min": 38.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5476,9 +5772,9 @@
      ],
      "reasons": [
       "The model expects 8.8 rebounds against a line of 9.5 (-0.7).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 31.0 per game this season and 33.4 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 6 of his last 9 games (average 9.3).",
-      "Matchup: Austin Peay Governors allow 38.0 rebounds per game to opponents, rank 246 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 31.7 per game this season and 34.2 over his last 5.",
+      "Recent form: under 9.5 in 3 of his last 5 and 7 of his last 10 games (average 9.0).",
+      "Matchup: Austin Peay Governors allow 37.7 rebounds per game to opponents, rank 254 of 668 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -0% per bet at 1.80."
      ]
     },
@@ -5506,10 +5802,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 400,
+     "opp_rank": 417,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 18.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5563,19 +5865,14 @@
        "opp": "CSJ",
        "value": 20.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 2.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 13.2 points against a line of 13.5 (-0.3).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 10 games (average 15.2).",
-      "Matchup: Austin Peay Governors allow 75.1 points per game to opponents, rank 400 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 3 of his last 10 games (average 16.8).",
+      "Per-minute production is down lately: 14.0 per 30 minutes over the last 5 games, against 17.6 for the season.",
+      "Matchup: Austin Peay Governors allow 74.4 points per game to opponents, rank 417 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return +0% per bet at 1.85."
      ]
     },
@@ -5601,12 +5898,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 337,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 345,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 21.0,
+       "min": 38.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5664,9 +5967,9 @@
      ],
      "reasons": [
       "The model expects 27.5 points + rebounds + assists against a line of 26.5 (+1.0).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 31.0 per game this season and 33.4 over his last 5.",
-      "Recent form: under 26.5 in 0 of his last 5 and 4 of his last 9 games (average 26.7).",
-      "Matchup: Austin Peay Governors allow 127.0 points + rebounds + assists per game to opponents, rank 337 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 31.7 per game this season and 34.2 over his last 5.",
+      "Recent form: under 26.5 in 1 of his last 5 and 5 of his last 10 games (average 26.1).",
+      "Matchup: Austin Peay Governors allow 126.2 points + rebounds + assists per game to opponents, rank 345 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.88."
      ]
     },
@@ -5692,12 +5995,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 330,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 337,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 20.0,
+       "min": 38.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5755,9 +6064,9 @@
      ],
      "reasons": [
       "The model expects 25.9 points + rebounds against a line of 25.5 (+0.4).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 31.0 per game this season and 33.4 over his last 5.",
-      "Recent form: under 25.5 in 0 of his last 5 and 4 of his last 9 games (average 25.3).",
-      "Matchup: Austin Peay Governors allow 113.1 points + rebounds per game to opponents, rank 330 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 31.7 per game this season and 34.2 over his last 5.",
+      "Recent form: under 25.5 in 1 of his last 5 and 5 of his last 10 games (average 24.8).",
+      "Matchup: Austin Peay Governors allow 112.1 points + rebounds per game to opponents, rank 337 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.88."
      ]
     },
@@ -5785,10 +6094,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 395,
+     "opp_rank": 413,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 7.0,
+       "min": 16.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5842,20 +6157,14 @@
        "opp": "CSJ",
        "value": 11.0,
        "min": 13.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 3.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 6.2 points + assists against a line of 5.5 (+0.7).",
-      "Expected minutes: about 18 (normal range 10\u201326), against 16.3 per game this season and 17.0 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 10 games (average 6.7).",
-      "Per-minute production is down lately: 9.7 per 30 minutes over the last 5 games, against 11.5 for the season.",
-      "Matchup: Austin Peay Governors allow 89.0 points + assists per game to opponents, rank 395 of 666 (about average).",
+      "Expected minutes: about 18 (normal range 10\u201326), against 16.3 per game this season and 15.4 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 10 games (average 7.1).",
+      "Per-minute production is down lately: 9.8 per 30 minutes over the last 5 games, against 12.4 for the season.",
+      "Matchup: Austin Peay Governors allow 88.5 points + assists per game to opponents, rank 413 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -5881,12 +6190,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 395,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 413,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 15.0,
+       "min": 38.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -5944,9 +6259,9 @@
      ],
      "reasons": [
       "The model expects 18.7 points + assists against a line of 17.5 (+1.2).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 31.0 per game this season and 33.4 over his last 5.",
-      "Recent form: under 17.5 in 0 of his last 5 and 4 of his last 9 games (average 17.3).",
-      "Matchup: Austin Peay Governors allow 89.0 points + assists per game to opponents, rank 395 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 31.7 per game this season and 34.2 over his last 5.",
+      "Recent form: under 17.5 in 1 of his last 5 and 5 of his last 10 games (average 17.1).",
+      "Matchup: Austin Peay Governors allow 88.5 points + assists per game to opponents, rank 413 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.90."
      ]
     },
@@ -5974,10 +6289,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 400,
+     "opp_rank": 417,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 6.0,
+       "min": 16.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6031,20 +6352,14 @@
        "opp": "CSJ",
        "value": 10.0,
        "min": 13.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 3.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 5.4 points against a line of 4.5 (+0.9).",
-      "Expected minutes: about 18 (normal range 10\u201326), against 16.3 per game this season and 17.0 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 10 games (average 6.1).",
-      "Per-minute production is down lately: 8.7 per 30 minutes over the last 5 games, against 10.4 for the season.",
-      "Matchup: Austin Peay Governors allow 75.1 points per game to opponents, rank 400 of 666 (about average).",
+      "Expected minutes: about 18 (normal range 10\u201326), against 16.3 per game this season and 15.4 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 10 games (average 6.4).",
+      "Per-minute production is down lately: 8.7 per 30 minutes over the last 5 games, against 11.1 for the season.",
+      "Matchup: Austin Peay Governors allow 74.4 points per game to opponents, rank 417 of 668 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 50%. Gap +3 points, expected return -3% per bet at 1.95."
      ]
     },
@@ -6072,10 +6387,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 330,
+     "opp_rank": 337,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 15.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6129,20 +6450,13 @@
        "opp": "CSJ",
        "value": 22.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 19.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 17.5 points + rebounds against a line of 16.5 (+1.0).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 4 of his last 10 games (average 16.9).",
-      "Per-minute production is down lately: 14.0 per 30 minutes over the last 5 games, against 17.6 for the season.",
-      "Matchup: Austin Peay Governors allow 113.1 points + rebounds per game to opponents, rank 330 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 5 of his last 10 games (average 16.5).",
+      "Matchup: Austin Peay Governors allow 112.1 points + rebounds per game to opponents, rank 337 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.88."
      ]
     },
@@ -6170,10 +6484,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 423,
+     "opp_rank": 400,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 1.0,
+       "min": 16.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6227,19 +6547,14 @@
        "opp": "CSJ",
        "value": 1.0,
        "min": 13.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 0.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 0.7 assists against a line of 0.5 (+0.2).",
-      "Expected minutes: about 18 (normal range 10\u201326), against 16.3 per game this season and 17.0 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 5 of his last 10 games (average 0.6).",
-      "Matchup: Austin Peay Governors allow 13.9 assists per game to opponents, rank 423 of 666 (about average).",
+      "Expected minutes: about 18 (normal range 10\u201326), against 16.3 per game this season and 15.4 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 10 games (average 0.7).",
+      "Per-minute production is down lately: 1.1 per 30 minutes over the last 5 games, against 1.3 for the season.",
+      "Matchup: Austin Peay Governors allow 14.1 assists per game to opponents, rank 400 of 668 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -3% per bet at 1.83."
      ]
     },
@@ -6267,10 +6582,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 377,
+     "opp_rank": 325,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6324,20 +6645,14 @@
        "opp": "CSJ",
        "value": 3.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 2.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 1.2 threes against a line of 0.5 (+0.7).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 0.5 in 5 of his last 5 and 5 of his last 10 games (average 1.0).",
-      "Per-minute production is down lately: 0.0 per 30 minutes over the last 5 games, against 1.0 for the season.",
-      "Matchup: Austin Peay Governors allow 7.9 threes per game to opponents, rank 377 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 0.5 in 5 of his last 5 and 6 of his last 10 games (average 0.8).",
+      "Per-minute production is down lately: 0.0 per 30 minutes over the last 5 games, against 0.8 for the season.",
+      "Matchup: Austin Peay Governors allow 8.2 threes per game to opponents, rank 325 of 668 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 45%. Gap +2 points, expected return -2% per bet at 2.18."
      ]
     },
@@ -6363,12 +6678,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 9,
-     "opp_rank": 400,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 417,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 14.0,
+       "min": 38.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6426,9 +6747,9 @@
      ],
      "reasons": [
       "The model expects 17.1 points against a line of 15.5 (+1.6).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 31.0 per game this season and 33.4 over his last 5.",
-      "Recent form: under 15.5 in 0 of his last 5 and 4 of his last 9 games (average 16.0).",
-      "Matchup: Austin Peay Governors allow 75.1 points per game to opponents, rank 400 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 31.7 per game this season and 34.2 over his last 5.",
+      "Recent form: under 15.5 in 1 of his last 5 and 5 of his last 10 games (average 15.8).",
+      "Matchup: Austin Peay Governors allow 74.4 points per game to opponents, rank 417 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -3% per bet at 1.90."
      ]
     },
@@ -6458,8 +6779,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 423,
+     "opp_rank": 400,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 1.0,
+       "min": 17.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6513,20 +6840,14 @@
        "opp": "CSJ",
        "value": 2.0,
        "min": 22.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 1.0,
-       "min": 6.0
       }
      ],
      "reasons": [
       "The model expects 0.9 assists against a line of 0.5 (+0.4).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 18.6 per game this season and 22.4 over his last 5.",
+      "Expected minutes: about 21 (normal range 13\u201329), against 18.5 per game this season and 22.6 over his last 5.",
       "Recent form: over 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.7).",
-      "Per-minute production is down lately: 0.9 per 30 minutes over the last 5 games, against 1.5 for the season.",
-      "Matchup: Austin Peay Governors allow 13.9 assists per game to opponents, rank 423 of 666 (about average).",
+      "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: Austin Peay Governors allow 14.1 assists per game to opponents, rank 400 of 668 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 48%. Gap +2 points, expected return -3% per bet at 2.02."
      ]
     },
@@ -6552,12 +6873,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 337,
+     "opp_rank": 345,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 22.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6611,20 +6938,13 @@
        "opp": "CSJ",
        "value": 25.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 22.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 20.0 points + rebounds + assists against a line of 18.5 (+1.5).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 18.5 in 2 of his last 5 and 3 of his last 10 games (average 19.7).",
-      "Per-minute production is down lately: 17.2 per 30 minutes over the last 5 games, against 20.4 for the season.",
-      "Matchup: Austin Peay Governors allow 127.0 points + rebounds + assists per game to opponents, rank 337 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 3 of his last 10 games (average 19.7).",
+      "Matchup: Austin Peay Governors allow 126.2 points + rebounds + assists per game to opponents, rank 345 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -6652,10 +6972,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 299,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 300,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 7.0,
+       "min": 38.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6713,9 +7039,9 @@
      ],
      "reasons": [
       "The model expects 10.3 rebounds + assists against a line of 10.5 (-0.2).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 31.0 per game this season and 33.4 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 6 of his last 9 games (average 10.7).",
-      "Matchup: Austin Peay Governors allow 51.9 rebounds + assists per game to opponents, rank 299 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 31.7 per game this season and 34.2 over his last 5.",
+      "Recent form: under 10.5 in 3 of his last 5 and 7 of his last 10 games (average 10.3).",
+      "Matchup: Austin Peay Governors allow 51.8 rebounds + assists per game to opponents, rank 300 of 668 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 55%. Gap +1 points, expected return -6% per bet at 1.70."
      ]
     },
@@ -6741,12 +7067,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 377,
+     "opp_rank": 325,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 3.0,
+       "min": 34.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6800,19 +7132,14 @@
        "opp": "CSJ",
        "value": 1.0,
        "min": 24.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 1.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 1.6 threes against a line of 1.5 (+0.1).",
-      "Expected minutes: about 32 (normal range 25\u201337), against 30.4 per game this season and 31.6 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.3).",
-      "Matchup: Austin Peay Governors allow 7.9 threes per game to opponents, rank 377 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201337), against 30.7 per game this season and 31.4 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 5 of his last 10 games (average 1.5).",
+      "Per-minute production is up lately: 1.9 per 30 minutes over the last 5 games, against 1.5 for the season.",
+      "Matchup: Austin Peay Governors allow 8.2 threes per game to opponents, rank 325 of 668 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 57%. Gap +1 points, expected return -6% per bet at 1.65."
      ]
     },
@@ -6840,10 +7167,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 400,
+     "opp_rank": 417,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 5.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6897,20 +7230,14 @@
        "opp": "CSJ",
        "value": 17.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 17.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 12.1 points against a line of 10.5 (+1.6).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 10.5 in 4 of his last 5 and 5 of his last 10 games (average 11.2).",
-      "Per-minute production is down lately: 7.0 per 30 minutes over the last 5 games, against 11.5 for the season.",
-      "Matchup: Austin Peay Governors allow 75.1 points per game to opponents, rank 400 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 6 of his last 10 games (average 10.0).",
+      "Per-minute production is down lately: 8.1 per 30 minutes over the last 5 games, against 10.5 for the season.",
+      "Matchup: Austin Peay Governors allow 74.4 points per game to opponents, rank 417 of 668 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.85."
      ]
     },
@@ -6938,10 +7265,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 423,
+     "opp_rank": 400,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 1.0,
+       "min": 32.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -6995,20 +7328,14 @@
        "opp": "CSJ",
        "value": 1.0,
        "min": 25.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 0.0,
-       "min": 17.0
       }
      ],
      "reasons": [
       "The model expects 0.8 assists against a line of 0.5 (+0.3).",
-      "Expected minutes: about 29 (normal range 21\u201335), against 27.2 per game this season and 29.4 over his last 5.",
-      "Recent form: over 0.5 in 3 of his last 5 and 4 of his last 10 games (average 0.5).",
-      "Per-minute production is up lately: 0.8 per 30 minutes over the last 5 games, against 0.5 for the season.",
-      "Matchup: Austin Peay Governors allow 13.9 assists per game to opponents, rank 423 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 21\u201335), against 27.6 per game this season and 29.4 over his last 5.",
+      "Recent form: over 0.5 in 3 of his last 5 and 5 of his last 10 games (average 0.6).",
+      "Per-minute production is up lately: 0.8 per 30 minutes over the last 5 games, against 0.6 for the season.",
+      "Matchup: Austin Peay Governors allow 14.1 assists per game to opponents, rank 400 of 668 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.93."
      ]
     },
@@ -7036,10 +7363,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 395,
+     "opp_rank": 413,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 12.0,
+       "min": 26.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -7093,20 +7426,13 @@
        "opp": "CSJ",
        "value": 20.0,
        "min": 26.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 20.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 14.5 points + assists against a line of 13.5 (+1.0).",
-      "Expected minutes: about 29 (normal range 20\u201336), against 28.2 per game this season and 27.2 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 10 games (average 14.0).",
-      "Per-minute production is down lately: 10.1 per 30 minutes over the last 5 games, against 14.4 for the season.",
-      "Matchup: Austin Peay Governors allow 89.0 points + assists per game to opponents, rank 395 of 666 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201336), against 28.0 per game this season and 28.4 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.2).",
+      "Matchup: Austin Peay Governors allow 88.5 points + assists per game to opponents, rank 413 of 668 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +0 points, expected return -8% per bet at 1.75."
      ]
     },
@@ -7136,8 +7462,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 246,
+     "opp_rank": 254,
      "logs": [
+      {
+       "date": "11 Dec",
+       "opp": "APSU",
+       "value": 6.0,
+       "min": 34.0
+      },
       {
        "date": "06 Dec",
        "opp": "NAVY",
@@ -7191,25 +7523,19 @@
        "opp": "CSJ",
        "value": 6.0,
        "min": 24.0
-      },
-      {
-       "date": "03 Nov",
-       "opp": "WRST",
-       "value": 5.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 4.3 rebounds against a line of 3.5 (+0.8).",
-      "Expected minutes: about 32 (normal range 25\u201337), against 30.4 per game this season and 31.6 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 10 games (average 3.9).",
-      "Per-minute production is down lately: 2.9 per 30 minutes over the last 5 games, against 3.9 for the season.",
-      "Matchup: Austin Peay Governors allow 38.0 rebounds per game to opponents, rank 246 of 666 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201337), against 30.7 per game this season and 31.4 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 10 games (average 4.0).",
+      "Per-minute production is down lately: 3.3 per 30 minutes over the last 5 games, against 4.0 for the season.",
+      "Matchup: Austin Peay Governors allow 37.7 rebounds per game to opponents, rank 254 of 668 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.90."
      ]
     }
    ],
-   "n_teams": 666
+   "n_teams": 668
   }
  ]
 }
