@@ -1,27 +1,27 @@
 team,player_id,player,status,evidence
-BAR,P013855   ,"GIBSON, UMOJA",GTD,"Umoja Gibson suffered an injury in Round 11 and missed the last four rounds, but he returned to action in the Spanish League on Tuesday."
-BAR,P015141   ,"EVBUOMWAN, TOSAN",GTD,"Tosan Evbuomwan had a tear in the oblique muscle of his abdominal wall and missed the last five rounds, but he returned to action in the Spanish League on Tuesday."
-BAR,P011199   ,"NEBO, JOSH",OUT,"Josh Nebo is out for 3-4 months with a knee injury, Barcelona announced on November 22."
-BAR,P009862   ,"PUNTER, KEVIN",OUT,Kevin Punter suffered a sprain to his left ankle and is expected to be out until the end of December.
-BAR,P011935   ,"MAKOUNDOU, YOAN",LIKELY_OUT,"Yoan Makoundou has yet to play this season due to a patellar tendon injury in his left knee and has stepped away from group training to rebuild strength in his quadriceps, with no return date set."
+BAR,P013855   ,"GIBSON, UMOJA",GTD,"Umoja Gibson suffered an injury in Round 11 and missed the last four rounds, but he returned to action in the Spanish League on Tuesday and is available for Round 16."
+BAR,P015141   ,"EVBUOMWAN, TOSAN",GTD,"Tosan Evbuomwan had a tear in the oblique muscle of his abdominal wall and missed the last five rounds, but he returned to action in the Spanish League on Tuesday and is available for Round 16."
+BAR,P011199   ,"NEBO, JOSH",OUT,"Dario Brizuela, Kevin Punter, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game at Partizan on Friday, the club has confirmed."
+BAR,P009862   ,"PUNTER, KEVIN",OUT,"Dario Brizuela, Kevin Punter, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game at Partizan on Friday, the club has confirmed."
+BAR,P011935   ,"MAKOUNDOU, YOAN",OUT,"Dario Brizuela, Kevin Punter, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game at Partizan on Friday, the club has confirmed."
 BAR,P015138   ,"MARTIN, TYRESE",NO_REPORT,
 BAR,P015139   ,"UMUDE, STANLEY",NO_REPORT,
 BAR,P014008   ,"ROBINSON, JUSTIN",NO_REPORT,
-BAR,P009992   ,"BRIZUELA, DARIO",NO_REPORT,
+BAR,P009992   ,"BRIZUELA, DARIO",OUT,"Dario Brizuela, Kevin Punter, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game at Partizan on Friday, the club has confirmed."
 BAR,P010062   ,"UBAL, AGUSTIN",NO_REPORT,
 BAR,P015140   ,"NKAMHOUA, OLIVIER",NO_REPORT,
-BAR,P010106   ,"NUNEZ, JUAN",NO_REPORT,
-BAR,P007553   ,"BALCEROWSKI, OLEK",NO_REPORT,
+BAR,P010106   ,"NUNEZ, JUAN",AVAILABLE,"Juan Nunez did not play in the Spanish League on Tuesday, but he is available for Round 16."
+BAR,P007553   ,"BALCEROWSKI, OLEK",AVAILABLE,"Olek Balcerowski did not play in the Spanish League on Tuesday, but he is available for Round 16."
 BAR,P015142   ,"MINAYA, JUSTIN",NO_REPORT,
 BAR,P007464   ,"PARRA, JOEL",NO_REPORT,
 BAR,P012879   ,"KONE, ABDU",NO_REPORT,
 BAR,P009661   ,"HAYES, KILLIAN",NO_REPORT,
 BES,P003091   ,"BIRSEN, METECAN",LIKELY_OUT,Metecan Birsen suffered a head injury in Round 15 and did not play in the Turkish League on Monday.
-BES,P013383   ,"GABRIEL, WENYEN",LIKELY_OUT,Wenyen Gabriel suffered an ACL injury in Round 13.
+BES,P013383   ,"GABRIEL, WENYEN",OUT,"Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game at Dubai on Friday, the club has confirmed."
 BES,P013285   ,"DOTSON, DEVON",NO_REPORT,
 BES,P014785   ,"JEFFRIES, DAQUAN",NO_REPORT,
-BES,P013250   ,"DEJULIUS, DAVID",NO_REPORT,
-BES,P003783   ,"UGURLU, BERK",NO_REPORT,
+BES,P013250   ,"DEJULIUS, DAVID",AVAILABLE,"David DeJulius did not play in the Turkish League on Monday, but he is available for Round 16."
+BES,P003783   ,"UGURLU, BERK",OUT,"Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game at Dubai on Friday, the club has confirmed."
 BES,P009680   ,"MORGAN, CONOR",NO_REPORT,
 BES,P006661   ,"WILBEKIN, SCOTTIE",NO_REPORT,
 BES,P014207   ,"OMORUYI, EUGENE",NO_REPORT,
@@ -75,59 +75,59 @@ OLY,P003941   ,"MILUTINOV, NIKOLA",UNLISTED,
 OLY,P014316   ,"JOSEPH, CORY",UNLISTED,
 OLY,P011196   ,"HALL, DONTA",UNLISTED,
 OLY,P011981   ,"JONES, TYRIQUE",UNLISTED,
-OLY,P013380   ,"FOURNIER, EVAN",UNLISTED,
+OLY,P013380   ,"FOURNIER, EVAN",AVAILABLE,"Evan Fournier did not play in the Greek League this past weekend, but he is available for Round 16."
 OLY,P010091   ,"PLOTAS, NIKOLAOS",UNLISTED,
 OLY,P003048   ,"DUNSTON, BRYANT",UNLISTED,
 OLY,P014122   ,"NETZIPOGLOU, OMIROS",UNLISTED,
 OLY,P013141   ,"BOURNELES, GEORGIOS",UNLISTED,
 OLY,P015126   ,"KARAGIANNIDIS, ANTONIS",UNLISTED,
 OLY,P015402   ,"KONCHAR, JOHN",UNLISTED,
-PAN,P007866   ,"MITOGLOU, KONSTANTINOS",LIKELY_OUT,"Konstantinos Mitoglou was ruled out for Round 15, then didn’t play in the Greek League this past weekend."
-PAN,P008084   ,"MANTZOUKAS, ELEFTHERIOS",OUT,Lefteris Mantzoukas has been ruled out for the last five rounds.
+PAN,P007866   ,"MITOGLOU, KONSTANTINOS",OUT,"Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos ‘s game against Olympiacos on Friday, the club has confirmed."
+PAN,P008084   ,"MANTZOUKAS, ELEFTHERIOS",OUT,"Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos ‘s game against Olympiacos on Friday, the club has confirmed."
 PAN,P011209   ,"KALAITZAKIS, PANAGIOTIS",NO_REPORT,
-PAN,P007975   ,"FRANCISCO, SYLVAIN",NO_REPORT,
+PAN,P007975   ,"FRANCISCO, SYLVAIN",AVAILABLE,Sylvain Francisco did not play in the Greek League this past weekend but is available for Round 16.
 PAN,P006544   ,"MORAITIS, DIMITRIS",NO_REPORT,
 PAN,P007527   ,"BADIO, BRANCOU",NO_REPORT,
 PAN,P011085   ,"ROGKAVOPOULOS, NIKOLAOS",NO_REPORT,
-PAN,P011204   ,"GRANT, JERIAN",NO_REPORT,
+PAN,P011204   ,"GRANT, JERIAN",AVAILABLE,Jerian Grant did not play in the Greek League this past weekend but is available for Round 16.
 PAN,P003842   ,"LESSORT, MATHIAS",NO_REPORT,
 PAN,P010357   ,"YABUSELE, GUERSCHON",NO_REPORT,
 PAN,P006760   ,"BONGA, ISAAC",NO_REPORT,
-PAN,P012712   ,"HERNANGOMEZ, JUANCHO",NO_REPORT,
+PAN,P012712   ,"HERNANGOMEZ, JUANCHO",AVAILABLE,Juancho Hernangomez did not play in the Greek League this past weekend but is available for Round 16.
 PAN,P008962   ,"HAYES-DAVIS, NIGEL",NO_REPORT,
 PAN,P008811   ,"FALL, MOUSTAPHA",NO_REPORT,
 PAN,P012774   ,"NUNN, KENDRICK",NO_REPORT,
 PAN,P001926   ,"SLOUKAS, KOSTAS",NO_REPORT,
-PAR,P014009   ,"STEVENS, LAMAR",LIKELY_OUT,Lamar Stevens (calf) has been sidelined since Round 13.
+PAR,P014009   ,"STEVENS, LAMAR",OUT,"Luca Vildoza and Lamar Stevens are ruled out for Partizan’s game against Barcelona on Friday, the club has confirmed."
 PAR,P009664   ,"WILLIS, DEREK",LIKELY_OUT,Derek Willis has been sidelined with an ankle injury he suffered in Round 1.
 PAR,P011924   ,"ALLMAN, KYLE",NO_REPORT,
 PAR,P013369   ,"JONES, CARLIK",NO_REPORT,
-PAR,P007947   ,"VILDOZA, LUCA",NO_REPORT,
+PAR,P007947   ,"VILDOZA, LUCA",OUT,"Luca Vildoza and Lamar Stevens are ruled out for Partizan’s game against Barcelona on Friday, the club has confirmed."
 PAR,P014742   ,"THOMPSON, ETHAN",NO_REPORT,
 PAR,P007632   ,"NAKIC, MARIO",NO_REPORT,
-PAR,P005637   ,"TANASKOVIC, NIKOLA",NO_REPORT,
+PAR,P005637   ,"TANASKOVIC, NIKOLA",AVAILABLE,"Nikola Tanaskovic did not play in the ABA League this past weekend, but he is available for Round 16."
 PAR,P010390   ,"HAYES, KEVARRIUS",NO_REPORT,
-PAR,P007736   ,"LAKIC, ARIJAN",NO_REPORT,
-PAR,P009733   ,"JEKIRI, TONYE",NO_REPORT,
-PAR,P006739   ,"PAJOLA, ALESSANDRO",NO_REPORT,
+PAR,P007736   ,"LAKIC, ARIJAN",AVAILABLE,"Arijan Lakic did not play in the ABA League this past weekend, but he is available for Round 16."
+PAR,P009733   ,"JEKIRI, TONYE",AVAILABLE,"Tonye Jekiri did not play in the ABA League this past weekend, but he is available for Round 16."
+PAR,P006739   ,"PAJOLA, ALESSANDRO",AVAILABLE,"Alessandro Pajola did not play in the ABA League this past weekend, but he is available for Round 16."
 PAR,P005793   ,"SY, BANDJA",NO_REPORT,
 PAR,P004194   ,"LAUVERGNE, JOFFREY",NO_REPORT,
 PAR,P015400   ,"FRANKS, ROBERT",NO_REPORT,
 PAR,P015397   ,"REEVES, ANTONIO",NO_REPORT,
-PAR,P004761   ,"MARINKOVIC, VANJA",NO_REPORT,
+PAR,P004761   ,"MARINKOVIC, VANJA",AVAILABLE,"Vanja Marinkovic was not on the gameday roster in Round 15, but he did play in the ABA League this past weekend and is available for Round 16."
 PAR,P014220   ,"SILVA, CHRIS",NO_REPORT,
 VIR,P014737   ,"MOORE, WENDELL",GTD,Omari Moore missed Round 15 and also did not feature in the Spanish League on Tuesday.
-VIR,P014738   ,"KLINTMAN, BO",LIKELY_OUT,Bobi Klintman was ruled out for Rounds 14 and 15.
-VIR,P009400   ,"CASARIN, DAVIDE",LIKELY_OUT,Davide Casarin has been ruled out since Round 11.
+VIR,P014738   ,"KLINTMAN, BO",LIKELY_OUT,"Bobi Klintman was ruled out for Rounds 14 and 15, but he is back available for Round 16."
+VIR,P009400   ,"CASARIN, DAVIDE",OUT,"Marcus Carr and Davide Casarin are ruled out for Virtus’s game against Maccabi on Friday, the club has confirmed."
 VIR,P014802   ,"BELLO, RASHEED",NO_REPORT,
 VIR,P015029   ,"FRAZIER, TRENT",NO_REPORT,
-VIR,P012707   ,"CARR, MARCUS",NO_REPORT,
+VIR,P012707   ,"CARR, MARCUS",OUT,"Marcus Carr and Davide Casarin are ruled out for Virtus’s game against Maccabi on Friday, the club has confirmed."
 VIR,P014416   ,"EDWARDS, KESSLER",NO_REPORT,
 VIR,P006707   ,"BALDASSO, TOMMASO",NO_REPORT,
 VIR,P014005   ,"ALSTON JR., DERRICK",NO_REPORT,
 VIR,P001844   ,"HACKETT, DANIEL",NO_REPORT,
 VIR,P014219   ,"FERRARI, FRANCESCO",NO_REPORT,
-VIR,P014108   ,"DIARRA, ALIOU",NO_REPORT,
+VIR,P014108   ,"DIARRA, ALIOU",AVAILABLE,Aliou Diarra did not play in the Italian League this past weekend but is available for Round 16.
 VIR,P013374   ,"DIOUF, MOUHAMET",NO_REPORT,
 VIR,P011837   ,"KOKILA, KEVIN",NO_REPORT,
 VIR,P013028   ,"BAIOCCHI, MATTEO",NO_REPORT,
