@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:51+00:00",
+ "generated": "2026-12-12T05:51+00:00",
  "leagues": {
   "EuroLeague": {
    "since": "2026-11-24",
@@ -12,10 +12,10 @@
    "profit_eur": 1917.5,
    "brier_model": 0.2424,
    "brier_book": 0.2528,
-   "clv_n": 320,
-   "clv_avg_pts": 0.49,
-   "clv_toward_pct": 48,
-   "clv_away_pct": 41
+   "clv_n": 360,
+   "clv_avg_pts": 0.56,
+   "clv_toward_pct": 49,
+   "clv_away_pct": 39
   },
   "NBA": {
    "since": "2026-11-28",
@@ -60,10 +60,10 @@
    "profit_eur": 422.7,
    "brier_model": 0.2429,
    "brier_book": 0.2575,
-   "clv_n": 123,
-   "clv_avg_pts": 0.1,
-   "clv_toward_pct": 31,
-   "clv_away_pct": 33
+   "clv_n": 133,
+   "clv_avg_pts": 0.09,
+   "clv_toward_pct": 29,
+   "clv_away_pct": 30
   }
  },
  "lines_priced": {
@@ -171,10 +171,10 @@
   "profit_eur": 5205.4,
   "roi_pct": 19.2,
   "priced_lines": 9852,
-  "clv_n": 1029,
-  "clv_avg_pts": 0.58,
+  "clv_n": 1079,
+  "clv_avg_pts": 0.59,
   "clv_toward_pct": 47,
-  "clv_away_pct": 34,
+  "clv_away_pct": 33,
   "since": "2026-11-24"
  },
  "repo": "https://github.com/ConstantinePatsis/basketball-prediction-model"

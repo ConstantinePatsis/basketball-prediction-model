@@ -190,10 +190,10 @@
   "brier_stoiximan": 0.2575
  },
  "clv": {
-  "n": 123,
-  "avg_pts": 0.1,
-  "up_pct": 31,
-  "down_pct": 33
+  "n": 133,
+  "avg_pts": 0.09,
+  "up_pct": 29,
+  "down_pct": 30
  },
  "recent": [
   {
