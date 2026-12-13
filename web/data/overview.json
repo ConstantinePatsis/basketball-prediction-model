@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T23:02+00:00",
+ "generated": "2026-12-13T05:54+00:00",
  "leagues": {
   "EuroLeague": {
    "since": "2026-11-24",
@@ -60,9 +60,9 @@
    "profit_eur": 541.7,
    "brier_model": 0.2383,
    "brier_book": 0.2583,
-   "clv_n": 151,
+   "clv_n": 156,
    "clv_avg_pts": 0.08,
-   "clv_toward_pct": 32,
+   "clv_toward_pct": 33,
    "clv_away_pct": 29
   }
  },
@@ -175,7 +175,7 @@
   "profit_eur": 5324.4,
   "roi_pct": 19.3,
   "priced_lines": 9870,
-  "clv_n": 1097,
+  "clv_n": 1102,
   "clv_avg_pts": 0.58,
   "clv_toward_pct": 47,
   "clv_away_pct": 33,
