@@ -37,12 +37,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 9,
-     "opp_rank": 47,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -100,9 +106,10 @@
      ],
      "reasons": [
       "The model expects 0.8 assists against a line of 1.5 (-0.7).",
-      "Expected minutes: about 17 (normal range 9\u201326), against 17.4 per game this season and 14.9 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 9 games (average 0.9).",
-      "Matchup: PAOK allow 14.1 assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 17 (normal range 9\u201326), against 19.2 per game this season and 17.3 over his last 5.",
+      "Recent form: under 1.5 in 5 of his last 5 and 7 of his last 10 games (average 0.9).",
+      "Per-minute production is down lately: 1.1 per 30 minutes over the last 5 games, against 1.4 for the season.",
+      "Matchup: PAOK allow 14.7 assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 79%. Gap +44 points, expected return +107% per bet at 2.62."
      ]
     },
@@ -128,12 +135,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 7,
+     "hit_l10": 4,
+     "n_l10": 8,
      "opp_rank": 25,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 5.0,
+       "min": 31.8
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -179,8 +192,9 @@
      ],
      "reasons": [
       "The model expects 3.0 assists against a line of 1.5 (+1.5).",
-      "Expected minutes: about 22 (normal range 15\u201327), against 23.0 per game this season and 22.9 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 3 of his last 7 games (average 1.6).",
+      "Expected minutes: about 22 (normal range 15\u201327), against 24.1 per game this season and 25.1 over his last 5.",
+      "Recent form: over 1.5 in 4 of his last 5 and 4 of his last 8 games (average 2.0).",
+      "Per-minute production is up lately: 3.0 per 30 minutes over the last 5 games, against 2.4 for the season.",
       "Matchup: Olympiacos allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 86%. Gap +41 points, expected return +76% per bet at 2.05."
      ]
@@ -207,12 +221,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 48,
+     "n_l10": 8,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 13.0,
+       "min": 28.1
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -258,9 +278,9 @@
      ],
      "reasons": [
       "The model expects 4.5 rebounds against a line of 7.5 (-3.0).",
-      "Expected minutes: about 16 (normal range 8\u201323), against 18.9 per game this season and 18.2 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 4 of his last 7 games (average 7.0).",
-      "Matchup: PAOK allow 27.4 rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 8 games (average 7.8).",
+      "Matchup: PAOK allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 96%. Gap +40 points, expected return +60% per bet at 1.67."
      ]
     },
@@ -286,12 +306,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
+     "n_l10": 8,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 14.0,
+       "min": 28.1
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -337,9 +363,9 @@
      ],
      "reasons": [
       "The model expects 5.8 rebounds + assists against a line of 9.5 (-3.7).",
-      "Expected minutes: about 16 (normal range 8\u201323), against 18.9 per game this season and 18.2 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 4 of his last 7 games (average 9.0).",
-      "Matchup: PAOK allow 41.6 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 4 of his last 8 games (average 9.6).",
+      "Matchup: PAOK allow 43.8 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 88%. Gap +35 points, expected return +51% per bet at 1.72."
      ]
     },
@@ -365,12 +391,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 7,
+     "n_l10": 8,
      "opp_rank": 25,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 8.0,
+       "min": 29.9
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -416,8 +448,9 @@
      ],
      "reasons": [
       "The model expects 4.0 assists against a line of 6.5 (-2.5).",
-      "Expected minutes: about 22 (normal range 14\u201327), against 22.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 3 of his last 7 games (average 5.9).",
+      "Expected minutes: about 22 (normal range 14\u201327), against 23.6 per game this season and 23.8 over his last 5.",
+      "Recent form: under 6.5 in 1 of his last 5 and 3 of his last 8 games (average 6.1).",
+      "Per-minute production is up lately: 9.3 per 30 minutes over the last 5 games, against 7.7 for the season.",
       "Matchup: Olympiacos allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 82%. Gap +32 points, expected return +51% per bet at 1.85."
      ]
@@ -446,10 +479,16 @@
      "logged": true,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 5,
+     "hit_l10": 4,
+     "n_l10": 6,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 16.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -483,9 +522,9 @@
      ],
      "reasons": [
       "The model expects 12.3 points against a line of 17.5 (-5.2).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 3 of his last 5 games (average 16.4).",
-      "Matchup: PAOK allow 69.9 points per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 4 of his last 6 games (average 16.3).",
+      "Matchup: PAOK allow 70.5 points per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 80%. Gap +31 points, expected return +51% per bet at 1.90."
      ]
     },
@@ -513,10 +552,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 46,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 13.0,
+       "min": 31.8
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -562,9 +607,9 @@
      ],
      "reasons": [
       "The model expects 11.6 points against a line of 16.5 (-4.9).",
-      "Expected minutes: about 22 (normal range 15\u201327), against 23.0 per game this season and 22.9 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 4 of his last 7 games (average 16.0).",
-      "Matchup: Olympiacos allow 72.3 points per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201327), against 24.1 per game this season and 25.1 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 5 of his last 8 games (average 15.6).",
+      "Matchup: Olympiacos allow 71.2 points per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 80%. Gap +31 points, expected return +51% per bet at 1.90."
      ]
     },
@@ -590,12 +635,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 5,
+     "n_l10": 6,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 25.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -629,9 +680,9 @@
      ],
      "reasons": [
       "The model expects 17.9 points + rebounds + assists against a line of 24.5 (-6.6).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 24.5 in 3 of his last 5 and 3 of his last 5 games (average 22.2).",
-      "Matchup: PAOK allow 111.4 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 24.5 in 2 of his last 5 and 3 of his last 6 games (average 22.7).",
+      "Matchup: PAOK allow 114.3 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 78%. Gap +30 points, expected return +49% per bet at 1.91."
      ]
     },
@@ -657,12 +708,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 5,
+     "n_l10": 6,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 23.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -696,9 +753,9 @@
      ],
      "reasons": [
       "The model expects 15.8 points + assists against a line of 21.5 (-5.7).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 3 of his last 5 games (average 19.6).",
-      "Matchup: PAOK allow 84.0 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 21.5 in 2 of his last 5 and 3 of his last 6 games (average 20.2).",
+      "Matchup: PAOK allow 85.2 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 78%. Gap +30 points, expected return +49% per bet at 1.90."
      ]
     },
@@ -789,7 +846,7 @@
       "The model expects 6.7 rebounds + assists against a line of 8.5 (-1.8).",
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 8.5 in 3 of his last 5 and 4 of his last 9 games (average 8.2).",
-      "Matchup: PAOK allow 41.6 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 43.8 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 77%. Gap +30 points, expected return +49% per bet at 1.93."
      ]
     },
@@ -815,12 +872,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 7,
+     "n_l10": 8,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 26.0,
+       "min": 28.1
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -866,9 +929,9 @@
      ],
      "reasons": [
       "The model expects 12.6 points + rebounds + assists against a line of 19.5 (-6.9).",
-      "Expected minutes: about 16 (normal range 8\u201323), against 18.9 per game this season and 18.2 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 5 of his last 7 games (average 17.6).",
-      "Matchup: PAOK allow 111.4 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 19.5 in 2 of his last 5 and 5 of his last 8 games (average 18.6).",
+      "Matchup: PAOK allow 114.3 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 80%. Gap +29 points, expected return +44% per bet at 1.80."
      ]
     },
@@ -894,12 +957,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 7,
+     "n_l10": 8,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 13.0,
+       "min": 28.1
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -945,9 +1014,9 @@
      ],
      "reasons": [
       "The model expects 8.1 points + assists against a line of 11.5 (-3.4).",
-      "Expected minutes: about 16 (normal range 8\u201323), against 18.9 per game this season and 18.2 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 5 of his last 7 games (average 10.6).",
-      "Matchup: PAOK allow 84.0 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 5 of his last 8 games (average 10.9).",
+      "Matchup: PAOK allow 85.2 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 78%. Gap +29 points, expected return +45% per bet at 1.85."
      ]
     },
@@ -976,9 +1045,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 21,
+     "n_l10": 9,
+     "opp_rank": 22,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -1030,10 +1105,10 @@
      ],
      "reasons": [
       "The model expects 0.5 threes against a line of 0.5 (-0.0).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 8 games (average 0.9).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 9 games (average 0.9).",
       "Per-minute production is up lately: 1.6 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 21 of 48 (about average).",
+      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 65%. Gap +28 points, expected return +62% per bet at 2.47."
      ]
     },
@@ -1059,12 +1134,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
-     "n_l10": 7,
+     "n_l10": 8,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 25.0,
+       "min": 28.1
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -1110,9 +1191,9 @@
      ],
      "reasons": [
       "The model expects 11.2 points + rebounds against a line of 17.5 (-6.3).",
-      "Expected minutes: about 16 (normal range 8\u201323), against 18.9 per game this season and 18.2 over his last 5.",
-      "Recent form: under 17.5 in 4 of his last 5 and 6 of his last 7 games (average 15.6).",
-      "Matchup: PAOK allow 97.3 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 6 of his last 8 games (average 16.8).",
+      "Matchup: PAOK allow 99.6 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 79%. Gap +27 points, expected return +41% per bet at 1.78."
      ]
     },
@@ -1138,12 +1219,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 5,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 7,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 16.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -1201,10 +1288,9 @@
      ],
      "reasons": [
       "The model expects 8.0 points + assists against a line of 11.5 (-3.5).",
-      "Expected minutes: about 17 (normal range 9\u201326), against 17.4 per game this season and 14.9 over his last 5.",
-      "Recent form: under 11.5 in 5 of his last 5 and 7 of his last 9 games (average 8.9).",
-      "Per-minute production is down lately: 12.0 per 30 minutes over the last 5 games, against 14.7 for the season.",
-      "Matchup: PAOK allow 84.0 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 17 (normal range 9\u201326), against 19.2 per game this season and 17.3 over his last 5.",
+      "Recent form: under 11.5 in 4 of his last 5 and 7 of his last 10 games (average 9.6).",
+      "Matchup: PAOK allow 85.2 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 78%. Gap +27 points, expected return +41% per bet at 1.80."
      ]
     },
@@ -1230,12 +1316,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 5,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 7,
-     "n_l10": 9,
+     "n_l10": 10,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 15.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -1293,10 +1385,9 @@
      ],
      "reasons": [
       "The model expects 7.2 points against a line of 10.5 (-3.3).",
-      "Expected minutes: about 17 (normal range 9\u201326), against 17.4 per game this season and 14.9 over his last 5.",
-      "Recent form: under 10.5 in 5 of his last 5 and 7 of his last 9 games (average 8.0).",
-      "Per-minute production is down lately: 10.6 per 30 minutes over the last 5 games, against 13.2 for the season.",
-      "Matchup: PAOK allow 69.9 points per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 17 (normal range 9\u201326), against 19.2 per game this season and 17.3 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 7 of his last 10 games (average 8.7).",
+      "Matchup: PAOK allow 70.5 points per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 80%. Gap +27 points, expected return +39% per bet at 1.75."
      ]
     },
@@ -1324,10 +1415,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 5,
+     "hit_l10": 4,
+     "n_l10": 6,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 18.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1361,9 +1458,9 @@
      ],
      "reasons": [
       "The model expects 14.4 points + rebounds against a line of 21.5 (-7.1).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 3 of his last 5 games (average 19.0).",
-      "Matchup: PAOK allow 97.3 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 21.5 in 3 of his last 5 and 4 of his last 6 games (average 18.8).",
+      "Matchup: PAOK allow 99.6 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 79%. Gap +27 points, expected return +39% per bet at 1.75."
      ]
     },
@@ -1389,12 +1486,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 46,
+     "n_l10": 9,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 9.0,
+       "min": 21.2
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -1446,10 +1549,9 @@
      ],
      "reasons": [
       "The model expects 5.8 points against a line of 8.5 (-2.7).",
-      "Expected minutes: about 15 (normal range 7\u201322), against 16.9 per game this season and 14.4 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 4 of his last 8 games (average 8.8).",
-      "Per-minute production is down lately: 9.8 per 30 minutes over the last 5 games, against 12.7 for the season.",
-      "Matchup: Olympiacos allow 72.3 points per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 15 (normal range 7\u201322), against 17.4 per game this season and 17.0 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 4 of his last 9 games (average 8.8).",
+      "Matchup: Olympiacos allow 71.2 points per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 80%. Gap +26 points, expected return +37% per bet at 1.72."
      ]
     },
@@ -1475,12 +1577,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 21,
+     "n_l10": 9,
+     "opp_rank": 22,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 2.0,
+       "min": 21.2
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -1532,9 +1640,9 @@
      ],
      "reasons": [
       "The model expects 0.9 threes against a line of 1.5 (-0.6).",
-      "Expected minutes: about 15 (normal range 7\u201322), against 16.9 per game this season and 14.4 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 5 of his last 8 games (average 1.4).",
-      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 21 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 7\u201322), against 17.4 per game this season and 17.0 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.4).",
+      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 83%. Gap +25 points, expected return +32% per bet at 1.60."
      ]
     },
@@ -1562,10 +1670,16 @@
      "logged": true,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
+     "hit_l10": 7,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 11.0,
+       "min": 21.2
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -1617,9 +1731,9 @@
      ],
      "reasons": [
       "The model expects 11.8 points + rebounds against a line of 15.5 (-3.7).",
-      "Expected minutes: about 25 (normal range 18\u201331), against 26.1 per game this season and 27.5 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 6 of his last 8 games (average 11.2).",
-      "Matchup: PAOK allow 97.3 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 25 (normal range 18\u201331), against 25.5 per game this season and 27.3 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 7 of his last 9 games (average 11.2).",
+      "Matchup: PAOK allow 99.6 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 76%. Gap +25 points, expected return +36% per bet at 1.80."
      ]
     },
@@ -1645,12 +1759,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 38,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 40,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -1702,9 +1822,9 @@
      ],
      "reasons": [
       "The model expects 5.1 rebounds + assists against a line of 6.5 (-1.4).",
-      "Expected minutes: about 18 (normal range 9\u201324), against 19.8 per game this season and 18.4 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 8 games (average 7.5).",
-      "Matchup: Olympiacos allow 48.0 rebounds + assists per game to opponents, rank 38 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 9\u201324), against 20.3 per game this season and 18.0 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 5 of his last 9 games (average 7.3).",
+      "Matchup: Olympiacos allow 47.6 rebounds + assists per game to opponents, rank 40 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 73%. Gap +24 points, expected return +37% per bet at 1.88."
      ]
     },
@@ -1733,9 +1853,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 7,
+     "n_l10": 8,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 12.0,
+       "min": 28.1
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -1781,9 +1907,9 @@
      ],
      "reasons": [
       "The model expects 6.8 points against a line of 9.5 (-2.8).",
-      "Expected minutes: about 16 (normal range 8\u201323), against 18.9 per game this season and 18.2 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 7 games (average 8.6).",
-      "Matchup: PAOK allow 69.9 points per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 8 games (average 9.0).",
+      "Matchup: PAOK allow 70.5 points per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 72%. Gap +24 points, expected return +38% per bet at 1.91."
      ]
     },
@@ -1809,12 +1935,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 38,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 40,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 5.0,
+       "min": 24.1
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -1866,9 +1998,10 @@
      ],
      "reasons": [
       "The model expects 4.5 rebounds + assists against a line of 5.5 (-1.0).",
-      "Expected minutes: about 16 (normal range 8\u201321), against 15.6 per game this season and 15.7 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 8 games (average 6.1).",
-      "Matchup: Olympiacos allow 48.0 rebounds + assists per game to opponents, rank 38 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201321), against 16.5 per game this season and 18.8 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 4 of his last 9 games (average 6.0).",
+      "Per-minute production is down lately: 9.8 per 30 minutes over the last 5 games, against 11.8 for the season.",
+      "Matchup: Olympiacos allow 47.6 rebounds + assists per game to opponents, rank 40 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 73%. Gap +23 points, expected return +35% per bet at 1.85."
      ]
     },
@@ -1894,12 +2027,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 5,
+     "n_l10": 6,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 9.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -1933,9 +2072,9 @@
      ],
      "reasons": [
       "The model expects 5.5 rebounds + assists against a line of 6.5 (-1.0).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 6.5 in 4 of his last 5 and 4 of his last 5 games (average 5.8).",
-      "Matchup: PAOK allow 41.6 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 6 games (average 6.3).",
+      "Matchup: PAOK allow 43.8 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 67%. Gap +22 points, expected return +36% per bet at 2.02."
      ]
     },
@@ -1961,12 +2100,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 42,
+     "hit_l10": 4,
+     "n_l10": 9,
+     "opp_rank": 43,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 5.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2018,9 +2163,9 @@
      ],
      "reasons": [
       "The model expects 4.7 rebounds against a line of 5.5 (-0.8).",
-      "Expected minutes: about 18 (normal range 9\u201324), against 19.8 per game this season and 18.4 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 8 games (average 6.9).",
-      "Matchup: Olympiacos allow 30.2 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 9\u201324), against 20.3 per game this season and 18.0 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 4 of his last 9 games (average 6.7).",
+      "Matchup: Olympiacos allow 29.8 rebounds per game to opponents, rank 43 of 48 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 68%. Gap +22 points, expected return +35% per bet at 2.00."
      ]
     },
@@ -2048,10 +2193,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
+     "hit_l10": 5,
+     "n_l10": 8,
      "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 18.0,
+       "min": 31.8
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2097,9 +2248,9 @@
      ],
      "reasons": [
       "The model expects 14.6 points + assists against a line of 18.5 (-3.9).",
-      "Expected minutes: about 22 (normal range 15\u201327), against 23.0 per game this season and 22.9 over his last 5.",
-      "Recent form: under 18.5 in 3 of his last 5 and 4 of his last 7 games (average 17.6).",
-      "Matchup: Olympiacos allow 90.1 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201327), against 24.1 per game this season and 25.1 over his last 5.",
+      "Recent form: under 18.5 in 3 of his last 5 and 5 of his last 8 games (average 17.6).",
+      "Matchup: Olympiacos allow 89.0 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 72%. Gap +21 points, expected return +30% per bet at 1.80."
      ]
     },
@@ -2127,10 +2278,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
+     "hit_l10": 4,
+     "n_l10": 9,
      "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 10.0,
+       "min": 21.2
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2182,9 +2339,9 @@
      ],
      "reasons": [
       "The model expects 8.1 points + rebounds against a line of 10.5 (-2.4).",
-      "Expected minutes: about 15 (normal range 7\u201322), against 16.9 per game this season and 14.4 over his last 5.",
-      "Recent form: under 10.5 in 2 of his last 5 and 3 of his last 8 games (average 11.4).",
-      "Matchup: Olympiacos allow 102.6 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 15 (normal range 7\u201322), against 17.4 per game this season and 17.0 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 9 games (average 11.2).",
+      "Matchup: Olympiacos allow 101.0 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 68%. Gap +20 points, expected return +29% per bet at 1.91."
      ]
     },
@@ -2212,10 +2369,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 5,
+     "hit_l10": 4,
+     "n_l10": 6,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -2249,9 +2412,9 @@
      ],
      "reasons": [
       "The model expects 1.9 threes against a line of 2.5 (-0.6).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 3 of his last 5 games (average 2.2).",
-      "Matchup: PAOK allow 7.0 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 4 of his last 6 games (average 2.0).",
+      "Matchup: PAOK allow 7.1 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 71%. Gap +19 points, expected return +27% per bet at 1.78."
      ]
     },
@@ -2280,9 +2443,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 42,
+     "n_l10": 9,
+     "opp_rank": 43,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 5.0,
+       "min": 24.1
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2334,9 +2503,10 @@
      ],
      "reasons": [
       "The model expects 3.8 rebounds against a line of 4.5 (-0.7).",
-      "Expected minutes: about 16 (normal range 8\u201321), against 15.6 per game this season and 15.7 over his last 5.",
-      "Recent form: under 4.5 in 2 of his last 5 and 3 of his last 8 games (average 5.2).",
-      "Matchup: Olympiacos allow 30.2 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 16 (normal range 8\u201321), against 16.5 per game this season and 18.8 over his last 5.",
+      "Recent form: under 4.5 in 2 of his last 5 and 3 of his last 9 games (average 5.2).",
+      "Per-minute production is down lately: 8.5 per 30 minutes over the last 5 games, against 10.3 for the season.",
+      "Matchup: Olympiacos allow 29.8 rebounds per game to opponents, rank 43 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 68%. Gap +19 points, expected return +27% per bet at 1.88."
      ]
     },
@@ -2366,7 +2536,7 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 9,
-     "opp_rank": 48,
+     "opp_rank": 47,
      "logs": [
       {
        "date": "06 Dec",
@@ -2427,7 +2597,7 @@
       "The model expects 2.6 rebounds against a line of 3.5 (-0.9).",
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 3.5 in 4 of his last 5 and 6 of his last 9 games (average 3.3).",
-      "Matchup: PAOK allow 27.4 rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 72%. Gap +19 points, expected return +23% per bet at 1.72."
      ]
     },
@@ -2453,12 +2623,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 48,
+     "n_l10": 9,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 6.0,
+       "min": 21.2
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -2510,9 +2686,9 @@
      ],
      "reasons": [
       "The model expects 3.4 rebounds against a line of 4.5 (-1.1).",
-      "Expected minutes: about 25 (normal range 18\u201331), against 26.1 per game this season and 27.5 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 8 games (average 4.0).",
-      "Matchup: PAOK allow 27.4 rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 25 (normal range 18\u201331), against 25.5 per game this season and 27.3 over his last 5.",
+      "Recent form: under 4.5 in 2 of his last 5 and 5 of his last 9 games (average 4.2).",
+      "Matchup: PAOK allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 72%. Gap +18 points, expected return +22% per bet at 1.70."
      ]
     },
@@ -2540,10 +2716,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 8,
+     "hit_l10": 7,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 5.0,
+       "min": 21.2
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -2595,9 +2777,9 @@
      ],
      "reasons": [
       "The model expects 8.4 points against a line of 10.5 (-2.1).",
-      "Expected minutes: about 25 (normal range 18\u201331), against 26.1 per game this season and 27.5 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 6 of his last 8 games (average 7.2).",
-      "Matchup: PAOK allow 69.9 points per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 25 (normal range 18\u201331), against 25.5 per game this season and 27.3 over his last 5.",
+      "Recent form: under 10.5 in 3 of his last 5 and 7 of his last 9 games (average 7.0).",
+      "Matchup: PAOK allow 70.5 points per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 68%. Gap +17 points, expected return +22% per bet at 1.78."
      ]
     },
@@ -2623,12 +2805,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 21,
+     "n_l10": 8,
+     "opp_rank": 22,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 2.0,
+       "min": 31.8
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2674,10 +2862,9 @@
      ],
      "reasons": [
       "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 22 (normal range 15\u201327), against 23.0 per game this season and 22.9 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 7 games (average 1.3).",
-      "Per-minute production is down lately: 1.4 per 30 minutes over the last 5 games, against 1.7 for the season.",
-      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 21 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201327), against 24.1 per game this season and 25.1 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 8 games (average 1.4).",
+      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 62%. Gap +17 points, expected return +25% per bet at 2.02."
      ]
     },
@@ -2705,10 +2892,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
+     "hit_l10": 5,
+     "n_l10": 8,
      "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 10.0,
+       "min": 29.9
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2754,9 +2947,10 @@
      ],
      "reasons": [
       "The model expects 10.9 points + assists against a line of 13.5 (-2.6).",
-      "Expected minutes: about 22 (normal range 14\u201327), against 22.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 7 games (average 11.7).",
-      "Matchup: Olympiacos allow 90.1 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 14\u201327), against 23.6 per game this season and 23.8 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 8 games (average 11.5).",
+      "Per-minute production is up lately: 17.2 per 30 minutes over the last 5 games, against 14.7 for the season.",
+      "Matchup: Olympiacos allow 89.0 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 69%. Gap +16 points, expected return +20% per bet at 1.75."
      ]
     },
@@ -2782,12 +2976,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
+     "n_l10": 9,
      "opp_rank": 25,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2839,9 +3039,9 @@
      ],
      "reasons": [
       "The model expects 0.5 assists against a line of 0.5 (-0.0).",
-      "Expected minutes: about 18 (normal range 9\u201324), against 19.8 per game this season and 18.4 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 8 games (average 0.6).",
-      "Per-minute production is up lately: 1.0 per 30 minutes over the last 5 games, against 0.9 for the season.",
+      "Expected minutes: about 18 (normal range 9\u201324), against 20.3 per game this season and 18.0 over his last 5.",
+      "Recent form: under 0.5 in 1 of his last 5 and 4 of his last 9 games (average 0.7).",
+      "Per-minute production is up lately: 1.3 per 30 minutes over the last 5 games, against 0.9 for the season.",
       "Matchup: Olympiacos allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 61%. Gap +16 points, expected return +24% per bet at 2.02."
      ]
@@ -2868,12 +3068,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
+     "hit_l10": 3,
+     "n_l10": 9,
      "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 8.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -2925,9 +3131,9 @@
      ],
      "reasons": [
       "The model expects 11.4 points + rebounds against a line of 12.5 (-1.1).",
-      "Expected minutes: about 18 (normal range 9\u201324), against 19.8 per game this season and 18.4 over his last 5.",
-      "Recent form: under 12.5 in 1 of his last 5 and 2 of his last 8 games (average 14.5).",
-      "Matchup: Olympiacos allow 102.6 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 18 (normal range 9\u201324), against 20.3 per game this season and 18.0 over his last 5.",
+      "Recent form: under 12.5 in 2 of his last 5 and 3 of his last 9 games (average 13.8).",
+      "Matchup: Olympiacos allow 101.0 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 65%. Gap +16 points, expected return +21% per bet at 1.87."
      ]
     },
@@ -2953,12 +3159,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 6,
-     "opp_rank": 47,
+     "hit_l10": 3,
+     "n_l10": 7,
+     "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 5.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -2998,9 +3210,9 @@
      ],
      "reasons": [
       "The model expects 3.8 assists against a line of 2.5 (+1.3).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: over 2.5 in 2 of his last 5 and 2 of his last 6 games (average 3.3).",
-      "Matchup: PAOK allow 14.1 assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: over 2.5 in 3 of his last 5 and 3 of his last 7 games (average 3.6).",
+      "Matchup: PAOK allow 14.7 assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 65%. Gap +16 points, expected return +21% per bet at 1.87."
      ]
     },
@@ -3028,10 +3240,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 38,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 40,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 5.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -3083,9 +3301,9 @@
      ],
      "reasons": [
       "The model expects 4.6 rebounds + assists against a line of 3.5 (+1.1).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 4 of his last 8 games (average 4.5).",
-      "Matchup: Olympiacos allow 48.0 rebounds + assists per game to opponents, rank 38 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: over 3.5 in 3 of his last 5 and 5 of his last 9 games (average 4.6).",
+      "Matchup: Olympiacos allow 47.6 rebounds + assists per game to opponents, rank 40 of 48 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 58%. Gap +16 points, expected return +25% per bet at 2.15."
      ]
     },
@@ -3113,10 +3331,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
-     "opp_rank": 42,
+     "hit_l10": 6,
+     "n_l10": 9,
+     "opp_rank": 43,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 4.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -3168,9 +3392,9 @@
      ],
      "reasons": [
       "The model expects 3.2 rebounds against a line of 2.5 (+0.7).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: over 2.5 in 4 of his last 5 and 5 of his last 8 games (average 3.5).",
-      "Matchup: Olympiacos allow 30.2 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: over 2.5 in 4 of his last 5 and 6 of his last 9 games (average 3.6).",
+      "Matchup: Olympiacos allow 29.8 rebounds per game to opponents, rank 43 of 48 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 56%. Gap +15 points, expected return +26% per bet at 2.25."
      ]
     },
@@ -3262,7 +3486,7 @@
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.1).",
       "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.5 for the season.",
-      "Matchup: PAOK allow 7.0 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 7.1 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 62% for this side (margin removed); the model says 76%. Gap +14 points, expected return +12% per bet at 1.47."
      ]
     },
@@ -3292,7 +3516,7 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 8,
-     "opp_rank": 38,
+     "opp_rank": 40,
      "logs": [
       {
        "date": "05 Dec",
@@ -3347,7 +3571,7 @@
       "The model expects 4.3 rebounds + assists against a line of 4.5 (-0.2).",
       "Expected minutes: about 20 (normal range 12\u201325), against 19.8 per game this season and 19.1 over his last 5.",
       "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 8 games (average 4.9).",
-      "Matchup: Olympiacos allow 48.0 rebounds + assists per game to opponents, rank 38 of 48 (about average).",
+      "Matchup: Olympiacos allow 47.6 rebounds + assists per game to opponents, rank 40 of 48 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 59%. Gap +14 points, expected return +21% per bet at 2.05."
      ]
     },
@@ -3438,7 +3662,7 @@
       "The model expects 13.9 points + rebounds + assists against a line of 15.5 (-1.6).",
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 9 games (average 15.4).",
-      "Matchup: PAOK allow 111.4 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 114.3 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 64%. Gap +14 points, expected return +16% per bet at 1.83."
      ]
     },
@@ -3464,12 +3688,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
+     "hit_l10": 4,
+     "n_l10": 9,
      "opp_rank": 25,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 0.0,
+       "min": 24.1
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -3521,9 +3751,8 @@
      ],
      "reasons": [
       "The model expects 0.7 assists against a line of 0.5 (+0.2).",
-      "Expected minutes: about 16 (normal range 8\u201321), against 15.6 per game this season and 15.7 over his last 5.",
-      "Recent form: under 0.5 in 1 of his last 5 and 3 of his last 8 games (average 0.9).",
-      "Per-minute production is up lately: 2.0 per 30 minutes over the last 5 games, against 1.7 for the season.",
+      "Expected minutes: about 16 (normal range 8\u201321), against 16.5 per game this season and 18.8 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 9 games (average 0.8).",
       "Matchup: Olympiacos allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 50%. Gap +13 points, expected return +25% per bet at 2.50."
      ]
@@ -3552,10 +3781,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 8,
+     "hit_l10": 6,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 0.0,
+       "min": 21.2
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -3607,9 +3842,10 @@
      ],
      "reasons": [
       "The model expects 1.1 threes against a line of 1.5 (-0.4).",
-      "Expected minutes: about 25 (normal range 18\u201331), against 26.1 per game this season and 27.5 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 8 games (average 1.1).",
-      "Matchup: PAOK allow 7.0 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 25 (normal range 18\u201331), against 25.5 per game this season and 27.3 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 9 games (average 1.0).",
+      "Per-minute production is up lately: 1.2 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: PAOK allow 7.1 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 70%. Gap +13 points, expected return +13% per bet at 1.62."
      ]
     },
@@ -3638,9 +3874,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 48,
+     "n_l10": 9,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 2.0,
+       "min": 12.8
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -3692,9 +3934,9 @@
      ],
      "reasons": [
       "The model expects 1.5 rebounds against a line of 1.5 (-0.0).",
-      "Expected minutes: about 13 (normal range 6\u201321), against 18.2 per game this season and 16.1 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 8 games (average 2.0).",
-      "Matchup: PAOK allow 27.4 rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 13 (normal range 6\u201321), against 17.6 per game this season and 13.8 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 9 games (average 2.0).",
+      "Matchup: PAOK allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 59%. Gap +12 points, expected return +15% per bet at 1.95."
      ]
     },
@@ -3720,12 +3962,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
+     "hit_l10": 3,
+     "n_l10": 9,
      "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 9.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -3777,9 +4025,9 @@
      ],
      "reasons": [
       "The model expects 11.8 points + rebounds + assists against a line of 13.5 (-1.7).",
-      "Expected minutes: about 18 (normal range 9\u201324), against 19.8 per game this season and 18.4 over his last 5.",
-      "Recent form: under 13.5 in 1 of his last 5 and 2 of his last 8 games (average 15.1).",
-      "Matchup: Olympiacos allow 120.3 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 18 (normal range 9\u201324), against 20.3 per game this season and 18.0 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 3 of his last 9 games (average 14.4).",
+      "Matchup: Olympiacos allow 118.8 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 64%. Gap +12 points, expected return +12% per bet at 1.75."
      ]
     },
@@ -3870,7 +4118,7 @@
       "The model expects 11.2 points + assists against a line of 12.5 (-1.3).",
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 12.5 in 3 of his last 5 and 5 of his last 9 games (average 12.1).",
-      "Matchup: PAOK allow 84.0 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 85.2 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 63%. Gap +9 points, expected return +8% per bet at 1.72."
      ]
     },
@@ -3898,10 +4146,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 5,
-     "opp_rank": 48,
+     "hit_l10": 3,
+     "n_l10": 6,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 2.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -3935,9 +4189,9 @@
      ],
      "reasons": [
       "The model expects 2.1 rebounds against a line of 2.5 (-0.4).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 2 of his last 5 games (average 2.6).",
-      "Matchup: PAOK allow 27.4 rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 3 of his last 6 games (average 2.5).",
+      "Matchup: PAOK allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 59% for this side (margin removed); the model says 68%. Gap +9 points, expected return +6% per bet at 1.57."
      ]
     },
@@ -3965,10 +4219,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 6,
+     "hit_l10": 5,
+     "n_l10": 7,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 21.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -4008,9 +4268,10 @@
      ],
      "reasons": [
       "The model expects 12.6 points + assists against a line of 10.5 (+2.1).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: over 10.5 in 4 of his last 5 and 4 of his last 6 games (average 11.7).",
-      "Matchup: PAOK allow 84.0 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: over 10.5 in 4 of his last 5 and 5 of his last 7 games (average 13.0).",
+      "Per-minute production is down lately: 14.6 per 30 minutes over the last 5 games, against 17.4 for the season.",
+      "Matchup: PAOK allow 85.2 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 58%. Gap +9 points, expected return +8% per bet at 1.88."
      ]
     },
@@ -4036,12 +4297,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
+     "hit_l10": 5,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 0.0,
+       "min": 12.8
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -4093,10 +4360,9 @@
      ],
      "reasons": [
       "The model expects 0.6 threes against a line of 0.5 (+0.1).",
-      "Expected minutes: about 13 (normal range 6\u201321), against 18.2 per game this season and 16.1 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 8 games (average 0.8).",
-      "Per-minute production is up lately: 1.7 per 30 minutes over the last 5 games, against 1.2 for the season.",
-      "Matchup: PAOK allow 7.0 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 13 (normal range 6\u201321), against 17.6 per game this season and 13.8 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 9 games (average 0.7).",
+      "Matchup: PAOK allow 7.1 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 59%. Gap +8 points, expected return +7% per bet at 1.80."
      ]
     },
@@ -4187,7 +4453,7 @@
       "The model expects 9.9 points + rebounds against a line of 10.5 (-0.6).",
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 10.5 in 4 of his last 5 and 6 of his last 9 games (average 10.6).",
-      "Matchup: PAOK allow 97.3 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 99.6 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +8 points, expected return +7% per bet at 1.83."
      ]
     },
@@ -4215,10 +4481,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 6,
+     "hit_l10": 5,
+     "n_l10": 7,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 22.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -4258,9 +4530,10 @@
      ],
      "reasons": [
       "The model expects 14.6 points + rebounds + assists against a line of 12.5 (+2.1).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: over 12.5 in 4 of his last 5 and 4 of his last 6 games (average 13.8).",
-      "Matchup: PAOK allow 111.4 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: over 12.5 in 4 of his last 5 and 5 of his last 7 games (average 15.0).",
+      "Per-minute production is down lately: 17.3 per 30 minutes over the last 5 games, against 20.4 for the season.",
+      "Matchup: PAOK allow 114.3 points + rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 57%. Gap +8 points, expected return +7% per bet at 1.87."
      ]
     },
@@ -4288,10 +4561,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
+     "hit_l10": 5,
+     "n_l10": 9,
      "opp_rank": 25,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -4343,9 +4622,9 @@
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 0.5 (+0.9).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: over 0.5 in 2 of his last 5 and 4 of his last 8 games (average 1.0).",
-      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: over 0.5 in 2 of his last 5 and 5 of his last 9 games (average 1.0).",
+      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.2 for the season.",
       "Matchup: Olympiacos allow 17.8 assists per game to opponents, rank 25 of 48 (about average).",
       "Market: Stoiximan's odds imply 61% for this side (margin removed); the model says 69%. Gap +8 points, expected return +3% per bet at 1.50."
      ]
@@ -4376,7 +4655,7 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 21,
+     "opp_rank": 22,
      "logs": [
       {
        "date": "05 Dec",
@@ -4431,7 +4710,7 @@
       "The model expects 1.8 threes against a line of 1.5 (+0.3).",
       "Expected minutes: about 20 (normal range 12\u201325), against 19.8 per game this season and 19.1 over his last 5.",
       "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 8 games (average 2.1).",
-      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 21 of 48 (about average).",
+      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 49%. Gap +7 points, expected return +8% per bet at 2.20."
      ]
     },
@@ -4461,7 +4740,7 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 9,
-     "opp_rank": 47,
+     "opp_rank": 46,
      "logs": [
       {
        "date": "06 Dec",
@@ -4522,7 +4801,7 @@
       "The model expects 4.0 assists against a line of 4.5 (-0.5).",
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 9 games (average 4.9).",
-      "Matchup: PAOK allow 14.1 assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 14.7 assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 61%. Gap +7 points, expected return +4% per bet at 1.70."
      ]
     },
@@ -4548,12 +4827,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
+     "hit_l10": 5,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 0.0,
+       "min": 12.8
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -4605,9 +4890,9 @@
      ],
      "reasons": [
       "The model expects 5.8 points against a line of 6.5 (-0.7).",
-      "Expected minutes: about 13 (normal range 6\u201321), against 18.2 per game this season and 16.1 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 8 games (average 8.6).",
-      "Matchup: PAOK allow 69.9 points per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 13 (normal range 6\u201321), against 17.6 per game this season and 13.8 over his last 5.",
+      "Recent form: under 6.5 in 4 of his last 5 and 5 of his last 9 games (average 7.7).",
+      "Matchup: PAOK allow 70.5 points per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 61%. Gap +7 points, expected return +5% per bet at 1.72."
      ]
     },
@@ -4635,10 +4920,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 46,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 5.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -4690,10 +4981,10 @@
      ],
      "reasons": [
       "The model expects 7.0 points against a line of 7.5 (-0.5).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 8 games (average 7.8).",
-      "Per-minute production is up lately: 12.9 per 30 minutes over the last 5 games, against 11.0 for the season.",
-      "Matchup: Olympiacos allow 72.3 points per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 9 games (average 7.4).",
+      "Per-minute production is up lately: 12.6 per 30 minutes over the last 5 games, against 10.5 for the season.",
+      "Matchup: Olympiacos allow 71.2 points per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 58%. Gap +7 points, expected return +5% per bet at 1.82."
      ]
     },
@@ -4719,12 +5010,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 6,
+     "n_l10": 7,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 3.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -4764,9 +5061,9 @@
      ],
      "reasons": [
       "The model expects 1.3 threes against a line of 1.5 (-0.2).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 6 games (average 1.3).",
-      "Matchup: PAOK allow 7.0 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 7 games (average 1.6).",
+      "Matchup: PAOK allow 7.1 threes per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 58% for this side (margin removed); the model says 65%. Gap +7 points, expected return +3% per bet at 1.57."
      ]
     },
@@ -4794,10 +5091,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 47,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 28.1
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -4843,9 +5146,10 @@
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 1.5 (-0.1).",
-      "Expected minutes: about 16 (normal range 8\u201323), against 18.9 per game this season and 18.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 7 games (average 2.0).",
-      "Matchup: PAOK allow 14.1 assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 8 games (average 1.9).",
+      "Per-minute production is up lately: 3.1 per 30 minutes over the last 5 games, against 2.7 for the season.",
+      "Matchup: PAOK allow 14.7 assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 61%. Gap +7 points, expected return +3% per bet at 1.67."
      ]
     },
@@ -4875,7 +5179,7 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 46,
+     "opp_rank": 47,
      "logs": [
       {
        "date": "05 Dec",
@@ -4930,7 +5234,7 @@
       "The model expects 8.6 points against a line of 8.5 (+0.1).",
       "Expected minutes: about 20 (normal range 12\u201325), against 19.8 per game this season and 19.1 over his last 5.",
       "Recent form: under 8.5 in 2 of his last 5 and 3 of his last 8 games (average 10.0).",
-      "Matchup: Olympiacos allow 72.3 points per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Matchup: Olympiacos allow 71.2 points per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.83."
      ]
     },
@@ -4956,12 +5260,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 6,
+     "hit_l10": 4,
+     "n_l10": 7,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 6.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -5001,9 +5311,9 @@
      ],
      "reasons": [
       "The model expects 5.8 rebounds + assists against a line of 4.5 (+1.3).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: over 4.5 in 3 of his last 5 and 3 of his last 6 games (average 5.5).",
-      "Matchup: PAOK allow 41.6 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: over 4.5 in 4 of his last 5 and 4 of his last 7 games (average 5.6).",
+      "Matchup: PAOK allow 43.8 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 58%. Gap +6 points, expected return +2% per bet at 1.75."
      ]
     },
@@ -5031,10 +5341,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
+     "hit_l10": 4,
+     "n_l10": 9,
      "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 9.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -5086,9 +5402,9 @@
      ],
      "reasons": [
       "The model expects 10.2 points + rebounds against a line of 10.5 (-0.3).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: under 10.5 in 2 of his last 5 and 3 of his last 8 games (average 11.2).",
-      "Matchup: Olympiacos allow 102.6 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 9 games (average 11.0).",
+      "Matchup: Olympiacos allow 101.0 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +6 points, expected return +2% per bet at 1.78."
      ]
     },
@@ -5114,12 +5430,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
-     "opp_rank": 46,
+     "hit_l10": 5,
+     "n_l10": 9,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 11.0,
+       "min": 24.1
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -5171,10 +5493,9 @@
      ],
      "reasons": [
       "The model expects 5.6 points against a line of 4.5 (+1.1).",
-      "Expected minutes: about 16 (normal range 8\u201321), against 15.6 per game this season and 15.7 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 8 games (average 4.9).",
-      "Per-minute production is down lately: 7.4 per 30 minutes over the last 5 games, against 9.0 for the season.",
-      "Matchup: Olympiacos allow 72.3 points per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201321), against 16.5 per game this season and 18.8 over his last 5.",
+      "Recent form: over 4.5 in 3 of his last 5 and 5 of his last 9 games (average 5.6).",
+      "Matchup: Olympiacos allow 71.2 points per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +6 points, expected return +2% per bet at 1.95."
      ]
     },
@@ -5203,9 +5524,15 @@
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 8,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 3.0,
+       "min": 12.8
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -5257,9 +5584,9 @@
      ],
      "reasons": [
       "The model expects 2.7 rebounds + assists against a line of 2.5 (+0.2).",
-      "Expected minutes: about 13 (normal range 6\u201321), against 18.2 per game this season and 16.1 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 3 of his last 8 games (average 3.4).",
-      "Matchup: PAOK allow 41.6 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 13 (normal range 6\u201321), against 17.6 per game this season and 13.8 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 3 of his last 9 games (average 3.3).",
+      "Matchup: PAOK allow 43.8 rebounds + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +2% per bet at 1.95."
      ]
     },
@@ -5285,12 +5612,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
+     "hit_l10": 3,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 2.0,
+       "min": 12.8
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -5342,9 +5675,9 @@
      ],
      "reasons": [
       "The model expects 7.3 points + rebounds against a line of 7.5 (-0.2).",
-      "Expected minutes: about 13 (normal range 6\u201321), against 18.2 per game this season and 16.1 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 2 of his last 8 games (average 10.6).",
-      "Matchup: PAOK allow 97.3 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 13 (normal range 6\u201321), against 17.6 per game this season and 13.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 3 of his last 9 games (average 9.7).",
+      "Matchup: PAOK allow 99.6 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +0% per bet at 1.75."
      ]
     },
@@ -5429,7 +5762,7 @@
       "The model expects 10.4 points + rebounds against a line of 10.5 (-0.1).",
       "Expected minutes: about 20 (normal range 12\u201325), against 19.8 per game this season and 19.1 over his last 5.",
       "Recent form: under 10.5 in 2 of his last 5 and 3 of his last 8 games (average 12.1).",
-      "Matchup: Olympiacos allow 102.6 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Matchup: Olympiacos allow 101.0 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -0% per bet at 1.85."
      ]
     },
@@ -5455,12 +5788,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 42,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 43,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 21.2
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -5512,10 +5851,9 @@
      ],
      "reasons": [
       "The model expects 2.2 rebounds against a line of 1.5 (+0.7).",
-      "Expected minutes: about 15 (normal range 7\u201322), against 16.9 per game this season and 14.4 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 2 of his last 8 games (average 2.6).",
-      "Per-minute production is up lately: 6.4 per 30 minutes over the last 5 games, against 5.3 for the season.",
-      "Matchup: Olympiacos allow 30.2 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Expected minutes: about 15 (normal range 7\u201322), against 17.4 per game this season and 17.0 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 9 games (average 2.4).",
+      "Matchup: Olympiacos allow 29.8 rebounds per game to opponents, rank 43 of 48 (about average).",
       "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 44%. Gap +4 points, expected return +2% per bet at 2.32."
      ]
     },
@@ -5543,10 +5881,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
+     "hit_l10": 4,
+     "n_l10": 9,
      "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 10.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -5598,9 +5942,10 @@
      ],
      "reasons": [
       "The model expects 11.6 points + rebounds + assists against a line of 11.5 (+0.1).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 3 of his last 8 games (average 12.2).",
-      "Matchup: Olympiacos allow 120.3 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 4 of his last 9 games (average 12.0).",
+      "Per-minute production is up lately: 19.2 per 30 minutes over the last 5 games, against 16.6 for the season.",
+      "Matchup: Olympiacos allow 118.8 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -1% per bet at 1.88."
      ]
     },
@@ -5626,12 +5971,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 5,
-     "opp_rank": 47,
+     "n_l10": 6,
+     "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 7.0,
+       "min": 31.1
+      },
       {
        "date": "22 Nov",
        "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
@@ -5665,9 +6016,9 @@
      ],
      "reasons": [
       "The model expects 3.5 assists against a line of 3.5 (-0.0).",
-      "Expected minutes: about 24 (normal range 16\u201332), against 26.4 per game this season and 26.4 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 4 of his last 5 games (average 3.2).",
-      "Matchup: PAOK allow 14.1 assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 24 (normal range 16\u201332), against 27.1 per game this season and 28.6 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 6 games (average 3.8).",
+      "Matchup: PAOK allow 14.7 assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 58%. Gap +4 points, expected return -1% per bet at 1.70."
      ]
     },
@@ -5695,10 +6046,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
+     "hit_l10": 4,
+     "n_l10": 9,
      "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 4.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -5750,9 +6107,9 @@
      ],
      "reasons": [
       "The model expects 7.2 points + assists against a line of 7.5 (-0.3).",
-      "Expected minutes: about 18 (normal range 9\u201324), against 19.8 per game this season and 18.4 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 3 of his last 8 games (average 8.2).",
-      "Matchup: Olympiacos allow 90.1 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 18 (normal range 9\u201324), against 20.3 per game this season and 18.0 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 9 games (average 7.8).",
+      "Matchup: Olympiacos allow 89.0 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -2% per bet at 1.72."
      ]
     },
@@ -5778,12 +6135,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
+     "hit_l10": 4,
+     "n_l10": 9,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 12.8
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -5835,9 +6198,9 @@
      ],
      "reasons": [
       "The model expects 7.0 points + assists against a line of 7.5 (-0.5).",
-      "Expected minutes: about 13 (normal range 6\u201321), against 18.2 per game this season and 16.1 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 3 of his last 8 games (average 10.0).",
-      "Matchup: PAOK allow 84.0 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 13 (normal range 6\u201321), against 17.6 per game this season and 13.8 over his last 5.",
+      "Recent form: under 7.5 in 4 of his last 5 and 4 of his last 9 games (average 9.0).",
+      "Matchup: PAOK allow 85.2 points + assists per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -2% per bet at 1.72."
      ]
     },
@@ -5953,7 +6316,7 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 42,
+     "opp_rank": 43,
      "logs": [
       {
        "date": "05 Dec",
@@ -6008,7 +6371,7 @@
       "The model expects 1.9 rebounds against a line of 1.5 (+0.4).",
       "Expected minutes: about 20 (normal range 12\u201325), against 19.8 per game this season and 19.1 over his last 5.",
       "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 8 games (average 2.1).",
-      "Matchup: Olympiacos allow 30.2 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Matchup: Olympiacos allow 29.8 rebounds per game to opponents, rank 43 of 48 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 47%. Gap +4 points, expected return -1% per bet at 2.12."
      ]
     },
@@ -6034,12 +6397,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
+     "n_l10": 9,
      "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 16.0,
+       "min": 24.1
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -6091,9 +6460,9 @@
      ],
      "reasons": [
       "The model expects 9.3 points + rebounds against a line of 9.5 (-0.2).",
-      "Expected minutes: about 16 (normal range 8\u201321), against 15.6 per game this season and 15.7 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 4 of his last 8 games (average 10.1).",
-      "Matchup: Olympiacos allow 102.6 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201321), against 16.5 per game this season and 18.8 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 4 of his last 9 games (average 10.8).",
+      "Matchup: Olympiacos allow 101.0 points + rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 57%. Gap +3 points, expected return -3% per bet at 1.70."
      ]
     },
@@ -6184,7 +6553,7 @@
       "The model expects 7.2 points against a line of 6.5 (+0.7).",
       "Expected minutes: about 21 (normal range 13\u201327), against 22.1 per game this season and 19.3 over his last 5.",
       "Recent form: under 6.5 in 1 of his last 5 and 3 of his last 9 games (average 7.2).",
-      "Matchup: PAOK allow 69.9 points per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Matchup: PAOK allow 70.5 points per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -2% per bet at 1.98."
      ]
     },
@@ -6210,12 +6579,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
-     "n_l10": 8,
+     "n_l10": 9,
      "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 16.0,
+       "min": 24.1
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -6267,9 +6642,9 @@
      ],
      "reasons": [
       "The model expects 10.1 points + rebounds + assists against a line of 10.5 (-0.4).",
-      "Expected minutes: about 16 (normal range 8\u201321), against 15.6 per game this season and 15.7 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 4 of his last 8 games (average 11.0).",
-      "Matchup: Olympiacos allow 120.3 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201321), against 16.5 per game this season and 18.8 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 4 of his last 9 games (average 11.6).",
+      "Matchup: Olympiacos allow 118.8 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 56%. Gap +3 points, expected return -4% per bet at 1.72."
      ]
     },
@@ -6295,12 +6670,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
+     "hit_l10": 5,
+     "n_l10": 9,
      "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 11.0,
+       "min": 24.1
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -6352,9 +6733,9 @@
      ],
      "reasons": [
       "The model expects 6.3 points + assists against a line of 5.5 (+0.8).",
-      "Expected minutes: about 16 (normal range 8\u201321), against 15.6 per game this season and 15.7 over his last 5.",
-      "Recent form: over 5.5 in 2 of his last 5 and 4 of his last 8 games (average 5.8).",
-      "Matchup: Olympiacos allow 90.1 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 16 (normal range 8\u201321), against 16.5 per game this season and 18.8 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 5 of his last 9 games (average 6.3).",
+      "Matchup: Olympiacos allow 89.0 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -4% per bet at 1.85."
      ]
     },
@@ -6382,10 +6763,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 46,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 2.0,
+       "min": 29.9
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -6431,9 +6818,9 @@
      ],
      "reasons": [
       "The model expects 6.9 points against a line of 6.5 (+0.4).",
-      "Expected minutes: about 22 (normal range 14\u201327), against 22.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 7 games (average 5.9).",
-      "Matchup: Olympiacos allow 72.3 points per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 14\u201327), against 23.6 per game this season and 23.8 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 5 of his last 8 games (average 5.4).",
+      "Matchup: Olympiacos allow 71.2 points per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
      ]
     },
@@ -6459,12 +6846,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
-     "n_l10": 8,
-     "opp_rank": 46,
+     "hit_l10": 3,
+     "n_l10": 9,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 3.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -6516,9 +6909,9 @@
      ],
      "reasons": [
       "The model expects 6.7 points against a line of 6.5 (+0.2).",
-      "Expected minutes: about 18 (normal range 9\u201324), against 19.8 per game this season and 18.4 over his last 5.",
-      "Recent form: under 6.5 in 1 of his last 5 and 2 of his last 8 games (average 7.6).",
-      "Matchup: Olympiacos allow 72.3 points per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 18 (normal range 9\u201324), against 20.3 per game this season and 18.0 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 3 of his last 9 games (average 7.1).",
+      "Matchup: Olympiacos allow 71.2 points per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 55%. Gap +2 points, expected return -5% per bet at 1.72."
      ]
     },
@@ -6546,10 +6939,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 8,
-     "opp_rank": 47,
+     "hit_l10": 8,
+     "n_l10": 9,
+     "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 12.8
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -6601,9 +7000,9 @@
      ],
      "reasons": [
       "The model expects 1.2 assists against a line of 0.5 (+0.7).",
-      "Expected minutes: about 13 (normal range 6\u201321), against 18.2 per game this season and 16.1 over his last 5.",
-      "Recent form: over 0.5 in 4 of his last 5 and 7 of his last 8 games (average 1.4).",
-      "Matchup: PAOK allow 14.1 assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Expected minutes: about 13 (normal range 6\u201321), against 17.6 per game this season and 13.8 over his last 5.",
+      "Recent form: over 0.5 in 4 of his last 5 and 8 of his last 9 games (average 1.3).",
+      "Matchup: PAOK allow 14.7 assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 63% for this side (margin removed); the model says 65%. Gap +2 points, expected return -5% per bet at 1.47."
      ]
     },
@@ -6688,7 +7087,7 @@
       "The model expects 11.0 points + assists against a line of 10.5 (+0.5).",
       "Expected minutes: about 20 (normal range 12\u201325), against 19.8 per game this season and 19.1 over his last 5.",
       "Recent form: over 10.5 in 3 of his last 5 and 5 of his last 8 games (average 12.8).",
-      "Matchup: Olympiacos allow 90.1 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Matchup: Olympiacos allow 89.0 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -6716,10 +7115,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 8,
+     "hit_l10": 5,
+     "n_l10": 9,
      "opp_rank": 46,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 24.3
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -6771,10 +7176,10 @@
      ],
      "reasons": [
       "The model expects 8.4 points + assists against a line of 8.5 (-0.1).",
-      "Expected minutes: about 21 (normal range 14\u201326), against 21.2 per game this season and 20.0 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 5 and 4 of his last 8 games (average 8.8).",
-      "Per-minute production is up lately: 14.3 per 30 minutes over the last 5 games, against 12.2 for the season.",
-      "Matchup: Olympiacos allow 90.1 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 21.6 per game this season and 20.2 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 5 of his last 9 games (average 8.4).",
+      "Per-minute production is up lately: 14.0 per 30 minutes over the last 5 games, against 11.6 for the season.",
+      "Matchup: Olympiacos allow 89.0 points + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -5% per bet at 1.82."
      ]
     },
@@ -6804,7 +7209,7 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 8,
-     "opp_rank": 42,
+     "opp_rank": 43,
      "logs": [
       {
        "date": "05 Dec",
@@ -6859,7 +7264,7 @@
       "The model expects 2.7 rebounds against a line of 2.5 (+0.2).",
       "Expected minutes: about 17 (normal range 9\u201323), against 18.2 per game this season and 20.9 over his last 5.",
       "Recent form: over 2.5 in 3 of his last 5 and 3 of his last 8 games (average 2.9).",
-      "Matchup: Olympiacos allow 30.2 rebounds per game to opponents, rank 42 of 48 (about average).",
+      "Matchup: Olympiacos allow 29.8 rebounds per game to opponents, rank 43 of 48 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.95."
      ]
     },
@@ -6887,10 +7292,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 7,
-     "opp_rank": 21,
+     "hit_l10": 5,
+     "n_l10": 8,
+     "opp_rank": 22,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 0.0,
+       "min": 29.9
+      },
       {
        "date": "05 Dec",
        "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
@@ -6936,9 +7347,9 @@
      ],
      "reasons": [
       "The model expects 1.1 threes against a line of 0.5 (+0.6).",
-      "Expected minutes: about 22 (normal range 14\u201327), against 22.6 per game this season and 23.2 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 4 of his last 7 games (average 1.0).",
-      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 21 of 48 (about average).",
+      "Expected minutes: about 22 (normal range 14\u201327), against 23.6 per game this season and 23.8 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 8 games (average 0.9).",
+      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 43%. Gap +2 points, expected return -4% per bet at 2.25."
      ]
     },
@@ -6967,9 +7378,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 6,
+     "n_l10": 7,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 17.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -7009,9 +7426,10 @@
      ],
      "reasons": [
       "The model expects 10.8 points + rebounds against a line of 9.5 (+1.3).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 6 games (average 10.5).",
-      "Matchup: PAOK allow 97.3 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 7 games (average 11.4).",
+      "Per-minute production is down lately: 12.8 per 30 minutes over the last 5 games, against 15.9 for the season.",
+      "Matchup: PAOK allow 99.6 points + rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +2 points, expected return -5% per bet at 1.95."
      ]
     },
@@ -7096,7 +7514,7 @@
       "The model expects 12.9 points + rebounds + assists against a line of 12.5 (+0.4).",
       "Expected minutes: about 20 (normal range 12\u201325), against 19.8 per game this season and 19.1 over his last 5.",
       "Recent form: over 12.5 in 3 of his last 5 and 5 of his last 8 games (average 14.9).",
-      "Matchup: Olympiacos allow 120.3 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Matchup: Olympiacos allow 118.8 points + rebounds + assists per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -7% per bet at 1.91."
      ]
     },
@@ -7122,12 +7540,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 6,
-     "opp_rank": 48,
+     "n_l10": 7,
+     "opp_rank": 47,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -7167,9 +7591,9 @@
      ],
      "reasons": [
       "The model expects 2.0 rebounds against a line of 1.5 (+0.5).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 3 of his last 6 games (average 2.2).",
-      "Matchup: PAOK allow 27.4 rebounds per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 3 of his last 7 games (average 2.0).",
+      "Matchup: PAOK allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 56%. Gap +0 points, expected return -7% per bet at 1.65."
      ]
     },
@@ -7199,7 +7623,7 @@
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 8,
-     "opp_rank": 21,
+     "opp_rank": 22,
      "logs": [
       {
        "date": "05 Dec",
@@ -7255,7 +7679,7 @@
       "Expected minutes: about 17 (normal range 9\u201323), against 18.2 per game this season and 20.9 over his last 5.",
       "Recent form: over 0.5 in 5 of his last 5 and 7 of his last 8 games (average 1.1).",
       "Per-minute production is up lately: 2.1 per 30 minutes over the last 5 games, against 1.8 for the season.",
-      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 21 of 48 (about average).",
+      "Matchup: Olympiacos allow 10.1 threes per game to opponents, rank 22 of 48 (about average).",
       "Market: Stoiximan's odds imply 63% for this side (margin removed); the model says 63%. Gap +0 points, expected return -8% per bet at 1.45."
      ]
     },
@@ -7283,10 +7707,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 6,
+     "hit_l10": 4,
+     "n_l10": 7,
      "opp_rank": 48,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 16.0,
+       "min": 35.0
+      },
       {
        "date": "06 Dec",
        "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
@@ -7326,9 +7756,10 @@
      ],
      "reasons": [
       "The model expects 8.8 points against a line of 8.5 (+0.3).",
-      "Expected minutes: about 22 (normal range 15\u201329), against 21.1 per game this season and 21.9 over his last 5.",
-      "Recent form: over 8.5 in 3 of his last 5 and 3 of his last 6 games (average 8.3).",
-      "Matchup: PAOK allow 69.9 points per game to opponents, rank 48 of 48 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 15\u201329), against 23.1 per game this season and 26.7 over his last 5.",
+      "Recent form: over 8.5 in 3 of his last 5 and 4 of his last 7 games (average 9.4).",
+      "Per-minute production is down lately: 10.1 per 30 minutes over the last 5 games, against 12.9 for the season.",
+      "Matchup: PAOK allow 70.5 points per game to opponents, rank 48 of 48 (one of the stingiest).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +0 points, expected return -7% per bet at 1.98."
      ]
     }
@@ -7371,12 +7802,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
-     "n_l10": 8,
+     "n_l10": 9,
      "opp_rank": 39,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "LBA:APU Old Wild West Udine",
+       "value": 19.0,
+       "min": 22.0
+      },
       {
        "date": "07 Dec",
        "opp": "LBA:Nutribullet Treviso Basket",
@@ -7428,9 +7865,9 @@
      ],
      "reasons": [
       "The model expects 11.6 points against a line of 11.5 (+0.1).",
-      "Expected minutes: about 20 (normal range 12\u201325), against 20.5 per game this season and 20.4 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 5 of his last 8 games (average 12.2).",
-      "Matchup: APU Old Wild West Udine allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 20.7 per game this season and 20.6 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 5 of his last 9 games (average 13.0).",
+      "Matchup: APU Old Wild West Udine allow 82.0 points per game to opponents, rank 39 of 48 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +5% per bet at 1.90."
      ]
     },
@@ -7456,12 +7893,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
-     "n_l10": 5,
+     "n_l10": 6,
      "opp_rank": 39,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "LBA:APU Old Wild West Udine",
+       "value": 18.0,
+       "min": 23.0
+      },
       {
        "date": "07 Dec",
        "opp": "LBA:Nutribullet Treviso Basket",
@@ -7495,9 +7938,9 @@
      ],
      "reasons": [
       "The model expects 9.2 points against a line of 9.5 (-0.3).",
-      "Expected minutes: about 18 (normal range 10\u201324), against 18.6 per game this season and 18.6 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 3 of his last 5 games (average 8.6).",
-      "Matchup: APU Old Wild West Udine allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 10\u201324), against 19.3 per game this season and 19.2 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 6 games (average 10.2).",
+      "Matchup: APU Old Wild West Udine allow 82.0 points per game to opponents, rank 39 of 48 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +1% per bet at 1.78."
      ]
     },
@@ -7529,6 +7972,12 @@
      "n_l10": 10,
      "opp_rank": 39,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "LBA:APU Old Wild West Udine",
+       "value": 3.0,
+       "min": 22.0
+      },
       {
        "date": "07 Dec",
        "opp": "LBA:Nutribullet Treviso Basket",
@@ -7582,19 +8031,13 @@
        "opp": "LBA:Maxima Roma",
        "value": 8.0,
        "min": 16.0
-      },
-      {
-       "date": "27 Sep",
-       "opp": "LBA:Openjobmetis Varese",
-       "value": 4.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 8.7 points against a line of 8.5 (+0.2).",
-      "Expected minutes: about 18 (normal range 12\u201324), against 19.2 per game this season and 18.0 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 6 of his last 10 games (average 8.3).",
-      "Matchup: APU Old Wild West Udine allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 12\u201324), against 19.5 per game this season and 19.8 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 6 of his last 10 games (average 8.2).",
+      "Matchup: APU Old Wild West Udine allow 82.0 points per game to opponents, rank 39 of 48 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +0% per bet at 1.82."
      ]
     },
@@ -7623,9 +8066,15 @@
      "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 2,
-     "n_l10": 5,
+     "n_l10": 6,
      "opp_rank": 39,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "LBA:APU Old Wild West Udine",
+       "value": 14.0,
+       "min": 17.0
+      },
       {
        "date": "07 Dec",
        "opp": "LBA:Nutribullet Treviso Basket",
@@ -7659,9 +8108,9 @@
      ],
      "reasons": [
       "The model expects 11.4 points against a line of 11.5 (-0.1).",
-      "Expected minutes: about 18 (normal range 12\u201323), against 20.0 per game this season and 20.0 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 2 of his last 5 games (average 13.4).",
-      "Matchup: APU Old Wild West Udine allow 81.2 points per game to opponents, rank 39 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 12\u201323), against 19.5 per game this season and 19.2 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 2 of his last 6 games (average 13.5).",
+      "Matchup: APU Old Wild West Udine allow 82.0 points per game to opponents, rank 39 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +3 points, expected return -4% per bet at 1.72."
      ]
     },
@@ -7691,8 +8140,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 35,
+     "opp_rank": 32,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "LBA:APU Old Wild West Udine",
+       "value": 4.0,
+       "min": 22.0
+      },
       {
        "date": "07 Dec",
        "opp": "LBA:Nutribullet Treviso Basket",
@@ -7746,19 +8201,13 @@
        "opp": "LBA:Maxima Roma",
        "value": 7.0,
        "min": 16.0
-      },
-      {
-       "date": "27 Sep",
-       "opp": "LBA:Openjobmetis Varese",
-       "value": 4.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 5.2 rebounds against a line of 5.5 (-0.3).",
-      "Expected minutes: about 18 (normal range 12\u201324), against 19.2 per game this season and 18.0 over his last 5.",
+      "Expected minutes: about 18 (normal range 12\u201324), against 19.5 per game this season and 19.8 over his last 5.",
       "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 10 games (average 6.2).",
-      "Matchup: APU Old Wild West Udine allow 31.9 rebounds per game to opponents, rank 35 of 48 (about average).",
+      "Matchup: APU Old Wild West Udine allow 32.2 rebounds per game to opponents, rank 32 of 48 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 59%. Gap +2 points, expected return -5% per bet at 1.60."
      ]
     },
@@ -7788,8 +8237,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 40,
+     "opp_rank": 38,
      "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "LBA:APU Old Wild West Udine",
+       "value": 7.0,
+       "min": 22.0
+      },
       {
        "date": "07 Dec",
        "opp": "LBA:Nutribullet Treviso Basket",
@@ -7843,19 +8298,13 @@
        "opp": "LBA:Maxima Roma",
        "value": 15.0,
        "min": 16.0
-      },
-      {
-       "date": "27 Sep",
-       "opp": "LBA:Openjobmetis Varese",
-       "value": 8.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 13.9 points + rebounds against a line of 13.5 (+0.4).",
-      "Expected minutes: about 18 (normal range 12\u201324), against 19.2 per game this season and 18.0 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 14.5).",
-      "Matchup: APU Old Wild West Udine allow 113.1 points + rebounds per game to opponents, rank 40 of 48 (about average).",
+      "Expected minutes: about 18 (normal range 12\u201324), against 19.5 per game this season and 19.8 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 14.4).",
+      "Matchup: APU Old Wild West Udine allow 114.2 points + rebounds per game to opponents, rank 38 of 48 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.88."
      ]
     }
