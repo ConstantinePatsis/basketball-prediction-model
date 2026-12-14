@@ -1,0 +1,70 @@
+season,round,gamecode,game,tipoff,player_id,book,tags,player,team,stat,line,over_odds,under_odds,model_P_over,book_P_over_novig,edge_over,edge_under,bookmaker_margin,flag,status,caution,expected_minutes,model_mean,note
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,pa,16.5,1.83,1.83,0.282,0.5,-0.218,0.218,0.093,UNDER,UNLISTED,,24.4,13.41,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,pr,7.5,1.85,1.83,0.447,0.497,-0.05,0.05,0.087,UNDER,UNLISTED,,18.9,7.28,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013667   ,Stoiximan,plain,"FERNANDO, BRUNO",IST,pr,16.5,1.82,1.85,0.241,0.504,-0.263,0.263,0.09,UNDER,UNLISTED,,17.0,12.82,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P009754   ,Stoiximan,plain,"LOYD, JORDAN",IST,pts,11.5,1.85,1.82,0.419,0.496,-0.077,0.077,0.09,UNDER,UNLISTED,,25.1,10.3,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,pr,22.5,1.82,1.85,0.241,0.504,-0.263,0.263,0.09,UNDER,UNLISTED,,28.4,17.96,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014213   ,Stoiximan,plain,"PAYNE, CAMERON",IST,pa,16.5,1.87,1.8,0.484,0.49,-0.007,0.007,0.09,,UNLISTED,,21.7,16.52,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,pa,23.5,1.87,1.8,0.282,0.49,-0.208,0.208,0.09,UNDER,UNLISTED,,28.4,19.72,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,pra,10.5,1.87,1.8,0.632,0.49,0.142,-0.142,0.09,OVER,UNLISTED,,19.7,13.46,
+,,,,,,,,"Allman Jr., Kyle",,pa,11.5,,,,,,,,,,,,,player not found
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,pa,9.5,1.87,1.8,0.369,0.49,-0.121,0.121,0.09,UNDER,UNLISTED,,18.9,8.5,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,pra,11.5,1.8,1.87,0.44,0.51,-0.069,0.069,0.09,UNDER,UNLISTED,,18.9,10.74,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P010390   ,Stoiximan,plain,"HAYES, KEVARRIUS",PAR,pr,14.5,1.87,1.8,0.241,0.49,-0.249,0.249,0.09,UNDER,UNLISTED,,17.8,11.56,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013667   ,Stoiximan,plain,"FERNANDO, BRUNO",IST,pts,9.5,1.8,1.88,0.312,0.511,-0.199,0.199,0.087,UNDER,UNLISTED,,17.0,7.86,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,pr,21.5,1.88,1.8,0.241,0.489,-0.248,0.248,0.087,UNDER,UNLISTED,,24.4,17.17,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,pra,23.5,1.78,1.88,0.258,0.514,-0.256,0.256,0.094,UNDER,UNLISTED,,24.4,19.26,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,pra,28.5,1.9,1.78,0.22,0.484,-0.263,0.263,0.088,UNDER,UNLISTED,,28.4,23.25,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,pts,17.5,1.78,1.9,0.295,0.516,-0.222,0.222,0.088,UNDER,UNLISTED,,28.4,14.42,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,ra,9.5,1.9,1.78,0.365,0.484,-0.119,0.119,0.088,UNDER,UNLISTED,,24.4,7.94,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P009754   ,Stoiximan,plain,"LOYD, JORDAN",IST,pa,13.5,1.9,1.78,0.381,0.484,-0.103,0.103,0.088,UNDER,UNLISTED,,25.1,12.32,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,ra,3.5,1.78,1.9,0.588,0.516,0.072,-0.072,0.088,OVER,UNLISTED,,19.7,4.54,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,pts,5.5,1.9,1.78,0.419,0.484,-0.065,0.065,0.088,UNDER,UNLISTED,,18.9,5.04,
+,,,,,,,,"Yusta, Santiago",,pr,11.5,,,,,,,,,,,,,player not found
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,reb,4.5,1.9,1.78,0.299,0.484,-0.185,0.185,0.088,UNDER,UNLISTED,,28.4,3.53,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P010390   ,Stoiximan,plain,"HAYES, KEVARRIUS",PAR,reb,4.5,1.78,1.9,0.375,0.516,-0.141,0.141,0.088,UNDER,UNLISTED,,17.8,3.97,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P009754   ,Stoiximan,plain,"LOYD, JORDAN",IST,ast,1.5,1.78,1.9,0.606,0.516,0.09,-0.09,0.088,OVER,UNLISTED,,25.1,2.02,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,pts,6.5,1.78,1.9,0.599,0.516,0.083,-0.083,0.088,OVER,UNLISTED,,19.7,8.92,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,pa,8.5,1.78,1.91,0.595,0.518,0.078,-0.078,0.085,OVER,UNLISTED,,19.7,10.71,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014213   ,Stoiximan,plain,"PAYNE, CAMERON",IST,pts,12.5,1.75,1.91,0.461,0.522,-0.061,0.061,0.095,UNDER,UNLISTED,,21.7,12.04,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,pa,16.5,1.93,1.75,0.45,0.476,-0.026,0.026,0.09,,UNLISTED,,23.8,15.93,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,pr,8.5,1.75,1.93,0.644,0.524,0.119,-0.119,0.09,OVER,UNLISTED,,19.7,11.67,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P009733   ,Stoiximan,after_cold_game,"JEKIRI, TONYE",PAR,pts,9.5,1.93,1.75,0.276,0.476,-0.199,0.199,0.09,UNDER,UNLISTED,,15.8,7.06,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,pra,19.5,1.75,1.93,0.44,0.524,-0.084,0.084,0.09,UNDER,UNLISTED,,23.8,18.14,
+,,,,,,,,"Yusta, Santiago",,pts,8.5,,,,,,,,,,,,,player not found
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,pts,13.5,1.75,1.93,0.312,0.524,-0.213,0.213,0.09,UNDER,UNLISTED,,24.4,11.32,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P009733   ,Stoiximan,after_cold_game,"JEKIRI, TONYE",PAR,pr,14.5,1.75,1.93,0.228,0.524,-0.297,0.297,0.09,UNDER,UNLISTED,,15.8,10.88,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P015400   ,Stoiximan,plain,"FRANKS, ROBERT",PAR,pts,5.5,1.75,1.93,0.525,0.524,0.0,-0.0,0.09,,UNLISTED,,20.9,6.58,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,pr,14.5,1.75,1.93,0.405,0.524,-0.12,0.12,0.09,UNDER,UNLISTED,,23.8,13.22,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,pts,11.5,1.95,1.72,0.461,0.469,-0.007,0.007,0.094,,UNLISTED,,23.8,11.02,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,ast,2.5,1.95,1.72,0.363,0.469,-0.105,0.105,0.094,UNDER,UNLISTED,,24.4,2.09,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013667   ,Stoiximan,plain,"FERNANDO, BRUNO",IST,reb,6.5,1.72,1.95,0.299,0.531,-0.232,0.232,0.094,UNDER,UNLISTED,,17.0,4.95,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,ast,4.5,1.95,1.72,0.507,0.469,0.038,-0.038,0.094,,UNLISTED,,23.8,4.91,
+,,,,,,,,"Allman Jr., Kyle",,pts,8.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Allman Jr., Kyle",,ast,3.5,,,,,,,,,,,,,player not found
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014213   ,Stoiximan,plain,"PAYNE, CAMERON",IST,ast,4.5,1.72,1.95,0.429,0.531,-0.102,0.102,0.094,UNDER,UNLISTED,,21.7,4.48,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,ra,6.5,1.72,1.98,0.507,0.535,-0.028,0.028,0.086,,UNLISTED,,23.8,7.12,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P010390   ,Stoiximan,plain,"HAYES, KEVARRIUS",PAR,pts,10.5,1.98,1.72,0.203,0.465,-0.261,0.261,0.086,UNDER,UNLISTED,,17.8,7.59,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014102   ,Stoiximan,plain,"JONES, KAI",IST,pts,4.5,2.0,1.7,0.3,0.459,-0.159,0.159,0.088,UNDER,UNLISTED,,14.4,3.4,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,ast,5.5,2.0,1.7,0.429,0.459,-0.03,0.03,0.088,,UNLISTED,,28.4,5.3,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,reb,7.5,1.7,2.0,0.299,0.541,-0.241,0.241,0.088,UNDER,UNLISTED,,24.4,5.85,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P009733   ,Stoiximan,after_cold_game,"JEKIRI, TONYE",PAR,reb,4.5,2.02,1.67,0.375,0.453,-0.077,0.077,0.094,UNDER,UNLISTED,,15.8,3.82,
+,,,,,,,,"Yusta, Santiago",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,fg3m,1.5,2.05,1.67,0.342,0.449,-0.107,0.107,0.087,UNDER,UNLISTED,,28.4,1.11,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P013369   ,Stoiximan,plain,"JONES, CARLIK",PAR,ra,10.5,1.67,2.05,0.365,0.551,-0.186,0.186,0.087,UNDER,UNLISTED,,28.4,8.83,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,ra,6.5,2.07,1.65,0.403,0.444,-0.04,0.04,0.089,,UNLISTED,,18.9,5.7,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,ast,3.5,2.07,1.65,0.429,0.444,-0.014,0.014,0.089,,UNLISTED,,18.9,3.46,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,fg3m,1.5,2.07,1.65,0.467,0.444,0.024,-0.024,0.089,,UNLISTED,,19.7,1.61,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,ast,1.5,1.65,2.07,0.507,0.556,-0.05,0.05,0.089,,UNLISTED,,19.7,1.79,
+,,,,,,,,"Yusta, Santiago",,reb,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P005844   ,Stoiximan,plain,"PAPAGIANNIS, GEORGIOS",IST,reb,2.5,2.15,1.6,0.375,0.427,-0.051,0.051,0.09,UNDER,UNLISTED,,11.5,2.21,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P009754   ,Stoiximan,plain,"LOYD, JORDAN",IST,fg3m,1.5,1.6,2.15,0.375,0.573,-0.199,0.199,0.09,UNDER,UNLISTED,,25.1,1.38,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,fg3m,1.5,2.25,1.55,0.402,0.408,-0.006,0.006,0.09,,UNLISTED,,23.8,1.4,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014213   ,Stoiximan,plain,"PAYNE, CAMERON",IST,fg3m,1.5,1.55,2.25,0.568,0.592,-0.024,0.024,0.09,,UNLISTED,,21.7,1.94,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P008099   ,Stoiximan,plain,"STRAZEL, MATTHEW",IST,reb,1.5,1.53,2.3,0.642,0.601,0.041,-0.041,0.088,,UNLISTED,,23.8,2.2,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P004761   ,Stoiximan,plain,"MARINKOVIC, VANJA",PAR,fg3m,0.5,1.52,2.3,0.74,0.602,0.137,-0.137,0.093,OVER,UNLISTED,,19.4,1.32,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P014742   ,Stoiximan,plain,"THOMPSON, ETHAN",PAR,reb,1.5,1.52,2.32,0.726,0.604,0.122,-0.122,0.089,OVER,UNLISTED,,19.7,2.75,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,reb,2.5,1.52,2.32,0.375,0.604,-0.229,0.229,0.089,UNDER,UNLISTED,,18.9,2.24,
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P006739   ,Stoiximan,plain,"PAJOLA, ALESSANDRO",PAR,fg3m,1.5,2.45,1.47,0.246,0.375,-0.129,0.129,0.088,UNDER,UNLISTED,,18.9,0.88,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Allman Jr., Kyle",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,169.0,IST vs PAR,"Dec 15, 2026 18:15",P003112   ,Stoiximan,plain,"SARIC, DARIO",IST,fg3m,0.5,1.45,2.5,0.568,0.633,-0.065,0.065,0.09,UNDER,UNLISTED,,24.4,0.87,
