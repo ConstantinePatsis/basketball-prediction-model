@@ -1,4 +1,603 @@
 {
- "date": null,
- "games": []
+ "date": "20261215",
+ "games": [
+  {
+   "id": "orst-asu",
+   "game": "ORST vs ASU",
+   "home": "ORST",
+   "away": "ASU",
+   "home_name": "Oregon State Beavers",
+   "away_name": "Arizona State Sun Devils",
+   "tipoff": "2026-12-15T05:00:00+02:00",
+   "injuries": {
+    "ORST": [],
+    "ASU": []
+   },
+   "lines": [
+    {
+     "player": "Ben Defty",
+     "team": "ASU",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 2.42,
+     "over_odds": 1.5,
+     "under_odds": 2.42,
+     "model_p": 0.44889999999999997,
+     "book_p": 0.38270000000000004,
+     "edge": 0.06619999999999993,
+     "ev": 0.0863379999999998,
+     "tier": "Lean",
+     "model_mean": 7.7,
+     "expected_minutes": 21.7,
+     "min_low": 13.3,
+     "min_high": 29.2,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 453,
+     "logs": [
+      {
+       "date": "09 Dec",
+       "opp": "MER",
+       "value": 8.0,
+       "min": 17.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "OU",
+       "value": 6.0,
+       "min": 26.0
+      },
+      {
+       "date": "01 Dec",
+       "opp": "MONT",
+       "value": 10.0,
+       "min": 28.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "SC",
+       "value": 4.0,
+       "min": 11.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "LSU",
+       "value": 0.0,
+       "min": 19.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "OAK",
+       "value": 10.0,
+       "min": 17.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ULM",
+       "value": 7.0,
+       "min": 23.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "HOF",
+       "value": 8.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "UNCO",
+       "value": 6.0,
+       "min": 13.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "ETSU",
+       "value": 0.0,
+       "min": 13.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.7 points against a line of 5.5 (+2.2).",
+      "Expected minutes: about 22 (normal range 13\u201329), against 19.3 per game this season and 20.2 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 10 games (average 5.9).",
+      "Matchup: Oregon State Beavers allow 73.6 points per game to opponents, rank 453 of 676 (about average).",
+      "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 45%. Gap +7 points, expected return +9% per bet at 2.42."
+     ]
+    },
+    {
+     "player": "Dillan Shaw",
+     "team": "ASU",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 16.5,
+     "side": "UNDER",
+     "odds": 1.91,
+     "over_odds": 1.75,
+     "under_odds": 1.91,
+     "model_p": 0.5409999999999999,
+     "book_p": 0.47809999999999997,
+     "edge": 0.06289999999999996,
+     "ev": 0.03330999999999973,
+     "tier": "Lean",
+     "model_mean": 14.82,
+     "expected_minutes": 36.6,
+     "min_low": 29.1,
+     "min_high": 39.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 481,
+     "logs": [
+      {
+       "date": "09 Dec",
+       "opp": "MER",
+       "value": 23.0,
+       "min": 31.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "OU",
+       "value": 10.0,
+       "min": 38.0
+      },
+      {
+       "date": "01 Dec",
+       "opp": "MONT",
+       "value": 12.0,
+       "min": 35.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "SC",
+       "value": 21.0,
+       "min": 38.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "LSU",
+       "value": 20.0,
+       "min": 50.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "OAK",
+       "value": 14.0,
+       "min": 36.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ULM",
+       "value": 14.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "HOF",
+       "value": 8.0,
+       "min": 34.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "UNCO",
+       "value": 10.0,
+       "min": 37.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "ETSU",
+       "value": 15.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.8 points + assists against a line of 16.5 (-1.7).",
+      "Expected minutes: about 37 (normal range 29\u201340), against 35.9 per game this season and 38.4 over his last 5.",
+      "Recent form: under 16.5 in 2 of his last 5 and 7 of his last 10 games (average 14.7).",
+      "Matchup: Oregon State Beavers allow 85.8 points + assists per game to opponents, rank 481 of 676 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.91."
+     ]
+    },
+    {
+     "player": "Paulius Murauskas",
+     "team": "ASU",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 24.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.87,
+     "under_odds": 1.83,
+     "model_p": 0.5577,
+     "book_p": 0.5054000000000001,
+     "edge": 0.0522999999999999,
+     "ev": 0.020591000000000026,
+     "tier": "Lean",
+     "model_mean": 22.78,
+     "expected_minutes": 38.3,
+     "min_low": 31.3,
+     "min_high": 40.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 453,
+     "logs": [
+      {
+       "date": "09 Dec",
+       "opp": "MER",
+       "value": 27.0,
+       "min": 34.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "OU",
+       "value": 24.0,
+       "min": 40.0
+      },
+      {
+       "date": "01 Dec",
+       "opp": "MONT",
+       "value": 27.0,
+       "min": 37.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "SC",
+       "value": 29.0,
+       "min": 40.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "LSU",
+       "value": 27.0,
+       "min": 47.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "OAK",
+       "value": 23.0,
+       "min": 40.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ULM",
+       "value": 31.0,
+       "min": 30.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "HOF",
+       "value": 22.0,
+       "min": 37.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "UNCO",
+       "value": 33.0,
+       "min": 33.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "ETSU",
+       "value": 21.0,
+       "min": 40.0
+      }
+     ],
+     "reasons": [
+      "The model expects 22.8 points against a line of 24.5 (-1.7).",
+      "Expected minutes: about 38 (normal range 31\u201340), against 37.8 per game this season and 39.6 over his last 5.",
+      "Recent form: under 24.5 in 1 of his last 5 and 4 of his last 10 games (average 26.4).",
+      "Matchup: Oregon State Beavers allow 73.6 points per game to opponents, rank 453 of 676 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +2% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Joel Foxwell",
+     "team": "ASU",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 2.15,
+     "over_odds": 1.62,
+     "under_odds": 2.15,
+     "model_p": 0.48140000000000005,
+     "book_p": 0.42969999999999997,
+     "edge": 0.05170000000000008,
+     "ev": 0.035009999999999986,
+     "tier": "Lean",
+     "model_mean": 6.06,
+     "expected_minutes": 37.4,
+     "min_low": 29.8,
+     "min_high": 39.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 10,
+     "opp_rank": 552,
+     "logs": [
+      {
+       "date": "09 Dec",
+       "opp": "MER",
+       "value": 7.0,
+       "min": 34.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "OU",
+       "value": 5.0,
+       "min": 40.0
+      },
+      {
+       "date": "01 Dec",
+       "opp": "MONT",
+       "value": 6.0,
+       "min": 30.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "SC",
+       "value": 8.0,
+       "min": 38.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "LSU",
+       "value": 7.0,
+       "min": 46.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "OAK",
+       "value": 6.0,
+       "min": 40.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ULM",
+       "value": 9.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "HOF",
+       "value": 6.0,
+       "min": 31.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "UNCO",
+       "value": 8.0,
+       "min": 32.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "ETSU",
+       "value": 5.0,
+       "min": 40.0
+      }
+     ],
+     "reasons": [
+      "The model expects 6.1 assists against a line of 5.5 (+0.6).",
+      "Expected minutes: about 37 (normal range 30\u201340), against 36.0 per game this season and 37.6 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 2 of his last 10 games (average 6.7).",
+      "Matchup: Oregon State Beavers allow 12.2 assists per game to opponents, rank 552 of 676 (about average).",
+      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 48%. Gap +5 points, expected return +4% per bet at 2.15."
+     ]
+    },
+    {
+     "player": "Dillan Shaw",
+     "team": "ASU",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.2,
+     "over_odds": 2.2,
+     "under_odds": 1.6,
+     "model_p": 0.4656,
+     "book_p": 0.4211,
+     "edge": 0.04450000000000004,
+     "ev": 0.02432000000000012,
+     "tier": "",
+     "model_mean": 1.93,
+     "expected_minutes": 36.6,
+     "min_low": 29.1,
+     "min_high": 39.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 552,
+     "logs": [
+      {
+       "date": "09 Dec",
+       "opp": "MER",
+       "value": 4.0,
+       "min": 31.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "OU",
+       "value": 0.0,
+       "min": 38.0
+      },
+      {
+       "date": "01 Dec",
+       "opp": "MONT",
+       "value": 3.0,
+       "min": 35.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "SC",
+       "value": 2.0,
+       "min": 38.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "LSU",
+       "value": 1.0,
+       "min": 50.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "OAK",
+       "value": 2.0,
+       "min": 36.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ULM",
+       "value": 2.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "HOF",
+       "value": 3.0,
+       "min": 34.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "UNCO",
+       "value": 2.0,
+       "min": 37.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "ETSU",
+       "value": 2.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.9 assists against a line of 1.5 (+0.4).",
+      "Expected minutes: about 37 (normal range 29\u201340), against 35.9 per game this season and 38.4 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 8 of his last 10 games (average 2.1).",
+      "Matchup: Oregon State Beavers allow 12.2 assists per game to opponents, rank 552 of 676 (about average).",
+      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 47%. Gap +4 points, expected return +2% per bet at 2.20."
+     ]
+    },
+    {
+     "player": "Dillan Shaw",
+     "team": "ASU",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 14.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.95,
+     "under_odds": 1.75,
+     "model_p": 0.5687,
+     "book_p": 0.527,
+     "edge": 0.04169999999999996,
+     "ev": -0.004774999999999974,
+     "tier": "",
+     "model_mean": 12.89,
+     "expected_minutes": 36.6,
+     "min_low": 29.1,
+     "min_high": 39.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 453,
+     "logs": [
+      {
+       "date": "09 Dec",
+       "opp": "MER",
+       "value": 19.0,
+       "min": 31.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "OU",
+       "value": 10.0,
+       "min": 38.0
+      },
+      {
+       "date": "01 Dec",
+       "opp": "MONT",
+       "value": 9.0,
+       "min": 35.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "SC",
+       "value": 19.0,
+       "min": 38.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "LSU",
+       "value": 19.0,
+       "min": 50.0
+      },
+      {
+       "date": "19 Nov",
+       "opp": "OAK",
+       "value": 12.0,
+       "min": 36.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "ULM",
+       "value": 12.0,
+       "min": 29.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "HOF",
+       "value": 5.0,
+       "min": 34.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "UNCO",
+       "value": 8.0,
+       "min": 37.0
+      },
+      {
+       "date": "03 Nov",
+       "opp": "ETSU",
+       "value": 13.0,
+       "min": 31.0
+      }
+     ],
+     "reasons": [
+      "The model expects 12.9 points against a line of 14.5 (-1.6).",
+      "Expected minutes: about 37 (normal range 29\u201340), against 35.9 per game this season and 38.4 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 7 of his last 10 games (average 12.6).",
+      "Matchup: Oregon State Beavers allow 73.6 points per game to opponents, rank 453 of 676 (about average).",
+      "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 57%. Gap +4 points, expected return -0% per bet at 1.75."
+     ]
+    }
+   ],
+   "n_teams": 676
+  }
+ ]
 }
