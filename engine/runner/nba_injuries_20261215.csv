@@ -16,9 +16,9 @@ event_id,team,athlete_id,player,status,detail
 401910106,ORL,5214637,Noah Penda,OUT,Out
 401910106,ORL,4065654,Jonathan Isaac,OUT,Out
 401910106,ORL,4432573,Paolo Banchero,OUT,Out
+401910106,PHI,3917376,Jaylen Brown,OUT,Out
 401910106,PHI,3059318,Joel Embiid,GTD,Day-To-Day
 401910106,PHI,4870562,Dominick Barlow,GTD,Day-To-Day
-401910106,PHI,3917376,Jaylen Brown,OUT,Out
 401910106,PHI,3912848,Dean Wade,OUT,Out
 401910106,PHI,4871141,Ariel Hukporti,OUT,Out
 401910107,BOS,4351852,Mitchell Robinson,OUT,Out
@@ -28,16 +28,15 @@ event_id,team,athlete_id,player,status,detail
 401910107,WSH,4997537,Tristan Vukcevic,OUT,Out
 401910107,WSH,4432907,Justin Champagnie,OUT,Out
 401910107,WSH,4606840,Jamir Watkins,OUT,Out
-401910108,CHI,5044385,Leonard Miller,GTD,Day-To-Day
+401910108,CHI,5044385,Leonard Miller,OUT,Out
 401910108,CHI,5095151,Caleb Wilson,OUT,Out
-401910109,DAL,6442,Kyrie Irving,GTD,Day-To-Day
 401910109,DAL,4701208,Moussa Cisse,GTD,Day-To-Day
+401910109,DAL,6442,Kyrie Irving,GTD,Day-To-Day
 401910109,DAL,5279129,Sergio de Larrea,OUT,Out
 401910109,DAL,5105806,Jett Howard,GTD,Day-To-Day
 401910109,DAL,4683688,Dereck Lively II,OUT,Out
 401910109,MIL,3134907,Kyle Kuzma,OUT,Out
 401910109,MIL,4432848,Jaime Jaquez Jr.,OUT,Out
-401910109,MIL,4277843,Gary Trent Jr.,GTD,Day-To-Day
 401910109,MIL,3133628,Myles Turner,OUT,Out
 401910110,MEM,5231919,Karim Lopez,OUT,Out
 401910110,MEM,4065733,Ty Jerome,OUT,Out
@@ -70,6 +69,7 @@ event_id,team,athlete_id,player,status,detail
 401910113,MIN,4432816,LaMelo Ball,OUT,Out
 401910113,MIN,5279133,Joan Beringer,GTD,Day-To-Day
 401910113,MIN,3934673,Donte DiVincenzo,OUT,Out
+401910114,LAL,4683774,Bronny James,OUT,Out
 401910114,LAL,3945274,Luka Doncic,OUT,Out
 401910114,NO,4683634,Bennedict Mathurin,OUT,Out
 401910114,NO,4997538,Karlo Matkovic,OUT,Out
