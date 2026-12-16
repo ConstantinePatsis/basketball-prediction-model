@@ -20,7 +20,7 @@ event_id,team,athlete_id,player,status,detail
 401910120,IND,4396993,Tyrese Haliburton,GTD,Day-To-Day
 401910120,IND,4592829,Quenton Jackson,OUT,Out
 401910120,IND,4433076,Ben Sheppard,OUT,Out
-401910120,GS,3975,Stephen Curry,GTD,Day-To-Day
+401910120,GS,3975,Stephen Curry,OUT,Out
 401910120,GS,6589,Draymond Green,GTD,Day-To-Day
 401910120,GS,4432171,Moses Moody,OUT,Out
 401910120,GS,6430,Jimmy Butler III,OUT,Out
@@ -33,11 +33,11 @@ event_id,team,athlete_id,player,status,detail
 401910121,CLE,5106268,Nae'Qwan Tomlin,OUT,Out
 401910122,BKN,3150844,Moritz Wagner,OUT,Out
 401910122,BKN,5279130,Nolan Traore,OUT,Out
+401910122,DAL,5106040,Tobi Lawal,OUT,Out
 401910122,DAL,5105806,Jett Howard,OUT,Out
 401910122,DAL,5279129,Sergio de Larrea,OUT,Out
 401910122,DAL,4278078,P.J. Washington,OUT,Out
 401910122,DAL,4683688,Dereck Lively II,OUT,Out
-401910122,DAL,5148538,Tarik Biberovic,OUT,Out
 401910123,TOR,4431893,Jamison Battle,GTD,Day-To-Day
 401910123,TOR,5093267,Collin Murray-Boyles,GTD,Day-To-Day
 401910123,TOR,6450,Kawhi Leonard,OUT,Out
@@ -50,11 +50,11 @@ event_id,team,athlete_id,player,status,detail
 401910124,CHI,5095151,Caleb Wilson,OUT,Out
 401910124,UTAH,5041955,Darryn Peterson,OUT,Out
 401910124,UTAH,4432811,Josh Green,OUT,Out
+401910125,MEM,4593016,Quinten Post,GTD,Day-To-Day
 401910125,MEM,5231919,Karim Lopez,OUT,Out
 401910125,MEM,4596528,Lawson Lovering,GTD,Day-To-Day
 401910125,MEM,4065733,Ty Jerome,OUT,Out
 401910125,MEM,5041935,Cameron Boozer,OUT,Out
-401910125,MEM,5105550,GG Jackson,OUT,Out
 401910126,NO,5170947,AJ Johnson,GTD,Day-To-Day
 401910126,NO,4997538,Karlo Matkovic,OUT,Out
 401910126,NO,4683634,Bennedict Mathurin,OUT,Out
@@ -73,10 +73,10 @@ event_id,team,athlete_id,player,status,detail
 401910128,MIL,5214640,Kasparas Jakucionis,OUT,Out
 401910128,MIL,4432848,Jaime Jaquez Jr.,OUT,Out
 401910128,MIL,3133628,Myles Turner,OUT,Out
+401910129,MIN,4432847,Terrence Shannon Jr.,OUT,Out
+401910129,MIN,4592492,Bones Hyland,GTD,Day-To-Day
 401910129,MIN,5279133,Joan Beringer,OUT,Out
-401910129,MIN,4432847,Terrence Shannon Jr.,GTD,Day-To-Day
 401910129,MIN,4432247,Jaylen Clark,OUT,Out
 401910129,MIN,3934673,Donte DiVincenzo,OUT,Out
-401910129,MIN,4594268,Anthony Edwards,OUT,Out
 401910129,LAL,4683774,Bronny James,OUT,Out
 401910129,LAL,3945274,Luka Doncic,GTD,Day-To-Day
