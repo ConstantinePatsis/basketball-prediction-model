@@ -1,468 +1,403 @@
-player,stat,line,note,season,round,gamecode,game,tipoff,player_id,book,tags,team,over_odds,under_odds,model_P_over,book_P_over_novig,edge_over,edge_under,bookmaker_margin,flag,status,caution,expected_minutes,model_mean
-"Waters, Tremont",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Washington Jr., Tyty",pts,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Osetkowski, Dylan",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bacon, Dwayne",pa,17.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Clyburn, William",pts,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Oturu, Daniel",pa,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HAYES-DAVIS, NIGEL",pa,12.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,1.83,1.83,0.595,0.5,0.095,-0.095,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,15.45
-"Edwards, Carsen",pts,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sleva, Dustin",pr,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Rivero, Jasiel",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PERRIN, ZACHARIE",pa,16.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,BAS,1.83,1.83,0.125,0.5,-0.375,0.375,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,11.53
-"JONES, CHRIS",pra,17.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,1.83,1.85,0.38,0.503,-0.122,0.122,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,15.3
-"HAYES-DAVIS, NIGEL",pr,14.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,1.85,1.83,0.6,0.497,0.103,-0.103,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,17.72
-"Gach, Both",pa,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"SISSOKO, MADY",pts,8.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P015550   ,Stoiximan,injury,BES,1.85,1.83,0.181,0.497,-0.317,0.317,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,13.2,5.26
-"COLE, RJ",fg3m,0.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.85,1.83,0.568,0.497,0.071,-0.071,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,0.86
-"Oturu, Daniel",reb,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Wainright, Ishmail",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Madar, Yam",pts,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Taylor, Kameron",ra,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"WRIGHT, MOSES",pts,17.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P012878   ,Stoiximan,injury,MIL,1.85,1.83,0.312,0.497,-0.185,0.185,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.7,15.29
-"Juzang, Johnny",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MONEKE, CHIMA",pra,19.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,1.82,1.85,0.297,0.504,-0.207,0.207,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,15.95
-"Oturu, Daniel",pts,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Juzang, Johnny",pr,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Musa, Dzanan",pra,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Okobo, Elie",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"JONES, CHRIS",ra,7.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,1.82,1.85,0.365,0.504,-0.139,0.139,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,6.38
-"NUNN, KENDRICK",pts,16.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,1.85,1.82,0.419,0.496,-0.077,0.077,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,15.47
-"BURNELL, JASON",pts,5.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014782   ,Stoiximan,injury,MIL,1.85,1.82,0.599,0.496,0.103,-0.103,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.9,7.97
-"Feliz, Andres",ra,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Feliz, Andres",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brown, Sterling",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Blakeney, Antonio",fg3m,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Wainright, Ishmail",pr,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LESSORT, MATHIAS",pa,9.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,PAN,1.82,1.85,0.555,0.504,0.051,-0.051,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,10.82
-"BRIZUELA, DARIO",ast,2.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,BAR,1.82,1.85,0.402,0.504,-0.102,0.102,0.09,UNDER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,2.43
-"Bryant, Elijah",ast,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Kamar",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PERRIN, ZACHARIE",pr,21.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,BAS,1.85,1.82,0.125,0.496,-0.371,0.371,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,15.56
-"DEJULIUS, DAVID",pa,11.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.85,1.82,0.381,0.496,-0.115,0.115,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,10.52
-"Luwawu-Cabarrot, Timothe",pr,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Feliz, Andres",pr,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Taylor, Kameron",pr,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Feliz, Andres",pra,17.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HALL, DEVON",pa,13.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,1.82,1.85,0.45,0.504,-0.054,0.054,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,12.67
-"PARRA, JOEL",pr,13.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,1.82,1.85,0.447,0.504,-0.057,0.057,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,12.92
-"BRIZUELA, DARIO",pa,12.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,BAR,1.82,1.85,0.484,0.504,-0.02,0.02,0.09,,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,12.86
-"HALL, DEVON",ast,4.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,1.82,1.85,0.284,0.504,-0.22,0.22,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,3.48
-"WRIGHT, MOSES",reb,7.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P012878   ,Stoiximan,injury,MIL,1.85,1.82,0.375,0.496,-0.121,0.121,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.7,6.7
-"COLE, RJ",ra,5.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.85,1.82,0.428,0.496,-0.068,0.068,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,5.32
-"DAVIDOVAC, DEJAN",pts,4.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007960   ,Stoiximan,injury,RED,1.85,1.82,0.01,0.496,-0.486,0.486,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,9.5,2.06
-"Edwards, Carsen",pa,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"FRANCISCO, SYLVAIN",pts,12.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,1.85,1.82,0.525,0.496,0.029,-0.029,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,14.23
-"YABUSELE, GUERSCHON",pr,12.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.85,1.82,0.573,0.496,0.077,-0.077,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,15.16
-"Bolomboy, Joel",pr,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Kamar",pa,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Clyburn, William",pr,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Larkin, Shane",pa,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Dossou-Yovo, Mathis",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bacon, Dwayne",pts,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BOLMARO, LEANDRO",pra,18.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,1.87,1.8,0.44,0.49,-0.05,0.05,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,17.49
-"COLE, RJ",pr,8.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.87,1.8,0.573,0.49,0.083,-0.083,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,10.65
-"Rivero, Jasiel",pr,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brooks, Armoni",pa,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PARRA, JOEL",pts,9.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,1.8,1.87,0.419,0.51,-0.091,0.091,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,8.9
-"THOMPSON, DARIUS",pts,7.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011078   ,Stoiximan,injury,MIL,1.87,1.8,0.525,0.49,0.034,-0.034,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.8,8.86
-"OMORUYI, EUGENE",pr,11.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014207   ,Stoiximan,"injury,after_cold_game",BES,1.8,1.87,0.548,0.51,0.039,-0.039,0.09,,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,19.7,12.73
-"Mirotic, Nikola",pr,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NKAMHOUA, OLIVIER",pts,6.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,BAR,1.87,1.8,0.419,0.49,-0.071,0.071,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,6.09
-"YABUSELE, GUERSCHON",ra,5.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.8,1.87,0.462,0.51,-0.047,0.047,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,5.52
-"Abalde, Alberto",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"CARTER, TYSON",ast,3.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,1.8,1.87,0.363,0.51,-0.146,0.146,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,2.91
-"Blossomgame, Jaron",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Osetkowski, Dylan",pr,8.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"CARTER, TYSON",pr,13.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,1.8,1.87,0.405,0.51,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,12.46
-"Tubelis, Azuolas",pr,20.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LESSORT, MATHIAS",pts,8.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,PAN,1.8,1.87,0.525,0.51,0.015,-0.015,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,9.74
-"Gach, Both",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"FRANCISCO, SYLVAIN",pr,14.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,1.87,1.8,0.573,0.49,0.083,-0.083,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,16.46
-"Washington Jr., Tyty",pra,18.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"KOLOKO, CHRISTIAN",pts,7.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P015396   ,Stoiximan,injury,RED,1.87,1.8,0.419,0.49,-0.071,0.071,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,7.04
-"Brissett, Oshae",reb,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MORGAN, CONOR",pts,5.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P009680   ,Stoiximan,injury,BES,1.8,1.87,0.525,0.51,0.015,-0.015,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,6.41
-"Campazzo, Facundo",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Washington Jr., Tyty",ra,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bacon, Dwayne",pr,18.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Shengelia, Tornike",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Kabengele, Mfiondu",pr,21.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MONEKE, CHIMA",pts,12.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,1.87,1.8,0.286,0.49,-0.204,0.204,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,9.65
-"LESSORT, MATHIAS",ra,6.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,PAN,1.8,1.87,0.403,0.51,-0.106,0.106,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,5.93
-"MONEKE, CHIMA",ra,6.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,1.8,1.87,0.428,0.51,-0.081,0.081,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,6.3
-"Horton-Tucker, Talen",pr,17.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Wade",ast,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NUNN, KENDRICK",pr,18.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,1.8,1.88,0.447,0.511,-0.064,0.064,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,18.02
-"Baldwin, Kamar",pr,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"ROBINSON, JUSTIN",pa,19.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,BAR,1.88,1.8,0.45,0.489,-0.039,0.039,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,18.73
-"PERRIN, ZACHARIE",ra,9.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,BAS,1.88,1.8,0.305,0.489,-0.184,0.184,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,7.66
-"Evans, Keenan",ast,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DUARTE, CHRIS",pts,12.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,1.8,1.88,0.203,0.511,-0.307,0.307,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,9.11
-"Oturu, Daniel",ra,7.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Wainright, Ishmail",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"KOLOKO, CHRISTIAN",reb,4.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P015396   ,Stoiximan,injury,RED,1.88,1.8,0.398,0.489,-0.091,0.091,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,4.21
-"DUARTE, CHRIS",pr,15.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,1.88,1.8,0.241,0.489,-0.248,0.248,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,11.74
-"DUARTE, CHRIS",pa,14.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,1.8,1.88,0.214,0.511,-0.297,0.297,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,10.8
-"YABUSELE, GUERSCHON",pa,9.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.88,1.8,0.595,0.489,0.106,-0.106,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,12.02
-"Tubelis, Azuolas",pts,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sleva, Dustin",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"JONES, CHRIS",pa,15.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,1.88,1.8,0.34,0.489,-0.149,0.149,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,13.24
-"Valanciunas, Jonas",pr,20.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LESSORT, MATHIAS",pr,13.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,PAN,1.8,1.88,0.538,0.511,0.028,-0.028,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,14.6
-"WRIGHT, MOSES",pr,25.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P012878   ,Stoiximan,injury,MIL,1.78,1.88,0.32,0.514,-0.193,0.193,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.7,21.99
-"Baldwin, Wade",pa,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BONGA, ISAAC",pr,10.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game",PAN,1.78,1.88,0.573,0.514,0.059,-0.059,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,12.07
-"CARTER, TYSON",pra,17.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,1.88,1.78,0.38,0.486,-0.106,0.106,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,15.38
-"KOLOKO, CHRISTIAN",pr,12.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P015396   ,Stoiximan,injury,RED,1.78,1.88,0.405,0.514,-0.109,0.109,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,11.25
-"MONEKE, CHIMA",pa,14.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,1.78,1.88,0.282,0.514,-0.231,0.231,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,11.31
-"Feliz, Andres",pts,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Musa, Dzanan",pts,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Musa, Dzanan",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Walkup, Thomas",pa,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NUNN, KENDRICK",pra,21.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,1.78,1.88,0.466,0.514,-0.048,0.048,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,20.97
-"Bryant, Elijah",pa,19.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Stewart, D.J.",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DUARTE, CHRIS",pra,17.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,1.88,1.78,0.22,0.486,-0.266,0.266,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,13.43
-"MARTIN, TYRESE",pts,8.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,BAR,1.88,1.78,0.574,0.486,0.087,-0.087,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,10.22
-"DEJULIUS, DAVID",pr,9.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.88,1.78,0.447,0.486,-0.039,0.039,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,9.22
-"Taylor, Kameron",pra,18.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Feliz, Andres",pa,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Maledon, Theo",pa,21.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Maledon, Theo",pts,17.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brooks, Armoni",fg3m,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PERRIN, ZACHARIE",pra,23.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,BAS,1.78,1.9,0.202,0.516,-0.314,0.314,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,17.37
-"Fodzo Dada, Marc-Owen",pts,7.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Fodzo Dada, Marc-Owen",pa,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MARTIN, TYRESE",pr,13.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,BAR,1.78,1.9,0.573,0.516,0.057,-0.057,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,14.99
-"Horton-Tucker, Talen",pts,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"SIMMONS, KOBI",ast,4.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014152   ,Stoiximan,injury,BAS,1.9,1.78,0.363,0.484,-0.12,0.12,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.5,3.94
-"Washington Jr., Tyty",pr,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Valanciunas, Jonas",pts,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Abalde, Alberto",pa,8.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"SEDEKERSKIS, TADAS",pts,6.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007230   ,Stoiximan,"injury,after_cold_game",BAS,1.9,1.78,0.461,0.484,-0.022,0.022,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.4,6.35
-"SEDEKERSKIS, TADAS",reb,3.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007230   ,Stoiximan,"injury,after_cold_game",BAS,1.78,1.9,0.568,0.516,0.051,-0.051,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.4,4.14
-"CARTER, TYSON",pts,12.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,1.78,1.9,0.312,0.516,-0.204,0.204,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,10.65
-"NWORA, JORDAN",pa,16.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,1.78,1.9,0.45,0.516,-0.066,0.066,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,15.8
-"Oturu, Daniel",pra,21.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HAYES-DAVIS, NIGEL",reb,3.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,1.9,1.78,0.642,0.484,0.158,-0.158,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,4.32
-"NUNN, KENDRICK",pa,18.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,1.9,1.78,0.484,0.484,0.0,-0.0,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,18.42
-"Grigonis, Marius",pr,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bryant, Elijah",ra,8.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Shields, Shavon",pr,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"SIMMONS, KOBI",pts,10.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014152   ,Stoiximan,injury,BAS,1.78,1.9,0.525,0.516,0.008,-0.008,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.5,11.51
-"Blossomgame, Jaron",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bacon, Dwayne",pra,20.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Shengelia, Tornike",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Gach, Both",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bryant, Elijah",pr,19.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Hoard, Jaylen",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Colson, Bonzie",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Gach, Both",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Horton-Tucker, Talen",ra,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Blakeney, Antonio",pa,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"OMORUYI, EUGENE",pts,7.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014207   ,Stoiximan,"injury,after_cold_game",BES,1.78,1.9,0.574,0.516,0.057,-0.057,0.088,OVER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,19.7,9.27
-"OMORUYI, EUGENE",pra,14.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014207   ,Stoiximan,"injury,after_cold_game",BES,1.9,1.78,0.502,0.484,0.019,-0.019,0.088,,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,19.7,15.08
-"BOLMARO, LEANDRO",pr,15.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,1.9,1.78,0.433,0.484,-0.051,0.051,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,14.57
-"Wilbekin, Scott",pts,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sako, Neal",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Wilbekin, Scott",pr,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"COLE, RJ",ast,3.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.78,1.9,0.429,0.516,-0.087,0.087,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,3.45
-"HALL, DEVON",pr,12.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,1.78,1.9,0.447,0.516,-0.069,0.069,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,12.36
-"Colson, Bonzie",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Hoard, Jaylen",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sorkin, Roman",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"FRANCISCO, SYLVAIN",pa,16.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,1.91,1.78,0.595,0.482,0.113,-0.113,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,19.56
-"Dossou-Yovo, Mathis",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LeDay, Zach",pr,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Washington Jr., Tyty",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Taylor, Kameron",reb,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MONEKE, CHIMA",pr,17.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,1.91,1.78,0.241,0.482,-0.241,0.241,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,14.29
-"YABUSELE, GUERSCHON",pra,13.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.78,1.91,0.568,0.518,0.05,-0.05,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,16.35
-"CARTER, TYSON",pa,15.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,1.78,1.91,0.369,0.518,-0.148,0.148,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,13.57
-"MONEKE, CHIMA",fg3m,1.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,1.78,1.91,0.246,0.518,-0.272,0.272,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,0.91
-"Blossomgame, Jaron",pr,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Taylor, Kameron",pa,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NWORA, JORDAN",pra,21.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,1.78,1.91,0.444,0.518,-0.073,0.073,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,20.7
-"Luwawu-Cabarrot, Timothe",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"COLE, RJ",pts,6.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.91,1.78,0.574,0.482,0.091,-0.091,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,8.78
-"Larkin, Shane",pts,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Horton-Tucker, Talen",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Dossou-Yovo, Mathis",pr,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brissett, Oshae",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NWORA, JORDAN",pr,19.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,1.75,1.91,0.447,0.522,-0.075,0.075,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,19.11
-"Luwawu-Cabarrot, Timothe",reb,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Mirotic, Nikola",pts,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Gach, Both",pra,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HAYES-DAVIS, NIGEL",pra,16.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,1.75,1.91,0.632,0.522,0.11,-0.11,0.095,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,19.77
-"Wilbekin, Scott",pra,19.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DEJULIUS, DAVID",pra,12.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.91,1.75,0.44,0.478,-0.038,0.038,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,11.96
-"Musa, Dzanan",pr,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bryant, Elijah",pra,23.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"FRANCISCO, SYLVAIN",pra,18.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,1.75,1.91,0.566,0.522,0.044,-0.044,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,21.79
-"Bryant, Elijah",pts,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"YABUSELE, GUERSCHON",pts,8.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.93,1.75,0.574,0.476,0.098,-0.098,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,10.83
-"Satoransky, Tomas",pra,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Grigonis, Marius",pa,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Colson, Bonzie",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brissett, Oshae",pr,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LeDay, Zach",pts,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Satoransky, Tomas",pr,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Oturu, Daniel",pr,20.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Kamar",pra,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Satoransky, Tomas",pts,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Washington Jr., Tyty",pa,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Taylor, Kameron",pts,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Abalde, Alberto",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NWORA, JORDAN",pts,15.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,1.93,1.75,0.419,0.476,-0.057,0.057,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,14.21
-"Besson, Hugo",pts,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LAWSON, A.J.",pr,10.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,BAS,1.93,1.75,0.447,0.476,-0.028,0.028,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,10.16
-"EVBUOMWAN, TOSAN",pr,10.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,BAR,1.93,1.75,0.447,0.476,-0.028,0.028,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,10.32
-"Waters, Tremont",pa,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sorkin, Roman",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Blakeney, Antonio",pts,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brown, Sterling",pr,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Forrest, Trent",pts,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Horton-Tucker, Talen",pra,19.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Kamar",pts,8.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Shields, Shavon",pts,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Wade",pts,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Madar, Yam",pa,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BONGA, ISAAC",pts,6.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game",PAN,1.75,1.93,0.525,0.524,0.0,-0.0,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,7.75
-"JEFFRIES, DAQUAN",pts,9.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014785   ,Stoiximan,injury,BES,1.93,1.75,0.48,0.476,0.005,-0.005,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,9.44
-"HALL, DEVON",pts,8.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,1.75,1.93,0.523,0.524,-0.001,0.001,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,9.19
-"COLE, RJ",pa,9.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.75,1.93,0.595,0.524,0.071,-0.071,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,12.23
-"HALL, DEVON",pra,16.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,1.93,1.75,0.444,0.476,-0.031,0.031,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,15.84
-"HALL, DEVON",ra,7.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,1.93,1.75,0.403,0.476,-0.072,0.072,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,6.65
-"HAYES-DAVIS, NIGEL",pts,10.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,1.75,1.93,0.58,0.524,0.055,-0.055,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,13.4
-"Grigonis, Marius",pra,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"JONES, CHRIS",pts,9.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,1.75,1.93,0.419,0.524,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,8.92
-"JONES, CHRIS",pr,12.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,1.75,1.93,0.374,0.524,-0.15,0.15,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,10.98
-"JOKSIMOVIC, STEFAN",pts,6.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,BAS,1.75,1.93,0.419,0.524,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,5.89
-"Musa, Dzanan",pa,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Okobo, Elie",pa,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Kabengele, Mfiondu",pts,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Waters, Tremont",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PERRIN, ZACHARIE",pts,14.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,BAS,1.93,1.75,0.181,0.476,-0.295,0.295,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,9.71
-"Satoransky, Tomas",ra,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PARRA, JOEL",pra,15.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,1.93,1.75,0.404,0.476,-0.072,0.072,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,14.25
-"DUARTE, CHRIS",fg3m,2.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,1.93,1.75,0.138,0.476,-0.338,0.338,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,1.35
-"SEDEKERSKIS, TADAS",pr,10.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007230   ,Stoiximan,"injury,after_cold_game",BAS,1.75,1.93,0.472,0.524,-0.053,0.053,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.4,10.49
-"NKAMHOUA, OLIVIER",pr,10.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,BAR,1.93,1.75,0.405,0.476,-0.071,0.071,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,9.49
-"PARRA, JOEL",pa,11.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,1.93,1.75,0.369,0.476,-0.106,0.106,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,10.23
-"BRIZUELA, DARIO",pts,9.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,BAR,1.75,1.93,0.523,0.524,-0.001,0.001,0.09,,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,10.43
-"Campazzo, Facundo",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Jantunen, Mikael",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Cardenas Torre, Alvaro",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Campazzo, Facundo",pa,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NUNN, KENDRICK",ra,4.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,1.93,1.75,0.588,0.476,0.112,-0.112,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,5.5
-"Brooks, Armoni",pts,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DEJULIUS, DAVID",pts,7.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.93,1.75,0.48,0.476,0.005,-0.005,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,7.78
-"Wilbekin, Scott",pa,17.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BOLMARO, LEANDRO",pts,11.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,1.93,1.75,0.461,0.476,-0.014,0.014,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,11.38
-"OMORUYI, EUGENE",pa,10.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014207   ,Stoiximan,"injury,after_cold_game",BES,1.75,1.93,0.555,0.524,0.03,-0.03,0.09,,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,19.7,11.62
-"SLOUKAS, KOSTAS",pts,5.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,PAN,1.75,1.93,0.419,0.524,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,5.2
-"SLOUKAS, KOSTAS",pa,9.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,PAN,1.93,1.75,0.381,0.476,-0.095,0.095,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,8.49
-"Grigonis, Marius",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-Nigel Williams-Goss,ast,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"THOMPSON, DARIUS",pa,11.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011078   ,Stoiximan,injury,MIL,1.95,1.72,0.5,0.469,0.031,-0.031,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.8,12.29
-"BOLMARO, LEANDRO",pa,14.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,1.95,1.72,0.453,0.469,-0.016,0.016,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,14.3
-"COLE, RJ",pra,12.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.72,1.95,0.543,0.531,0.011,-0.011,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,14.1
-"OMORUYI, EUGENE",ra,6.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014207   ,Stoiximan,"injury,after_cold_game",BES,1.72,1.95,0.403,0.531,-0.128,0.128,0.094,UNDER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,19.7,5.8
-"DEJULIUS, DAVID",ast,3.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.72,1.95,0.284,0.531,-0.247,0.247,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,2.74
-"Clyburn, William",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brown, Sterling",pts,8.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LAWSON, A.J.",pts,9.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,BAS,1.95,1.72,0.365,0.469,-0.104,0.104,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,8.37
-"DUARTE, CHRIS",ra,4.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,1.95,1.72,0.428,0.469,-0.04,0.04,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,4.32
-"EVBUOMWAN, TOSAN",pra,12.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,BAR,1.72,1.95,0.44,0.531,-0.091,0.091,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,11.43
-"Jantunen, Mikael",pr,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Gach, Both",ra,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sako, Neal",reb,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bacon, Dwayne",ra,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PARRA, JOEL",ra,5.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,1.72,1.95,0.428,0.531,-0.103,0.103,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,5.35
-"Stewart, D.J.",pts,9.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Horton-Tucker, Talen",pa,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"JOKSIMOVIC, STEFAN",pa,9.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,BAS,1.95,1.72,0.282,0.469,-0.186,0.186,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,7.51
-"Coffey, Amir",pts,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LESSORT, MATHIAS",pra,15.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,PAN,1.95,1.72,0.502,0.469,0.034,-0.034,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,15.67
-"Colson, Bonzie",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Satoransky, Tomas",pa,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BOLMARO, LEANDRO",ra,6.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,1.95,1.72,0.415,0.469,-0.054,0.054,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,6.11
-"Evans, Keenan",pa,7.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Valanciunas, Jonas",reb,7.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MONEKE, CHIMA",ast,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,1.72,1.98,0.429,0.535,-0.106,0.106,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,1.66
-"NWORA, JORDAN",reb,4.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,1.98,1.72,0.505,0.465,0.041,-0.041,0.086,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,4.9
-"Campazzo, Facundo",ast,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Walkup, Thomas",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PERRIN, ZACHARIE",reb,7.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,BAS,1.72,1.98,0.293,0.535,-0.242,0.242,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,5.85
-"BURNELL, JASON",pr,9.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014782   ,Stoiximan,injury,MIL,1.98,1.72,0.573,0.465,0.108,-0.108,0.086,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.9,11.45
-"Brooks, Armoni",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Osetkowski, Dylan",pts,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DEJULIUS, DAVID",ra,4.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.98,1.72,0.415,0.465,-0.05,0.05,0.086,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,4.19
-"OMORUYI, EUGENE",ast,2.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014207   ,Stoiximan,"injury,after_cold_game",BES,1.7,1.98,0.371,0.538,-0.167,0.167,0.093,UNDER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,19.7,2.35
-"Taylor, Kameron",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"WEILER-BABB, NICK",ra,6.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,RED,1.7,1.98,0.365,0.538,-0.173,0.173,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,5.4
-"LESSORT, MATHIAS",reb,5.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,PAN,1.98,1.7,0.375,0.462,-0.087,0.087,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,4.85
-"Evans, Keenan",pts,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Shields, Shavon",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Grigonis, Marius",reb,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HAYES-DAVIS, NIGEL",ast,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,1.7,1.98,0.606,0.538,0.068,-0.068,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,2.05
-"Musa, Dzanan",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LeDay, Zach",reb,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Hoard, Jaylen",reb,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MARTIN, TYRESE",reb,5.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,BAR,1.98,1.7,0.375,0.462,-0.087,0.087,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,4.78
-"YABUSELE, GUERSCHON",reb,4.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.7,1.98,0.398,0.538,-0.14,0.14,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,4.33
-"Mirotic, Nikola",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Besson, Hugo",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BURNELL, JASON",reb,3.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014782   ,Stoiximan,injury,MIL,2.0,1.7,0.413,0.459,-0.046,0.046,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.9,3.47
-"Larkin, Shane",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Satoransky, Tomas",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Forrest, Trent",pa,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Kabengele, Mfiondu",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PARRA, JOEL",reb,3.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,1.7,2.0,0.557,0.541,0.016,-0.016,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,4.02
-"Waters, Tremont",ast,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"JONES, CHRIS",ast,5.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,2.0,1.7,0.284,0.459,-0.175,0.175,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,4.32
-"Maledon, Theo",ast,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"EVBUOMWAN, TOSAN",pa,6.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,BAR,2.0,1.7,0.555,0.459,0.095,-0.095,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,7.52
-"BONGA, ISAAC",reb,3.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game",PAN,2.0,1.7,0.568,0.459,0.108,-0.108,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,4.32
-"Kabengele, Mfiondu",reb,8.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HERNANGOMEZ, JUANCHO",reb,4.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012712   ,Stoiximan,injury,PAN,1.7,2.0,0.398,0.541,-0.143,0.143,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.0,4.1
-"Satoransky, Tomas",ast,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Tubelis, Azuolas",reb,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PARRA, JOEL",fg3m,1.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,2.02,1.67,0.375,0.453,-0.078,0.078,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,1.21
-"EVBUOMWAN, TOSAN",pts,5.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,BAR,1.67,2.02,0.525,0.547,-0.023,0.023,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,6.41
-"Shields, Shavon",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Brown, Sterling",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Powell, Dwight",reb,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Juzang, Johnny",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PARRA, JOEL",ast,1.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,BAR,1.67,2.02,0.363,0.547,-0.184,0.184,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,1.33
-"FRANCISCO, SYLVAIN",ra,6.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,2.02,1.67,0.573,0.453,0.121,-0.121,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,7.56
-"Sako, Neal",pts,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NUNN, KENDRICK",ast,2.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,2.02,1.67,0.507,0.453,0.054,-0.054,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,2.95
-"NWORA, JORDAN",ra,5.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,2.02,1.67,0.588,0.453,0.135,-0.135,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,6.49
-"FRANCISCO, SYLVAIN",fg3m,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,1.67,2.02,0.578,0.547,0.031,-0.031,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,2.1
-"Sleva, Dustin",reb,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Juzang, Johnny",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"WEILER-BABB, NICK",reb,2.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,RED,2.02,1.67,0.398,0.453,-0.055,0.055,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,2.37
-"Grigonis, Marius",ra,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DOTSON, DEVON",ast,2.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013285   ,Stoiximan,injury,BES,1.67,2.05,0.507,0.551,-0.044,0.044,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,2.98
-"Madar, Yam",ast,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Satoransky, Tomas",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DUARTE, CHRIS",reb,2.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,2.05,1.67,0.476,0.449,0.027,-0.027,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,2.63
-"LAWSON, A.J.",reb,1.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,BAS,1.67,2.05,0.476,0.551,-0.075,0.075,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,1.79
-"CARTER, TYSON",ra,4.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,2.05,1.67,0.505,0.449,0.056,-0.056,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,4.72
-"Bolomboy, Joel",pts,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NWORA, JORDAN",fg3m,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,1.67,2.05,0.467,0.551,-0.084,0.084,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,1.58
-"Washington Jr., Tyty",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"EVBUOMWAN, TOSAN",reb,4.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,BAR,2.05,1.65,0.375,0.446,-0.071,0.071,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,3.9
-"EVBUOMWAN, TOSAN",ra,6.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,BAR,2.05,1.65,0.305,0.446,-0.141,0.141,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,5.01
-"Shengelia, Tornike",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bacon, Dwayne",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"PERRIN, ZACHARIE",ast,2.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,BAS,2.07,1.65,0.284,0.444,-0.159,0.159,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,1.81
-"Gach, Both",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Washington Jr., Tyty",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Stewart, D.J.",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NKAMHOUA, OLIVIER",reb,4.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,BAR,1.65,2.07,0.299,0.556,-0.257,0.257,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,3.4
-"Rivero, Jasiel",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Okobo, Elie",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Musa, Dzanan",ra,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Fodzo Dada, Marc-Owen",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Okobo, Elie",ast,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"THOMPSON, DARIUS",ast,3.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011078   ,Stoiximan,injury,MIL,1.65,2.07,0.429,0.556,-0.127,0.127,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.8,3.42
-"Edwards, Carsen",fg3m,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Horton-Tucker, Talen",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Cardenas Torre, Alvaro",ast,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Wilbekin, Scott",fg3m,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Luwawu-Cabarrot, Timothe",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"ROBINSON, JUSTIN",pts,15.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,BAR,1.65,2.07,0.419,0.556,-0.137,0.137,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,14.31
-"ROBINSON, JUSTIN",fg3m,2.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,BAR,1.65,2.07,0.375,0.556,-0.182,0.182,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,2.03
-"BADIO, BRANCOU",reb,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007527   ,Stoiximan,injury,PAN,2.1,1.62,0.403,0.435,-0.033,0.033,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,13.3,1.55
-"NUNN, KENDRICK",reb,2.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,1.62,2.1,0.476,0.565,-0.088,0.088,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,2.55
-"Grigonis, Marius",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Kamar",ra,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Kamar",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BOLMARO, LEANDRO",reb,3.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,2.1,1.62,0.398,0.435,-0.038,0.038,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,3.19
-"Wilbekin, Scott",ra,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HAYES-DAVIS, NIGEL",ra,4.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,2.1,1.62,0.702,0.435,0.267,-0.267,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,6.37
-"MONEKE, CHIMA",reb,5.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,RED,2.12,1.62,0.375,0.433,-0.058,0.058,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,4.64
-"DUARTE, CHRIS",ast,1.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,BAS,2.12,1.62,0.503,0.433,0.069,-0.069,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,1.69
-"Baldwin, Wade",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"WEILER-BABB, NICK",ast,3.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,RED,2.12,1.62,0.363,0.433,-0.07,0.07,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,3.03
-"BURNELL, JASON",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014782   ,Stoiximan,injury,MIL,1.62,2.12,0.74,0.567,0.173,-0.173,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.9,1.18
-"HALL, DEVON",reb,3.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,2.15,1.6,0.375,0.427,-0.051,0.051,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,3.17
-"OMORUYI, EUGENE",reb,3.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014207   ,Stoiximan,"injury,after_cold_game",BES,1.6,2.15,0.431,0.573,-0.142,0.142,0.09,UNDER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,19.7,3.45
-"Bryant, Elijah",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BRIZUELA, DARIO",fg3m,1.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,BAR,2.15,1.6,0.489,0.427,0.063,-0.063,0.09,OVER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,1.71
-"Sorkin, Roman",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Madar, Yam",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Jones, Damian",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Wilbekin, Scott",reb,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Musa, Dzanan",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Feliz, Andres",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"FRANCISCO, SYLVAIN",ast,4.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,1.6,2.15,0.606,0.573,0.033,-0.033,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,5.33
-"Bolomboy, Joel",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DEJULIUS, DAVID",reb,1.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,2.15,1.6,0.398,0.427,-0.029,0.029,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,1.44
-"NOWELL, JAYLEN",fg3m,0.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014786   ,Stoiximan,injury,BES,1.6,2.15,0.604,0.573,0.031,-0.031,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.9,1.11
-"ROBINSON, JUSTIN",ast,3.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,BAR,2.15,1.6,0.606,0.427,0.18,-0.18,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,4.41
-"NUNN, KENDRICK",fg3m,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game",PAN,1.57,2.2,0.489,0.584,-0.094,0.094,0.091,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,1.83
-"BOLMARO, LEANDRO",ast,2.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,1.57,2.2,0.507,0.584,-0.077,0.077,0.091,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,2.92
-"SLOUKAS, KOSTAS",ast,3.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,PAN,1.57,2.2,0.371,0.584,-0.213,0.213,0.091,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,3.29
-"CARTER, TYSON",reb,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,2.2,1.57,0.505,0.416,0.089,-0.089,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,1.81
-"Wainright, Ishmail",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Mirotic, Nikola",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sestina, Nate",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DAVIDOVAC, DEJAN",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007960   ,Stoiximan,injury,RED,2.22,1.57,0.176,0.414,-0.238,0.238,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,9.5,0.23
-"Stewart, D.J.",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"NOWELL, JAYLEN",reb,1.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014786   ,Stoiximan,injury,BES,1.57,2.22,0.568,0.586,-0.018,0.018,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.9,2.11
-"Wilbekin, Scott",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"CARTER, TYSON",fg3m,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,RED,1.55,2.25,0.418,0.592,-0.174,0.174,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,1.45
-"Sestina, Nate",reb,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"FRANCISCO, SYLVAIN",reb,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,PAN,1.55,2.25,0.66,0.592,0.068,-0.068,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,2.23
-"Osetkowski, Dylan",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LAWSON, A.J.",fg3m,1.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,BAS,1.55,2.27,0.418,0.594,-0.176,0.176,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,1.46
-"Jantunen, Mikael",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Wallace, Keaton",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HAYES-DAVIS, NIGEL",fg3m,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game",PAN,2.27,1.55,0.479,0.406,0.073,-0.073,0.086,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,1.67
-"Forrest, Trent",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Clyburn, William",fg3m,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"THOMPSON, DARIUS",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011078   ,Stoiximan,injury,MIL,1.53,2.27,0.74,0.597,0.142,-0.142,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.8,1.17
-"JOKSIMOVIC, STEFAN",ast,2.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,BAS,2.27,1.53,0.284,0.403,-0.118,0.118,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,1.62
-"Gach, Both",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"WEILER-BABB, NICK",fg3m,0.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,RED,1.53,2.3,0.467,0.601,-0.133,0.133,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,0.67
-"JONES, CHRIS",reb,2.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,1.53,2.3,0.375,0.601,-0.225,0.225,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,2.06
-"COLE, RJ",reb,1.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013929   ,Stoiximan,"injury,after_cold_game",MIL,1.52,2.32,0.505,0.604,-0.099,0.099,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.5,1.87
-"Bacon, Dwayne",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Taylor, Kameron",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Edwards, Carsen",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Grigonis, Marius",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LESSORT, MATHIAS",ast,1.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,PAN,1.5,2.35,0.284,0.61,-0.326,0.326,0.092,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,1.07
-"Rogkavopoulos, Nikos",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Baldwin, Kamar",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Larkin, Shane",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"DEJULIUS, DAVID",fg3m,0.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.5,2.37,0.578,0.612,-0.034,0.034,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.2,1.0
-"Abalde, Alberto",ast,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Bryant, Elijah",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"JEFFRIES, DAQUAN",fg3m,1.5,,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P014785   ,Stoiximan,injury,BES,2.37,1.5,0.418,0.388,0.03,-0.03,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,1.43
-"BONGA, ISAAC",fg3m,0.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game",PAN,1.47,2.42,0.568,0.622,-0.054,0.054,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,0.91
-Nigel Williams-Goss,fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"LeDay, Zach",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"JOKSIMOVIC, STEFAN",fg3m,0.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,BAS,1.47,2.47,0.467,0.627,-0.159,0.159,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,0.67
-"Maledon, Theo",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Sleva, Dustin",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"BOLMARO, LEANDRO",fg3m,1.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P008985   ,Stoiximan,injury,MIL,2.47,1.45,0.273,0.37,-0.096,0.096,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.6,1.01
-"Shengelia, Tornike",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"SLOUKAS, KOSTAS",fg3m,0.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,PAN,1.45,2.5,0.489,0.633,-0.144,0.144,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,0.85
-"Feliz, Andres",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"HALL, DEVON",fg3m,1.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,167.0,BES vs MIL,"Dec 16, 2026 18:00",P011205   ,Stoiximan,injury,MIL,2.52,1.45,0.273,0.365,-0.092,0.092,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,26.4,1.01
-"JONES, CHRIS",fg3m,0.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,RED,1.44,2.52,0.578,0.636,-0.058,0.058,0.091,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,0.98
-"EVBUOMWAN, TOSAN",ast,1.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,BAR,1.44,2.52,0.284,0.636,-0.352,0.352,0.091,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,1.11
-"Sorkin, Roman",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"SIMMONS, KOBI",fg3m,1.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014152   ,Stoiximan,injury,BAS,2.55,1.44,0.375,0.361,0.014,-0.014,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.5,1.24
-"YABUSELE, GUERSCHON",ast,1.5,,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.42,2.57,0.363,0.644,-0.281,0.281,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,1.19
-"Oturu, Daniel",ast,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"Blakeney, Antonio",ast,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"YABUSELE, GUERSCHON",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,PAN,1.4,2.65,0.74,0.654,0.085,-0.085,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,1.28
-"Bacon, Dwayne",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
-"MARTIN, TYRESE",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,BAR,1.4,2.65,0.857,0.654,0.203,-0.203,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,1.49
-"NWORA, JORDAN",ast,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,RED,1.4,2.65,0.822,0.654,0.168,-0.168,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,1.59
-"NKAMHOUA, OLIVIER",fg3m,0.5,,2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,BAR,3.4,1.26,0.375,0.27,0.104,-0.104,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,0.46
+season,round,gamecode,game,tipoff,player_id,book,tags,player,team,stat,line,over_odds,under_odds,model_P_over,book_P_over_novig,edge_over,edge_under,bookmaker_margin,flag,status,caution,expected_minutes,model_mean,note
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007960   ,Stoiximan,injury,"DAVIDOVAC, DEJAN",RED,pts,4.5,1.83,1.83,0.01,0.5,-0.49,0.49,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,9.5,2.06,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Shengelia, Tornike",,pts,9.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,pa,15.5,1.83,1.83,0.34,0.5,-0.16,0.16,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,13.24,
+,,,,,,,,"Musa, Dzanan",,pts,10.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Waters, Tremont",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bacon, Dwayne",,pts,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Blossomgame, Jaron",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Rivero, Jasiel",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Wainright, Ishmail",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Oturu, Daniel",,reb,6.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,"LESSORT, MATHIAS",PAN,ra,6.5,1.83,1.83,0.403,0.5,-0.097,0.097,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,5.93,
+,,,,,,,,"Feliz, Andres",,ra,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sleva, Dustin",,pr,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Fodzo Dada, Marc-Owen",,pts,7.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,pts,16.5,1.83,1.85,0.419,0.503,-0.084,0.084,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,15.47,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P015396   ,Stoiximan,injury,"KOLOKO, CHRISTIAN",RED,reb,4.5,1.85,1.83,0.398,0.497,-0.1,0.1,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,4.21,
+,,,,,,,,"Baldwin, Kamar",,ast,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brown, Sterling",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Blossomgame, Jaron",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Gach, Both",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Taylor, Kameron",,ra,6.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,fg3m,1.5,1.85,1.83,0.246,0.497,-0.251,0.251,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,0.91,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Oturu, Daniel",,pts,13.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Dossou-Yovo, Mathis",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Edwards, Carsen",,pa,16.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Feliz, Andres",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Wainright, Ishmail",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Campazzo, Facundo",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Osetkowski, Dylan",,reb,3.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,pa,12.5,1.82,1.85,0.595,0.504,0.091,-0.091,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,15.45,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,pr,12.5,1.85,1.82,0.573,0.496,0.077,-0.077,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,15.16,
+,,,,,,,,"Gach, Both",,ra,5.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Clyburn, William",,pts,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Madar, Yam",,pts,10.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Edwards, Carsen",,pts,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Wainright, Ishmail",,pr,9.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pr,13.5,1.82,1.85,0.447,0.504,-0.057,0.057,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,12.92,
+,,,,,,,,"Baldwin, Kamar",,pr,11.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,"BRIZUELA, DARIO",BAR,ast,2.5,1.82,1.85,0.402,0.504,-0.102,0.102,0.09,UNDER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,2.43,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014152   ,Stoiximan,injury,"SIMMONS, KOBI",BAS,pts,10.5,1.82,1.85,0.525,0.504,0.021,-0.021,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.5,11.51,
+,,,,,,,,"Washington Jr., Tyty",,pra,18.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Larkin, Shane",,pa,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Juzang, Johnny",,pr,9.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,pra,21.5,1.82,1.85,0.466,0.504,-0.038,0.038,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,20.97,
+,,,,,,,,"Walkup, Thomas",,pa,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Oturu, Daniel",,pa,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Feliz, Andres",,pra,17.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bryant, Elijah",,ast,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Luwawu-Cabarrot, Timothe",,pr,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Tubelis, Azuolas",,pr,20.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Feliz, Andres",,pr,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Abalde, Alberto",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,pts,12.5,1.82,1.85,0.286,0.504,-0.218,0.218,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,9.65,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,pts,12.5,1.87,1.8,0.525,0.49,0.034,-0.034,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,14.23,
+,,,,,,,,"Bolomboy, Joel",,pr,10.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Kabengele, Mfiondu",,pr,21.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,"ROBINSON, JUSTIN",BAR,pa,19.5,1.87,1.8,0.45,0.49,-0.041,0.041,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,18.73,
+,,,,,,,,"Juzang, Johnny",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brissett, Oshae",,reb,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Clyburn, William",,pr,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Feliz, Andres",,pts,10.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,pr,14.5,1.87,1.8,0.573,0.49,0.083,-0.083,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,16.46,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,ra,5.5,1.8,1.87,0.462,0.51,-0.047,0.047,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,5.52,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,ra,7.5,1.8,1.87,0.365,0.51,-0.145,0.145,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,6.38,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,pra,17.5,1.87,1.8,0.38,0.49,-0.11,0.11,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,15.38,
+,,,,,,,,"Bacon, Dwayne",,pa,17.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,pr,14.5,1.87,1.8,0.6,0.49,0.11,-0.11,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,17.72,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,pra,17.5,1.8,1.87,0.38,0.51,-0.129,0.129,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,15.3,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,ast,3.5,1.8,1.87,0.363,0.51,-0.146,0.146,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,2.91,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,pa,9.5,1.87,1.8,0.595,0.49,0.105,-0.105,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,12.02,
+,,,,,,,,"Bryant, Elijah",,pr,19.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Gach, Both",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,"LESSORT, MATHIAS",PAN,pr,13.5,1.8,1.87,0.538,0.51,0.029,-0.029,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,14.6,
+,,,,,,,,"Osetkowski, Dylan",,pr,8.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Mirotic, Nikola",,pr,13.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Blakeney, Antonio",,fg3m,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,pr,13.5,1.8,1.87,0.405,0.51,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,12.46,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014152   ,Stoiximan,injury,"SIMMONS, KOBI",BAS,ast,4.5,1.87,1.8,0.363,0.49,-0.127,0.127,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.5,3.94,
+,,,,,,,,"Baldwin, Wade",,pa,16.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Colson, Bonzie",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Gach, Both",,pa,11.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,"PERRIN, ZACHARIE",BAS,pr,20.5,1.8,1.88,0.228,0.511,-0.283,0.283,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,15.56,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,pts,8.5,1.88,1.8,0.574,0.489,0.084,-0.084,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,10.22,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pts,9.5,1.8,1.88,0.419,0.511,-0.092,0.092,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,8.9,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,"BRIZUELA, DARIO",BAR,pa,12.5,1.8,1.88,0.484,0.511,-0.027,0.027,0.087,,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,12.86,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,"PERRIN, ZACHARIE",BAS,pts,13.5,1.88,1.8,0.181,0.489,-0.309,0.309,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,9.71,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Hoard, Jaylen",,pr,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brooks, Armoni",,pts,13.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P015396   ,Stoiximan,injury,"KOLOKO, CHRISTIAN",RED,pts,7.5,1.88,1.8,0.419,0.489,-0.07,0.07,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,7.04,
+,,,,,,,,"Dossou-Yovo, Mathis",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Washington Jr., Tyty",,pa,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Washington Jr., Tyty",,ra,5.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,"LESSORT, MATHIAS",PAN,pa,9.5,1.8,1.88,0.555,0.511,0.044,-0.044,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,10.82,
+,,,,,,,,"Musa, Dzanan",,pa,13.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,pr,17.5,1.8,1.88,0.241,0.511,-0.269,0.269,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,14.29,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Feliz, Andres",,pa,13.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Taylor, Kameron",,pa,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Valanciunas, Jonas",,pr,20.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sleva, Dustin",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Tubelis, Azuolas",,pts,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Evans, Keenan",,ast,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Grigonis, Marius",,pr,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Abalde, Alberto",,pa,8.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,fg3m,2.5,1.88,1.78,0.138,0.486,-0.349,0.349,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,1.35,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Blossomgame, Jaron",,pr,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Horton-Tucker, Talen",,ra,5.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sorkin, Roman",,pr,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Wade",,ast,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Rivero, Jasiel",,pr,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Oturu, Daniel",,ra,7.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Musa, Dzanan",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,pa,16.5,1.78,1.88,0.45,0.514,-0.064,0.064,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,15.8,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,"LESSORT, MATHIAS",PAN,pts,8.5,1.78,1.88,0.525,0.514,0.011,-0.011,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,9.74,
+,,,,,,,,"Washington Jr., Tyty",,pts,12.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,pts,12.5,1.78,1.88,0.312,0.514,-0.202,0.202,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,10.65,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,reb,3.5,1.9,1.78,0.642,0.484,0.158,-0.158,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,4.32,
+,,,,,,,,"Taylor, Kameron",,pts,12.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game","BONGA, ISAAC",PAN,pr,10.5,1.78,1.9,0.573,0.516,0.057,-0.057,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,12.07,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,"PERRIN, ZACHARIE",BAS,ra,9.5,1.9,1.78,0.305,0.484,-0.179,0.179,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,7.66,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,ra,4.5,1.9,1.78,0.588,0.484,0.104,-0.104,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,5.5,
+,,,,,,,,"Bacon, Dwayne",,pr,18.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Besson, Hugo",,pts,11.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,pra,21.5,1.78,1.9,0.444,0.516,-0.072,0.072,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,20.7,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,pra,16.5,1.78,1.9,0.632,0.516,0.116,-0.116,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,19.77,
+,,,,,,,,"Okobo, Elie",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Musa, Dzanan",,pra,15.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,pra,13.5,1.78,1.9,0.568,0.516,0.052,-0.052,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,16.35,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P015396   ,Stoiximan,injury,"KOLOKO, CHRISTIAN",RED,pr,12.5,1.78,1.9,0.405,0.516,-0.111,0.111,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,11.25,
+,,,,,,,,"Colson, Bonzie",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Oturu, Daniel",,pra,21.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Taylor, Kameron",,pr,16.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brooks, Armoni",,pa,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Mirotic, Nikola",,pts,10.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Taylor, Kameron",,reb,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Blakeney, Antonio",,pa,16.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bryant, Elijah",,pa,19.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Horton-Tucker, Talen",,pr,17.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brissett, Oshae",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Larkin, Shane",,pts,10.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,"NKAMHOUA, OLIVIER",BAR,pts,6.5,1.9,1.78,0.419,0.484,-0.065,0.065,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,6.09,
+,,,,,,,,"Musa, Dzanan",,ast,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Maledon, Theo",,pts,17.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,"PERRIN, ZACHARIE",BAS,pa,15.5,1.78,1.9,0.211,0.516,-0.306,0.306,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,11.53,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007230   ,Stoiximan,"injury,after_cold_game","SEDEKERSKIS, TADAS",BAS,reb,3.5,1.78,1.9,0.568,0.516,0.051,-0.051,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.4,4.14,
+,,,,,,,,"Horton-Tucker, Talen",,pts,13.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Stewart, D.J.",,pr,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Kamar",,pa,11.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,"PERRIN, ZACHARIE",BAS,pra,23.5,1.9,1.78,0.202,0.484,-0.282,0.282,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,17.37,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pra,15.5,1.91,1.78,0.404,0.482,-0.079,0.079,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,14.25,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,pts,15.5,1.91,1.78,0.419,0.482,-0.063,0.063,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,14.21,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,pr,12.5,1.78,1.91,0.374,0.518,-0.143,0.143,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,10.98,
+,,,,,,,,"Okobo, Elie",,pa,14.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,pra,18.5,1.78,1.91,0.328,0.518,-0.19,0.19,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,15.95,
+,,,,,,,,"Grigonis, Marius",,pra,13.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Maledon, Theo",,pa,21.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,pr,18.5,1.78,1.91,0.447,0.518,-0.07,0.07,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,18.02,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pa,11.5,1.91,1.78,0.369,0.482,-0.113,0.113,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,10.23,
+,,,,,,,,"Sorkin, Roman",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Clyburn, William",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Luwawu-Cabarrot, Timothe",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Kamar",,pra,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Shields, Shavon",,pr,15.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,"NKAMHOUA, OLIVIER",BAR,pr,10.5,1.91,1.75,0.405,0.478,-0.073,0.073,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,9.49,
+,,,,,,,,"Kabengele, Mfiondu",,pts,13.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Dossou-Yovo, Mathis",,pr,10.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Taylor, Kameron",,pra,18.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sako, Neal",,pr,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Jantunen, Mikael",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Hoard, Jaylen",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Gach, Both",,pra,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Shengelia, Tornike",,pr,12.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,pr,20.5,1.91,1.75,0.405,0.478,-0.073,0.073,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,19.11,
+,,,,,,,,"LeDay, Zach",,pr,16.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bacon, Dwayne",,pra,20.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bryant, Elijah",,pts,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Blakeney, Antonio",,pts,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bryant, Elijah",,ra,8.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Valanciunas, Jonas",,pts,12.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game","BONGA, ISAAC",PAN,pts,6.5,1.75,1.91,0.525,0.522,0.003,-0.003,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,7.75,
+,,,,,,,,"Luwawu-Cabarrot, Timothe",,reb,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Campazzo, Facundo",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,ast,1.5,1.75,1.93,0.429,0.524,-0.095,0.095,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,1.66,
+,,,,,,,,"Brooks, Armoni",,fg3m,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Gach, Both",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Grigonis, Marius",,pa,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,pra,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"LeDay, Zach",,pts,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Grigonis, Marius",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bryant, Elijah",,pra,23.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,pts,12.5,1.75,1.93,0.203,0.524,-0.321,0.321,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,9.11,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,pa,14.5,1.75,1.93,0.214,0.524,-0.31,0.31,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,10.8,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Oturu, Daniel",,pr,20.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Wade",,pts,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,pr,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brown, Sterling",,pr,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Horton-Tucker, Talen",,pa,14.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,ra,9.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,pr,15.5,1.93,1.75,0.241,0.476,-0.234,0.234,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,11.74,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,pr,13.5,1.75,1.93,0.573,0.524,0.049,-0.049,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,14.99,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,"SLOUKAS, KOSTAS",PAN,pa,9.5,1.93,1.75,0.381,0.476,-0.095,0.095,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,8.49,
+,,,,,,,,"Washington Jr., Tyty",,pr,16.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Shields, Shavon",,pts,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Cardenas Torre, Alvaro",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,pra,17.5,1.93,1.75,0.22,0.476,-0.255,0.255,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,13.43,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,"LAWSON, A.J.",BAS,pr,10.5,1.93,1.75,0.447,0.476,-0.028,0.028,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,10.16,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,"EVBUOMWAN, TOSAN",BAR,pr,10.5,1.93,1.75,0.447,0.476,-0.028,0.028,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,10.32,
+,,,,,,,,"Abalde, Alberto",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Horton-Tucker, Talen",,pra,18.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brissett, Oshae",,pr,11.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Forrest, Trent",,pts,4.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,reb,5.5,1.93,1.75,0.375,0.476,-0.1,0.1,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,4.78,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007230   ,Stoiximan,"injury,after_cold_game","SEDEKERSKIS, TADAS",BAS,pts,6.5,1.93,1.75,0.461,0.476,-0.014,0.014,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.4,6.35,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,"JOKSIMOVIC, STEFAN",BAS,pts,6.5,1.75,1.93,0.419,0.524,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,5.89,
+,,,,,,,,"Madar, Yam",,pa,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Colson, Bonzie",,pr,12.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Waters, Tremont",,pa,14.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,pts,8.5,1.93,1.75,0.574,0.476,0.098,-0.098,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,10.83,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,pra,18.5,1.75,1.93,0.566,0.524,0.041,-0.041,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,21.79,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,"SLOUKAS, KOSTAS",PAN,pts,5.5,1.75,1.93,0.419,0.524,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,5.2,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,pa,15.5,1.75,1.93,0.369,0.524,-0.155,0.155,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,13.57,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,pa,19.5,1.75,1.93,0.45,0.524,-0.075,0.075,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,18.42,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,pa,16.5,1.93,1.75,0.595,0.476,0.12,-0.12,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,19.56,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,pa,13.5,1.75,1.93,0.326,0.524,-0.198,0.198,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,11.31,
+,,,,,,,,"Waters, Tremont",,ast,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Washington Jr., Tyty",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,reb,4.5,1.93,1.75,0.476,0.476,0.001,-0.001,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,4.64,
+,,,,,,,,"Jantunen, Mikael",,pr,9.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012201   ,Stoiximan,injury,"MONEKE, CHIMA",RED,ra,6.5,1.95,1.72,0.428,0.469,-0.04,0.04,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.0,6.3,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,ra,4.5,1.95,1.72,0.428,0.469,-0.04,0.04,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,4.32,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,ra,5.5,1.72,1.95,0.428,0.531,-0.103,0.103,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,5.35,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,"PERRIN, ZACHARIE",BAS,reb,7.5,1.72,1.95,0.293,0.531,-0.239,0.239,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,5.85,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Coffey, Amir",,pts,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brown, Sterling",,pts,8.5,,,,,,,,,,,,,player not found
+,,,,,,,,Nigel Williams-Goss,,ast,3.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007230   ,Stoiximan,"injury,after_cold_game","SEDEKERSKIS, TADAS",BAS,pr,10.5,1.72,1.95,0.472,0.531,-0.06,0.06,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.4,10.49,
+,,,,,,,,"Fodzo Dada, Marc-Owen",,pa,9.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,"LESSORT, MATHIAS",PAN,pra,14.5,1.72,1.95,0.507,0.531,-0.024,0.024,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,15.67,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,"LAWSON, A.J.",BAS,pts,8.5,1.72,1.95,0.461,0.531,-0.07,0.07,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,8.37,
+,,,,,,,,"Musa, Dzanan",,pr,12.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,"BRIZUELA, DARIO",BAR,pts,9.5,1.72,1.95,0.523,0.531,-0.008,0.008,0.094,,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,10.43,
+,,,,,,,,"Walkup, Thomas",,ast,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,"EVBUOMWAN, TOSAN",BAR,pra,12.5,1.72,1.95,0.44,0.531,-0.091,0.091,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,11.43,
+,,,,,,,,"Horton-Tucker, Talen",,ast,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Campazzo, Facundo",,pa,15.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Evans, Keenan",,pa,7.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Grigonis, Marius",,reb,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Gach, Both",,pr,13.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,reb,4.5,1.95,1.72,0.505,0.469,0.037,-0.037,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,4.9,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,pts,11.5,1.72,1.95,0.572,0.531,0.041,-0.041,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,13.4,
+,,,,,,,,"Waters, Tremont",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,pts,5.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,"JOKSIMOVIC, STEFAN",BAS,pa,9.5,1.98,1.72,0.282,0.465,-0.182,0.182,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,7.51,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Stewart, D.J.",,pts,8.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Kamar",,pts,9.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Shields, Shavon",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Evans, Keenan",,pts,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,pa,11.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,pts,10.5,1.98,1.72,0.312,0.465,-0.153,0.153,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,8.92,
+,,,,,,,,"Sako, Neal",,reb,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Mirotic, Nikola",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,ast,5.5,1.98,1.72,0.284,0.465,-0.18,0.18,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,4.32,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Bacon, Dwayne",,ra,5.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Campazzo, Facundo",,ast,5.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Maledon, Theo",,ast,3.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,ast,1.5,1.72,1.98,0.606,0.535,0.071,-0.071,0.086,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,2.05,
+,,,,,,,,"Powell, Dwight",,reb,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Grigonis, Marius",,ra,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Colson, Bonzie",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Valanciunas, Jonas",,reb,7.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brooks, Armoni",,ast,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Osetkowski, Dylan",,pts,5.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game","BONGA, ISAAC",PAN,reb,3.5,1.98,1.7,0.568,0.462,0.106,-0.106,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,4.32,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,"EVBUOMWAN, TOSAN",BAR,pa,6.5,2.0,1.7,0.555,0.459,0.095,-0.095,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,7.52,
+,,,,,,,,"Bolomboy, Joel",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Forrest, Trent",,pa,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Hoard, Jaylen",,reb,5.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,"WEILER-BABB, NICK",RED,reb,2.5,2.0,1.7,0.398,0.459,-0.062,0.062,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,2.37,
+,,,,,,,,"Juzang, Johnny",,pts,6.5,,,,,,,,,,,,,player not found
+,,,,,,,,"LeDay, Zach",,reb,4.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,reb,3.5,1.7,2.0,0.557,0.541,0.016,-0.016,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,4.02,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,ast,2.5,2.0,1.7,0.507,0.459,0.047,-0.047,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,2.95,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,reb,4.5,1.7,2.0,0.398,0.541,-0.143,0.143,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,4.33,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,ra,5.5,2.0,1.7,0.588,0.459,0.128,-0.128,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,6.49,
+,,,,,,,,"Okobo, Elie",,ast,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Musa, Dzanan",,reb,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,"WEILER-BABB, NICK",RED,ra,6.5,1.7,2.0,0.365,0.541,-0.176,0.176,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,5.4,
+,,,,,,,,"Okobo, Elie",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012712   ,Stoiximan,injury,"HERNANGOMEZ, JUANCHO",PAN,reb,4.5,1.67,2.02,0.398,0.547,-0.15,0.15,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.0,4.1,
+,,,,,,,,"Besson, Hugo",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Taylor, Kameron",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Fodzo Dada, Marc-Owen",,ast,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,"EVBUOMWAN, TOSAN",BAR,pts,5.5,1.67,2.02,0.525,0.547,-0.023,0.023,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,6.41,
+,,,,,,,,"Washington Jr., Tyty",,ast,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,ast,1.5,1.67,2.02,0.363,0.547,-0.184,0.184,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,1.33,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,"LESSORT, MATHIAS",PAN,reb,5.5,2.02,1.67,0.375,0.453,-0.077,0.077,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,4.85,
+,,,,,,,,"Kabengele, Mfiondu",,reb,7.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Brown, Sterling",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,ast,5.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Tubelis, Azuolas",,reb,6.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,ra,6.5,2.02,1.67,0.573,0.453,0.121,-0.121,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,7.56,
+,,,,,,,,"Madar, Yam",,ast,4.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,"LAWSON, A.J.",BAS,reb,1.5,1.67,2.02,0.476,0.547,-0.071,0.071,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,1.79,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,fg3m,1.5,2.02,1.67,0.375,0.453,-0.078,0.078,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.9,1.21,
+,,,,,,,,"Sleva, Dustin",,reb,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Kabengele, Mfiondu",,fg3m,0.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Larkin, Shane",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,ra,4.5,2.05,1.67,0.505,0.449,0.056,-0.056,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,4.72,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,"NKAMHOUA, OLIVIER",BAR,reb,4.5,1.67,2.05,0.299,0.551,-0.252,0.252,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,3.4,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Stewart, D.J.",,fg3m,0.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sako, Neal",,pts,5.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Horton-Tucker, Talen",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Satoransky, Tomas",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,fg3m,1.5,1.67,2.05,0.467,0.551,-0.084,0.084,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,1.58,
+,,,,,,,,"Juzang, Johnny",,reb,3.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,"EVBUOMWAN, TOSAN",BAR,ra,6.5,2.05,1.65,0.305,0.446,-0.141,0.141,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,5.01,
+,,,,,,,,"Shields, Shavon",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,"ROBINSON, JUSTIN",BAR,pts,15.5,1.65,2.05,0.419,0.554,-0.135,0.135,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,14.31,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,reb,2.5,2.05,1.65,0.476,0.446,0.03,-0.03,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,2.63,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P011579   ,Stoiximan,injury,"PERRIN, ZACHARIE",BAS,ast,2.5,2.07,1.65,0.284,0.444,-0.159,0.159,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.5,1.81,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Baldwin, Kamar",,ra,4.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,"EVBUOMWAN, TOSAN",BAR,reb,4.5,2.07,1.65,0.375,0.444,-0.068,0.068,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,3.9,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,"ROBINSON, JUSTIN",BAR,fg3m,2.5,1.65,2.07,0.375,0.556,-0.182,0.182,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,2.03,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,fg3m,1.5,1.65,2.07,0.578,0.556,0.022,-0.022,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,2.1,
+,,,,,,,,"Rivero, Jasiel",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Grigonis, Marius",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Luwawu-Cabarrot, Timothe",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Cardenas Torre, Alvaro",,ast,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Edwards, Carsen",,fg3m,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Kamar",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Feliz, Andres",,ast,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bacon, Dwayne",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Musa, Dzanan",,ra,5.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,ra,4.5,2.1,1.62,0.702,0.435,0.267,-0.267,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,6.37,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Bolomboy, Joel",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Wade",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P009992   ,Stoiximan,injury,"BRIZUELA, DARIO",BAR,fg3m,1.5,2.12,1.62,0.489,0.433,0.056,-0.056,0.089,OVER,AVAILABLE,team injury report not filed yet - re-run closer to tip-off,20.3,1.71,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007527   ,Stoiximan,injury,"BADIO, BRANCOU",PAN,reb,1.5,2.12,1.62,0.403,0.433,-0.03,0.03,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,13.3,1.55,
+,,,,,,,,"Shengelia, Tornike",,reb,3.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,ast,4.5,1.62,2.12,0.606,0.567,0.039,-0.039,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,5.33,
+,,,,,,,,"Washington Jr., Tyty",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Jones, Damian",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sorkin, Roman",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sestina, Nate",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Madar, Yam",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Wainright, Ishmail",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,"WEILER-BABB, NICK",RED,ast,3.5,2.15,1.6,0.363,0.427,-0.063,0.063,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,3.03,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014735   ,Stoiximan,injury,"DUARTE, CHRIS",BAS,ast,1.5,2.15,1.6,0.503,0.427,0.076,-0.076,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,1.69,
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014008   ,Stoiximan,injury,"ROBINSON, JUSTIN",BAR,ast,3.5,2.15,1.6,0.606,0.427,0.18,-0.18,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,4.41,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,"SLOUKAS, KOSTAS",PAN,ast,3.5,1.6,2.15,0.371,0.573,-0.202,0.202,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,3.29,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,reb,2.5,1.6,2.15,0.476,0.573,-0.097,0.097,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,2.55,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,reb,1.5,2.2,1.57,0.505,0.416,0.089,-0.089,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,1.81,
+,,,,,,,,"Stewart, D.J.",,reb,3.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bryant, Elijah",,reb,4.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Mirotic, Nikola",,reb,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sestina, Nate",,reb,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007960   ,Stoiximan,injury,"DAVIDOVAC, DEJAN",RED,fg3m,0.5,2.22,1.57,0.176,0.414,-0.238,0.238,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,9.5,0.23,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Wallace, Keaton",,ast,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P007975   ,Stoiximan,injury,"FRANCISCO, SYLVAIN",PAN,reb,1.5,1.57,2.22,0.66,0.586,0.074,-0.074,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.4,2.23,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P012774   ,Stoiximan,"injury,after_cold_game","NUNN, KENDRICK",PAN,fg3m,1.5,1.57,2.22,0.489,0.586,-0.096,0.096,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.7,1.83,
+,,,,,,,,"Forrest, Trent",,ast,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P008962   ,Stoiximan,"injury,after_cold_game","HAYES-DAVIS, NIGEL",PAN,fg3m,1.5,2.25,1.55,0.479,0.408,0.071,-0.071,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,28.6,1.67,
+,,,,,,,,"Osetkowski, Dylan",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Jantunen, Mikael",,reb,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014734   ,Stoiximan,injury,"LAWSON, A.J.",BAS,fg3m,1.5,1.55,2.25,0.418,0.592,-0.174,0.174,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,1.46,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P011305   ,Stoiximan,injury,"CARTER, TYSON",RED,fg3m,1.5,1.53,2.27,0.418,0.597,-0.179,0.179,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,1.45,
+,,,,,,,,"Clyburn, William",,fg3m,2.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010391   ,Stoiximan,injury,"WEILER-BABB, NICK",RED,fg3m,0.5,1.53,2.3,0.467,0.601,-0.133,0.133,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.3,0.67,
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P003842   ,Stoiximan,injury,"LESSORT, MATHIAS",PAN,ast,1.5,1.52,2.3,0.284,0.602,-0.318,0.318,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,1.07,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Grigonis, Marius",,ast,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Taylor, Kameron",,ast,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Edwards, Carsen",,ast,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,reb,2.5,1.52,2.32,0.375,0.604,-0.229,0.229,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,2.06,
+,,,,,,,,"Gach, Both",,ast,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,"JOKSIMOVIC, STEFAN",BAS,ast,2.5,2.35,1.5,0.284,0.39,-0.105,0.105,0.092,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,1.62,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Abalde, Alberto",,ast,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bacon, Dwayne",,ast,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,Nigel Williams-Goss,,fg3m,0.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Larkin, Shane",,ast,2.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Rogkavopoulos, Nikos",,fg3m,0.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Bryant, Elijah",,fg3m,1.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Baldwin, Kamar",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P006760   ,Stoiximan,"injury,after_hot_game","BONGA, ISAAC",PAN,fg3m,0.5,1.47,2.45,0.568,0.625,-0.057,0.057,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.7,0.91,
+,,,,,,,,"Maledon, Theo",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014107   ,Stoiximan,injury,"JOKSIMOVIC, STEFAN",BAS,fg3m,0.5,1.47,2.45,0.467,0.625,-0.158,0.158,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,0.67,
+,,,,,,,,"LeDay, Zach",,fg3m,0.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sleva, Dustin",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P001926   ,Stoiximan,injury,"SLOUKAS, KOSTAS",PAN,fg3m,0.5,1.45,2.5,0.489,0.633,-0.144,0.144,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.0,0.85,
+,,,,,,,,"Feliz, Andres",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015141   ,Stoiximan,injury,"EVBUOMWAN, TOSAN",BAR,ast,1.5,1.44,2.55,0.284,0.639,-0.355,0.355,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.8,1.11,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010568   ,Stoiximan,injury,"JONES, CHRIS",RED,fg3m,0.5,1.42,2.57,0.578,0.644,-0.066,0.066,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.5,0.98,
+,,,,,,,,"Shengelia, Tornike",,fg3m,0.5,,,,,,,,,,,,,player not found
+,,,,,,,,"Sorkin, Roman",,fg3m,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,ast,1.5,1.42,2.57,0.363,0.644,-0.281,0.281,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,1.19,
+,,,,,,,,"Blakeney, Antonio",,ast,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P014152   ,Stoiximan,injury,"SIMMONS, KOBI",BAS,fg3m,1.5,2.6,1.42,0.375,0.353,0.022,-0.022,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.5,1.24,
+,,,,,,,,"Oturu, Daniel",,ast,0.5,,,,,,,,,,,,,player not found
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P013363   ,Stoiximan,injury,"NWORA, JORDAN",RED,ast,0.5,1.4,2.65,0.822,0.654,0.168,-0.168,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.3,1.59,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,170.0,PAN vs RED,"Dec 16, 2026 20:15",P010357   ,Stoiximan,injury,"YABUSELE, GUERSCHON",PAN,fg3m,0.5,1.4,2.65,0.74,0.654,0.085,-0.085,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,1.28,model P above 70% runs overconfident; treat as ~65%
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,fg3m,0.5,1.4,2.65,0.857,0.654,0.203,-0.203,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,1.49,model P above 70% runs overconfident; treat as ~65%
+,,,,,,,,"Bacon, Dwayne",,fg3m,1.5,,,,,,,,,,,,,player not found
+2026.0,17.0,168.0,BAS vs BAR,"Dec 16, 2026 20:30",P015140   ,Stoiximan,injury,"NKAMHOUA, OLIVIER",BAR,fg3m,0.5,3.4,1.26,0.375,0.27,0.104,-0.104,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,15.4,0.46,
