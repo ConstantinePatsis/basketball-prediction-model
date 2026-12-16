@@ -1,8 +1,8 @@
 team,player_id,player,status,evidence
-MIL,P004004   ,"GUDURIC, MARKO",LIKELY_OUT,Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks.
+MIL,P004004   ,"GUDURIC, MARKO",OUT,"Alec Peters is questionable while Marko Guduric and Devon Booker are ruled out for Milan’s game at Besiktas on Wednesday, the club has confirmed."
 MIL,P015557   ,"ONYEMA, ZE'RIK",AVAILABLE,New signing Ze’rik Onyema has been registered and could make his EuroLeague debut in Round 17.
-MIL,P007056   ,"BOOKER, DEVIN",LIKELY_OUT,Devin Booker suffered a torn tendon in his right thigh in Round 9 and has been out ever since.
-MIL,P008829   ,"PETERS, ALEC",LIKELY_OUT,Alec Peters (psoas tear) has been sidelined since Round 14.
+MIL,P007056   ,"BOOKER, DEVIN",OUT,"Alec Peters is questionable while Marko Guduric and Devon Booker are ruled out for Milan’s game at Besiktas on Wednesday, the club has confirmed."
+MIL,P008829   ,"PETERS, ALEC",GTD,"Alec Peters is questionable while Marko Guduric and Devon Booker are ruled out for Milan’s game at Besiktas on Wednesday, the club has confirmed."
 MIL,P014782   ,"BURNELL, JASON",NO_REPORT,
 MIL,P013929   ,"COLE, RJ",NO_REPORT,
 MIL,P012878   ,"WRIGHT, MOSES",NO_REPORT,
@@ -15,11 +15,11 @@ MIL,P011205   ,"HALL, DEVON",NO_REPORT,
 MIL,P014783   ,"MATHEWS, GARRISON",NO_REPORT,
 MIL,P013385   ,"DIOP, OUSMANE",NO_REPORT,
 MIL,P011816   ,"AKELE, NICOLA",NO_REPORT,
-BAR,P015142   ,"MINAYA, JUSTIN",OUT,"Justin Minaya is dealing with a calf injury and will be out for three weeks, Barcelona announced on December 13."
-BAR,P009992   ,"BRIZUELA, DARIO",GTD,Dario Brizuela missed Round 16 with an eye injury.
-BAR,P011199   ,"NEBO, JOSH",OUT,"Josh Nebo is out for 3-4 months with a knee injury, Barcelona announced on November 22."
-BAR,P009862   ,"PUNTER, KEVIN",OUT,Kevin Punter suffered a sprain to his left ankle and is expected to be out until the end of December.
-BAR,P011935   ,"MAKOUNDOU, YOAN",LIKELY_OUT,"Yoan Makoundou has yet to play this season due to a patellar tendon injury in his left knee and has stepped away from group training to rebuild strength in his quadriceps, with no return date set."
+BAR,P015142   ,"MINAYA, JUSTIN",OUT,"Dario Brizuela is back available while Justin Minaya, Josh Nebo, Kevin Punter and Yoan Makoundou are ruled out for Barcelona’s game at Baskonia on Wednesday, the club has confirmed."
+BAR,P009992   ,"BRIZUELA, DARIO",AVAILABLE,"Dario Brizuela is back available while Justin Minaya, Josh Nebo, Kevin Punter and Yoan Makoundou are ruled out for Barcelona’s game at Baskonia on Wednesday, the club has confirmed."
+BAR,P011199   ,"NEBO, JOSH",OUT,"Dario Brizuela is back available while Justin Minaya, Josh Nebo, Kevin Punter and Yoan Makoundou are ruled out for Barcelona’s game at Baskonia on Wednesday, the club has confirmed."
+BAR,P009862   ,"PUNTER, KEVIN",OUT,"Dario Brizuela is back available while Justin Minaya, Josh Nebo, Kevin Punter and Yoan Makoundou are ruled out for Barcelona’s game at Baskonia on Wednesday, the club has confirmed."
+BAR,P011935   ,"MAKOUNDOU, YOAN",OUT,"Dario Brizuela is back available while Justin Minaya, Josh Nebo, Kevin Punter and Yoan Makoundou are ruled out for Barcelona’s game at Baskonia on Wednesday, the club has confirmed."
 BAR,P013855   ,"GIBSON, UMOJA",NO_REPORT,
 BAR,P015138   ,"MARTIN, TYRESE",NO_REPORT,
 BAR,P015139   ,"UMUDE, STANLEY",NO_REPORT,
@@ -50,23 +50,23 @@ BAS,P014506   ,"ALVES DE SOUZA, THIERRY HENRY",NO_REPORT,
 BAS,P007109   ,"SMITS, ROLANDS",NO_REPORT,
 BAS,P008325   ,"KAMENJAS, KENAN",NO_REPORT,
 BAS,P011579   ,"PERRIN, ZACHARIE",NO_REPORT,
-BES,P003783   ,"UGURLU, BERK",LIKELY_OUT,"Berk Ugurlu, who was ruled out for Round 16, did not play in the Turkish League this past weekend."
-BES,P003091   ,"BIRSEN, METECAN",LIKELY_OUT,Metecan Birsen suffered a head injury in Round 15.
-BES,P013383   ,"GABRIEL, WENYEN",LIKELY_OUT,Wenyen Gabriel suffered an ACL injury in Round 13.
+BES,P003783   ,"UGURLU, BERK",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game against Milan on Wednesday, the club has confirmed."
+BES,P003091   ,"BIRSEN, METECAN",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game against Milan on Wednesday, the club has confirmed."
+BES,P013383   ,"GABRIEL, WENYEN",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game against Milan on Wednesday, the club has confirmed."
 BES,P013285   ,"DOTSON, DEVON",NO_REPORT,
 BES,P014785   ,"JEFFRIES, DAQUAN",NO_REPORT,
 BES,P013250   ,"DEJULIUS, DAVID",NO_REPORT,
 BES,P009680   ,"MORGAN, CONOR",NO_REPORT,
 BES,P006661   ,"WILBEKIN, SCOTTIE",NO_REPORT,
-BES,P014207   ,"OMORUYI, EUGENE",NO_REPORT,
+BES,P014207   ,"OMORUYI, EUGENE",AVAILABLE,"Eugene Omoruyi did not play in the Turkish League this past weekend, but he is available for Round 17."
 BES,P009025   ,"BROWN, ANTHONY",NO_REPORT,
 BES,P014786   ,"NOWELL, JAYLEN",NO_REPORT,
-BES,P004554   ,"ZIZIC, ANTE",NO_REPORT,
+BES,P004554   ,"ZIZIC, ANTE",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game against Milan on Wednesday, the club has confirmed."
 BES,P005763   ,"KORKMAZ, FURKAN",NO_REPORT,
 BES,P013403   ,"WALKER IV, LONNIE",NO_REPORT,
 BES,P012233   ,"AKSU, YAGIZ",NO_REPORT,
 BES,P015550   ,"SISSOKO, MADY",NO_REPORT,
-RED,P014163   ,"BUTLER, JARED",LIKELY_OUT,Jared Butler did not travel for Round 16.
+RED,P014163   ,"BUTLER, JARED",OUT,Jared Butler is injured and did not travel with the team for Round 17.
 RED,P006482   ,"KRAMER, DAVID",LIKELY_OUT,David Kramer did not travel for Round 16.
 RED,P010262   ,"DJURISIC, NIKOLA",OUT,"Nikola Djurisic is out for one month with a quad injury, Zvezda announced on December 2."
 RED,P014094   ,"MILJENOVIC, STEFAN",LIKELY_OUT,Stefan Miljenovic had ankle surgery before Round 11.
@@ -77,7 +77,7 @@ RED,P011305   ,"CARTER, TYSON",NO_REPORT,
 RED,P004007   ,"DOBRIC, OGNJEN",NO_REPORT,
 RED,P014029   ,"IZUNDU, EBUKA",NO_REPORT,
 RED,P013363   ,"NWORA, JORDAN",NO_REPORT,
-RED,P011982   ,"OJELEYE, SEMI",NO_REPORT,
+RED,P011982   ,"OJELEYE, SEMI",LIKELY_OUT,"Semi Ojeleye suffered an injury in Monday’s practice and will not be available for Round 17, according to the club’s website."
 RED,P012201   ,"MONEKE, CHIMA",NO_REPORT,
 RED,P007960   ,"DAVIDOVAC, DEJAN",NO_REPORT,
 RED,P014728   ,"BALDWIN, PATRICK",NO_REPORT,
