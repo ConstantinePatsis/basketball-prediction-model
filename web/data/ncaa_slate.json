@@ -2,37 +2,330 @@
  "date": "20261217",
  "games": [
   {
-   "id": "ore-sou",
-   "game": "ORE vs SOU",
-   "home": "ORE",
-   "away": "SOU",
-   "home_name": "Oregon Ducks",
-   "away_name": "Southern Jaguars",
-   "tipoff": "2026-12-17T05:30:00+02:00",
+   "id": "duke-gram",
+   "game": "DUKE vs GRAM",
+   "home": "DUKE",
+   "away": "GRAM",
+   "home_name": "Duke Blue Devils",
+   "away_name": "Grambling Tigers",
+   "tipoff": "2026-12-18T03:00:00+02:00",
    "injuries": {
-    "ORE": [],
-    "SOU": []
+    "DUKE": [],
+    "GRAM": []
    },
    "lines": [
     {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "fg3m",
-     "stat_label": "Threes",
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 8.5,
+     "side": "UNDER",
+     "odds": 2.07,
+     "over_odds": 1.65,
+     "under_odds": 2.07,
+     "model_p": 0.5234,
+     "book_p": 0.4435,
+     "edge": 0.07989999999999997,
+     "ev": 0.0834379999999999,
+     "tier": "Lean",
+     "model_mean": 8.17,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 438,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 8.0,
+       "min": 25.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 6.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 10.0,
+       "min": 21.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 13.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 7.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 3.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 4.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 14.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 5.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 15.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 8.2 rebounds + assists against a line of 8.5 (-0.3).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 6 of his last 10 games (average 8.5).",
+      "Matchup: Grambling Tigers allow 46.2 rebounds + assists per game to opponents, rank 438 of 692 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 52%. Gap +8 points, expected return +8% per bet at 2.07."
+     ]
+    },
+    {
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 4.5,
+     "side": "UNDER",
+     "odds": 2.02,
+     "over_odds": 1.7,
+     "under_odds": 2.02,
+     "model_p": 0.5158,
+     "book_p": 0.45699999999999996,
+     "edge": 0.058800000000000074,
+     "ev": 0.041916000000000064,
+     "tier": "Lean",
+     "model_mean": 4.56,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 471,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 4.0,
+       "min": 25.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 2.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 21.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 7.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 3.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 4.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 2.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 12.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 4.6 assists against a line of 4.5 (+0.1).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 7 of his last 10 games (average 4.3).",
+      "Per-minute production is down lately: 4.3 per 30 minutes over the last 5 games, against 5.8 for the season.",
+      "Matchup: Grambling Tigers allow 13.5 assists per game to opponents, rank 471 of 692 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +4% per bet at 2.02."
+     ]
+    },
+    {
+     "player": "Dame Sarr",
+     "team": "DUKE",
+     "stat": "ast",
+     "stat_label": "Assists",
      "line": 2.5,
      "side": "UNDER",
-     "odds": 2.4,
-     "over_odds": 1.5,
-     "under_odds": 2.4,
-     "model_p": 0.5313,
-     "book_p": 0.38460000000000005,
-     "edge": 0.14669999999999994,
-     "ev": 0.27512000000000003,
-     "tier": "Good",
-     "model_mean": 1.96,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.85,
+     "model_p": 0.5569999999999999,
+     "book_p": 0.5,
+     "edge": 0.05699999999999994,
+     "ev": 0.030449999999999866,
+     "tier": "Lean",
+     "model_mean": 2.22,
+     "expected_minutes": 31.0,
+     "min_low": 23.4,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 471,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 1.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 2.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 1.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 4.0,
+       "min": 29.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 1.0,
+       "min": 19.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 3.0,
+       "min": 23.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 3.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.2 assists against a line of 2.5 (-0.3).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 6 of his last 10 games (average 2.1).",
+      "Per-minute production is down lately: 1.8 per 30 minutes over the last 5 games, against 2.4 for the season.",
+      "Matchup: Grambling Tigers allow 13.5 assists per game to opponents, rank 471 of 692 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +3% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "John Blackwell",
+     "team": "DUKE",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 6.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.5263,
+     "book_p": 0.47550000000000003,
+     "edge": 0.050799999999999956,
+     "ev": 0.015758999999999856,
+     "tier": "Lean",
+     "model_mean": 6.55,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
@@ -40,2029 +333,765 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 173,
+     "opp_rank": 438,
      "logs": [
       {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 3.0,
-       "min": 27.0
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 13.0,
+       "min": 31.0
       },
       {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 3.0,
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 5.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 4.0,
        "min": 33.0
       },
       {
-       "date": "10 Dec",
-       "opp": "WORU",
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 7.0,
+       "min": 39.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 4.0,
+       "min": 24.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 1.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 6.0,
+       "min": 32.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 4.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 6.5 rebounds + assists against a line of 6.5 (+0.0).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 8 of his last 10 games (average 5.3).",
+      "Per-minute production is up lately: 6.7 per 30 minutes over the last 5 games, against 5.4 for the season.",
+      "Matchup: Grambling Tigers allow 46.2 rebounds + assists per game to opponents, rank 438 of 692 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Dame Sarr",
+     "team": "DUKE",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.91,
+     "under_odds": 1.8,
+     "model_p": 0.5608,
+     "book_p": 0.5147999999999999,
+     "edge": 0.04600000000000004,
+     "ev": 0.009439999999999893,
+     "tier": "",
+     "model_mean": 1.43,
+     "expected_minutes": 31.0,
+     "min_low": 23.4,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 461,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 1.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 0.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 2.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 3.0,
+       "min": 29.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 0.0,
+       "min": 19.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 1.0,
+       "min": 23.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 0.0,
+       "min": 26.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 0.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.4 threes against a line of 1.5 (-0.1).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 7 of his last 10 games (average 1.0).",
+      "Per-minute production is up lately: 1.2 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: Grambling Tigers allow 7.5 threes per game to opponents, rank 461 of 692 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +1% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "John Blackwell",
+     "team": "DUKE",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 2.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.93,
+     "under_odds": 1.78,
+     "model_p": 0.5545,
+     "book_p": 0.5202,
+     "edge": 0.0343,
+     "ev": -0.012989999999999946,
+     "tier": "",
+     "model_mean": 2.49,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 461,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 2.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 1.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 2.0,
+       "min": 33.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 5.0,
+       "min": 39.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 1.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 24.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 1.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 4.0,
+       "min": 32.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 2.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.5 threes against a line of 2.5 (-0.0).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 7 of his last 10 games (average 2.3).",
+      "Matchup: Grambling Tigers allow 7.5 threes per game to opponents, rank 461 of 692 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +3 points, expected return -1% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Dame Sarr",
+     "team": "DUKE",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "OVER",
+     "odds": 2.12,
+     "over_odds": 2.12,
+     "under_odds": 1.65,
+     "model_p": 0.4712,
+     "book_p": 0.4377,
+     "edge": 0.03350000000000003,
+     "ev": -0.0010559999999999459,
+     "tier": "",
+     "model_mean": 5.12,
+     "expected_minutes": 31.0,
+     "min_low": 23.4,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 10,
+     "opp_rank": 412,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 4.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 10.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 2.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 8.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 4.0,
+       "min": 29.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
        "value": 1.0,
        "min": 19.0
       },
       {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 0.0,
-       "min": 31.0
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 4.0,
+       "min": 23.0
       },
       {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 1.0,
-       "min": 27.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 1.0,
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 2.0,
        "min": 26.0
       },
       {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 2.0,
-       "min": 29.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 0.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 1.0,
-       "min": 33.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 1.0,
-       "min": 18.0
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 3.0,
+       "min": 23.0
       }
      ],
      "reasons": [
-      "The model expects 2.0 threes against a line of 2.5 (-0.5).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 8 of his last 10 games (average 1.3).",
-      "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.5 for the season.",
-      "Matchup: Southern Jaguars allow 10.2 threes per game to opponents, rank 173 of 692 (about average).",
-      "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 53%. Gap +15 points, expected return +28% per bet at 2.40."
+      "The model expects 5.1 rebounds against a line of 4.5 (+0.6).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 2 of his last 10 games (average 4.1).",
+      "Per-minute production is up lately: 5.1 per 30 minutes over the last 5 games, against 4.3 for the season.",
+      "Matchup: Grambling Tigers allow 32.7 rebounds per game to opponents, rank 412 of 692 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 47%. Gap +3 points, expected return -0% per bet at 2.12."
      ]
     },
     {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 4.5,
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 3.5,
      "side": "UNDER",
-     "odds": 2.1,
-     "over_odds": 1.65,
-     "under_odds": 2.1,
-     "model_p": 0.5442,
-     "book_p": 0.43999999999999995,
-     "edge": 0.10420000000000007,
-     "ev": 0.14282000000000017,
-     "tier": "Good",
-     "model_mean": 4.03,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
+     "odds": 1.9,
+     "over_odds": 1.82,
+     "under_odds": 1.9,
+     "model_p": 0.5225,
+     "book_p": 0.48919999999999997,
+     "edge": 0.033299999999999996,
+     "ev": -0.00725000000000009,
+     "tier": "",
+     "model_mean": 3.61,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
      "status": "AVAILABLE",
-     "pick": true,
+     "pick": false,
+     "logged": false,
+     "hit_l5": 0,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 412,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 4.0,
+       "min": 25.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 21.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 6.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 5.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 0.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 10.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 3.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 3.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 3.6 rebounds against a line of 3.5 (+0.1).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: under 3.5 in 0 of his last 5 and 4 of his last 10 games (average 4.2).",
+      "Matchup: Grambling Tigers allow 32.7 rebounds per game to opponents, rank 412 of 692 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -1% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Dame Sarr",
+     "team": "DUKE",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5393,
+     "book_p": 0.5095000000000001,
+     "edge": 0.029799999999999938,
+     "ev": -0.029259999999999953,
+     "tier": "",
+     "model_mean": 7.34,
+     "expected_minutes": 31.0,
+     "min_low": 23.4,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 438,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 5.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 6.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 3.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 10.0,
+       "min": 33.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 8.0,
+       "min": 29.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 19.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 7.0,
+       "min": 23.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 3.0,
+       "min": 26.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 6.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 7.3 rebounds + assists against a line of 7.5 (-0.2).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 7 of his last 10 games (average 6.2).",
+      "Matchup: Grambling Tigers allow 46.2 rebounds + assists per game to opponents, rank 438 of 692 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -3% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "John Blackwell",
+     "team": "DUKE",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 14.5,
+     "side": "OVER",
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.5014,
+     "book_p": 0.4755,
+     "edge": 0.02589999999999998,
+     "ev": -0.03229800000000016,
+     "tier": "",
+     "model_mean": 17.48,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 185,
+     "opp_rank": 426,
      "logs": [
       {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 2.0,
-       "min": 27.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 6.0,
-       "min": 33.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 5.0,
-       "min": 19.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 2.0,
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 20.0,
        "min": 31.0
       },
       {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 3.0,
-       "min": 27.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 1.0,
-       "min": 26.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 5.0,
-       "min": 29.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 2.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 5.0,
-       "min": 33.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 5.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 4.0 assists against a line of 4.5 (-0.5).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 10 games (average 3.6).",
-      "Matchup: Southern Jaguars allow 20.0 assists per game to opponents, rank 185 of 692 (about average).",
-      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 54%. Gap +10 points, expected return +14% per bet at 2.10."
-     ]
-    },
-    {
-     "player": "Andrew Meadow",
-     "team": "ORE",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 1.5,
-     "side": "UNDER",
-     "odds": 2.42,
-     "over_odds": 1.5,
-     "under_odds": 2.42,
-     "model_p": 0.4807,
-     "book_p": 0.38270000000000004,
-     "edge": 0.09799999999999998,
-     "ev": 0.16329400000000005,
-     "tier": "Lean",
-     "model_mean": 1.68,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 185,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 0.0,
-       "min": 23.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 2.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 1.0,
-       "min": 18.0
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 19.0,
+       "min": 25.0
       },
       {
        "date": "05 Dec",
-       "opp": "USC",
-       "value": 1.0,
-       "min": 35.0
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 25.0
       },
       {
        "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 1.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 2.0,
-       "min": 33.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 0.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 2.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 0.0,
-       "min": 15.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 10 games (average 0.9).",
-      "Matchup: Southern Jaguars allow 20.0 assists per game to opponents, rank 185 of 692 (about average).",
-      "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 48%. Gap +10 points, expected return +16% per bet at 2.42."
-     ]
-    },
-    {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 7.5,
-     "side": "UNDER",
-     "odds": 2.05,
-     "over_odds": 1.67,
-     "under_odds": 2.05,
-     "model_p": 0.531,
-     "book_p": 0.44889999999999997,
-     "edge": 0.08210000000000006,
-     "ev": 0.0885499999999999,
-     "tier": "Lean",
-     "model_mean": 7.09,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 10,
-     "opp_rank": 294,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 4.0,
-       "min": 27.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
+       "opp": "FLA",
        "value": 11.0,
        "min": 33.0
       },
       {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 6.0,
-       "min": 19.0
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 27.0,
+       "min": 39.0
       },
       {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 4.0,
-       "min": 31.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 5.0,
-       "min": 27.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 2.0,
-       "min": 26.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 7.0,
-       "min": 29.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 6.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 10.0,
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 11.0,
        "min": 33.0
       },
       {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 5.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 7.1 rebounds + assists against a line of 7.5 (-0.4).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: under 7.5 in 4 of his last 5 and 8 of his last 10 games (average 6.0).",
-      "Matchup: Southern Jaguars allow 53.0 rebounds + assists per game to opponents, rank 294 of 692 (about average).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 53%. Gap +8 points, expected return +9% per bet at 2.05."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 4.5,
-     "side": "UNDER",
-     "odds": 2.0,
-     "over_odds": 1.72,
-     "under_odds": 2.0,
-     "model_p": 0.5348999999999999,
-     "book_p": 0.46240000000000003,
-     "edge": 0.0724999999999999,
-     "ev": 0.06979999999999986,
-     "tier": "Lean",
-     "model_mean": 4.23,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 396,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 4.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 5.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 5.0,
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 8.0,
        "min": 24.0
       },
       {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 4.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 4.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 2.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 3.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 4.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 6.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 4.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 4.2 rebounds against a line of 4.5 (-0.3).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 7 of his last 10 games (average 4.1).",
-      "Matchup: Southern Jaguars allow 33.0 rebounds per game to opponents, rank 396 of 692 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 53%. Gap +7 points, expected return +7% per bet at 2.00."
-     ]
-    },
-    {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 5.5,
-     "side": "UNDER",
-     "odds": 2.07,
-     "over_odds": 1.65,
-     "under_odds": 2.07,
-     "model_p": 0.514,
-     "book_p": 0.4435,
-     "edge": 0.07050000000000001,
-     "ev": 0.06397999999999993,
-     "tier": "Lean",
-     "model_mean": 5.58,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 294,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 6.0,
-       "min": 20.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 6.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
+       "date": "14 Nov",
+       "opp": "SIUE",
        "value": 4.0,
        "min": 22.0
       },
       {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 5.0,
-       "min": 15.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 9.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 1.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 3.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 3.0,
-       "min": 18.0
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 18.0,
+       "min": 32.0
       },
       {
        "date": "06 Nov",
-       "opp": "EWU",
-       "value": 4.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 5.6 rebounds + assists against a line of 5.5 (+0.1).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 7 of his last 10 games (average 4.1).",
-      "Per-minute production is up lately: 7.9 per 30 minutes over the last 5 games, against 5.8 for the season.",
-      "Matchup: Southern Jaguars allow 53.0 rebounds + assists per game to opponents, rank 294 of 692 (about average).",
-      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 51%. Gap +7 points, expected return +6% per bet at 2.07."
-     ]
-    },
-    {
-     "player": "Andrew Meadow",
-     "team": "ORE",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 2.5,
-     "side": "OVER",
-     "odds": 2.18,
-     "over_odds": 2.18,
-     "under_odds": 1.6,
-     "model_p": 0.4789,
-     "book_p": 0.4233,
-     "edge": 0.05559999999999998,
-     "ev": 0.0440020000000001,
-     "tier": "Lean",
-     "model_mean": 3.29,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 396,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 3.0,
+       "opp": "CCU",
+       "value": 16.0,
        "min": 23.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 4.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 4.0,
-       "min": 18.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 3.0,
-       "min": 35.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 1.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 2.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 3.0,
-       "min": 33.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 3.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 2.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 1.0,
-       "min": 15.0
       }
      ],
      "reasons": [
-      "The model expects 3.3 rebounds against a line of 2.5 (+0.8).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: over 2.5 in 4 of his last 5 and 6 of his last 10 games (average 2.6).",
-      "Matchup: Southern Jaguars allow 33.0 rebounds per game to opponents, rank 396 of 692 (about average).",
-      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 48%. Gap +6 points, expected return +4% per bet at 2.18."
+      "The model expects 17.5 points + assists against a line of 14.5 (+3.0).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: over 14.5 in 3 of his last 5 and 5 of his last 10 games (average 13.9).",
+      "Matchup: Grambling Tigers allow 89.0 points + assists per game to opponents, rank 426 of 692 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +3 points, expected return -3% per bet at 1.93."
      ]
     },
     {
-     "player": "Andrew Meadow",
-     "team": "ORE",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 4.5,
-     "side": "UNDER",
-     "odds": 2.07,
-     "over_odds": 1.65,
-     "under_odds": 2.07,
-     "model_p": 0.4899,
-     "book_p": 0.4435,
-     "edge": 0.0464,
-     "ev": 0.014092999999999911,
-     "tier": "",
-     "model_mean": 4.96,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 294,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 3.0,
-       "min": 23.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 6.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 5.0,
-       "min": 18.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 4.0,
-       "min": 35.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 2.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 2.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 5.0,
-       "min": 33.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 3.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 4.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 1.0,
-       "min": 15.0
-      }
-     ],
-     "reasons": [
-      "The model expects 5.0 rebounds + assists against a line of 4.5 (+0.5).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 7 of his last 10 games (average 3.5).",
-      "Matchup: Southern Jaguars allow 53.0 rebounds + assists per game to opponents, rank 294 of 692 (about average).",
-      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +1% per bet at 2.07."
-     ]
-    },
-    {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.88,
-     "over_odds": 1.83,
-     "under_odds": 1.88,
-     "model_p": 0.5337000000000001,
-     "book_p": 0.49329999999999996,
-     "edge": 0.0404000000000001,
-     "ev": 0.0033560000000001367,
-     "tier": "",
-     "model_mean": 3.46,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 396,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 3.0,
-       "min": 20.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 4.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 2.0,
-       "min": 22.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 4.0,
-       "min": 15.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 6.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 1.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 3.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 2.0,
-       "min": 18.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "EWU",
-       "value": 3.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 3.5 rebounds against a line of 3.5 (-0.0).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 7 of his last 10 games (average 2.8).",
-      "Per-minute production is up lately: 5.1 per 30 minutes over the last 5 games, against 4.0 for the season.",
-      "Matchup: Southern Jaguars allow 33.0 rebounds per game to opponents, rank 396 of 692 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return +0% per bet at 1.88."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
+     "player": "Cayden Boozer",
+     "team": "DUKE",
      "stat": "pa",
      "stat_label": "Pts+Ast",
-     "line": 8.5,
-     "side": "UNDER",
-     "odds": 1.91,
-     "over_odds": 1.75,
-     "under_odds": 1.91,
-     "model_p": 0.5178,
-     "book_p": 0.47809999999999997,
-     "edge": 0.03970000000000007,
-     "ev": -0.011001999999999956,
-     "tier": "",
-     "model_mean": 8.89,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 9,
-     "n_l10": 10,
-     "opp_rank": 235,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 8.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 8.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 4.0,
-       "min": 24.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 10.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 5.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 3.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 8.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 5.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 8.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 4.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 8.9 points + assists against a line of 8.5 (+0.4).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: under 8.5 in 4 of his last 5 and 9 of his last 10 games (average 6.3).",
-      "Matchup: Southern Jaguars allow 106.8 points + assists per game to opponents, rank 235 of 692 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.91."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 1.5,
-     "side": "OVER",
-     "odds": 2.2,
-     "over_odds": 2.2,
-     "under_odds": 1.6,
-     "model_p": 0.455,
-     "book_p": 0.4211,
-     "edge": 0.03390000000000004,
-     "ev": 0.001000000000000112,
-     "tier": "",
-     "model_mean": 1.85,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 1,
-     "n_l10": 10,
-     "opp_rank": 185,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 0.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 1.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 0.0,
-       "min": 24.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 3.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 0.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 1.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 1.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 1.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 1.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.9 assists against a line of 1.5 (+0.4).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: over 1.5 in 1 of his last 5 and 1 of his last 10 games (average 0.8).",
-      "Matchup: Southern Jaguars allow 20.0 assists per game to opponents, rank 185 of 692 (about average).",
-      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 46%. Gap +3 points, expected return +0% per bet at 2.20."
-     ]
-    },
-    {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 0.5,
-     "side": "OVER",
-     "odds": 1.7,
-     "over_odds": 1.7,
-     "under_odds": 2.05,
-     "model_p": 0.5797,
-     "book_p": 0.5467,
-     "edge": 0.03300000000000003,
-     "ev": -0.014510000000000023,
-     "tier": "",
-     "model_mean": 1.59,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 173,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 0.0,
-       "min": 20.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 1.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 1.0,
-       "min": 22.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 0.0,
-       "min": 15.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 2.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 1.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 2.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 2.0,
-       "min": 18.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "EWU",
-       "value": 0.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.6 threes against a line of 0.5 (+1.1).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: over 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.9).",
-      "Per-minute production is down lately: 0.9 per 30 minutes over the last 5 games, against 1.3 for the season.",
-      "Matchup: Southern Jaguars allow 10.2 threes per game to opponents, rank 173 of 692 (about average).",
-      "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 58%. Gap +3 points, expected return -1% per bet at 1.70."
-     ]
-    },
-    {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 19.5,
-     "side": "UNDER",
-     "odds": 1.87,
-     "over_odds": 1.8,
-     "under_odds": 1.87,
-     "model_p": 0.5228999999999999,
-     "book_p": 0.49050000000000005,
-     "edge": 0.03239999999999987,
-     "ev": -0.022177000000000113,
-     "tier": "",
-     "model_mean": 19.75,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 235,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 20.0,
-       "min": 27.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 25.0,
-       "min": 33.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 21.0,
-       "min": 19.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 16.0,
-       "min": 31.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 13.0,
-       "min": 27.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 8.0,
-       "min": 26.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 28.0,
-       "min": 29.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 14.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 18.0,
-       "min": 33.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 14.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 19.8 points + assists against a line of 19.5 (+0.2).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 6 of his last 10 games (average 17.7).",
-      "Matchup: Southern Jaguars allow 106.8 points + assists per game to opponents, rank 235 of 692 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
-     "stat": "ra",
-     "stat_label": "Reb+Ast",
-     "line": 6.5,
-     "side": "UNDER",
-     "odds": 1.72,
-     "over_odds": 1.95,
-     "under_odds": 1.72,
-     "model_p": 0.5624,
-     "book_p": 0.5313,
-     "edge": 0.031100000000000017,
-     "ev": -0.032672000000000034,
-     "tier": "",
-     "model_mean": 6.08,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 10,
-     "opp_rank": 294,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 4.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 6.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 5.0,
-       "min": 24.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 7.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 4.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 2.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 4.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 5.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 7.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 5.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 6.1 rebounds + assists against a line of 6.5 (-0.4).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: under 6.5 in 4 of his last 5 and 8 of his last 10 games (average 4.9).",
-      "Matchup: Southern Jaguars allow 53.0 rebounds + assists per game to opponents, rank 294 of 692 (about average).",
-      "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 56%. Gap +3 points, expected return -3% per bet at 1.72."
-     ]
-    },
-    {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 14.5,
-     "side": "UNDER",
-     "odds": 1.95,
-     "over_odds": 1.75,
-     "under_odds": 1.95,
-     "model_p": 0.504,
-     "book_p": 0.473,
-     "edge": 0.031000000000000028,
-     "ev": -0.017199999999999993,
-     "tier": "",
-     "model_mean": 15.72,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 249,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 18.0,
-       "min": 27.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 19.0,
-       "min": 33.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 16.0,
-       "min": 19.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 14.0,
-       "min": 31.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 10.0,
-       "min": 27.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 7.0,
-       "min": 26.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 23.0,
-       "min": 29.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 12.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 13.0,
-       "min": 33.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 9.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 15.7 points against a line of 14.5 (+1.2).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 6 of his last 10 games (average 14.1).",
-      "Matchup: Southern Jaguars allow 86.8 points per game to opponents, rank 249 of 692 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 50%. Gap +3 points, expected return -2% per bet at 1.95."
-     ]
-    },
-    {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 2.5,
-     "side": "OVER",
-     "odds": 2.07,
-     "over_odds": 2.07,
-     "under_odds": 1.67,
-     "model_p": 0.4774,
-     "book_p": 0.4465,
-     "edge": 0.030899999999999983,
-     "ev": -0.01178200000000007,
-     "tier": "",
-     "model_mean": 3.06,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 10,
-     "opp_rank": 396,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 2.0,
-       "min": 27.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 5.0,
-       "min": 33.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 1.0,
-       "min": 19.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 2.0,
-       "min": 31.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 2.0,
-       "min": 27.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 1.0,
-       "min": 26.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 2.0,
-       "min": 29.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 4.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 5.0,
-       "min": 33.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 0.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 3.1 rebounds against a line of 2.5 (+0.6).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: over 2.5 in 1 of his last 5 and 3 of his last 10 games (average 2.4).",
-      "Matchup: Southern Jaguars allow 33.0 rebounds per game to opponents, rank 396 of 692 (about average).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 48%. Gap +3 points, expected return -1% per bet at 2.07."
-     ]
-    },
-    {
-     "player": "Andrew Meadow",
-     "team": "ORE",
-     "stat": "pts",
-     "stat_label": "Points",
      "line": 13.5,
      "side": "UNDER",
-     "odds": 1.85,
-     "over_odds": 1.85,
-     "under_odds": 1.85,
-     "model_p": 0.5287,
-     "book_p": 0.5,
-     "edge": 0.028699999999999948,
-     "ev": -0.021905000000000063,
+     "odds": 1.95,
+     "over_odds": 1.72,
+     "under_odds": 1.95,
+     "model_p": 0.48660000000000003,
+     "book_p": 0.4687,
+     "edge": 0.017900000000000027,
+     "ev": -0.05113000000000001,
      "tier": "",
-     "model_mean": 14.37,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
+     "model_mean": 15.55,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 249,
+     "opp_rank": 426,
      "logs": [
       {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 7.0,
-       "min": 23.0
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 18.0,
+       "min": 25.0
       },
       {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 17.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 9.0,
-       "min": 18.0
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 11.0,
+       "min": 33.0
       },
       {
        "date": "05 Dec",
-       "opp": "USC",
-       "value": 15.0,
-       "min": 35.0
+       "opp": "HARV",
+       "value": 9.0,
+       "min": 21.0
       },
       {
        "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 13.0,
-       "min": 31.0
+       "opp": "FLA",
+       "value": 32.0,
+       "min": 38.0
       },
       {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 13.0,
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 12.0,
        "min": 28.0
       },
       {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 28.0,
-       "min": 33.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 6.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 4.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 9.0,
-       "min": 15.0
-      }
-     ],
-     "reasons": [
-      "The model expects 14.4 points against a line of 13.5 (+0.9).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 7 of his last 10 games (average 12.1).",
-      "Matchup: Southern Jaguars allow 86.8 points per game to opponents, rank 249 of 692 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -2% per bet at 1.85."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 0.5,
-     "side": "OVER",
-     "odds": 2.42,
-     "over_odds": 2.42,
-     "under_odds": 1.5,
-     "model_p": 0.4092,
-     "book_p": 0.3827,
-     "edge": 0.026500000000000024,
-     "ev": -0.009735999999999967,
-     "tier": "",
-     "model_mean": 0.61,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 173,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 1.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 1.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 0.0,
-       "min": 24.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 0.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 1.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 1.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 1.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 0.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 1.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 0.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 0.6 threes against a line of 0.5 (+0.1).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: over 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.6).",
-      "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Southern Jaguars allow 10.2 threes per game to opponents, rank 173 of 692 (about average).",
-      "Market: Stoiximan's odds imply 38% for this side (margin removed); the model says 41%. Gap +3 points, expected return -1% per bet at 2.42."
-     ]
-    },
-    {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 1.5,
-     "side": "UNDER",
-     "odds": 2.02,
-     "over_odds": 1.72,
-     "under_odds": 2.02,
-     "model_p": 0.48029999999999995,
-     "book_p": 0.4599,
-     "edge": 0.020399999999999974,
-     "ev": -0.029794000000000098,
-     "tier": "",
-     "model_mean": 2.12,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 6,
-     "n_l10": 10,
-     "opp_rank": 185,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
+       "date": "22 Nov",
+       "opp": "WSU",
        "value": 3.0,
-       "min": 20.0
+       "min": 11.0
       },
       {
-       "date": "12 Dec",
-       "opp": "INST",
+       "date": "18 Nov",
+       "opp": "ILL",
        "value": 2.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 2.0,
-       "min": 22.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 1.0,
        "min": 15.0
       },
       {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 3.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 0.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 0.0,
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 15.0,
        "min": 22.0
       },
       {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 1.0,
-       "min": 18.0
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 8.0,
+       "min": 22.0
       },
       {
        "date": "06 Nov",
-       "opp": "EWU",
-       "value": 1.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 2.1 assists against a line of 1.5 (+0.6).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 6 of his last 10 games (average 1.3).",
-      "Per-minute production is up lately: 2.9 per 30 minutes over the last 5 games, against 1.8 for the season.",
-      "Matchup: Southern Jaguars allow 20.0 assists per game to opponents, rank 185 of 692 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 48%. Gap +2 points, expected return -3% per bet at 2.02."
-     ]
-    },
-    {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 22.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.5298,
-     "book_p": 0.5095000000000001,
-     "edge": 0.020299999999999985,
-     "ev": -0.046359999999999846,
-     "tier": "",
-     "model_mean": 22.81,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 277,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 22.0,
-       "min": 27.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 30.0,
-       "min": 33.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 22.0,
-       "min": 19.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 18.0,
-       "min": 31.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 15.0,
-       "min": 27.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 9.0,
-       "min": 26.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 30.0,
-       "min": 29.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 18.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
+       "opp": "CCU",
        "value": 23.0,
-       "min": 33.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 14.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 22.8 points + rebounds + assists against a line of 22.5 (+0.3).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: under 22.5 in 4 of his last 5 and 7 of his last 10 games (average 20.1).",
-      "Matchup: Southern Jaguars allow 139.8 points + rebounds + assists per game to opponents, rank 277 of 692 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.80."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 12.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.529,
-     "book_p": 0.5095000000000001,
-     "edge": 0.019499999999999962,
-     "ev": -0.047799999999999954,
-     "tier": "",
-     "model_mean": 13.12,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 277,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 12.0,
        "min": 22.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 13.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 9.0,
-       "min": 24.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 14.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 9.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 5.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 11.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 9.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 14.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 8.0,
-       "min": 16.0
       }
      ],
      "reasons": [
-      "The model expects 13.1 points + rebounds + assists against a line of 12.5 (+0.6).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 7 of his last 10 games (average 10.4).",
-      "Matchup: Southern Jaguars allow 139.8 points + rebounds + assists per game to opponents, rank 277 of 692 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.80."
+      "The model expects 15.6 points + assists against a line of 13.5 (+2.1).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 6 of his last 10 games (average 13.3).",
+      "Matchup: Grambling Tigers allow 89.0 points + assists per game to opponents, rank 426 of 692 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.95."
      ]
     },
     {
-     "player": "Andrew Meadow",
-     "team": "ORE",
+     "player": "John Blackwell",
+     "team": "DUKE",
      "stat": "pra",
      "stat_label": "Pts+Reb+Ast",
-     "line": 17.5,
+     "line": 20.5,
      "side": "UNDER",
      "odds": 1.93,
      "over_odds": 1.75,
@@ -2072,400 +1101,10 @@
      "edge": 0.017199999999999993,
      "ev": -0.04908899999999994,
      "tier": "",
-     "model_mean": 19.34,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 277,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 10.0,
-       "min": 23.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 23.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 14.0,
-       "min": 18.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 19.0,
-       "min": 35.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 15.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 15.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 33.0,
-       "min": 33.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 9.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 8.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 10.0,
-       "min": 15.0
-      }
-     ],
-     "reasons": [
-      "The model expects 19.3 points + rebounds + assists against a line of 17.5 (+1.8).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 7 of his last 10 games (average 15.6).",
-      "Matchup: Southern Jaguars allow 139.8 points + rebounds + assists per game to opponents, rank 277 of 692 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
-     ]
-    },
-    {
-     "player": "Andrew Meadow",
-     "team": "ORE",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 1.5,
-     "side": "OVER",
-     "odds": 2.02,
-     "over_odds": 2.02,
-     "under_odds": 1.7,
-     "model_p": 0.4728,
-     "book_p": 0.457,
-     "edge": 0.01579999999999998,
-     "ev": -0.044943999999999984,
-     "tier": "",
-     "model_mean": 1.86,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 0,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 10,
-     "opp_rank": 173,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 0.0,
-       "min": 23.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 1.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 0.0,
-       "min": 18.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 1.0,
-       "min": 35.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 1.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 2.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 3.0,
-       "min": 33.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 0.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 1.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 3.0,
-       "min": 15.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.9 threes against a line of 1.5 (+0.4).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: over 1.5 in 0 of his last 5 and 3 of his last 10 games (average 1.2).",
-      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 1.5 for the season.",
-      "Matchup: Southern Jaguars allow 10.2 threes per game to opponents, rank 173 of 692 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +2 points, expected return -4% per bet at 2.02."
-     ]
-    },
-    {
-     "player": "Andrew Meadow",
-     "team": "ORE",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 16.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5187999999999999,
-     "book_p": 0.5041,
-     "edge": 0.014699999999999935,
-     "ev": -0.055784000000000056,
-     "tier": "",
-     "model_mean": 17.66,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 10,
-     "opp_rank": 296,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 10.0,
-       "min": 23.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 21.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 13.0,
-       "min": 18.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 18.0,
-       "min": 35.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 14.0,
-       "min": 31.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 15.0,
-       "min": 28.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 31.0,
-       "min": 33.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 9.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 6.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 10.0,
-       "min": 15.0
-      }
-     ],
-     "reasons": [
-      "The model expects 17.7 points + rebounds against a line of 16.5 (+1.2).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 7 of his last 10 games (average 14.7).",
-      "Matchup: Southern Jaguars allow 119.8 points + rebounds per game to opponents, rank 296 of 692 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.82."
-     ]
-    },
-    {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 10.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.4901,
-     "book_p": 0.47550000000000003,
-     "edge": 0.014599999999999946,
-     "ev": -0.054107000000000016,
-     "tier": "",
-     "model_mean": 12.15,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 296,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 12.0,
-       "min": 20.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 11.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 12.0,
-       "min": 22.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 6.0,
-       "min": 15.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 18.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 6.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 9.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 11.0,
-       "min": 18.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "EWU",
-       "value": 5.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 12.2 points + rebounds against a line of 10.5 (+1.7).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 5 of his last 10 games (average 9.0).",
-      "Per-minute production is up lately: 15.1 per 30 minutes over the last 5 games, against 12.8 for the season.",
-      "Matchup: Southern Jaguars allow 119.8 points + rebounds per game to opponents, rank 296 of 692 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -5% per bet at 1.93."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 10.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.5208999999999999,
-     "book_p": 0.5095000000000001,
-     "edge": 0.011399999999999855,
-     "ev": -0.0623800000000001,
-     "tier": "",
-     "model_mean": 11.27,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
+     "model_mean": 22.0,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
@@ -2473,659 +1112,856 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 296,
+     "opp_rank": 428,
      "logs": [
       {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 12.0,
-       "min": 22.0
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 30.0,
+       "min": 31.0
       },
       {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 12.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 9.0,
-       "min": 24.0
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 22.0,
+       "min": 25.0
       },
       {
        "date": "05 Dec",
-       "opp": "USC",
+       "opp": "HARV",
+       "value": 10.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 15.0,
+       "min": 33.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 32.0,
+       "min": 39.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 15.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
        "value": 11.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 9.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 5.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 10.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 8.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 13.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 7.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 11.3 points + rebounds against a line of 10.5 (+0.8).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: under 10.5 in 2 of his last 5 and 6 of his last 10 games (average 9.6).",
-      "Matchup: Southern Jaguars allow 119.8 points + rebounds per game to opponents, rank 296 of 692 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.80."
-     ]
-    },
-    {
-     "player": "Tajh Ariza",
-     "team": "ORE",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 6.5,
-     "side": "UNDER",
-     "odds": 1.75,
-     "over_odds": 1.98,
-     "under_odds": 1.75,
-     "model_p": 0.5404,
-     "book_p": 0.5307999999999999,
-     "edge": 0.009600000000000053,
-     "ev": -0.054300000000000015,
-     "tier": "",
-     "model_mean": 7.04,
-     "expected_minutes": 20.8,
-     "min_low": 12.7,
-     "min_high": 29.0,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 249,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 8.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 7.0,
-       "min": 19.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 4.0,
        "min": 24.0
       },
       {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 7.0,
-       "min": 21.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 5.0,
-       "min": 25.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 3.0,
-       "min": 12.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 7.0,
-       "min": 16.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
+       "date": "14 Nov",
+       "opp": "SIUE",
        "value": 4.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 7.0,
-       "min": 14.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 3.0,
-       "min": 16.0
-      }
-     ],
-     "reasons": [
-      "The model expects 7.0 points against a line of 6.5 (+0.5).",
-      "Expected minutes: about 21 (normal range 13\u201329), against 17.8 per game this season and 22.2 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 5.5).",
-      "Matchup: Southern Jaguars allow 86.8 points per game to opponents, rank 249 of 692 (about average).",
-      "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 54%. Gap +1 points, expected return -5% per bet at 1.75."
-     ]
-    },
-    {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 8.5,
-     "side": "UNDER",
-     "odds": 1.98,
-     "over_odds": 1.7,
-     "under_odds": 1.98,
-     "model_p": 0.47140000000000004,
-     "book_p": 0.46199999999999997,
-     "edge": 0.009400000000000075,
-     "ev": -0.06662799999999991,
-     "tier": "",
-     "model_mean": 10.81,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 235,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 12.0,
-       "min": 20.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 9.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 12.0,
        "min": 22.0
       },
       {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 3.0,
-       "min": 15.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 15.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 5.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 6.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 10.0,
-       "min": 18.0
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 23.0,
+       "min": 32.0
       },
       {
        "date": "06 Nov",
-       "opp": "EWU",
-       "value": 3.0,
-       "min": 18.0
+       "opp": "CCU",
+       "value": 19.0,
+       "min": 23.0
       }
      ],
      "reasons": [
-      "The model expects 10.8 points + assists against a line of 8.5 (+2.3).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: under 8.5 in 1 of his last 5 and 5 of his last 10 games (average 7.5).",
-      "Per-minute production is up lately: 12.9 per 30 minutes over the last 5 games, against 10.6 for the season.",
-      "Matchup: Southern Jaguars allow 106.8 points + assists per game to opponents, rank 235 of 692 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -7% per bet at 1.98."
+      "The model expects 22.0 points + rebounds + assists against a line of 20.5 (+1.5).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 6 of his last 10 games (average 18.1).",
+      "Matchup: Grambling Tigers allow 121.7 points + rebounds + assists per game to opponents, rank 428 of 692 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
     {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
+     "player": "Cayden Boozer",
+     "team": "DUKE",
      "stat": "pts",
      "stat_label": "Points",
-     "line": 6.5,
-     "side": "OVER",
-     "odds": 1.87,
-     "over_odds": 1.87,
-     "under_odds": 1.85,
-     "model_p": 0.5017,
-     "book_p": 0.4973,
-     "edge": 0.004400000000000015,
-     "ev": -0.061820999999999904,
-     "tier": "",
-     "model_mean": 8.69,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 249,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 9.0,
-       "min": 20.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 7.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 10.0,
-       "min": 22.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 2.0,
-       "min": 15.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 12.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 5.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 6.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 9.0,
-       "min": 18.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "EWU",
-       "value": 2.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 8.7 points against a line of 6.5 (+2.2).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: over 6.5 in 4 of his last 5 and 5 of his last 10 games (average 6.2).",
-      "Matchup: Southern Jaguars allow 86.8 points per game to opponents, rank 249 of 692 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +0 points, expected return -6% per bet at 1.87."
-     ]
-    },
-    {
-     "player": "Dwayne Aristode",
-     "team": "ORE",
-     "stat": "pra",
-     "stat_label": "Pts+Reb+Ast",
-     "line": 11.5,
+     "line": 9.5,
      "side": "UNDER",
-     "odds": 1.9,
-     "over_odds": 1.78,
-     "under_odds": 1.9,
-     "model_p": 0.48660000000000003,
-     "book_p": 0.4837,
-     "edge": 0.0029000000000000137,
-     "ev": -0.07545999999999997,
+     "odds": 1.87,
+     "over_odds": 1.83,
+     "under_odds": 1.87,
+     "model_p": 0.507,
+     "book_p": 0.49460000000000004,
+     "edge": 0.012399999999999967,
+     "ev": -0.0519099999999999,
      "tier": "",
-     "model_mean": 14.27,
-     "expected_minutes": 24.9,
-     "min_low": 15.0,
-     "min_high": 33.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 277,
-     "logs": [
-      {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 15.0,
-       "min": 20.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 13.0,
-       "min": 31.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 14.0,
-       "min": 22.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "USC",
-       "value": 7.0,
-       "min": 15.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 21.0,
-       "min": 29.0
-      },
-      {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 0.0,
-       "min": 8.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 6.0,
-       "min": 13.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 9.0,
-       "min": 22.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 12.0,
-       "min": 18.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "EWU",
-       "value": 6.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 14.3 points + rebounds + assists against a line of 11.5 (+2.8).",
-      "Expected minutes: about 25 (normal range 15\u201333), against 19.6 per game this season and 23.4 over his last 5.",
-      "Recent form: under 11.5 in 1 of his last 5 and 5 of his last 10 games (average 10.3).",
-      "Per-minute production is up lately: 18.0 per 30 minutes over the last 5 games, against 14.6 for the season.",
-      "Matchup: Southern Jaguars allow 139.8 points + rebounds + assists per game to opponents, rank 277 of 692 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.90."
-     ]
-    },
-    {
-     "player": "Andrew Meadow",
-     "team": "ORE",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 14.5,
-     "side": "OVER",
-     "odds": 1.91,
-     "over_odds": 1.91,
-     "under_odds": 1.78,
-     "model_p": 0.4849,
-     "book_p": 0.4824,
-     "edge": 0.0025000000000000022,
-     "ev": -0.07384100000000005,
-     "tier": "",
-     "model_mean": 16.05,
-     "expected_minutes": 28.2,
-     "min_low": 20.4,
-     "min_high": 35.1,
+     "model_mean": 10.99,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 235,
+     "opp_rank": 420,
      "logs": [
       {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 7.0,
-       "min": 23.0
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 14.0,
+       "min": 25.0
       },
       {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 19.0,
-       "min": 34.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 10.0,
-       "min": 18.0
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 9.0,
+       "min": 33.0
       },
       {
        "date": "05 Dec",
-       "opp": "USC",
-       "value": 16.0,
-       "min": 35.0
+       "opp": "HARV",
+       "value": 4.0,
+       "min": 21.0
       },
       {
        "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 14.0,
-       "min": 31.0
+       "opp": "FLA",
+       "value": 25.0,
+       "min": 38.0
       },
       {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 13.0,
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 10.0,
        "min": 28.0
       },
       {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 30.0,
-       "min": 33.0
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 0.0,
+       "min": 11.0
       },
       {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 6.0,
-       "min": 20.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 6.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Nov",
-       "opp": "MVSU",
-       "value": 9.0,
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 0.0,
        "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 11.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 6.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 11.0,
+       "min": 22.0
       }
      ],
      "reasons": [
-      "The model expects 16.1 points + assists against a line of 14.5 (+1.6).",
-      "Expected minutes: about 28 (normal range 20\u201335), against 25.6 per game this season and 28.2 over his last 5.",
-      "Recent form: over 14.5 in 2 of his last 5 and 3 of his last 10 games (average 13.0).",
-      "Matchup: Southern Jaguars allow 106.8 points + assists per game to opponents, rank 235 of 692 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.91."
+      "The model expects 11.0 points against a line of 9.5 (+1.5).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 10 games (average 9.0).",
+      "Per-minute production is up lately: 12.2 per 30 minutes over the last 5 games, against 9.9 for the season.",
+      "Matchup: Grambling Tigers allow 75.5 points per game to opponents, rank 420 of 692 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +1 points, expected return -5% per bet at 1.87."
      ]
     },
     {
-     "player": "Fred Payne",
-     "team": "ORE",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 0.5,
+     "side": "OVER",
+     "odds": 2.12,
+     "over_odds": 2.12,
+     "under_odds": 1.65,
+     "model_p": 0.4489,
+     "book_p": 0.4377,
+     "edge": 0.011200000000000043,
+     "ev": -0.04833199999999993,
+     "tier": "",
+     "model_mean": 0.73,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 461,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 2.0,
+       "min": 25.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 1.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 0.0,
+       "min": 21.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 1.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 0.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 0.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 1.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 0.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 0.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 0.7 threes against a line of 0.5 (+0.2).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: over 0.5 in 3 of his last 5 and 4 of his last 10 games (average 0.5).",
+      "Per-minute production is up lately: 0.8 per 30 minutes over the last 5 games, against 0.5 for the season.",
+      "Matchup: Grambling Tigers allow 7.5 threes per game to opponents, rank 461 of 692 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -5% per bet at 2.12."
+     ]
+    },
+    {
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
      "line": 17.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.78,
+     "under_odds": 1.88,
+     "model_p": 0.4968,
+     "book_p": 0.48629999999999995,
+     "edge": 0.010500000000000065,
+     "ev": -0.06601599999999996,
+     "tier": "",
+     "model_mean": 19.16,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 428,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 22.0,
+       "min": 25.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 15.0,
+       "min": 33.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 14.0,
+       "min": 21.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 38.0,
+       "min": 38.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 17.0,
+       "min": 28.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 3.0,
+       "min": 11.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 4.0,
+       "min": 15.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 25.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 11.0,
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 26.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 19.2 points + rebounds + assists against a line of 17.5 (+1.7).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: under 17.5 in 3 of his last 5 and 6 of his last 10 games (average 17.5).",
+      "Matchup: Grambling Tigers allow 121.7 points + rebounds + assists per game to opponents, rank 428 of 692 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -7% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "John Blackwell",
+     "team": "DUKE",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "OVER",
+     "odds": 2.12,
+     "over_odds": 2.12,
+     "under_odds": 1.65,
+     "model_p": 0.4479,
+     "book_p": 0.4377,
+     "edge": 0.010200000000000042,
+     "ev": -0.05045199999999994,
+     "tier": "",
+     "model_mean": 4.53,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 412,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 10.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 3.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 5.0,
+       "min": 39.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 4.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 3.0,
+       "min": 24.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 0.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 5.0,
+       "min": 32.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 3.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 4.5 rebounds against a line of 4.5 (+0.0).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: over 4.5 in 3 of his last 5 and 4 of his last 10 games (average 4.2).",
+      "Per-minute production is up lately: 5.4 per 30 minutes over the last 5 games, against 4.3 for the season.",
+      "Matchup: Grambling Tigers allow 32.7 rebounds per game to opponents, rank 412 of 692 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -5% per bet at 2.12."
+     ]
+    },
+    {
+     "player": "John Blackwell",
+     "team": "DUKE",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
      "side": "OVER",
      "odds": 1.93,
      "over_odds": 1.93,
-     "under_odds": 1.75,
-     "model_p": 0.4759,
-     "book_p": 0.4755,
-     "edge": 0.00040000000000001146,
-     "ev": -0.08151300000000006,
+     "under_odds": 1.78,
+     "model_p": 0.4883,
+     "book_p": 0.4798,
+     "edge": 0.008500000000000008,
+     "ev": -0.05758099999999999,
      "tier": "",
-     "model_mean": 18.78,
-     "expected_minutes": 28.1,
-     "min_low": 20.5,
-     "min_high": 34.3,
+     "model_mean": 2.02,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 471,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 3.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 2.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 0.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 0.0,
+       "min": 33.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 39.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 0.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 1.0,
+       "min": 24.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 1.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 1.0,
+       "min": 32.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 1.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 2.0 assists against a line of 1.5 (+0.5).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 3 of his last 10 games (average 1.1).",
+      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: Grambling Tigers allow 13.5 assists per game to opponents, rank 471 of 692 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "John Blackwell",
+     "team": "DUKE",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 13.5,
+     "side": "OVER",
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.78,
+     "model_p": 0.4847,
+     "book_p": 0.4798,
+     "edge": 0.0049000000000000155,
+     "ev": -0.06452899999999995,
+     "tier": "",
+     "model_mean": 15.46,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 420,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 17.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 17.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 5.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 11.0,
+       "min": 33.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 25.0,
+       "min": 39.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 11.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 7.0,
+       "min": 24.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 3.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 17.0,
+       "min": 32.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 15.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 15.5 points against a line of 13.5 (+2.0).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 12.8).",
+      "Matchup: Grambling Tigers allow 75.5 points per game to opponents, rank 420 of 692 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -6% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Cayden Boozer",
+     "team": "DUKE",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.91,
+     "under_odds": 1.78,
+     "model_p": 0.5215000000000001,
+     "book_p": 0.5176000000000001,
+     "edge": 0.0039000000000000146,
+     "ev": -0.07172999999999985,
+     "tier": "",
+     "model_mean": 14.6,
+     "expected_minutes": 27.4,
+     "min_low": 19.9,
+     "min_high": 34.4,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 296,
+     "opp_rank": 415,
      "logs": [
       {
-       "date": "17 Dec",
-       "opp": "SOU",
-       "value": 20.0,
-       "min": 27.0
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 18.0,
+       "min": 25.0
       },
       {
-       "date": "12 Dec",
-       "opp": "INST",
-       "value": 24.0,
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 13.0,
        "min": 33.0
-      },
-      {
-       "date": "10 Dec",
-       "opp": "WORU",
-       "value": 17.0,
-       "min": 19.0
       },
       {
        "date": "05 Dec",
-       "opp": "USC",
-       "value": 16.0,
-       "min": 31.0
+       "opp": "HARV",
+       "value": 9.0,
+       "min": 21.0
       },
       {
        "date": "02 Dec",
-       "opp": "UCLA",
-       "value": 12.0,
-       "min": 27.0
+       "opp": "FLA",
+       "value": 31.0,
+       "min": 38.0
       },
       {
-       "date": "27 Nov",
-       "opp": "TTU",
-       "value": 8.0,
-       "min": 26.0
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 15.0,
+       "min": 28.0
       },
       {
-       "date": "27 Nov",
-       "opp": "MD",
-       "value": 25.0,
-       "min": 29.0
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 0.0,
+       "min": 11.0
       },
       {
-       "date": "25 Nov",
-       "opp": "SJU",
-       "value": 16.0,
-       "min": 29.0
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 2.0,
+       "min": 15.0
       },
       {
-       "date": "20 Nov",
-       "opp": "ORST",
-       "value": 18.0,
-       "min": 33.0
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 21.0,
+       "min": 22.0
       },
       {
-       "date": "12 Nov",
-       "opp": "MVSU",
+       "date": "11 Nov",
+       "opp": "MSU",
        "value": 9.0,
-       "min": 18.0
+       "min": 22.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 14.0,
+       "min": 22.0
       }
      ],
      "reasons": [
-      "The model expects 18.8 points + rebounds against a line of 17.5 (+1.3).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 27.4 per game this season and 27.4 over his last 5.",
-      "Recent form: over 17.5 in 2 of his last 5 and 4 of his last 10 games (average 16.5).",
-      "Matchup: Southern Jaguars allow 119.8 points + rebounds per game to opponents, rank 296 of 692 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -8% per bet at 1.93."
+      "The model expects 14.6 points + rebounds against a line of 13.5 (+1.1).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 10 games (average 13.2).",
+      "Per-minute production is up lately: 17.4 per 30 minutes over the last 5 games, against 15.1 for the season.",
+      "Matchup: Grambling Tigers allow 108.3 points + rebounds per game to opponents, rank 415 of 692 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +0 points, expected return -7% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "John Blackwell",
+     "team": "DUKE",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 18.5,
+     "side": "OVER",
+     "odds": 1.88,
+     "over_odds": 1.88,
+     "under_odds": 1.8,
+     "model_p": 0.4907,
+     "book_p": 0.4891,
+     "edge": 0.0016000000000000458,
+     "ev": -0.077484,
+     "tier": "",
+     "model_mean": 19.98,
+     "expected_minutes": 30.6,
+     "min_low": 24.0,
+     "min_high": 36.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 415,
+     "logs": [
+      {
+       "date": "16 Dec",
+       "opp": "CAM",
+       "value": 27.0,
+       "min": 31.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "UGA",
+       "value": 20.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "HARV",
+       "value": 10.0,
+       "min": 25.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "FLA",
+       "value": 15.0,
+       "min": 33.0
+      },
+      {
+       "date": "26 Nov",
+       "opp": "CONN",
+       "value": 30.0,
+       "min": 39.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "WSU",
+       "value": 15.0,
+       "min": 33.0
+      },
+      {
+       "date": "18 Nov",
+       "opp": "ILL",
+       "value": 10.0,
+       "min": 24.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "SIUE",
+       "value": 3.0,
+       "min": 22.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "MSU",
+       "value": 22.0,
+       "min": 32.0
+      },
+      {
+       "date": "06 Nov",
+       "opp": "CCU",
+       "value": 18.0,
+       "min": 23.0
+      }
+     ],
+     "reasons": [
+      "The model expects 20.0 points + rebounds against a line of 18.5 (+1.5).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
+      "Recent form: over 18.5 in 3 of his last 5 and 4 of his last 10 games (average 17.0).",
+      "Matchup: Grambling Tigers allow 108.3 points + rebounds per game to opponents, rank 415 of 692 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.88."
      ]
     }
    ],
@@ -3256,7 +2092,7 @@
      "edge": 0.11870000000000003,
      "ev": 0.15344899999999995,
      "tier": "Good",
-     "model_mean": 3.94,
+     "model_mean": 3.9,
      "expected_minutes": 25.7,
      "min_low": 19.1,
      "min_high": 32.6,
@@ -3349,12 +2185,12 @@
      "odds": 1.93,
      "over_odds": 1.75,
      "under_odds": 1.93,
-     "model_p": 0.5549,
+     "model_p": 0.5634,
      "book_p": 0.47550000000000003,
-     "edge": 0.07939999999999992,
-     "ev": 0.07095699999999994,
+     "edge": 0.08789999999999998,
+     "ev": 0.08736199999999994,
      "tier": "Lean",
-     "model_mean": 16.76,
+     "model_mean": 16.57,
      "expected_minutes": 25.7,
      "min_low": 19.1,
      "min_high": 32.6,
@@ -3429,11 +2265,11 @@
       }
      ],
      "reasons": [
-      "The model expects 16.8 points + rebounds + assists against a line of 19.5 (-2.7).",
+      "The model expects 16.6 points + rebounds + assists against a line of 19.5 (-2.9).",
       "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
       "Recent form: under 19.5 in 4 of his last 5 and 9 of his last 10 games (average 15.4).",
       "Matchup: Bethune-Cookman Wildcats allow 129.6 points + rebounds + assists per game to opponents, rank 340 of 692 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +8 points, expected return +7% per bet at 1.93."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 56%. Gap +9 points, expected return +9% per bet at 1.93."
      ]
     },
     {
@@ -3544,12 +2380,12 @@
      "odds": 2.5,
      "over_odds": 1.47,
      "under_odds": 2.5,
-     "model_p": 0.4387,
+     "model_p": 0.44099999999999995,
      "book_p": 0.37029999999999996,
-     "edge": 0.06840000000000002,
-     "ev": 0.09674999999999989,
+     "edge": 0.07069999999999999,
+     "ev": 0.10249999999999981,
      "tier": "Lean",
-     "model_mean": 1.03,
+     "model_mean": 1.02,
      "expected_minutes": 28.4,
      "min_low": 22.4,
      "min_high": 34.4,
@@ -3642,12 +2478,12 @@
      "odds": 1.7,
      "over_odds": 2.0,
      "under_odds": 1.7,
-     "model_p": 0.6017,
+     "model_p": 0.6033999999999999,
      "book_p": 0.5405,
-     "edge": 0.06120000000000003,
-     "ev": 0.022890000000000077,
+     "edge": 0.06289999999999996,
+     "ev": 0.025779999999999914,
      "tier": "Lean",
-     "model_mean": 5.82,
+     "model_mean": 5.75,
      "expected_minutes": 25.7,
      "min_low": 19.1,
      "min_high": 32.6,
@@ -3722,109 +2558,12 @@
       }
      ],
      "reasons": [
-      "The model expects 5.8 rebounds + assists against a line of 7.5 (-1.7).",
+      "The model expects 5.8 rebounds + assists against a line of 7.5 (-1.8).",
       "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
       "Recent form: under 7.5 in 1 of his last 5 and 6 of his last 10 games (average 6.2).",
       "Per-minute production is up lately: 8.9 per 30 minutes over the last 5 games, against 7.4 for the season.",
       "Matchup: Bethune-Cookman Wildcats allow 48.5 rebounds + assists per game to opponents, rank 384 of 692 (about average).",
-      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 60%. Gap +6 points, expected return +2% per bet at 1.70."
-     ]
-    },
-    {
-     "player": "Cooper Koch",
-     "team": "IOWA",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 13.5,
-     "side": "UNDER",
-     "odds": 1.87,
-     "over_odds": 1.83,
-     "under_odds": 1.87,
-     "model_p": 0.5537000000000001,
-     "book_p": 0.49460000000000004,
-     "edge": 0.05910000000000004,
-     "ev": 0.03541900000000031,
-     "tier": "Lean",
-     "model_mean": 12.6,
-     "expected_minutes": 30.5,
-     "min_low": 24.4,
-     "min_high": 36.4,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 311,
-     "logs": [
-      {
-       "date": "13 Dec",
-       "opp": "WIU",
-       "value": 19.0,
-       "min": 25.0
-      },
-      {
-       "date": "11 Dec",
-       "opp": "ISU",
-       "value": 15.0,
-       "min": 35.0
-      },
-      {
-       "date": "08 Dec",
-       "opp": "IU",
-       "value": 8.0,
-       "min": 26.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "PUR",
-       "value": 11.0,
-       "min": 40.0
-      },
-      {
-       "date": "28 Nov",
-       "opp": "PV",
-       "value": 13.0,
-       "min": 28.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "UMBC",
-       "value": 17.0,
-       "min": 26.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "XAV",
-       "value": 8.0,
-       "min": 37.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "CREI",
-       "value": 16.0,
-       "min": 33.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "VT",
-       "value": 26.0,
-       "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 6.0,
-       "min": 26.0
-      }
-     ],
-     "reasons": [
-      "The model expects 12.6 points against a line of 13.5 (-0.9).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.9).",
-      "Matchup: Bethune-Cookman Wildcats allow 81.1 points per game to opponents, rank 311 of 692 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +6 points, expected return +4% per bet at 1.87."
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 60%. Gap +6 points, expected return +3% per bet at 1.70."
      ]
     },
     {
@@ -3837,12 +2576,12 @@
      "odds": 1.9,
      "over_odds": 1.78,
      "under_odds": 1.9,
-     "model_p": 0.5425,
+     "model_p": 0.5408999999999999,
      "book_p": 0.4837,
-     "edge": 0.05879999999999996,
-     "ev": 0.030749999999999833,
+     "edge": 0.05719999999999992,
+     "ev": 0.0277099999999999,
      "tier": "Lean",
-     "model_mean": 18.36,
+     "model_mean": 18.4,
      "expected_minutes": 30.5,
      "min_low": 24.4,
      "min_high": 36.4,
@@ -3939,7 +2678,7 @@
      "edge": 0.05380000000000007,
      "ev": 0.015387999999999957,
      "tier": "Lean",
-     "model_mean": 16.76,
+     "model_mean": 16.81,
      "expected_minutes": 30.5,
      "min_low": 24.4,
      "min_high": 36.4,
@@ -4031,17 +2770,17 @@
      "odds": 1.98,
      "over_odds": 1.75,
      "under_odds": 1.98,
-     "model_p": 0.5169,
+     "model_p": 0.5225,
      "book_p": 0.46919999999999995,
-     "edge": 0.047700000000000076,
-     "ev": 0.023462000000000094,
-     "tier": "",
-     "model_mean": 10.94,
+     "edge": 0.053300000000000014,
+     "ev": 0.03454999999999986,
+     "tier": "Lean",
+     "model_mean": 10.81,
      "expected_minutes": 25.7,
      "min_low": 19.1,
      "min_high": 32.6,
      "status": "AVAILABLE",
-     "pick": false,
+     "pick": true,
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
@@ -4111,11 +2850,205 @@
       }
      ],
      "reasons": [
-      "The model expects 10.9 points against a line of 10.5 (+0.4).",
+      "The model expects 10.8 points against a line of 10.5 (+0.3).",
       "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
       "Recent form: under 10.5 in 3 of his last 5 and 7 of his last 10 games (average 9.2).",
       "Matchup: Bethune-Cookman Wildcats allow 81.1 points per game to opponents, rank 311 of 692 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +2% per bet at 1.98."
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +3% per bet at 1.98."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 16.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.9,
+     "under_odds": 1.78,
+     "model_p": 0.5687,
+     "book_p": 0.5163,
+     "edge": 0.0524,
+     "ev": 0.012286000000000019,
+     "tier": "Lean",
+     "model_mean": 14.71,
+     "expected_minutes": 25.7,
+     "min_low": 19.1,
+     "min_high": 32.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 341,
+     "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "WIU",
+       "value": 15.0,
+       "min": 25.0
+      },
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 17.0,
+       "min": 37.0
+      },
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 13.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 14.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 19.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 16.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 14.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 1.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 10.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 15.0,
+       "min": 18.0
+      }
+     ],
+     "reasons": [
+      "The model expects 14.7 points + rebounds against a line of 16.5 (-1.8).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 8 of his last 10 games (average 13.4).",
+      "Matchup: Bethune-Cookman Wildcats allow 114.0 points + rebounds per game to opponents, rank 341 of 692 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +1% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Cooper Koch",
+     "team": "IOWA",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.83,
+     "under_odds": 1.87,
+     "model_p": 0.5446,
+     "book_p": 0.49460000000000004,
+     "edge": 0.04999999999999993,
+     "ev": 0.01840200000000003,
+     "tier": "",
+     "model_mean": 12.62,
+     "expected_minutes": 30.5,
+     "min_low": 24.4,
+     "min_high": 36.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 311,
+     "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "WIU",
+       "value": 19.0,
+       "min": 25.0
+      },
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 15.0,
+       "min": 35.0
+      },
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 8.0,
+       "min": 26.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 11.0,
+       "min": 40.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 13.0,
+       "min": 28.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 17.0,
+       "min": 26.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 8.0,
+       "min": 37.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 16.0,
+       "min": 33.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 26.0,
+       "min": 45.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 6.0,
+       "min": 26.0
+      }
+     ],
+     "reasons": [
+      "The model expects 12.6 points against a line of 13.5 (-0.9).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.9).",
+      "Matchup: Bethune-Cookman Wildcats allow 81.1 points per game to opponents, rank 311 of 692 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.87."
      ]
     },
     {
@@ -4133,7 +3066,7 @@
      "edge": 0.04410000000000003,
      "ev": -0.0071159999999999,
      "tier": "",
-     "model_mean": 5.76,
+     "model_mean": 5.79,
      "expected_minutes": 30.5,
      "min_low": 24.4,
      "min_high": 36.4,
@@ -4230,7 +3163,7 @@
      "edge": 0.03820000000000001,
      "ev": -0.012989999999999946,
      "tier": "",
-     "model_mean": 12.82,
+     "model_mean": 12.67,
      "expected_minutes": 25.7,
      "min_low": 19.1,
      "min_high": 32.6,
@@ -4305,108 +3238,11 @@
       }
      ],
      "reasons": [
-      "The model expects 12.8 points + assists against a line of 13.5 (-0.7).",
+      "The model expects 12.7 points + assists against a line of 13.5 (-0.8).",
       "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
       "Recent form: under 13.5 in 4 of his last 5 and 8 of his last 10 games (average 11.2).",
       "Matchup: Bethune-Cookman Wildcats allow 96.7 points + assists per game to opponents, rank 313 of 692 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.78."
-     ]
-    },
-    {
-     "player": "Tate Sage",
-     "team": "IOWA",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 16.5,
-     "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.9,
-     "under_odds": 1.78,
-     "model_p": 0.5515,
-     "book_p": 0.5163,
-     "edge": 0.03520000000000001,
-     "ev": -0.018329999999999957,
-     "tier": "",
-     "model_mean": 14.88,
-     "expected_minutes": 25.7,
-     "min_low": 19.1,
-     "min_high": 32.6,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 8,
-     "n_l10": 10,
-     "opp_rank": 341,
-     "logs": [
-      {
-       "date": "13 Dec",
-       "opp": "WIU",
-       "value": 15.0,
-       "min": 25.0
-      },
-      {
-       "date": "11 Dec",
-       "opp": "ISU",
-       "value": 17.0,
-       "min": 37.0
-      },
-      {
-       "date": "08 Dec",
-       "opp": "IU",
-       "value": 13.0,
-       "min": 24.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "PUR",
-       "value": 14.0,
-       "min": 33.0
-      },
-      {
-       "date": "28 Nov",
-       "opp": "PV",
-       "value": 19.0,
-       "min": 23.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "UMBC",
-       "value": 16.0,
-       "min": 16.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "XAV",
-       "value": 14.0,
-       "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "CREI",
-       "value": 1.0,
-       "min": 13.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "VT",
-       "value": 10.0,
-       "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 15.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 14.9 points + rebounds against a line of 16.5 (-1.6).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 8 of his last 10 games (average 13.4).",
-      "Matchup: Bethune-Cookman Wildcats allow 114.0 points + rebounds per game to opponents, rank 341 of 692 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -2% per bet at 1.78."
      ]
     },
     {
@@ -4424,7 +3260,7 @@
      "edge": 0.03310000000000002,
      "ev": -0.0242,
      "tier": "",
-     "model_mean": 14.2,
+     "model_mean": 14.21,
      "expected_minutes": 30.5,
      "min_low": 24.4,
      "min_high": 36.4,
@@ -4607,104 +3443,6 @@
     {
      "player": "Tate Sage",
      "team": "IOWA",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 1.5,
-     "side": "UNDER",
-     "odds": 1.72,
-     "over_odds": 2.0,
-     "under_odds": 1.72,
-     "model_p": 0.5610999999999999,
-     "book_p": 0.5376000000000001,
-     "edge": 0.023499999999999854,
-     "ev": -0.03490800000000016,
-     "tier": "",
-     "model_mean": 1.53,
-     "expected_minutes": 25.7,
-     "min_low": 19.1,
-     "min_high": 32.6,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 417,
-     "logs": [
-      {
-       "date": "13 Dec",
-       "opp": "WIU",
-       "value": 2.0,
-       "min": 25.0
-      },
-      {
-       "date": "11 Dec",
-       "opp": "ISU",
-       "value": 2.0,
-       "min": 37.0
-      },
-      {
-       "date": "08 Dec",
-       "opp": "IU",
-       "value": 2.0,
-       "min": 24.0
-      },
-      {
-       "date": "02 Dec",
-       "opp": "PUR",
-       "value": 1.0,
-       "min": 33.0
-      },
-      {
-       "date": "28 Nov",
-       "opp": "PV",
-       "value": 1.0,
-       "min": 23.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "UMBC",
-       "value": 4.0,
-       "min": 16.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "XAV",
-       "value": 1.0,
-       "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "CREI",
-       "value": 0.0,
-       "min": 13.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "VT",
-       "value": 1.0,
-       "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 2.0,
-       "min": 18.0
-      }
-     ],
-     "reasons": [
-      "The model expects 1.5 threes against a line of 1.5 (+0.0).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 10 games (average 1.6).",
-      "Per-minute production is down lately: 1.7 per 30 minutes over the last 5 games, against 2.2 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 7.8 threes per game to opponents, rank 417 of 692 (about average).",
-      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +2 points, expected return -3% per bet at 1.72."
-     ]
-    },
-    {
-     "player": "Tate Sage",
-     "team": "IOWA",
      "stat": "ast",
      "stat_label": "Assists",
      "line": 2.5,
@@ -4712,12 +3450,12 @@
      "odds": 1.57,
      "over_odds": 2.27,
      "under_odds": 1.57,
-     "model_p": 0.6145,
+     "model_p": 0.6169,
      "book_p": 0.5911,
-     "edge": 0.023400000000000087,
-     "ev": -0.035234999999999905,
+     "edge": 0.025800000000000045,
+     "ev": -0.03146699999999991,
      "tier": "",
-     "model_mean": 1.88,
+     "model_mean": 1.85,
      "expected_minutes": 25.7,
      "min_low": 19.1,
      "min_high": 32.6,
@@ -4797,7 +3535,105 @@
       "Recent form: under 2.5 in 3 of his last 5 and 8 of his last 10 games (average 2.0).",
       "Per-minute production is up lately: 3.0 per 30 minutes over the last 5 games, against 2.4 for the season.",
       "Matchup: Bethune-Cookman Wildcats allow 15.6 assists per game to opponents, rank 323 of 692 (about average).",
-      "Market: Stoiximan's odds imply 59% for this side (margin removed); the model says 61%. Gap +2 points, expected return -4% per bet at 1.57."
+      "Market: Stoiximan's odds imply 59% for this side (margin removed); the model says 62%. Gap +3 points, expected return -3% per bet at 1.57."
+     ]
+    },
+    {
+     "player": "Tate Sage",
+     "team": "IOWA",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.72,
+     "over_odds": 2.0,
+     "under_odds": 1.72,
+     "model_p": 0.5626,
+     "book_p": 0.5376000000000001,
+     "edge": 0.02499999999999991,
+     "ev": -0.03232800000000002,
+     "tier": "",
+     "model_mean": 1.48,
+     "expected_minutes": 25.7,
+     "min_low": 19.1,
+     "min_high": 32.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 417,
+     "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "WIU",
+       "value": 2.0,
+       "min": 25.0
+      },
+      {
+       "date": "11 Dec",
+       "opp": "ISU",
+       "value": 2.0,
+       "min": 37.0
+      },
+      {
+       "date": "08 Dec",
+       "opp": "IU",
+       "value": 2.0,
+       "min": 24.0
+      },
+      {
+       "date": "02 Dec",
+       "opp": "PUR",
+       "value": 1.0,
+       "min": 33.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "PV",
+       "value": 1.0,
+       "min": 23.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "UMBC",
+       "value": 4.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "XAV",
+       "value": 1.0,
+       "min": 30.0
+      },
+      {
+       "date": "15 Nov",
+       "opp": "CREI",
+       "value": 0.0,
+       "min": 13.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "VT",
+       "value": 1.0,
+       "min": 26.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "EIU",
+       "value": 2.0,
+       "min": 18.0
+      }
+     ],
+     "reasons": [
+      "The model expects 1.5 threes against a line of 1.5 (-0.0).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 10 games (average 1.6).",
+      "Per-minute production is down lately: 1.7 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 7.8 threes per game to opponents, rank 417 of 692 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +2 points, expected return -3% per bet at 1.72."
      ]
     },
     {
@@ -4815,7 +3651,7 @@
      "edge": 0.022300000000000042,
      "ev": -0.039246,
      "tier": "",
-     "model_mean": 16.4,
+     "model_mean": 16.46,
      "expected_minutes": 28.4,
      "min_low": 22.4,
      "min_high": 34.4,
@@ -4890,7 +3726,7 @@
       }
      ],
      "reasons": [
-      "The model expects 16.4 points + rebounds + assists against a line of 14.5 (+1.9).",
+      "The model expects 16.5 points + rebounds + assists against a line of 14.5 (+2.0).",
       "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
       "Recent form: over 14.5 in 2 of his last 5 and 5 of his last 10 games (average 16.9).",
       "Per-minute production is down lately: 13.7 per 30 minutes over the last 5 games, against 16.6 for the season.",
@@ -4913,7 +3749,7 @@
      "edge": 0.019799999999999984,
      "ev": -0.027115,
      "tier": "",
-     "model_mean": 2.28,
+     "model_mean": 2.29,
      "expected_minutes": 28.4,
      "min_low": 22.4,
      "min_high": 34.4,
@@ -5011,7 +3847,7 @@
      "edge": 0.01930000000000004,
      "ev": -0.045035999999999965,
      "tier": "",
-     "model_mean": 14.12,
+     "model_mean": 14.17,
      "expected_minutes": 28.4,
      "min_low": 22.4,
      "min_high": 34.4,
@@ -5086,7 +3922,7 @@
       }
      ],
      "reasons": [
-      "The model expects 14.1 points + rebounds against a line of 11.5 (+2.6).",
+      "The model expects 14.2 points + rebounds against a line of 11.5 (+2.7).",
       "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
       "Recent form: over 11.5 in 2 of his last 5 and 6 of his last 10 games (average 14.7).",
       "Per-minute production is down lately: 10.7 per 30 minutes over the last 5 games, against 14.3 for the season.",
@@ -5109,7 +3945,7 @@
      "edge": 0.008299999999999974,
      "ev": -0.06743200000000005,
      "tier": "",
-     "model_mean": 11.43,
+     "model_mean": 11.49,
      "expected_minutes": 28.4,
      "min_low": 22.4,
      "min_high": 34.4,
@@ -5184,7 +4020,7 @@
       }
      ],
      "reasons": [
-      "The model expects 11.4 points + assists against a line of 9.5 (+1.9).",
+      "The model expects 11.5 points + assists against a line of 9.5 (+2.0).",
       "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
       "Recent form: over 9.5 in 3 of his last 5 and 5 of his last 10 games (average 10.9).",
       "Matchup: Bethune-Cookman Wildcats allow 96.7 points + assists per game to opponents, rank 313 of 692 (about average).",
@@ -5206,7 +4042,7 @@
      "edge": 0.005600000000000049,
      "ev": -0.06704199999999982,
      "tier": "",
-     "model_mean": 4.16,
+     "model_mean": 4.19,
      "expected_minutes": 30.5,
      "min_low": 24.4,
      "min_high": 36.4,
@@ -5303,7 +4139,7 @@
      "edge": 0.0046999999999999265,
      "ev": -0.07397600000000004,
      "tier": "",
-     "model_mean": 7.25,
+     "model_mean": 7.26,
      "expected_minutes": 28.4,
      "min_low": 22.4,
      "min_high": 34.4,
@@ -5378,7 +4214,7 @@
       }
      ],
      "reasons": [
-      "The model expects 7.2 rebounds + assists against a line of 6.5 (+0.8).",
+      "The model expects 7.3 rebounds + assists against a line of 6.5 (+0.8).",
       "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
       "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 10 games (average 8.2).",
       "Per-minute production is down lately: 6.8 per 30 minutes over the last 5 games, against 8.1 for the season.",
@@ -5401,7 +4237,7 @@
      "edge": 0.0022999999999999687,
      "ev": -0.07090400000000008,
      "tier": "",
-     "model_mean": 9.15,
+     "model_mean": 9.2,
      "expected_minutes": 28.4,
      "min_low": 22.4,
      "min_high": 34.4,
