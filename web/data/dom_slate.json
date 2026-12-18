@@ -6016,97 +6016,6 @@
      ]
     },
     {
-     "player": "Ty Nichols",
-     "team": "Peristeri",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 5.5,
-     "side": "UNDER",
-     "odds": 1.7,
-     "over_odds": 2.0,
-     "under_odds": 1.7,
-     "model_p": 0.7726,
-     "book_p": 0.5405,
-     "edge": 0.23209999999999997,
-     "ev": 0.3134199999999998,
-     "tier": "Strong",
-     "model_mean": 3.93,
-     "expected_minutes": 26.5,
-     "min_low": 18.2,
-     "min_high": 32.6,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 4,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 9,
-     "opp_rank": 30,
-     "logs": [
-      {
-       "date": "12 Dec",
-       "opp": "GBL:\u0391\u0395\u039a",
-       "value": 5.0,
-       "min": 28.7
-      },
-      {
-       "date": "05 Dec",
-       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
-       "value": 6.0,
-       "min": 26.9
-      },
-      {
-       "date": "21 Nov",
-       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
-       "value": 4.0,
-       "min": 27.8
-      },
-      {
-       "date": "15 Nov",
-       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
-       "value": 5.0,
-       "min": 25.2
-      },
-      {
-       "date": "07 Nov",
-       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
-       "value": 4.0,
-       "min": 25.8
-      },
-      {
-       "date": "24 Oct",
-       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
-       "value": 5.0,
-       "min": 24.6
-      },
-      {
-       "date": "18 Oct",
-       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
-       "value": 5.0,
-       "min": 24.9
-      },
-      {
-       "date": "10 Oct",
-       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
-       "value": 3.0,
-       "min": 35.1
-      },
-      {
-       "date": "03 Oct",
-       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
-       "value": 6.0,
-       "min": 30.3
-      }
-     ],
-     "reasons": [
-      "The model expects 3.9 assists against a line of 5.5 (-1.6).",
-      "Expected minutes: about 26 (normal range 18\u201333), against 27.7 per game this season and 26.9 over his last 5.",
-      "Recent form: under 5.5 in 4 of his last 5 and 7 of his last 9 games (average 4.8).",
-      "Matchup: Vikos Falcons allow 17.2 assists per game to opponents, rank 30 of 48 (about average).",
-      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 77%. Gap +23 points, expected return +31% per bet at 1.70."
-     ]
-    },
-    {
      "player": "Jalen Finch",
      "team": "Peristeri",
      "stat": "ast",
@@ -6200,6 +6109,97 @@
       "Expected minutes: about 22 (normal range 14\u201329), against 23.7 per game this season and 22.4 over his last 5.",
       "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 10 games (average 4.3).",
       "Per-minute production is down lately: 4.3 per 30 minutes over the last 5 games, against 5.4 for the season.",
+      "Matchup: Vikos Falcons allow 17.2 assists per game to opponents, rank 30 of 48 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 77%. Gap +23 points, expected return +31% per bet at 1.70."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.7,
+     "over_odds": 2.0,
+     "under_odds": 1.7,
+     "model_p": 0.7726,
+     "book_p": 0.5405,
+     "edge": 0.23209999999999997,
+     "ev": 0.3134199999999998,
+     "tier": "Strong",
+     "model_mean": 3.93,
+     "expected_minutes": 26.5,
+     "min_low": 18.2,
+     "min_high": 32.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 9,
+     "opp_rank": 30,
+     "logs": [
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 5.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 6.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 4.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 5.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 4.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 5.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 5.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 3.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 6.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 3.9 assists against a line of 5.5 (-1.6).",
+      "Expected minutes: about 26 (normal range 18\u201333), against 27.7 per game this season and 26.9 over his last 5.",
+      "Recent form: under 5.5 in 4 of his last 5 and 7 of his last 9 games (average 4.8).",
       "Matchup: Vikos Falcons allow 17.2 assists per game to opponents, rank 30 of 48 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 77%. Gap +23 points, expected return +31% per bet at 1.70."
      ]
@@ -12199,13 +12199,13 @@
      "stat_label": "Assists",
      "line": 6.5,
      "side": "UNDER",
-     "odds": 2.1,
+     "odds": 2.12,
      "over_odds": 1.62,
-     "under_odds": 2.1,
+     "under_odds": 2.12,
      "model_p": 0.7726,
-     "book_p": 0.4355,
-     "edge": 0.33709999999999996,
-     "ev": 0.62246,
+     "book_p": 0.43320000000000003,
+     "edge": 0.3393999999999999,
+     "ev": 0.637912,
      "tier": "Strong",
      "model_mean": 4.81,
      "expected_minutes": 23.7,
@@ -12275,7 +12275,7 @@
       "Recent form: under 6.5 in 1 of his last 5 and 3 of his last 8 games (average 6.1).",
       "Per-minute production is up lately: 9.3 per 30 minutes over the last 5 games, against 7.7 for the season.",
       "Matchup: Maroussi allow 18.4 assists per game to opponents, rank 20 of 48 (about average).",
-      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 77%. Gap +34 points, expected return +62% per bet at 2.10."
+      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 77%. Gap +34 points, expected return +64% per bet at 2.12."
      ]
     },
     {
@@ -12456,13 +12456,13 @@
      "stat_label": "Assists",
      "line": 2.5,
      "side": "OVER",
-     "odds": 2.2,
-     "over_odds": 2.2,
+     "odds": 2.22,
+     "over_odds": 2.22,
      "under_odds": 1.57,
      "model_p": 0.617,
-     "book_p": 0.4164,
-     "edge": 0.2006,
-     "ev": 0.35740000000000016,
+     "book_p": 0.4142,
+     "edge": 0.20279999999999998,
+     "ev": 0.3697400000000002,
      "tier": "Strong",
      "model_mean": 3.42,
      "expected_minutes": 23.5,
@@ -12532,7 +12532,7 @@
       "Recent form: over 2.5 in 2 of his last 5 and 2 of his last 8 games (average 2.0).",
       "Per-minute production is up lately: 3.0 per 30 minutes over the last 5 games, against 2.4 for the season.",
       "Matchup: Maroussi allow 18.4 assists per game to opponents, rank 20 of 48 (about average).",
-      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 62%. Gap +20 points, expected return +36% per bet at 2.20."
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 62%. Gap +20 points, expected return +37% per bet at 2.22."
      ]
     },
     {
@@ -12544,10 +12544,10 @@
      "side": "OVER",
      "odds": 1.7,
      "over_odds": 1.7,
-     "under_odds": 1.98,
+     "under_odds": 2.0,
      "model_p": 0.7377,
-     "book_p": 0.538,
-     "edge": 0.1997,
+     "book_p": 0.5405,
+     "edge": 0.19720000000000004,
      "ev": 0.2540899999999999,
      "tier": "Strong",
      "model_mean": 7.89,
@@ -12627,13 +12627,13 @@
      "stat_label": "Pts+Ast",
      "line": 19.5,
      "side": "UNDER",
-     "odds": 1.91,
+     "odds": 1.93,
      "over_odds": 1.75,
-     "under_odds": 1.91,
+     "under_odds": 1.93,
      "model_p": 0.6667000000000001,
-     "book_p": 0.47809999999999997,
-     "edge": 0.1886000000000001,
-     "ev": 0.2733970000000001,
+     "book_p": 0.47550000000000003,
+     "edge": 0.19120000000000004,
+     "ev": 0.28673100000000007,
      "tier": "Strong",
      "model_mean": 16.75,
      "expected_minutes": 23.5,
@@ -12702,7 +12702,7 @@
       "Expected minutes: about 24 (normal range 16\u201329), against 24.1 per game this season and 25.1 over his last 5.",
       "Recent form: under 19.5 in 4 of his last 5 and 6 of his last 8 games (average 17.6).",
       "Matchup: Maroussi allow 100.5 points + assists per game to opponents, rank 35 of 48 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 67%. Gap +19 points, expected return +27% per bet at 1.91."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 67%. Gap +19 points, expected return +29% per bet at 1.93."
      ]
     },
     {
@@ -12799,10 +12799,10 @@
      "side": "OVER",
      "odds": 1.98,
      "over_odds": 1.98,
-     "under_odds": 1.7,
+     "under_odds": 1.72,
      "model_p": 0.5871,
-     "book_p": 0.462,
-     "edge": 0.12509999999999993,
+     "book_p": 0.4649,
+     "edge": 0.12219999999999998,
      "ev": 0.162458,
      "tier": "Good",
      "model_mean": 11.5,
@@ -12872,93 +12872,7 @@
       "Expected minutes: about 24 (normal range 16\u201329), against 23.6 per game this season and 23.8 over his last 5.",
       "Recent form: over 9.5 in 3 of his last 5 and 4 of his last 8 games (average 10.0).",
       "Matchup: Maroussi allow 111.2 points + rebounds per game to opponents, rank 42 of 48 (about average).",
-      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 59%. Gap +13 points, expected return +16% per bet at 1.98."
-     ]
-    },
-    {
-     "player": "Nick Calathes",
-     "team": "PAOK",
-     "stat": "reb",
-     "stat_label": "Rebounds",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 2.15,
-     "over_odds": 1.6,
-     "under_odds": 2.15,
-     "model_p": 0.5484,
-     "book_p": 0.42669999999999997,
-     "edge": 0.12170000000000003,
-     "ev": 0.17906,
-     "tier": "Good",
-     "model_mean": 3.61,
-     "expected_minutes": 23.7,
-     "min_low": 15.8,
-     "min_high": 28.9,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 3,
-     "n_l10": 8,
-     "opp_rank": 47,
-     "logs": [
-      {
-       "date": "13 Dec",
-       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
-       "value": 7.0,
-       "min": 29.9
-      },
-      {
-       "date": "05 Dec",
-       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
-       "value": 4.0,
-       "min": 19.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
-       "value": 8.0,
-       "min": 32.8
-      },
-      {
-       "date": "14 Nov",
-       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
-       "value": 5.0,
-       "min": 24.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "GBL:VIKOS \u03a6ALCONS",
-       "value": 3.0,
-       "min": 13.2
-      },
-      {
-       "date": "31 Oct",
-       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
-       "value": 4.0,
-       "min": 26.9
-      },
-      {
-       "date": "24 Oct",
-       "opp": "GBL:\u0391\u0395\u039a",
-       "value": 3.0,
-       "min": 18.1
-      },
-      {
-       "date": "03 Oct",
-       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
-       "value": 3.0,
-       "min": 24.5
-      }
-     ],
-     "reasons": [
-      "The model expects 3.6 rebounds against a line of 3.5 (+0.1).",
-      "Expected minutes: about 24 (normal range 16\u201329), against 23.6 per game this season and 23.8 over his last 5.",
-      "Recent form: under 3.5 in 1 of his last 5 and 3 of his last 8 games (average 4.6).",
-      "Per-minute production is up lately: 6.7 per 30 minutes over the last 5 games, against 5.9 for the season.",
-      "Matchup: Maroussi allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
-      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 55%. Gap +12 points, expected return +18% per bet at 2.15."
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 59%. Gap +12 points, expected return +16% per bet at 1.98."
      ]
     },
     {
@@ -12968,13 +12882,13 @@
      "stat_label": "Rebounds",
      "line": 5.5,
      "side": "UNDER",
-     "odds": 2.02,
+     "odds": 2.05,
      "over_odds": 1.67,
-     "under_odds": 2.02,
+     "under_odds": 2.05,
      "model_p": 0.5651999999999999,
-     "book_p": 0.4526,
-     "edge": 0.11259999999999992,
-     "ev": 0.14170399999999983,
+     "book_p": 0.44889999999999997,
+     "edge": 0.11629999999999996,
+     "ev": 0.1586599999999998,
      "tier": "Good",
      "model_mean": 5.34,
      "expected_minutes": 20.0,
@@ -13049,7 +12963,93 @@
       "Expected minutes: about 20 (normal range 12\u201325), against 20.3 per game this season and 18.0 over his last 5.",
       "Recent form: under 5.5 in 3 of his last 5 and 4 of his last 9 games (average 6.7).",
       "Matchup: Maroussi allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
-      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 57%. Gap +11 points, expected return +14% per bet at 2.02."
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 57%. Gap +12 points, expected return +16% per bet at 2.05."
+     ]
+    },
+    {
+     "player": "Nick Calathes",
+     "team": "PAOK",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 3.5,
+     "side": "UNDER",
+     "odds": 2.12,
+     "over_odds": 1.62,
+     "under_odds": 2.12,
+     "model_p": 0.5484,
+     "book_p": 0.43320000000000003,
+     "edge": 0.11519999999999997,
+     "ev": 0.16260800000000009,
+     "tier": "Good",
+     "model_mean": 3.61,
+     "expected_minutes": 23.7,
+     "min_low": 15.8,
+     "min_high": 28.9,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 8,
+     "opp_rank": 47,
+     "logs": [
+      {
+       "date": "13 Dec",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 7.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 4.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 8.0,
+       "min": 32.8
+      },
+      {
+       "date": "14 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 5.0,
+       "min": 24.0
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 3.0,
+       "min": 13.2
+      },
+      {
+       "date": "31 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 4.0,
+       "min": 26.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 3.0,
+       "min": 18.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 3.0,
+       "min": 24.5
+      }
+     ],
+     "reasons": [
+      "The model expects 3.6 rebounds against a line of 3.5 (+0.1).",
+      "Expected minutes: about 24 (normal range 16\u201329), against 23.6 per game this season and 23.8 over his last 5.",
+      "Recent form: under 3.5 in 1 of his last 5 and 3 of his last 8 games (average 4.6).",
+      "Per-minute production is up lately: 6.7 per 30 minutes over the last 5 games, against 5.9 for the season.",
+      "Matchup: Maroussi allow 29.1 rebounds per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 55%. Gap +12 points, expected return +16% per bet at 2.12."
      ]
     },
     {
@@ -13327,13 +13327,13 @@
      "stat_label": "Points",
      "line": 7.5,
      "side": "UNDER",
-     "odds": 1.85,
-     "over_odds": 1.82,
-     "under_odds": 1.85,
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
      "model_p": 0.5605,
-     "book_p": 0.4959,
-     "edge": 0.06459999999999999,
-     "ev": 0.0369250000000001,
+     "book_p": 0.49050000000000005,
+     "edge": 0.06999999999999995,
+     "ev": 0.04813500000000004,
      "tier": "Lean",
      "model_mean": 7.6,
      "expected_minutes": 20.0,
@@ -13408,7 +13408,7 @@
       "Expected minutes: about 20 (normal range 12\u201325), against 20.3 per game this season and 18.0 over his last 5.",
       "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 9 games (average 7.1).",
       "Matchup: Maroussi allow 82.1 points per game to opponents, rank 37 of 48 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 56%. Gap +6 points, expected return +4% per bet at 1.85."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 56%. Gap +7 points, expected return +5% per bet at 1.87."
      ]
     },
     {
@@ -13503,19 +13503,105 @@
      ]
     },
     {
+     "player": "Nikos Chougkaz",
+     "team": "PAOK",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 0.5,
+     "side": "OVER",
+     "odds": 1.42,
+     "over_odds": 1.42,
+     "under_odds": 2.57,
+     "model_p": 0.7,
+     "book_p": 0.6441,
+     "edge": 0.05589999999999995,
+     "ev": -0.006000000000000116,
+     "tier": "Lean",
+     "model_mean": 1.26,
+     "expected_minutes": 16.7,
+     "min_low": 9.4,
+     "min_high": 23.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 5,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 8,
+     "opp_rank": 28,
+     "logs": [
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 2.0,
+       "min": 17.6
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
+       "value": 2.0,
+       "min": 20.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 1.0,
+       "min": 21.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 1.0,
+       "min": 15.8
+      },
+      {
+       "date": "31 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 1.0,
+       "min": 29.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 1.0,
+       "min": 16.5
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 1.0,
+       "min": 14.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 0.0,
+       "min": 9.5
+      }
+     ],
+     "reasons": [
+      "The model expects 1.3 threes against a line of 0.5 (+0.8).",
+      "Expected minutes: about 17 (normal range 9\u201323), against 18.2 per game this season and 20.9 over his last 5.",
+      "Recent form: over 0.5 in 5 of his last 5 and 7 of his last 8 games (average 1.1).",
+      "Per-minute production is up lately: 2.1 per 30 minutes over the last 5 games, against 1.8 for the season.",
+      "Matchup: Maroussi allow 9.6 threes per game to opponents, rank 28 of 48 (about average).",
+      "Market: Stoiximan's odds imply 64% for this side (margin removed); the model says 70%. Gap +6 points, expected return -1% per bet at 1.42."
+     ]
+    },
+    {
      "player": "Naz Mitrou-Long",
      "team": "PAOK",
      "stat": "fg3m",
      "stat_label": "Threes",
      "line": 1.5,
      "side": "UNDER",
-     "odds": 1.44,
-     "over_odds": 2.55,
-     "under_odds": 1.44,
+     "odds": 1.42,
+     "over_odds": 2.57,
+     "under_odds": 1.42,
      "model_p": 0.6973,
-     "book_p": 0.6391,
-     "edge": 0.05820000000000003,
-     "ev": 0.0041120000000001156,
+     "book_p": 0.6441,
+     "edge": 0.053200000000000025,
+     "ev": -0.00983400000000001,
      "tier": "Lean",
      "model_mean": 1.15,
      "expected_minutes": 17.1,
@@ -13590,93 +13676,7 @@
       "Expected minutes: about 17 (normal range 9\u201322), against 17.4 per game this season and 17.0 over his last 5.",
       "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 9 games (average 1.4).",
       "Matchup: Maroussi allow 9.6 threes per game to opponents, rank 28 of 48 (about average).",
-      "Market: Stoiximan's odds imply 64% for this side (margin removed); the model says 70%. Gap +6 points, expected return +0% per bet at 1.44."
-     ]
-    },
-    {
-     "player": "Nikos Chougkaz",
-     "team": "PAOK",
-     "stat": "fg3m",
-     "stat_label": "Threes",
-     "line": 0.5,
-     "side": "OVER",
-     "odds": 1.42,
-     "over_odds": 1.42,
-     "under_odds": 2.6,
-     "model_p": 0.7,
-     "book_p": 0.6468,
-     "edge": 0.053199999999999914,
-     "ev": -0.006000000000000116,
-     "tier": "Lean",
-     "model_mean": 1.26,
-     "expected_minutes": 16.7,
-     "min_low": 9.4,
-     "min_high": 23.1,
-     "status": "AVAILABLE",
-     "pick": true,
-     "logged": true,
-     "hit_l5": 5,
-     "n_l5": 5,
-     "hit_l10": 7,
-     "n_l10": 8,
-     "opp_rank": 28,
-     "logs": [
-      {
-       "date": "05 Dec",
-       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
-       "value": 2.0,
-       "min": 17.6
-      },
-      {
-       "date": "21 Nov",
-       "opp": "GBL:\u0391\u03a1\u0397\u03a3",
-       "value": 2.0,
-       "min": 20.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
-       "value": 1.0,
-       "min": 21.2
-      },
-      {
-       "date": "07 Nov",
-       "opp": "GBL:VIKOS \u03a6ALCONS",
-       "value": 1.0,
-       "min": 15.8
-      },
-      {
-       "date": "31 Oct",
-       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
-       "value": 1.0,
-       "min": 29.9
-      },
-      {
-       "date": "24 Oct",
-       "opp": "GBL:\u0391\u0395\u039a",
-       "value": 1.0,
-       "min": 16.5
-      },
-      {
-       "date": "17 Oct",
-       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
-       "value": 1.0,
-       "min": 14.9
-      },
-      {
-       "date": "10 Oct",
-       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
-       "value": 0.0,
-       "min": 9.5
-      }
-     ],
-     "reasons": [
-      "The model expects 1.3 threes against a line of 0.5 (+0.8).",
-      "Expected minutes: about 17 (normal range 9\u201323), against 18.2 per game this season and 20.9 over his last 5.",
-      "Recent form: over 0.5 in 5 of his last 5 and 7 of his last 8 games (average 1.1).",
-      "Per-minute production is up lately: 2.1 per 30 minutes over the last 5 games, against 1.8 for the season.",
-      "Matchup: Maroussi allow 9.6 threes per game to opponents, rank 28 of 48 (about average).",
-      "Market: Stoiximan's odds imply 65% for this side (margin removed); the model says 70%. Gap +5 points, expected return -1% per bet at 1.42."
+      "Market: Stoiximan's odds imply 64% for this side (margin removed); the model says 70%. Gap +5 points, expected return -1% per bet at 1.42."
      ]
     },
     {
@@ -13778,13 +13778,13 @@
      "stat_label": "Threes",
      "line": 1.5,
      "side": "UNDER",
-     "odds": 2.3,
-     "over_odds": 1.53,
-     "under_odds": 2.3,
+     "odds": 2.32,
+     "over_odds": 1.52,
+     "under_odds": 2.32,
      "model_p": 0.42579999999999996,
-     "book_p": 0.39949999999999997,
-     "edge": 0.02629999999999999,
-     "ev": -0.020660000000000123,
+     "book_p": 0.39580000000000004,
+     "edge": 0.029999999999999916,
+     "ev": -0.012144000000000155,
      "tier": "",
      "model_mean": 2.02,
      "expected_minutes": 23.7,
@@ -13860,7 +13860,7 @@
       "Recent form: under 1.5 in 1 of his last 5 and 4 of his last 9 games (average 1.8).",
       "Per-minute production is up lately: 3.0 per 30 minutes over the last 5 games, against 2.2 for the season.",
       "Matchup: Maroussi allow 9.6 threes per game to opponents, rank 28 of 48 (about average).",
-      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 43%. Gap +3 points, expected return -2% per bet at 2.30."
+      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 43%. Gap +3 points, expected return -1% per bet at 2.32."
      ]
     },
     {
@@ -13870,13 +13870,13 @@
      "stat_label": "Pts+Ast",
      "line": 12.5,
      "side": "OVER",
-     "odds": 1.95,
-     "over_odds": 1.95,
-     "under_odds": 1.72,
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
      "model_p": 0.4941,
-     "book_p": 0.4687,
-     "edge": 0.025399999999999978,
-     "ev": -0.03650500000000001,
+     "book_p": 0.4755,
+     "edge": 0.018600000000000005,
+     "ev": -0.04638700000000007,
      "tier": "",
      "model_mean": 12.7,
      "expected_minutes": 23.7,
@@ -13946,7 +13946,7 @@
       "Recent form: over 12.5 in 2 of his last 5 and 3 of his last 8 games (average 11.5).",
       "Per-minute production is up lately: 17.2 per 30 minutes over the last 5 games, against 14.7 for the season.",
       "Matchup: Maroussi allow 100.5 points + assists per game to opponents, rank 35 of 48 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +3 points, expected return -4% per bet at 1.95."
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
     {
@@ -14047,13 +14047,13 @@
      "stat_label": "Assists",
      "line": 2.5,
      "side": "OVER",
-     "odds": 2.32,
-     "over_odds": 2.32,
-     "under_odds": 1.52,
+     "odds": 2.3,
+     "over_odds": 2.3,
+     "under_odds": 1.53,
      "model_p": 0.4053,
-     "book_p": 0.3958,
-     "edge": 0.009500000000000008,
-     "ev": -0.05970400000000009,
+     "book_p": 0.3995,
+     "edge": 0.005799999999999972,
+     "ev": -0.06781000000000004,
      "tier": "",
      "model_mean": 2.37,
      "expected_minutes": 23.7,
@@ -14129,7 +14129,7 @@
       "Recent form: over 2.5 in 0 of his last 5 and 1 of his last 9 games (average 2.2).",
       "Per-minute production is down lately: 1.8 per 30 minutes over the last 5 games, against 2.7 for the season.",
       "Matchup: Maroussi allow 18.4 assists per game to opponents, rank 20 of 48 (about average).",
-      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 41%. Gap +1 points, expected return -6% per bet at 2.32."
+      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 41%. Gap +1 points, expected return -7% per bet at 2.30."
      ]
     }
    ],
