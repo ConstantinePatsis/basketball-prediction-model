@@ -1,8 +1,8 @@
 team,player_id,player,status,evidence
-IST,P012609   ,"MALCOLM, COLLIN",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes's game against Milan on Friday, the club has confirmed."
-IST,P012710   ,"OSMANI, ERCAN",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes's game against Milan on Friday, the club has confirmed."
-IST,P005985   ,"JAMES, MIKE",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes's game against Milan on Friday, the club has confirmed."
-IST,P008176   ,"MUTAF, DAVID",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes's game against Milan on Friday, the club has confirmed."
+IST,P012609   ,"MALCOLM, COLLIN",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes ‘s game against Milan on Friday, the club has confirmed."
+IST,P012710   ,"OSMANI, ERCAN",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes ‘s game against Milan on Friday, the club has confirmed."
+IST,P005985   ,"JAMES, MIKE",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes ‘s game against Milan on Friday, the club has confirmed."
+IST,P008176   ,"MUTAF, DAVID",OUT,"Collin Malcolm, Ercan Osmani, David Mutaf, Isaia Cordinier and Mike James are ruled out for Efes ‘s game against Milan on Friday, the club has confirmed."
 IST,P009754   ,"LOYD, JORDAN",UNLISTED,
 IST,P005368   ,"YUSTA, SANTI",UNLISTED,
 IST,P003112   ,"SARIC, DARIO",UNLISTED,
@@ -32,42 +32,10 @@ MIL,P008829   ,"PETERS, ALEC",NO_REPORT,
 MIL,P014783   ,"MATHEWS, GARRISON",NO_REPORT,
 MIL,P013385   ,"DIOP, OUSMANE",NO_REPORT,
 MIL,P011816   ,"AKELE, NICOLA",NO_REPORT,
-BES,P003783   ,"UGURLU, BERK",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas's game at Crvena Zvezda on Friday, the club has confirmed."
-BES,P003091   ,"BIRSEN, METECAN",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas's game at Crvena Zvezda on Friday, the club has confirmed."
-BES,P013383   ,"GABRIEL, WENYEN",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas's game at Crvena Zvezda on Friday, the club has confirmed."
-BES,P004554   ,"ZIZIC, ANTE",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas's game at Crvena Zvezda on Friday, the club has confirmed."
-BES,P013285   ,"DOTSON, DEVON",UNLISTED,
-BES,P014785   ,"JEFFRIES, DAQUAN",UNLISTED,
-BES,P013250   ,"DEJULIUS, DAVID",UNLISTED,
-BES,P009680   ,"MORGAN, CONOR",UNLISTED,
-BES,P006661   ,"WILBEKIN, SCOTTIE",UNLISTED,
-BES,P014207   ,"OMORUYI, EUGENE",UNLISTED,
-BES,P009025   ,"BROWN, ANTHONY",UNLISTED,
-BES,P014786   ,"NOWELL, JAYLEN",UNLISTED,
-BES,P005763   ,"KORKMAZ, FURKAN",UNLISTED,
-BES,P013403   ,"WALKER IV, LONNIE",UNLISTED,
-BES,P012233   ,"AKSU, YAGIZ",UNLISTED,
-BES,P015550   ,"SISSOKO, MADY",UNLISTED,
-RED,P011982   ,"OJELEYE, SEMI",LIKELY_OUT,Semi Ojeleye suffered an injury in Monday's practice and was not be available for Round 17.
-RED,P014163   ,"BUTLER, JARED",LIKELY_OUT,Jared Butler is injured and did not travel with the team for Round 17.
-RED,P010262   ,"DJURISIC, NIKOLA",OUT,"Nikola Djurisic is out for one month with a quad injury, Zvezda announced on December 2."
-RED,P014094   ,"MILJENOVIC, STEFAN",LIKELY_OUT,Stefan Miljenovic had ankle surgery before Round 11.
-RED,P011157   ,"MOTLEY, JOHNATHAN",NO_REPORT,
-RED,P010568   ,"JONES, CHRIS",NO_REPORT,
-RED,P010391   ,"WEILER-BABB, NICK",NO_REPORT,
-RED,P011305   ,"CARTER, TYSON",NO_REPORT,
-RED,P004007   ,"DOBRIC, OGNJEN",NO_REPORT,
-RED,P014029   ,"IZUNDU, EBUKA",NO_REPORT,
-RED,P013363   ,"NWORA, JORDAN",NO_REPORT,
-RED,P006482   ,"KRAMER, DAVID",NO_REPORT,
-RED,P012201   ,"MONEKE, CHIMA",NO_REPORT,
-RED,P007960   ,"DAVIDOVAC, DEJAN",NO_REPORT,
-RED,P014728   ,"BALDWIN, PATRICK",NO_REPORT,
-RED,P015396   ,"KOLOKO, CHRISTIAN",NO_REPORT,
-BAR,P009862   ,"PUNTER, KEVIN",GTD,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona's game against Virtus on Friday, the club has confirmed."
-BAR,P015142   ,"MINAYA, JUSTIN",OUT,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona's game against Virtus on Friday, the club has confirmed."
-BAR,P011199   ,"NEBO, JOSH",OUT,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona's game against Virtus on Friday, the club has confirmed."
-BAR,P011935   ,"MAKOUNDOU, YOAN",OUT,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona's game against Virtus on Friday, the club has confirmed."
+BAR,P009862   ,"PUNTER, KEVIN",GTD,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game against Virtus on Friday, the club has confirmed."
+BAR,P015142   ,"MINAYA, JUSTIN",OUT,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game against Virtus on Friday, the club has confirmed."
+BAR,P011199   ,"NEBO, JOSH",OUT,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game against Virtus on Friday, the club has confirmed."
+BAR,P011935   ,"MAKOUNDOU, YOAN",OUT,"Kevin Punter is upgraded to questionable while Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game against Virtus on Friday, the club has confirmed."
 BAR,P013855   ,"GIBSON, UMOJA",UNLISTED,
 BAR,P015138   ,"MARTIN, TYRESE",UNLISTED,
 BAR,P015139   ,"UMUDE, STANLEY",UNLISTED,
@@ -81,22 +49,7 @@ BAR,P007464   ,"PARRA, JOEL",UNLISTED,
 BAR,P015141   ,"EVBUOMWAN, TOSAN",UNLISTED,
 BAR,P012879   ,"KONE, ABDU",UNLISTED,
 BAR,P009661   ,"HAYES, KILLIAN",UNLISTED,
-MUN,P014732   ,"BEAUCHAMP, MARJON",LIKELY_OUT,MarJon Beauchamp underwent thumb surgery ahead of Round 15 and is out indefinitely.
-MUN,P014134   ,"NORRIS, MILES",NO_REPORT,
-MUN,P011244   ,"DA SILVA, OSCAR",NO_REPORT,
-MUN,P007201   ,"VOIGTMANN, JOHANNES",NO_REPORT,
-MUN,P010726   ,"JENSEN, TOBIAS",NO_REPORT,
-MUN,P013290   ,"JESSUP, JUSTINIAN",NO_REPORT,
-MUN,P001288   ,"LUCIC, VLADIMIR",NO_REPORT,
-MUN,P004508   ,"OBST, ANDREAS",NO_REPORT,
-MUN,P009513   ,"HOLLATZ, JUSTUS",NO_REPORT,
-MUN,P007519   ,"JOKUBAITIS, ROKAS",NO_REPORT,
-MUN,P003958   ,"THIEMANN, JOHANNES",NO_REPORT,
-MUN,P013278   ,"WILEY, AUSTIN",NO_REPORT,
-MUN,P013370   ,"WASHINGTON, DUANE",NO_REPORT,
-MUN,P001557   ,"GIFFEY, NIELS",NO_REPORT,
-MUN,P012597   ,"BALDWIN, KAMAR",NO_REPORT,
-BAS,P011579   ,"PERRIN, ZACHARIE",LIKELY_OUT,Zach Perrin left Baskonia's Round 17 win over Barcelona with an apparent hamstring injury.
+BAS,P011579   ,"PERRIN, ZACHARIE",LIKELY_OUT,Zach Perrin left Baskonia ‘s Round 17 win over Barcelona with an apparent hamstring injury.
 BAS,P011284   ,"FARIED, KENNETH",LIKELY_OUT,Kenneth Faried suffered a left thigh injury in Round 11.
 BAS,P011948   ,"HOWARD, MARKUS",NO_REPORT,
 BAS,P014734   ,"LAWSON, A.J.",NO_REPORT,
@@ -114,9 +67,56 @@ BAS,P014103   ,"SOUZA, PEDRO",NO_REPORT,
 BAS,P014506   ,"ALVES DE SOUZA, THIERRY HENRY",NO_REPORT,
 BAS,P007109   ,"SMITS, ROLANDS",NO_REPORT,
 BAS,P008325   ,"KAMENJAS, KENAN",NO_REPORT,
-OLY,P010042   ,"MONTERO, JEAN",OUT,"Kostas Papanikolaou, Tyler Dorsey and Jean Montero are ruled out for Olympiacos's game against Partizan on Friday, the club has confirmed."
-OLY,P001255   ,"PAPANIKOLAOU, KOSTAS",OUT,"Kostas Papanikolaou, Tyler Dorsey and Jean Montero are ruled out for Olympiacos's game against Partizan on Friday, the club has confirmed."
-OLY,P009849   ,"DORSEY, TYLER",OUT,"Kostas Papanikolaou, Tyler Dorsey and Jean Montero are ruled out for Olympiacos's game against Partizan on Friday, the club has confirmed."
+MUN,P014732   ,"BEAUCHAMP, MARJON",LIKELY_OUT,MarJon Beauchamp underwent thumb surgery ahead of Round 15 and is out indefinitely.
+MUN,P014134   ,"NORRIS, MILES",NO_REPORT,
+MUN,P011244   ,"DA SILVA, OSCAR",NO_REPORT,
+MUN,P007201   ,"VOIGTMANN, JOHANNES",NO_REPORT,
+MUN,P010726   ,"JENSEN, TOBIAS",NO_REPORT,
+MUN,P013290   ,"JESSUP, JUSTINIAN",NO_REPORT,
+MUN,P001288   ,"LUCIC, VLADIMIR",NO_REPORT,
+MUN,P004508   ,"OBST, ANDREAS",NO_REPORT,
+MUN,P009513   ,"HOLLATZ, JUSTUS",NO_REPORT,
+MUN,P007519   ,"JOKUBAITIS, ROKAS",NO_REPORT,
+MUN,P003958   ,"THIEMANN, JOHANNES",NO_REPORT,
+MUN,P013278   ,"WILEY, AUSTIN",NO_REPORT,
+MUN,P013370   ,"WASHINGTON, DUANE",NO_REPORT,
+MUN,P001557   ,"GIFFEY, NIELS",NO_REPORT,
+MUN,P012597   ,"BALDWIN, KAMAR",NO_REPORT,
+BES,P003783   ,"UGURLU, BERK",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game at Crvena Zvezda on Friday, the club has confirmed."
+BES,P003091   ,"BIRSEN, METECAN",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game at Crvena Zvezda on Friday, the club has confirmed."
+BES,P013383   ,"GABRIEL, WENYEN",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game at Crvena Zvezda on Friday, the club has confirmed."
+BES,P004554   ,"ZIZIC, ANTE",OUT,"Lonnie Walker, Ante Zizic, Metecan Birsen, Berk Ugurlu and Wenyen Gabriel are ruled out for Besiktas’s game at Crvena Zvezda on Friday, the club has confirmed."
+BES,P013285   ,"DOTSON, DEVON",UNLISTED,
+BES,P014785   ,"JEFFRIES, DAQUAN",UNLISTED,
+BES,P013250   ,"DEJULIUS, DAVID",UNLISTED,
+BES,P009680   ,"MORGAN, CONOR",UNLISTED,
+BES,P006661   ,"WILBEKIN, SCOTTIE",UNLISTED,
+BES,P014207   ,"OMORUYI, EUGENE",UNLISTED,
+BES,P009025   ,"BROWN, ANTHONY",UNLISTED,
+BES,P014786   ,"NOWELL, JAYLEN",UNLISTED,
+BES,P005763   ,"KORKMAZ, FURKAN",UNLISTED,
+BES,P013403   ,"WALKER IV, LONNIE",UNLISTED,
+BES,P012233   ,"AKSU, YAGIZ",UNLISTED,
+BES,P015550   ,"SISSOKO, MADY",UNLISTED,
+RED,P011982   ,"OJELEYE, SEMI",LIKELY_OUT,Semi Ojeleye suffered an injury in Monday’s practice and was not be available for Round 17.
+RED,P014163   ,"BUTLER, JARED",LIKELY_OUT,Jared Butler is injured and did not travel with the team for Round 17.
+RED,P010262   ,"DJURISIC, NIKOLA",OUT,"Nikola Djurisic is out for one month with a quad injury, Zvezda announced on December 2."
+RED,P014094   ,"MILJENOVIC, STEFAN",LIKELY_OUT,Stefan Miljenovic had ankle surgery before Round 11.
+RED,P011157   ,"MOTLEY, JOHNATHAN",NO_REPORT,
+RED,P010568   ,"JONES, CHRIS",NO_REPORT,
+RED,P010391   ,"WEILER-BABB, NICK",NO_REPORT,
+RED,P011305   ,"CARTER, TYSON",NO_REPORT,
+RED,P004007   ,"DOBRIC, OGNJEN",NO_REPORT,
+RED,P014029   ,"IZUNDU, EBUKA",NO_REPORT,
+RED,P013363   ,"NWORA, JORDAN",NO_REPORT,
+RED,P006482   ,"KRAMER, DAVID",NO_REPORT,
+RED,P012201   ,"MONEKE, CHIMA",NO_REPORT,
+RED,P007960   ,"DAVIDOVAC, DEJAN",NO_REPORT,
+RED,P014728   ,"BALDWIN, PATRICK",NO_REPORT,
+RED,P015396   ,"KOLOKO, CHRISTIAN",NO_REPORT,
+OLY,P010042   ,"MONTERO, JEAN",OUT,"Kostas Papanikolaou, Tyler Dorsey and Jean Montero are ruled out for Olympiacos ‘s game against Partizan on Friday, the club has confirmed."
+OLY,P001255   ,"PAPANIKOLAOU, KOSTAS",OUT,"Kostas Papanikolaou, Tyler Dorsey and Jean Montero are ruled out for Olympiacos ‘s game against Partizan on Friday, the club has confirmed."
+OLY,P009849   ,"DORSEY, TYLER",OUT,"Kostas Papanikolaou, Tyler Dorsey and Jean Montero are ruled out for Olympiacos ‘s game against Partizan on Friday, the club has confirmed."
 OLY,P003048   ,"DUNSTON, BRYANT",AVAILABLE,Bryant Dunston was a DNP in Round 17 but is listed as available for Round 18.
 OLY,P009048   ,"MILLER-MCINTYRE, CODI",UNLISTED,
 OLY,P012610   ,"WARD, TYSON",UNLISTED,
@@ -132,9 +132,9 @@ OLY,P014122   ,"NETZIPOGLOU, OMIROS",UNLISTED,
 OLY,P013141   ,"BOURNELES, GEORGIOS",UNLISTED,
 OLY,P015126   ,"KARAGIANNIDIS, ANTONIS",UNLISTED,
 OLY,P015402   ,"KONCHAR, JOHN",UNLISTED,
-PAN,P007866   ,"MITOGLOU, KONSTANTINOS",OUT,"Nigel Hayes-Davis, Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Bayern on Friday, the club has confirmed."
-PAN,P008084   ,"MANTZOUKAS, ELEFTHERIOS",OUT,"Nigel Hayes-Davis, Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Bayern on Friday, the club has confirmed."
-PAN,P008962   ,"HAYES-DAVIS, NIGEL",OUT,"Nigel Hayes-Davis, Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Bayern on Friday, the club has confirmed."
+PAN,P007866   ,"MITOGLOU, KONSTANTINOS",OUT,"Nigel Hayes-Davis, Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos ‘s game at Bayern on Friday, the club has confirmed."
+PAN,P008084   ,"MANTZOUKAS, ELEFTHERIOS",OUT,"Nigel Hayes-Davis, Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos ‘s game at Bayern on Friday, the club has confirmed."
+PAN,P008962   ,"HAYES-DAVIS, NIGEL",OUT,"Nigel Hayes-Davis, Konstantinos Mitoglou and Lefteris Mantzoukas are ruled out for Panathinaikos ‘s game at Bayern on Friday, the club has confirmed."
 PAN,P011209   ,"KALAITZAKIS, PANAGIOTIS",LIKELY_OUT,Panagiotis Kalaitzakis last played in Round 12.
 PAN,P006544   ,"MORAITIS, DIMITRIS",LIKELY_OUT,Dimitris Moraitis last played in Round 6.
 PAN,P007975   ,"FRANCISCO, SYLVAIN",UNLISTED,
@@ -183,17 +183,17 @@ PAR,P004761   ,"MARINKOVIC, VANJA",UNLISTED,
 PAR,P014220   ,"SILVA, CHRIS",UNLISTED,
 VIR,P014219   ,"FERRARI, FRANCESCO",LIKELY_OUT,Francesco Ferrari last played in Round 12.
 VIR,P009400   ,"CASARIN, DAVIDE",LIKELY_OUT,Davide Casarin has been ruled out since Round 11.
-VIR,P014802   ,"BELLO, RASHEED",NO_REPORT,
-VIR,P015029   ,"FRAZIER, TRENT",NO_REPORT,
-VIR,P012707   ,"CARR, MARCUS",NO_REPORT,
-VIR,P014737   ,"MOORE, WENDELL",NO_REPORT,
-VIR,P014416   ,"EDWARDS, KESSLER",NO_REPORT,
-VIR,P006707   ,"BALDASSO, TOMMASO",NO_REPORT,
-VIR,P014005   ,"ALSTON JR., DERRICK",NO_REPORT,
-VIR,P001844   ,"HACKETT, DANIEL",NO_REPORT,
-VIR,P014108   ,"DIARRA, ALIOU",NO_REPORT,
-VIR,P014738   ,"KLINTMAN, BO",NO_REPORT,
-VIR,P013374   ,"DIOUF, MOUHAMET",NO_REPORT,
-VIR,P011837   ,"KOKILA, KEVIN",NO_REPORT,
-VIR,P013028   ,"BAIOCCHI, MATTEO",NO_REPORT,
-VIR,P003527   ,"ABASS, AWUDU",NO_REPORT,
+VIR,P014802   ,"BELLO, RASHEED",UNLISTED,
+VIR,P015029   ,"FRAZIER, TRENT",UNLISTED,
+VIR,P012707   ,"CARR, MARCUS",UNLISTED,
+VIR,P014737   ,"MOORE, WENDELL",UNLISTED,
+VIR,P014416   ,"EDWARDS, KESSLER",UNLISTED,
+VIR,P006707   ,"BALDASSO, TOMMASO",UNLISTED,
+VIR,P014005   ,"ALSTON JR., DERRICK",UNLISTED,
+VIR,P001844   ,"HACKETT, DANIEL",UNLISTED,
+VIR,P014108   ,"DIARRA, ALIOU",UNLISTED,
+VIR,P014738   ,"KLINTMAN, BO",UNLISTED,
+VIR,P013374   ,"DIOUF, MOUHAMET",UNLISTED,
+VIR,P011837   ,"KOKILA, KEVIN",UNLISTED,
+VIR,P013028   ,"BAIOCCHI, MATTEO",UNLISTED,
+VIR,P003527   ,"ABASS, AWUDU",UNLISTED,
