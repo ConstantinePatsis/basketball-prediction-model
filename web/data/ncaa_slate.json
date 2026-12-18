@@ -40,8 +40,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 394,
+     "opp_rank": 351,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 24.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -95,19 +101,13 @@
        "opp": "LIN",
        "value": 26.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 29.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 18.5 points + assists against a line of 20.5 (-2.0).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
-      "Recent form: under 20.5 in 2 of his last 5 and 4 of his last 10 games (average 21.8).",
-      "Matchup: Mount St. Mary's Mountaineers allow 91.1 points + assists per game to opponents, rank 394 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 4 of his last 10 games (average 21.3).",
+      "Matchup: Mount St. Mary's Mountaineers allow 94.2 points + assists per game to opponents, rank 351 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +4% per bet at 1.91."
      ]
     },
@@ -137,8 +137,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 402,
+     "opp_rank": 360,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 29.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -192,19 +198,13 @@
        "opp": "LIN",
        "value": 34.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 30.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 23.0 points + rebounds + assists against a line of 25.5 (-2.5).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
-      "Recent form: under 25.5 in 1 of his last 5 and 3 of his last 10 games (average 26.9).",
-      "Matchup: Mount St. Mary's Mountaineers allow 123.9 points + rebounds + assists per game to opponents, rank 402 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
+      "Recent form: under 25.5 in 1 of his last 5 and 3 of his last 10 games (average 26.8).",
+      "Matchup: Mount St. Mary's Mountaineers allow 127.9 points + rebounds + assists per game to opponents, rank 360 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.91."
      ]
     },
@@ -234,8 +234,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 409,
+     "opp_rank": 360,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 26.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -289,19 +295,13 @@
        "opp": "LIN",
        "value": 30.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 26.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 20.4 points + rebounds against a line of 23.5 (-3.1).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
       "Recent form: under 23.5 in 2 of his last 5 and 4 of his last 10 games (average 24.1).",
-      "Matchup: Mount St. Mary's Mountaineers allow 108.8 points + rebounds per game to opponents, rank 409 of 692 (about average).",
+      "Matchup: Mount St. Mary's Mountaineers allow 112.2 points + rebounds per game to opponents, rank 360 of 695 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 57%. Gap +6 points, expected return +1% per bet at 1.78."
      ]
     },
@@ -329,10 +329,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 215,
+     "opp_rank": 161,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 7.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -386,19 +392,13 @@
        "opp": "LIN",
        "value": 6.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 3.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 3.5 threes against a line of 4.5 (-1.0).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 7 of his last 10 games (average 3.6).",
-      "Matchup: Mount St. Mary's Mountaineers allow 9.8 threes per game to opponents, rank 215 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 10 games (average 4.0).",
+      "Matchup: Mount St. Mary's Mountaineers allow 10.8 threes per game to opponents, rank 161 of 695 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 60%. Gap +5 points, expected return +2% per bet at 1.70."
      ]
     },
@@ -428,8 +428,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 353,
+     "opp_rank": 318,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 0.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -483,20 +489,14 @@
        "opp": "LIN",
        "value": 2.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 1.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 1.7 assists against a line of 1.5 (+0.2).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 1.5 in 5 of his last 5 and 8 of his last 10 games (average 1.2).",
-      "Per-minute production is down lately: 1.0 per 30 minutes over the last 5 games, against 1.3 for the season.",
-      "Matchup: Mount St. Mary's Mountaineers allow 15.1 assists per game to opponents, rank 353 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 1.5 in 5 of his last 5 and 8 of his last 10 games (average 1.1).",
+      "Per-minute production is down lately: 0.7 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: Mount St. Mary's Mountaineers allow 15.8 assists per game to opponents, rank 318 of 695 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 51%. Gap +5 points, expected return +2% per bet at 2.00."
      ]
     },
@@ -526,8 +526,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 408,
+     "opp_rank": 361,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 21.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -581,19 +587,13 @@
        "opp": "LIN",
        "value": 22.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 25.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 15.9 points against a line of 18.5 (-2.6).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
-      "Recent form: under 18.5 in 1 of his last 5 and 3 of his last 10 games (average 19.0).",
-      "Matchup: Mount St. Mary's Mountaineers allow 76.0 points per game to opponents, rank 408 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 3 of his last 10 games (average 18.6).",
+      "Matchup: Mount St. Mary's Mountaineers allow 78.4 points per game to opponents, rank 361 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +1% per bet at 1.78."
      ]
     },
@@ -619,12 +619,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 400,
+     "opp_rank": 358,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 8.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -678,19 +684,13 @@
        "opp": "LIN",
        "value": 12.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 5.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 7.0 rebounds + assists against a line of 7.5 (-0.5).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 10 games (average 7.9).",
-      "Matchup: Mount St. Mary's Mountaineers allow 47.9 rebounds + assists per game to opponents, rank 400 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 8.2).",
+      "Matchup: Mount St. Mary's Mountaineers allow 49.5 rebounds + assists per game to opponents, rank 358 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +0% per bet at 1.82."
      ]
     },
@@ -718,10 +718,16 @@
      "logged": false,
      "hit_l5": 0,
      "n_l5": 5,
-     "hit_l10": 2,
+     "hit_l10": 1,
      "n_l10": 10,
-     "opp_rank": 408,
+     "opp_rank": 361,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 28.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -775,19 +781,13 @@
        "opp": "LIN",
        "value": 14.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 12.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 15.0 points against a line of 14.5 (+0.5).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 14.5 in 0 of his last 5 and 2 of his last 10 games (average 18.0).",
-      "Matchup: Mount St. Mary's Mountaineers allow 76.0 points per game to opponents, rank 408 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 14.5 in 0 of his last 5 and 1 of his last 10 games (average 19.6).",
+      "Matchup: Mount St. Mary's Mountaineers allow 78.4 points per game to opponents, rank 361 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.93."
      ]
     },
@@ -815,10 +815,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 394,
+     "opp_rank": 351,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 28.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -872,19 +878,13 @@
        "opp": "LIN",
        "value": 16.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 13.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 16.7 points + assists against a line of 16.5 (+0.2).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 16.5 in 1 of his last 5 and 4 of his last 10 games (average 19.2).",
-      "Matchup: Mount St. Mary's Mountaineers allow 91.1 points + assists per game to opponents, rank 394 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 16.5 in 1 of his last 5 and 3 of his last 10 games (average 20.7).",
+      "Matchup: Mount St. Mary's Mountaineers allow 94.2 points + assists per game to opponents, rank 351 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -2% per bet at 1.83."
      ]
     },
@@ -910,12 +910,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 353,
+     "opp_rank": 318,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -969,19 +975,13 @@
        "opp": "LIN",
        "value": 4.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 4.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 2.5 assists against a line of 2.5 (+0.0).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 4 of his last 10 games (average 2.8).",
-      "Matchup: Mount St. Mary's Mountaineers allow 15.1 assists per game to opponents, rank 353 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
+      "Recent form: under 2.5 in 1 of his last 5 and 4 of his last 10 games (average 2.7).",
+      "Matchup: Mount St. Mary's Mountaineers allow 15.8 assists per game to opponents, rank 318 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -1% per bet at 1.87."
      ]
     },
@@ -1009,10 +1009,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 402,
+     "opp_rank": 360,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 29.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -1066,19 +1072,13 @@
        "opp": "LIN",
        "value": 20.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 16.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 21.0 points + rebounds + assists against a line of 20.5 (+0.5).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 20.5 in 1 of his last 5 and 4 of his last 10 games (average 23.3).",
-      "Matchup: Mount St. Mary's Mountaineers allow 123.9 points + rebounds + assists per game to opponents, rank 402 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 20.5 in 1 of his last 5 and 3 of his last 10 games (average 24.6).",
+      "Matchup: Mount St. Mary's Mountaineers allow 127.9 points + rebounds + assists per game to opponents, rank 360 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
      ]
     },
@@ -1108,8 +1108,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 400,
+     "opp_rank": 358,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 1.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -1163,19 +1169,14 @@
        "opp": "LIN",
        "value": 6.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 4.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 6.0 rebounds + assists against a line of 5.5 (+0.5).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 10 games (average 5.3).",
-      "Matchup: Mount St. Mary's Mountaineers allow 47.9 rebounds + assists per game to opponents, rank 400 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 10 games (average 5.0).",
+      "Per-minute production is down lately: 4.3 per 30 minutes over the last 5 games, against 5.1 for the season.",
+      "Matchup: Mount St. Mary's Mountaineers allow 49.5 rebounds + assists per game to opponents, rank 358 of 695 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +3 points, expected return -2% per bet at 2.00."
      ]
     },
@@ -1203,10 +1204,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 409,
+     "opp_rank": 360,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 29.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -1260,19 +1267,13 @@
        "opp": "LIN",
        "value": 18.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 15.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 19.4 points + rebounds against a line of 18.5 (+0.9).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 18.5 in 1 of his last 5 and 4 of his last 10 games (average 22.1).",
-      "Matchup: Mount St. Mary's Mountaineers allow 108.8 points + rebounds per game to opponents, rank 409 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 3 of his last 10 games (average 23.5).",
+      "Matchup: Mount St. Mary's Mountaineers allow 112.2 points + rebounds per game to opponents, rank 360 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +3 points, expected return -4% per bet at 1.88."
      ]
     },
@@ -1300,10 +1301,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 215,
+     "opp_rank": 161,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 5.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -1357,19 +1364,13 @@
        "opp": "LIN",
        "value": 1.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 1.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 2.5 threes against a line of 2.5 (-0.0).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 10 games (average 2.3).",
-      "Matchup: Mount St. Mary's Mountaineers allow 9.8 threes per game to opponents, rank 215 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 5 of his last 10 games (average 2.7).",
+      "Matchup: Mount St. Mary's Mountaineers allow 10.8 threes per game to opponents, rank 161 of 695 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +2 points, expected return -3% per bet at 1.72."
      ]
     },
@@ -1399,8 +1400,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 410,
+     "opp_rank": 374,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 1.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -1454,19 +1461,13 @@
        "opp": "LIN",
        "value": 4.0,
        "min": 22.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 3.0,
-       "min": 33.0
       }
      ],
      "reasons": [
       "The model expects 4.3 rebounds against a line of 3.5 (+0.8).",
-      "Expected minutes: about 29 (normal range 23\u201336), against 30.0 per game this season and 31.8 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 4.1).",
-      "Matchup: Mount St. Mary's Mountaineers allow 32.8 rebounds per game to opponents, rank 410 of 692 (about average).",
+      "Expected minutes: about 29 (normal range 23\u201336), against 29.8 per game this season and 32.0 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.9).",
+      "Matchup: Mount St. Mary's Mountaineers allow 33.8 rebounds per game to opponents, rank 374 of 695 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +1 points, expected return -5% per bet at 1.98."
      ]
     },
@@ -1494,10 +1495,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 410,
+     "opp_rank": 374,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MSM",
+       "value": 5.0,
+       "min": 26.0
+      },
       {
        "date": "13 Dec",
        "opp": "MIZ",
@@ -1551,24 +1558,18 @@
        "opp": "LIN",
        "value": 8.0,
        "min": 28.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "PROV",
-       "value": 1.0,
-       "min": 35.0
       }
      ],
      "reasons": [
       "The model expects 4.5 rebounds against a line of 4.5 (-0.0).",
-      "Expected minutes: about 31 (normal range 25\u201338), against 32.6 per game this season and 34.4 over his last 5.",
-      "Recent form: over 4.5 in 4 of his last 5 and 7 of his last 10 games (average 5.1).",
-      "Matchup: Mount St. Mary's Mountaineers allow 32.8 rebounds per game to opponents, rank 410 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 25\u201338), against 32.1 per game this season and 33.8 over his last 5.",
+      "Recent form: over 4.5 in 4 of his last 5 and 8 of his last 10 games (average 5.5).",
+      "Matchup: Mount St. Mary's Mountaineers allow 33.8 rebounds per game to opponents, rank 374 of 695 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -6% per bet at 2.10."
      ]
     }
    ],
-   "n_teams": 692
+   "n_teams": 695
   },
   {
    "id": "uab-mtsu",
@@ -1605,12 +1606,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 497,
+     "opp_rank": 501,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -1664,19 +1671,14 @@
        "opp": "KU",
        "value": 1.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 3.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 1.2 assists against a line of 1.5 (-0.3).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 10 games (average 1.4).",
-      "Matchup: UAB Blazers allow 13.1 assists per game to opponents, rank 497 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 10 games (average 1.1).",
+      "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.2 for the season.",
+      "Matchup: UAB Blazers allow 13.1 assists per game to opponents, rank 501 of 695 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 55%. Gap +11 points, expected return +17% per bet at 2.12."
      ]
     },
@@ -1704,10 +1706,16 @@
      "logged": true,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 484,
+     "opp_rank": 532,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 0.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -1761,19 +1769,14 @@
        "opp": "JXST",
        "value": 1.0,
        "min": 38.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "FAMU",
-       "value": 6.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 3.4 assists against a line of 3.5 (-0.1).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 31.2 per game this season and 32.4 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 10 games (average 3.7).",
-      "Matchup: Middle Tennessee Blue Raiders allow 13.2 assists per game to opponents, rank 484 of 692 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 31.4 per game this season and 33.8 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 6 of his last 10 games (average 3.1).",
+      "Per-minute production is up lately: 3.4 per 30 minutes over the last 5 games, against 2.8 for the season.",
+      "Matchup: Middle Tennessee Blue Raiders allow 12.8 assists per game to opponents, rank 532 of 695 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 51%. Gap +9 points, expected return +13% per bet at 2.20."
      ]
     },
@@ -1801,10 +1804,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 424,
+     "opp_rank": 421,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 12.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -1858,19 +1867,13 @@
        "opp": "KU",
        "value": 8.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 20.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 11.2 points + assists against a line of 13.5 (-2.3).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 13.5 in 4 of his last 5 and 6 of his last 10 games (average 13.0).",
-      "Matchup: UAB Blazers allow 89.2 points + assists per game to opponents, rank 424 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: under 13.5 in 4 of his last 5 and 7 of his last 10 games (average 12.2).",
+      "Matchup: UAB Blazers allow 89.7 points + assists per game to opponents, rank 421 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +8 points, expected return +7% per bet at 1.93."
      ]
     },
@@ -1898,10 +1901,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 411,
+     "opp_rank": 404,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 15.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -1955,19 +1964,13 @@
        "opp": "KU",
        "value": 8.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 20.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 12.8 points + rebounds against a line of 15.5 (-2.8).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 15.5 in 4 of his last 5 and 5 of his last 10 games (average 14.7).",
-      "Matchup: UAB Blazers allow 108.7 points + rebounds per game to opponents, rank 411 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 10 games (average 14.2).",
+      "Matchup: UAB Blazers allow 109.6 points + rebounds per game to opponents, rank 404 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +7 points, expected return +5% per bet at 1.83."
      ]
     },
@@ -1995,10 +1998,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 407,
+     "opp_rank": 405,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 12.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -2052,20 +2061,13 @@
        "opp": "KU",
        "value": 7.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 17.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 10.0 points against a line of 12.5 (-2.5).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 12.5 in 4 of his last 5 and 5 of his last 10 games (average 11.6).",
-      "Per-minute production is down lately: 11.0 per 30 minutes over the last 5 games, against 13.1 for the season.",
-      "Matchup: UAB Blazers allow 76.1 points per game to opponents, rank 407 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: under 12.5 in 4 of his last 5 and 6 of his last 10 games (average 11.1).",
+      "Matchup: UAB Blazers allow 76.6 points per game to opponents, rank 405 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 56%. Gap +7 points, expected return +6% per bet at 1.88."
      ]
     },
@@ -2093,10 +2095,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 455,
+     "opp_rank": 444,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -2150,19 +2158,13 @@
        "opp": "KU",
        "value": 2.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 6.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 3.9 rebounds + assists against a line of 4.5 (-0.6).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 10 games (average 4.5).",
-      "Matchup: UAB Blazers allow 45.7 rebounds + assists per game to opponents, rank 455 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 6 of his last 10 games (average 4.2).",
+      "Matchup: UAB Blazers allow 46.1 rebounds + assists per game to opponents, rank 444 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +7 points, expected return +5% per bet at 1.93."
      ]
     },
@@ -2188,12 +2190,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 439,
+     "opp_rank": 447,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 14.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -2247,20 +2255,13 @@
        "opp": "JXST",
        "value": 14.0,
        "min": 38.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "FAMU",
-       "value": 12.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 10.7 points against a line of 11.5 (-0.8).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 31.2 per game this season and 32.4 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 3 of his last 10 games (average 11.8).",
-      "Per-minute production is down lately: 9.2 per 30 minutes over the last 5 games, against 11.0 for the season.",
-      "Matchup: Middle Tennessee Blue Raiders allow 74.8 points per game to opponents, rank 439 of 692 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 31.4 per game this season and 33.8 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 3 of his last 10 games (average 12.0).",
+      "Matchup: Middle Tennessee Blue Raiders allow 74.5 points per game to opponents, rank 447 of 695 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 54%. Gap +6 points, expected return +5% per bet at 1.95."
      ]
     },
@@ -2288,10 +2289,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 484,
+     "opp_rank": 532,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 1.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -2345,19 +2352,13 @@
        "opp": "JXST",
        "value": 7.0,
        "min": 38.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "FAMU",
-       "value": 6.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 4.3 rebounds against a line of 4.5 (-0.2).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 31.2 per game this season and 32.4 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 3 of his last 10 games (average 5.1).",
-      "Matchup: Middle Tennessee Blue Raiders allow 31.0 rebounds per game to opponents, rank 484 of 692 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 31.4 per game this season and 33.8 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 10 games (average 4.6).",
+      "Matchup: Middle Tennessee Blue Raiders allow 30.2 rebounds per game to opponents, rank 532 of 695 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +5% per bet at 2.00."
      ]
     },
@@ -2387,8 +2388,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 484,
+     "opp_rank": 532,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 4.0,
+       "min": 33.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -2442,19 +2449,14 @@
        "opp": "FAMU",
        "value": 4.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "NICH",
-       "value": 4.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 3.5 assists against a line of 3.5 (+0.0).",
-      "Expected minutes: about 27 (normal range 19\u201334), against 28.5 per game this season and 26.4 over his last 5.",
+      "Expected minutes: about 27 (normal range 19\u201334), against 28.8 per game this season and 28.2 over his last 5.",
       "Recent form: under 3.5 in 3 of his last 5 and 4 of his last 10 games (average 3.9).",
-      "Matchup: Middle Tennessee Blue Raiders allow 13.2 assists per game to opponents, rank 484 of 692 (about average).",
+      "Per-minute production is down lately: 3.5 per 30 minutes over the last 5 games, against 4.3 for the season.",
+      "Matchup: Middle Tennessee Blue Raiders allow 12.8 assists per game to opponents, rank 532 of 695 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 51%. Gap +6 points, expected return +5% per bet at 2.05."
      ]
     },
@@ -2482,10 +2484,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 427,
+     "opp_rank": 420,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 15.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -2539,19 +2547,13 @@
        "opp": "KU",
        "value": 9.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 23.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 13.9 points + rebounds + assists against a line of 16.5 (-2.6).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 16.5 in 4 of his last 5 and 5 of his last 10 games (average 16.1).",
-      "Matchup: UAB Blazers allow 121.8 points + rebounds + assists per game to opponents, rank 427 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: under 16.5 in 4 of his last 5 and 6 of his last 10 games (average 15.3).",
+      "Matchup: UAB Blazers allow 122.7 points + rebounds + assists per game to opponents, rank 420 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 57%. Gap +5 points, expected return +0% per bet at 1.75."
      ]
     },
@@ -2579,10 +2581,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 451,
+     "opp_rank": 471,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 14.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -2636,19 +2644,13 @@
        "opp": "JXST",
        "value": 15.0,
        "min": 38.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "FAMU",
-       "value": 18.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 14.1 points + assists against a line of 14.5 (-0.4).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 31.2 per game this season and 32.4 over his last 5.",
-      "Recent form: under 14.5 in 3 of his last 5 and 4 of his last 10 games (average 15.5).",
-      "Matchup: Middle Tennessee Blue Raiders allow 88.1 points + assists per game to opponents, rank 451 of 692 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 31.4 per game this season and 33.8 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 5 of his last 10 games (average 15.1).",
+      "Matchup: Middle Tennessee Blue Raiders allow 87.2 points + assists per game to opponents, rank 471 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -1% per bet at 1.87."
      ]
     },
@@ -2678,8 +2680,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 357,
+     "opp_rank": 307,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 1.0,
+       "min": 31.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -2733,19 +2741,14 @@
        "opp": "EVAN",
        "value": 1.0,
        "min": 35.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "KU",
-       "value": 1.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 1.7 threes against a line of 1.5 (+0.2).",
-      "Expected minutes: about 34 (normal range 25\u201338), against 33.6 per game this season and 32.2 over his last 5.",
+      "Expected minutes: about 34 (normal range 25\u201338), against 33.4 per game this season and 31.0 over his last 5.",
       "Recent form: over 1.5 in 2 of his last 5 and 3 of his last 10 games (average 1.1).",
-      "Matchup: UAB Blazers allow 8.2 threes per game to opponents, rank 357 of 692 (about average).",
+      "Per-minute production is up lately: 1.2 per 30 minutes over the last 5 games, against 1.0 for the season.",
+      "Matchup: UAB Blazers allow 8.7 threes per game to opponents, rank 307 of 695 (about average).",
       "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 43%. Gap +4 points, expected return +2% per bet at 2.37."
      ]
     },
@@ -2773,10 +2776,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 458,
+     "opp_rank": 486,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 15.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -2830,20 +2839,13 @@
        "opp": "JXST",
        "value": 21.0,
        "min": 38.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "FAMU",
-       "value": 18.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 15.0 points + rebounds against a line of 15.5 (-0.5).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 31.2 per game this season and 32.4 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 2 of his last 10 games (average 16.9).",
-      "Per-minute production is down lately: 13.3 per 30 minutes over the last 5 games, against 15.9 for the season.",
-      "Matchup: Middle Tennessee Blue Raiders allow 105.8 points + rebounds per game to opponents, rank 458 of 692 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 31.4 per game this season and 33.8 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 3 of his last 10 games (average 16.6).",
+      "Matchup: Middle Tennessee Blue Raiders allow 104.7 points + rebounds per game to opponents, rank 486 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -1% per bet at 1.85."
      ]
     },
@@ -2869,12 +2871,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 357,
+     "opp_rank": 307,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 4.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -2928,20 +2936,13 @@
        "opp": "KU",
        "value": 2.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 4.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 2.1 threes against a line of 1.5 (+0.6).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 10 games (average 2.4).",
-      "Per-minute production is down lately: 1.7 per 30 minutes over the last 5 games, against 2.7 for the season.",
-      "Matchup: UAB Blazers allow 8.2 threes per game to opponents, rank 357 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 2.4).",
+      "Matchup: UAB Blazers allow 8.7 threes per game to opponents, rank 307 of 695 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 47%. Gap +4 points, expected return +1% per bet at 2.15."
      ]
     },
@@ -2969,10 +2970,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 2,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 473,
+     "opp_rank": 495,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 15.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -3026,19 +3033,13 @@
        "opp": "JXST",
        "value": 22.0,
        "min": 38.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "FAMU",
-       "value": 24.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 18.4 points + rebounds + assists against a line of 18.5 (-0.1).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 31.2 per game this season and 32.4 over his last 5.",
-      "Recent form: under 18.5 in 2 of his last 5 and 2 of his last 10 games (average 20.6).",
-      "Matchup: Middle Tennessee Blue Raiders allow 119.1 points + rebounds + assists per game to opponents, rank 473 of 692 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 31.4 per game this season and 33.8 over his last 5.",
+      "Recent form: under 18.5 in 2 of his last 5 and 3 of his last 10 games (average 19.7).",
+      "Matchup: Middle Tennessee Blue Raiders allow 117.5 points + rebounds + assists per game to opponents, rank 495 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.90."
      ]
     },
@@ -3068,8 +3069,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 411,
+     "opp_rank": 404,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 9.0,
+       "min": 31.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -3123,19 +3130,13 @@
        "opp": "EVAN",
        "value": 15.0,
        "min": 35.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "KU",
-       "value": 12.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 18.5 points + rebounds against a line of 17.5 (+1.0).",
-      "Expected minutes: about 34 (normal range 25\u201338), against 33.6 per game this season and 32.2 over his last 5.",
-      "Recent form: under 17.5 in 4 of his last 5 and 6 of his last 10 games (average 17.6).",
-      "Matchup: UAB Blazers allow 108.7 points + rebounds per game to opponents, rank 411 of 692 (about average).",
+      "Expected minutes: about 34 (normal range 25\u201338), against 33.4 per game this season and 31.0 over his last 5.",
+      "Recent form: under 17.5 in 4 of his last 5 and 6 of his last 10 games (average 17.3).",
+      "Matchup: UAB Blazers allow 109.6 points + rebounds per game to opponents, rank 404 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -3165,8 +3166,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 451,
+     "opp_rank": 471,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 19.0,
+       "min": 33.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -3220,20 +3227,14 @@
        "opp": "FAMU",
        "value": 24.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "NICH",
-       "value": 18.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 17.0 points + assists against a line of 16.5 (+0.5).",
-      "Expected minutes: about 27 (normal range 19\u201334), against 28.5 per game this season and 26.4 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 3 of his last 10 games (average 17.9).",
-      "Per-minute production is down lately: 15.3 per 30 minutes over the last 5 games, against 18.9 for the season.",
-      "Matchup: Middle Tennessee Blue Raiders allow 88.1 points + assists per game to opponents, rank 451 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 19\u201334), against 28.8 per game this season and 28.2 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 3 of his last 10 games (average 18.0).",
+      "Per-minute production is down lately: 13.8 per 30 minutes over the last 5 games, against 19.0 for the season.",
+      "Matchup: Middle Tennessee Blue Raiders allow 87.2 points + assists per game to opponents, rank 471 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.85."
      ]
     },
@@ -3259,12 +3260,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 417,
+     "opp_rank": 402,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -3318,19 +3325,14 @@
        "opp": "KU",
        "value": 1.0,
        "min": 29.0
-      },
-      {
-       "date": "02 Nov",
-       "opp": "FISK",
-       "value": 3.0,
-       "min": 25.0
       }
      ],
      "reasons": [
       "The model expects 2.7 rebounds against a line of 2.5 (+0.2).",
-      "Expected minutes: about 26 (normal range 16\u201334), against 26.8 per game this season and 25.2 over his last 5.",
-      "Recent form: over 2.5 in 4 of his last 5 and 6 of his last 10 games (average 3.1).",
-      "Matchup: UAB Blazers allow 32.6 rebounds per game to opponents, rank 417 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 16\u201334), against 26.7 per game this season and 26.4 over his last 5.",
+      "Recent form: over 2.5 in 5 of his last 5 and 6 of his last 10 games (average 3.1).",
+      "Per-minute production is up lately: 4.2 per 30 minutes over the last 5 games, against 3.4 for the season.",
+      "Matchup: UAB Blazers allow 33.0 rebounds per game to opponents, rank 402 of 695 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 45%. Gap +2 points, expected return -3% per bet at 2.18."
      ]
     },
@@ -3356,12 +3358,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 439,
+     "opp_rank": 447,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 15.0,
+       "min": 33.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -3415,20 +3423,14 @@
        "opp": "FAMU",
        "value": 20.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "NICH",
-       "value": 14.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 13.5 points against a line of 13.5 (-0.0).",
-      "Expected minutes: about 27 (normal range 19\u201334), against 28.5 per game this season and 26.4 over his last 5.",
-      "Recent form: under 13.5 in 4 of his last 5 and 4 of his last 10 games (average 14.0).",
-      "Per-minute production is down lately: 10.8 per 30 minutes over the last 5 games, against 14.6 for the season.",
-      "Matchup: Middle Tennessee Blue Raiders allow 74.8 points per game to opponents, rank 439 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 19\u201334), against 28.8 per game this season and 28.2 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 10 games (average 14.1).",
+      "Per-minute production is down lately: 10.3 per 30 minutes over the last 5 games, against 14.7 for the season.",
+      "Matchup: Middle Tennessee Blue Raiders allow 74.5 points per game to opponents, rank 447 of 695 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 55%. Gap +2 points, expected return -4% per bet at 1.75."
      ]
     },
@@ -3458,8 +3460,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 407,
+     "opp_rank": 405,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 6.0,
+       "min": 31.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -3513,19 +3521,13 @@
        "opp": "EVAN",
        "value": 14.0,
        "min": 35.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "KU",
-       "value": 7.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 14.9 points against a line of 13.5 (+1.4).",
-      "Expected minutes: about 34 (normal range 25\u201338), against 33.6 per game this season and 32.2 over his last 5.",
-      "Recent form: under 13.5 in 5 of his last 5 and 6 of his last 10 games (average 14.0).",
-      "Matchup: UAB Blazers allow 76.1 points per game to opponents, rank 407 of 692 (about average).",
+      "Expected minutes: about 34 (normal range 25\u201338), against 33.4 per game this season and 31.0 over his last 5.",
+      "Recent form: under 13.5 in 5 of his last 5 and 6 of his last 10 games (average 13.9).",
+      "Matchup: UAB Blazers allow 76.6 points per game to opponents, rank 405 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.87."
      ]
     },
@@ -3553,10 +3555,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 500,
+     "opp_rank": 543,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "MTSU",
+       "value": 1.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WKU",
@@ -3610,19 +3618,13 @@
        "opp": "JXST",
        "value": 8.0,
        "min": 38.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "FAMU",
-       "value": 12.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 7.7 rebounds + assists against a line of 7.5 (+0.2).",
-      "Expected minutes: about 33 (normal range 26\u201338), against 31.2 per game this season and 32.4 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 8.8).",
-      "Matchup: Middle Tennessee Blue Raiders allow 44.2 rebounds + assists per game to opponents, rank 500 of 692 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201338), against 31.4 per game this season and 33.8 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 10 games (average 7.7).",
+      "Matchup: Middle Tennessee Blue Raiders allow 43.0 rebounds + assists per game to opponents, rank 543 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.82."
      ]
     },
@@ -3648,12 +3650,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 417,
+     "opp_rank": 402,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "UAB",
+       "value": 3.0,
+       "min": 31.0
+      },
       {
        "date": "16 Dec",
        "opp": "AUB",
@@ -3707,25 +3715,18 @@
        "opp": "EVAN",
        "value": 1.0,
        "min": 35.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "KU",
-       "value": 5.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 3.6 rebounds against a line of 3.5 (+0.1).",
-      "Expected minutes: about 34 (normal range 25\u201338), against 33.6 per game this season and 32.2 over his last 5.",
-      "Recent form: over 3.5 in 4 of his last 5 and 7 of his last 10 games (average 3.6).",
-      "Per-minute production is up lately: 3.8 per 30 minutes over the last 5 games, against 3.3 for the season.",
-      "Matchup: UAB Blazers allow 32.6 rebounds per game to opponents, rank 417 of 692 (about average).",
+      "Expected minutes: about 34 (normal range 25\u201338), against 33.4 per game this season and 31.0 over his last 5.",
+      "Recent form: over 3.5 in 3 of his last 5 and 6 of his last 10 games (average 3.4).",
+      "Matchup: UAB Blazers allow 33.0 rebounds per game to opponents, rank 402 of 695 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 46%. Gap +0 points, expected return -8% per bet at 2.02."
      ]
     }
    ],
-   "n_teams": 692
+   "n_teams": 695
   },
   {
    "id": "duke-gram",
@@ -3762,12 +3763,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 438,
+     "opp_rank": 411,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 10.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -3821,19 +3828,13 @@
        "opp": "MSU",
        "value": 5.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 15.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 8.2 rebounds + assists against a line of 8.5 (-0.3).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 6 of his last 10 games (average 8.5).",
-      "Matchup: Grambling Tigers allow 46.2 rebounds + assists per game to opponents, rank 438 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 6 of his last 10 games (average 8.0).",
+      "Matchup: Grambling Tigers allow 47.4 rebounds + assists per game to opponents, rank 411 of 695 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 52%. Gap +7 points, expected return +7% per bet at 2.07."
      ]
     },
@@ -3861,10 +3862,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 471,
+     "opp_rank": 462,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 4.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -3918,20 +3925,13 @@
        "opp": "MSU",
        "value": 2.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 12.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 4.6 assists against a line of 4.5 (+0.1).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 7 of his last 10 games (average 4.3).",
-      "Per-minute production is down lately: 4.3 per 30 minutes over the last 5 games, against 5.8 for the season.",
-      "Matchup: Grambling Tigers allow 13.5 assists per game to opponents, rank 471 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 8 of his last 10 games (average 3.5).",
+      "Matchup: Grambling Tigers allow 13.8 assists per game to opponents, rank 462 of 695 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +4% per bet at 2.00."
      ]
     },
@@ -3959,10 +3959,16 @@
      "logged": true,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 471,
+     "opp_rank": 462,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 0.0,
+       "min": 21.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4016,20 +4022,14 @@
        "opp": "MSU",
        "value": 1.0,
        "min": 26.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 3.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 2.2 assists against a line of 2.5 (-0.3).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 6 of his last 10 games (average 2.1).",
-      "Per-minute production is down lately: 1.8 per 30 minutes over the last 5 games, against 2.4 for the season.",
-      "Matchup: Grambling Tigers allow 13.5 assists per game to opponents, rank 471 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 26.8 per game this season and 29.6 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 7 of his last 10 games (average 1.8).",
+      "Per-minute production is down lately: 1.4 per 30 minutes over the last 5 games, against 2.0 for the season.",
+      "Matchup: Grambling Tigers allow 13.8 assists per game to opponents, rank 462 of 695 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +2% per bet at 1.83."
      ]
     },
@@ -4055,12 +4055,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 438,
+     "opp_rank": 411,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 6.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4114,20 +4120,14 @@
        "opp": "MSU",
        "value": 6.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 4.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 6.5 rebounds + assists against a line of 6.5 (+0.0).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 8 of his last 10 games (average 5.3).",
-      "Per-minute production is up lately: 6.7 per 30 minutes over the last 5 games, against 5.4 for the season.",
-      "Matchup: Grambling Tigers allow 46.2 rebounds + assists per game to opponents, rank 438 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 6.5 in 4 of his last 5 and 8 of his last 10 games (average 5.5).",
+      "Per-minute production is up lately: 7.1 per 30 minutes over the last 5 games, against 5.6 for the season.",
+      "Matchup: Grambling Tigers allow 47.4 rebounds + assists per game to opponents, rank 411 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.93."
      ]
     },
@@ -4153,12 +4153,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 461,
+     "opp_rank": 377,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 2.0,
+       "min": 21.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4212,20 +4218,14 @@
        "opp": "MSU",
        "value": 0.0,
        "min": 26.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 0.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 1.4 threes against a line of 1.5 (-0.1).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 7 of his last 10 games (average 1.0).",
-      "Per-minute production is up lately: 1.2 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: Grambling Tigers allow 7.5 threes per game to opponents, rank 461 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 26.8 per game this season and 29.6 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.2).",
+      "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.3 for the season.",
+      "Matchup: Grambling Tigers allow 8.0 threes per game to opponents, rank 377 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return +1% per bet at 1.78."
      ]
     },
@@ -4251,12 +4251,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 10,
-     "opp_rank": 412,
+     "opp_rank": 379,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 2.0,
+       "min": 21.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4310,20 +4316,13 @@
        "opp": "MSU",
        "value": 2.0,
        "min": 26.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 3.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 5.1 rebounds against a line of 4.5 (+0.6).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 2 of his last 10 games (average 4.1).",
-      "Per-minute production is up lately: 5.1 per 30 minutes over the last 5 games, against 4.3 for the season.",
-      "Matchup: Grambling Tigers allow 32.7 rebounds per game to opponents, rank 412 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 26.8 per game this season and 29.6 over his last 5.",
+      "Recent form: over 4.5 in 1 of his last 5 and 2 of his last 10 games (average 4.0).",
+      "Matchup: Grambling Tigers allow 33.7 rebounds per game to opponents, rank 379 of 695 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 47%. Gap +4 points, expected return +0% per bet at 2.15."
      ]
     },
@@ -4351,10 +4350,16 @@
      "logged": false,
      "hit_l5": 0,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 412,
+     "opp_rank": 379,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 6.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4408,19 +4413,13 @@
        "opp": "MSU",
        "value": 3.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 3.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 3.6 rebounds against a line of 3.5 (+0.1).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 3.5 in 0 of his last 5 and 4 of his last 10 games (average 4.2).",
-      "Matchup: Grambling Tigers allow 32.7 rebounds per game to opponents, rank 412 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
+      "Recent form: under 3.5 in 0 of his last 5 and 3 of his last 10 games (average 4.5).",
+      "Matchup: Grambling Tigers allow 33.7 rebounds per game to opponents, rank 379 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -1% per bet at 1.88."
      ]
     },
@@ -4446,12 +4445,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 438,
+     "opp_rank": 411,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 2.0,
+       "min": 21.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4505,19 +4510,13 @@
        "opp": "MSU",
        "value": 3.0,
        "min": 26.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 6.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 7.3 rebounds + assists against a line of 7.5 (-0.2).",
-      "Expected minutes: about 31 (normal range 23\u201337), against 27.4 per game this season and 32.0 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 7 of his last 10 games (average 6.2).",
-      "Matchup: Grambling Tigers allow 46.2 rebounds + assists per game to opponents, rank 438 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201337), against 26.8 per game this season and 29.6 over his last 5.",
+      "Recent form: under 7.5 in 4 of his last 5 and 7 of his last 10 games (average 5.8).",
+      "Matchup: Grambling Tigers allow 47.4 rebounds + assists per game to opponents, rank 411 of 695 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -4% per bet at 1.78."
      ]
     },
@@ -4547,8 +4546,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 426,
+     "opp_rank": 398,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 21.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4602,19 +4607,13 @@
        "opp": "MSU",
        "value": 18.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 16.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 17.4 points + assists against a line of 14.5 (+2.9).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: over 14.5 in 3 of his last 5 and 5 of his last 10 games (average 13.9).",
-      "Matchup: Grambling Tigers allow 89.0 points + assists per game to opponents, rank 426 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: over 14.5 in 3 of his last 5 and 5 of his last 10 games (average 14.4).",
+      "Matchup: Grambling Tigers allow 91.2 points + assists per game to opponents, rank 398 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +3 points, expected return -3% per bet at 1.93."
      ]
     },
@@ -4640,12 +4639,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 426,
+     "opp_rank": 398,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 15.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4699,19 +4704,14 @@
        "opp": "MSU",
        "value": 8.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 23.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 15.4 points + assists against a line of 13.5 (+1.9).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 6 of his last 10 games (average 13.3).",
-      "Matchup: Grambling Tigers allow 89.0 points + assists per game to opponents, rank 426 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 6 of his last 10 games (average 12.5).",
+      "Per-minute production is up lately: 17.3 per 30 minutes over the last 5 games, against 14.3 for the season.",
+      "Matchup: Grambling Tigers allow 91.2 points + assists per game to opponents, rank 398 of 695 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.95."
      ]
     },
@@ -4739,10 +4739,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 428,
+     "opp_rank": 397,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 24.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4796,19 +4802,14 @@
        "opp": "MSU",
        "value": 23.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 19.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 21.9 points + rebounds + assists against a line of 20.5 (+1.4).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: under 20.5 in 2 of his last 5 and 6 of his last 10 games (average 18.1).",
-      "Matchup: Grambling Tigers allow 121.7 points + rebounds + assists per game to opponents, rank 428 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 20.5 in 2 of his last 5 and 5 of his last 10 games (average 18.6).",
+      "Per-minute production is up lately: 22.0 per 30 minutes over the last 5 games, against 18.9 for the season.",
+      "Matchup: Grambling Tigers allow 124.9 points + rebounds + assists per game to opponents, rank 397 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -4836,10 +4837,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 461,
+     "opp_rank": 377,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 4.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4893,19 +4900,13 @@
        "opp": "MSU",
        "value": 4.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 2.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 2.5 threes against a line of 2.5 (+0.0).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 7 of his last 10 games (average 2.3).",
-      "Matchup: Grambling Tigers allow 7.5 threes per game to opponents, rank 461 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 6 of his last 10 games (average 2.5).",
+      "Matchup: Grambling Tigers allow 8.0 threes per game to opponents, rank 377 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -5% per bet at 1.78."
      ]
     },
@@ -4935,8 +4936,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 420,
+     "opp_rank": 380,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 11.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -4990,20 +4997,14 @@
        "opp": "MSU",
        "value": 6.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 11.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 10.8 points against a line of 9.5 (+1.3).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
       "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 10 games (average 9.0).",
-      "Per-minute production is up lately: 12.2 per 30 minutes over the last 5 games, against 9.9 for the season.",
-      "Matchup: Grambling Tigers allow 75.5 points per game to opponents, rank 420 of 692 (about average).",
+      "Per-minute production is up lately: 12.5 per 30 minutes over the last 5 games, against 9.7 for the season.",
+      "Matchup: Grambling Tigers allow 77.5 points per game to opponents, rank 380 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -5% per bet at 1.85."
      ]
     },
@@ -5031,10 +5032,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 471,
+     "opp_rank": 462,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 3.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -5088,20 +5095,14 @@
        "opp": "MSU",
        "value": 1.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 1.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 2.0 assists against a line of 1.5 (+0.5).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 3 of his last 10 games (average 1.1).",
-      "Per-minute production is up lately: 1.4 per 30 minutes over the last 5 games, against 1.2 for the season.",
-      "Matchup: Grambling Tigers allow 13.5 assists per game to opponents, rank 471 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 4 of his last 10 games (average 1.3).",
+      "Per-minute production is up lately: 1.8 per 30 minutes over the last 5 games, against 1.4 for the season.",
+      "Matchup: Grambling Tigers allow 13.8 assists per game to opponents, rank 462 of 695 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +1 points, expected return -5% per bet at 1.95."
      ]
     },
@@ -5127,12 +5128,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 428,
+     "opp_rank": 397,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 21.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -5186,19 +5193,14 @@
        "opp": "MSU",
        "value": 11.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 26.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 19.0 points + rebounds + assists against a line of 17.5 (+1.5).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 6 of his last 10 games (average 17.5).",
-      "Matchup: Grambling Tigers allow 121.7 points + rebounds + assists per game to opponents, rank 428 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
+      "Recent form: under 17.5 in 2 of his last 5 and 6 of his last 10 games (average 17.0).",
+      "Per-minute production is up lately: 22.7 per 30 minutes over the last 5 games, against 19.7 for the season.",
+      "Matchup: Grambling Tigers allow 124.9 points + rebounds + assists per game to opponents, rank 397 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.90."
      ]
     },
@@ -5228,8 +5230,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 461,
+     "opp_rank": 377,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 0.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -5283,20 +5291,14 @@
        "opp": "MSU",
        "value": 0.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 0.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 0.7 threes against a line of 0.5 (+0.2).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
       "Recent form: over 0.5 in 3 of his last 5 and 4 of his last 10 games (average 0.5).",
       "Per-minute production is up lately: 0.8 per 30 minutes over the last 5 games, against 0.5 for the season.",
-      "Matchup: Grambling Tigers allow 7.5 threes per game to opponents, rank 461 of 692 (about average).",
+      "Matchup: Grambling Tigers allow 8.0 threes per game to opponents, rank 377 of 695 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -5% per bet at 2.12."
      ]
     },
@@ -5322,12 +5324,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 412,
+     "opp_rank": 379,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 3.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -5381,20 +5389,14 @@
        "opp": "MSU",
        "value": 5.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 3.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 4.5 rebounds against a line of 4.5 (+0.0).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: over 4.5 in 3 of his last 5 and 4 of his last 10 games (average 4.2).",
-      "Per-minute production is up lately: 5.4 per 30 minutes over the last 5 games, against 4.3 for the season.",
-      "Matchup: Grambling Tigers allow 32.7 rebounds per game to opponents, rank 412 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 10 games (average 4.2).",
+      "Per-minute production is up lately: 5.3 per 30 minutes over the last 5 games, against 4.2 for the season.",
+      "Matchup: Grambling Tigers allow 33.7 rebounds per game to opponents, rank 379 of 695 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 45%. Gap +1 points, expected return -5% per bet at 2.12."
      ]
     },
@@ -5424,8 +5426,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 415,
+     "opp_rank": 377,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 17.0,
+       "min": 27.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -5479,20 +5487,14 @@
        "opp": "MSU",
        "value": 9.0,
        "min": 22.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 14.0,
-       "min": 22.0
       }
      ],
      "reasons": [
       "The model expects 14.4 points + rebounds against a line of 13.5 (+0.9).",
-      "Expected minutes: about 27 (normal range 20\u201334), against 23.4 per game this season and 29.0 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 10 games (average 13.2).",
-      "Per-minute production is up lately: 17.4 per 30 minutes over the last 5 games, against 15.1 for the season.",
-      "Matchup: Grambling Tigers allow 108.3 points + rebounds per game to opponents, rank 415 of 692 (about average).",
+      "Expected minutes: about 27 (normal range 20\u201334), against 23.7 per game this season and 28.8 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 10 games (average 13.5).",
+      "Per-minute production is up lately: 17.9 per 30 minutes over the last 5 games, against 15.1 for the season.",
+      "Matchup: Grambling Tigers allow 111.2 points + rebounds per game to opponents, rank 377 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.78."
      ]
     },
@@ -5520,10 +5522,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 415,
+     "opp_rank": 377,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 21.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -5577,19 +5585,14 @@
        "opp": "MSU",
        "value": 22.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 18.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 19.9 points + rebounds against a line of 18.5 (+1.4).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: under 18.5 in 2 of his last 5 and 6 of his last 10 games (average 17.0).",
-      "Matchup: Grambling Tigers allow 108.3 points + rebounds per game to opponents, rank 415 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: under 18.5 in 2 of his last 5 and 5 of his last 10 games (average 17.3).",
+      "Per-minute production is up lately: 20.2 per 30 minutes over the last 5 games, against 17.5 for the season.",
+      "Matchup: Grambling Tigers allow 111.2 points + rebounds per game to opponents, rank 377 of 695 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.78."
      ]
     },
@@ -5619,8 +5622,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 420,
+     "opp_rank": 380,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "GRAM",
+       "value": 18.0,
+       "min": 25.0
+      },
       {
        "date": "16 Dec",
        "opp": "CAM",
@@ -5674,24 +5683,18 @@
        "opp": "MSU",
        "value": 17.0,
        "min": 32.0
-      },
-      {
-       "date": "06 Nov",
-       "opp": "CCU",
-       "value": 15.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 15.4 points against a line of 13.5 (+1.9).",
-      "Expected minutes: about 31 (normal range 24\u201337), against 28.3 per game this season and 30.6 over his last 5.",
-      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 12.8).",
-      "Matchup: Grambling Tigers allow 75.5 points per game to opponents, rank 420 of 692 (about average).",
+      "Expected minutes: about 31 (normal range 24\u201337), against 28.0 per game this season and 27.8 over his last 5.",
+      "Recent form: over 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.1).",
+      "Matchup: Grambling Tigers allow 77.5 points per game to opponents, rank 380 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -6% per bet at 1.93."
      ]
     }
    ],
-   "n_teams": 692
+   "n_teams": 695
   },
   {
    "id": "iowa-bcu",
@@ -5730,10 +5733,16 @@
      "logged": true,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 417,
+     "opp_rank": 369,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 3.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -5787,19 +5796,14 @@
        "opp": "VT",
        "value": 1.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 1.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 2.5 (-0.3).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 6 of his last 10 games (average 2.1).",
-      "Matchup: Bethune-Cookman Wildcats allow 7.8 threes per game to opponents, rank 417 of 692 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 5 of his last 10 games (average 2.3).",
+      "Per-minute production is down lately: 1.9 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 8.1 threes per game to opponents, rank 369 of 695 (about average).",
       "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 52%. Gap +12 points, expected return +22% per bet at 2.37."
      ]
     },
@@ -5825,12 +5829,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 407,
+     "opp_rank": 396,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 8.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -5884,20 +5894,14 @@
        "opp": "VT",
        "value": 1.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 5.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 3.9 rebounds against a line of 5.5 (-1.6).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 7 of his last 10 games (average 4.2).",
-      "Per-minute production is up lately: 5.9 per 30 minutes over the last 5 games, against 5.0 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 32.9 rebounds per game to opponents, rank 407 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 6 of his last 10 games (average 4.5).",
+      "Per-minute production is up lately: 6.4 per 30 minutes over the last 5 games, against 5.1 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 33.1 rebounds per game to opponents, rank 396 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 60%. Gap +12 points, expected return +15% per bet at 1.91."
      ]
     },
@@ -5925,10 +5929,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 9,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 340,
+     "opp_rank": 354,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 22.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -5982,19 +5992,13 @@
        "opp": "VT",
        "value": 10.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 17.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 16.6 points + rebounds + assists against a line of 19.5 (-2.9).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 19.5 in 4 of his last 5 and 9 of his last 10 games (average 15.4).",
-      "Matchup: Bethune-Cookman Wildcats allow 129.6 points + rebounds + assists per game to opponents, rank 340 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 19.5 in 4 of his last 5 and 8 of his last 10 games (average 15.9).",
+      "Matchup: Bethune-Cookman Wildcats allow 128.3 points + rebounds + assists per game to opponents, rank 354 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +8 points, expected return +7% per bet at 1.93."
      ]
     },
@@ -6024,8 +6028,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 323,
+     "opp_rank": 334,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 0.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6079,20 +6089,14 @@
        "opp": "VT",
        "value": 2.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 0.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 1.6 assists against a line of 1.5 (+0.1).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
       "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 10 games (average 1.3).",
       "Per-minute production is down lately: 0.9 per 30 minutes over the last 5 games, against 1.2 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 15.6 assists per game to opponents, rank 323 of 692 (about average).",
+      "Matchup: Bethune-Cookman Wildcats allow 15.5 assists per game to opponents, rank 334 of 695 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 50%. Gap +8 points, expected return +10% per bet at 2.18."
      ]
     },
@@ -6118,12 +6122,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 417,
+     "opp_rank": 369,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 1.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6177,20 +6187,14 @@
        "opp": "VT",
        "value": 3.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 1.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 1.0 threes against a line of 0.5 (+0.5).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 4 of his last 10 games (average 1.3).",
-      "Per-minute production is down lately: 0.6 per 30 minutes over the last 5 games, against 1.2 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 7.8 threes per game to opponents, rank 417 of 692 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 4 of his last 10 games (average 1.3).",
+      "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.1 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 8.1 threes per game to opponents, rank 369 of 695 (about average).",
       "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 44%. Gap +7 points, expected return +10% per bet at 2.50."
      ]
     },
@@ -6218,10 +6222,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 384,
+     "opp_rank": 385,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 9.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6275,20 +6285,14 @@
        "opp": "VT",
        "value": 1.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 7.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 5.8 rebounds + assists against a line of 7.5 (-1.7).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 7.5 in 1 of his last 5 and 6 of his last 10 games (average 6.2).",
-      "Per-minute production is up lately: 8.9 per 30 minutes over the last 5 games, against 7.4 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 48.5 rebounds + assists per game to opponents, rank 384 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 7.5 in 1 of his last 5 and 5 of his last 10 games (average 6.4).",
+      "Per-minute production is up lately: 8.6 per 30 minutes over the last 5 games, against 7.3 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 48.5 rebounds + assists per game to opponents, rank 385 of 695 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 60%. Gap +6 points, expected return +2% per bet at 1.70."
      ]
     },
@@ -6314,12 +6318,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 311,
+     "opp_rank": 332,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 15.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6373,19 +6383,13 @@
        "opp": "VT",
        "value": 26.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 6.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 12.6 points against a line of 13.5 (-0.9).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 13.9).",
-      "Matchup: Bethune-Cookman Wildcats allow 81.1 points per game to opponents, rank 311 of 692 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 14.8).",
+      "Matchup: Bethune-Cookman Wildcats allow 79.7 points per game to opponents, rank 332 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 55%. Gap +6 points, expected return +4% per bet at 1.87."
      ]
     },
@@ -6413,10 +6417,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 340,
+     "opp_rank": 354,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 23.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6470,19 +6480,13 @@
        "opp": "VT",
        "value": 34.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 10.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 18.5 points + rebounds + assists against a line of 20.5 (-2.0).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 20.5 in 3 of his last 5 and 5 of his last 10 games (average 20.8).",
-      "Matchup: Bethune-Cookman Wildcats allow 129.6 points + rebounds + assists per game to opponents, rank 340 of 692 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
+      "Recent form: under 20.5 in 3 of his last 5 and 4 of his last 10 games (average 22.1).",
+      "Matchup: Bethune-Cookman Wildcats allow 128.3 points + rebounds + assists per game to opponents, rank 354 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +3% per bet at 1.90."
      ]
     },
@@ -6510,10 +6514,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 341,
+     "opp_rank": 351,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 23.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6567,19 +6577,13 @@
        "opp": "VT",
        "value": 32.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 10.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 16.9 points + rebounds against a line of 18.5 (-1.6).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 18.5 in 3 of his last 5 and 5 of his last 10 games (average 19.5).",
-      "Matchup: Bethune-Cookman Wildcats allow 114.0 points + rebounds per game to opponents, rank 341 of 692 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
+      "Recent form: under 18.5 in 3 of his last 5 and 4 of his last 10 games (average 20.8).",
+      "Matchup: Bethune-Cookman Wildcats allow 112.8 points + rebounds per game to opponents, rank 351 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.88."
      ]
     },
@@ -6607,10 +6611,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 311,
+     "opp_rank": 332,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 13.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6664,19 +6674,13 @@
        "opp": "VT",
        "value": 9.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 10.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 10.8 points against a line of 10.5 (+0.3).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 7 of his last 10 games (average 9.2).",
-      "Matchup: Bethune-Cookman Wildcats allow 81.1 points per game to opponents, rank 311 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 10.5 in 3 of his last 5 and 6 of his last 10 games (average 9.5).",
+      "Matchup: Bethune-Cookman Wildcats allow 79.7 points per game to opponents, rank 332 of 695 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 52%. Gap +5 points, expected return +3% per bet at 1.98."
      ]
     },
@@ -6704,10 +6708,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 384,
+     "opp_rank": 385,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 8.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6761,19 +6771,14 @@
        "opp": "VT",
        "value": 8.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 4.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 5.9 rebounds + assists against a line of 6.5 (-0.6).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 5 of his last 10 games (average 6.9).",
-      "Matchup: Bethune-Cookman Wildcats allow 48.5 rebounds + assists per game to opponents, rank 384 of 692 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 10 games (average 7.3).",
+      "Per-minute production is down lately: 5.7 per 30 minutes over the last 5 games, against 6.8 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 48.5 rebounds + assists per game to opponents, rank 385 of 695 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +4 points, expected return -1% per bet at 1.78."
      ]
     },
@@ -6801,10 +6806,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 313,
+     "opp_rank": 331,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 14.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6858,19 +6869,13 @@
        "opp": "VT",
        "value": 9.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 12.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 12.7 points + assists against a line of 13.5 (-0.8).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 13.5 in 4 of his last 5 and 8 of his last 10 games (average 11.2).",
-      "Matchup: Bethune-Cookman Wildcats allow 96.7 points + assists per game to opponents, rank 313 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 13.5 in 4 of his last 5 and 7 of his last 10 games (average 11.4).",
+      "Matchup: Bethune-Cookman Wildcats allow 95.2 points + assists per game to opponents, rank 331 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.78."
      ]
     },
@@ -6898,10 +6903,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 341,
+     "opp_rank": 351,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 21.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -6955,19 +6966,13 @@
        "opp": "VT",
        "value": 10.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 15.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 14.8 points + rebounds against a line of 16.5 (-1.8).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 8 of his last 10 games (average 13.4).",
-      "Matchup: Bethune-Cookman Wildcats allow 114.0 points + rebounds per game to opponents, rank 341 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 7 of his last 10 games (average 14.0).",
+      "Matchup: Bethune-Cookman Wildcats allow 112.8 points + rebounds per game to opponents, rank 351 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -2% per bet at 1.78."
      ]
     },
@@ -6997,8 +7002,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 313,
+     "opp_rank": 331,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 15.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7052,19 +7063,13 @@
        "opp": "VT",
        "value": 28.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 6.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 14.2 points + assists against a line of 15.5 (-1.3).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 10 games (average 15.2).",
-      "Matchup: Bethune-Cookman Wildcats allow 96.7 points + assists per game to opponents, rank 313 of 692 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
+      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 10 games (average 16.1).",
+      "Matchup: Bethune-Cookman Wildcats allow 95.2 points + assists per game to opponents, rank 331 of 695 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +3 points, expected return -2% per bet at 1.75."
      ]
     },
@@ -7090,12 +7095,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 407,
+     "opp_rank": 396,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 6.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7149,20 +7160,14 @@
        "opp": "VT",
        "value": 15.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 5.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 5.0 rebounds against a line of 4.5 (+0.5).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
-      "Recent form: under 4.5 in 4 of his last 5 and 5 of his last 10 games (average 6.0).",
-      "Per-minute production is down lately: 3.7 per 30 minutes over the last 5 games, against 5.7 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 32.9 rebounds per game to opponents, rank 407 of 692 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 10 games (average 6.1).",
+      "Per-minute production is down lately: 4.4 per 30 minutes over the last 5 games, against 5.6 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 33.1 rebounds per game to opponents, rank 396 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -7188,12 +7193,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 417,
+     "opp_rank": 369,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 3.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7247,20 +7258,13 @@
        "opp": "VT",
        "value": 1.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 2.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 1.5 threes against a line of 1.5 (+0.0).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 10 games (average 1.6).",
-      "Per-minute production is down lately: 1.7 per 30 minutes over the last 5 games, against 2.2 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 7.8 threes per game to opponents, rank 417 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 5 of his last 10 games (average 1.7).",
+      "Matchup: Bethune-Cookman Wildcats allow 8.1 threes per game to opponents, rank 369 of 695 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +2 points, expected return -3% per bet at 1.72."
      ]
     },
@@ -7286,12 +7290,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 323,
+     "opp_rank": 334,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 1.0,
+       "min": 27.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7345,20 +7355,13 @@
        "opp": "VT",
        "value": 0.0,
        "min": 26.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 2.0,
-       "min": 18.0
       }
      ],
      "reasons": [
       "The model expects 1.9 assists against a line of 2.5 (-0.6).",
-      "Expected minutes: about 26 (normal range 19\u201333), against 24.6 per game this season and 28.4 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 8 of his last 10 games (average 2.0).",
-      "Per-minute production is up lately: 3.0 per 30 minutes over the last 5 games, against 2.4 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 15.6 assists per game to opponents, rank 323 of 692 (about average).",
+      "Expected minutes: about 26 (normal range 19\u201333), against 24.8 per game this season and 29.2 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 8 of his last 10 games (average 1.9).",
+      "Matchup: Bethune-Cookman Wildcats allow 15.5 assists per game to opponents, rank 334 of 695 (about average).",
       "Market: Stoiximan's odds imply 59% for this side (margin removed); the model says 61%. Gap +2 points, expected return -4% per bet at 1.57."
      ]
     },
@@ -7388,8 +7391,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 340,
+     "opp_rank": 354,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 12.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7443,20 +7452,14 @@
        "opp": "VT",
        "value": 28.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 12.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 16.4 points + rebounds + assists against a line of 14.5 (+1.9).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
       "Recent form: over 14.5 in 2 of his last 5 and 5 of his last 10 games (average 16.9).",
-      "Per-minute production is down lately: 13.7 per 30 minutes over the last 5 games, against 16.6 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 129.6 points + rebounds + assists per game to opponents, rank 340 of 692 (about average).",
+      "Per-minute production is down lately: 12.2 per 30 minutes over the last 5 games, against 16.0 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 128.3 points + rebounds + assists per game to opponents, rank 354 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.93."
      ]
     },
@@ -7484,10 +7487,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 323,
+     "opp_rank": 334,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 3.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7541,20 +7550,14 @@
        "opp": "VT",
        "value": 0.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 0.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 2.3 assists against a line of 2.5 (-0.2).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 5 of his last 10 games (average 2.2).",
-      "Per-minute production is up lately: 3.1 per 30 minutes over the last 5 games, against 2.4 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 15.6 assists per game to opponents, rank 323 of 692 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
+      "Recent form: over 2.5 in 3 of his last 5 and 6 of his last 10 games (average 2.5).",
+      "Per-minute production is down lately: 2.0 per 30 minutes over the last 5 games, against 2.7 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 15.5 assists per game to opponents, rank 334 of 695 (about average).",
       "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 41%. Gap +2 points, expected return -3% per bet at 2.37."
      ]
     },
@@ -7582,10 +7585,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 341,
+     "opp_rank": 351,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 9.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7639,20 +7648,14 @@
        "opp": "VT",
        "value": 28.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 12.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 14.1 points + rebounds against a line of 11.5 (+2.6).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
-      "Recent form: over 11.5 in 2 of his last 5 and 6 of his last 10 games (average 14.7).",
-      "Per-minute production is down lately: 10.7 per 30 minutes over the last 5 games, against 14.3 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 114.0 points + rebounds per game to opponents, rank 341 of 692 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
+      "Recent form: over 11.5 in 2 of his last 5 and 5 of his last 10 games (average 14.4).",
+      "Per-minute production is down lately: 10.2 per 30 minutes over the last 5 games, against 13.3 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 112.8 points + rebounds per game to opponents, rank 351 of 695 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -7678,12 +7681,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 313,
+     "opp_rank": 331,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 6.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7737,19 +7746,14 @@
        "opp": "VT",
        "value": 13.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 7.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 11.5 points + assists against a line of 9.5 (+2.0).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
-      "Recent form: over 9.5 in 3 of his last 5 and 5 of his last 10 games (average 10.9).",
-      "Matchup: Bethune-Cookman Wildcats allow 96.7 points + assists per game to opponents, rank 313 of 692 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
+      "Recent form: over 9.5 in 2 of his last 5 and 5 of his last 10 games (average 10.8).",
+      "Per-minute production is down lately: 7.9 per 30 minutes over the last 5 games, against 10.4 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 95.2 points + assists per game to opponents, rank 331 of 695 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -7% per bet at 1.82."
      ]
     },
@@ -7777,10 +7781,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 384,
+     "opp_rank": 385,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 9.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7834,20 +7844,14 @@
        "opp": "VT",
        "value": 15.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 5.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 7.3 rebounds + assists against a line of 6.5 (+0.8).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 10 games (average 8.2).",
-      "Per-minute production is down lately: 6.8 per 30 minutes over the last 5 games, against 8.1 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 48.5 rebounds + assists per game to opponents, rank 384 of 692 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 3 of his last 10 games (average 8.6).",
+      "Per-minute production is down lately: 6.4 per 30 minutes over the last 5 games, against 8.2 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 48.5 rebounds + assists per game to opponents, rank 385 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +0 points, expected return -7% per bet at 1.87."
      ]
     },
@@ -7877,8 +7881,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 311,
+     "opp_rank": 332,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 3.0,
+       "min": 31.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -7932,20 +7942,14 @@
        "opp": "VT",
        "value": 13.0,
        "min": 41.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 7.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 9.2 points against a line of 7.5 (+1.7).",
-      "Expected minutes: about 28 (normal range 22\u201334), against 28.5 per game this season and 30.0 over his last 5.",
-      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 8.7).",
-      "Per-minute production is down lately: 6.9 per 30 minutes over the last 5 games, against 8.5 for the season.",
-      "Matchup: Bethune-Cookman Wildcats allow 81.1 points per game to opponents, rank 311 of 692 (about average).",
+      "Expected minutes: about 28 (normal range 22\u201334), against 28.7 per game this season and 31.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 6 of his last 10 games (average 8.3).",
+      "Per-minute production is down lately: 5.9 per 30 minutes over the last 5 games, against 7.8 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 79.7 points per game to opponents, rank 332 of 695 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -7% per bet at 1.88."
      ]
     },
@@ -7973,10 +7977,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 407,
+     "opp_rank": 396,
      "logs": [
+      {
+       "date": "18 Dec",
+       "opp": "BCU",
+       "value": 8.0,
+       "min": 34.0
+      },
       {
        "date": "13 Dec",
        "opp": "WIU",
@@ -8030,24 +8040,19 @@
        "opp": "VT",
        "value": 6.0,
        "min": 45.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "EIU",
-       "value": 4.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 4.3 rebounds against a line of 4.5 (-0.2).",
-      "Expected minutes: about 30 (normal range 24\u201336), against 32.0 per game this season and 30.8 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 10 games (average 5.6).",
-      "Matchup: Bethune-Cookman Wildcats allow 32.9 rebounds per game to opponents, rank 407 of 692 (about average).",
+      "Expected minutes: about 30 (normal range 24\u201336), against 32.2 per game this season and 32.0 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 4 of his last 10 games (average 6.0).",
+      "Per-minute production is down lately: 4.7 per 30 minutes over the last 5 games, against 5.7 for the season.",
+      "Matchup: Bethune-Cookman Wildcats allow 33.1 rebounds per game to opponents, rank 396 of 695 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 57%. Gap +0 points, expected return -8% per bet at 1.62."
      ]
     }
    ],
-   "n_teams": 692
+   "n_teams": 695
   }
  ]
 }
