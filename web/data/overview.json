@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:47+00:00",
+ "generated": "2026-12-19T08:11+00:00",
  "leagues": {
   "EuroLeague": {
    "since": "2026-11-24",
@@ -51,7 +51,7 @@
   },
   "Domestic leagues": {
    "since": "2026-12-05",
-   "priced_picks": 300,
+   "priced_picks": 301,
    "graded": 256,
    "games": 42,
    "win_pct": 60.9,
