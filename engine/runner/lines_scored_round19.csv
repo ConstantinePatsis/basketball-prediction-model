@@ -1,348 +1,346 @@
-season,round,gamecode,game,tipoff,player_id,book,tags,player,team,stat,line,over_odds,under_odds,model_P_over,book_P_over_novig,edge_over,edge_under,bookmaker_margin,flag,status,caution,expected_minutes,model_mean,note
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,pr,20.5,1.83,1.83,0.228,0.5,-0.272,0.272,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,15.99,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,"STEVENS, LAMAR",PAR,pr,12.5,1.83,1.83,0.573,0.5,0.073,-0.073,0.093,OVER,UNLISTED,,21.3,14.05,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,pts,19.5,1.83,1.83,0.461,0.5,-0.039,0.039,0.093,,UNLISTED,,28.0,18.84,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,"LEDAY, ZACH",HTA,fg3m,0.5,1.83,1.83,0.569,0.5,0.069,-0.069,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,0.93,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game","PUNTER, KEVIN",BAR,pa,15.5,1.83,1.83,0.484,0.5,-0.016,0.016,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,15.97,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,pra,13.5,1.83,1.83,0.566,0.5,0.066,-0.066,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,15.81,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,fg3m,0.5,1.83,1.83,0.604,0.5,0.104,-0.104,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,1.07,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,"CAMPAZZO, FACUNDO",MAD,pts,7.5,1.83,1.83,0.574,0.5,0.074,-0.074,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,9.17,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,"BROWN, ANTHONY",BES,reb,3.5,1.83,1.83,0.398,0.5,-0.102,0.102,0.093,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,3.19,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,"LARKIN, SHANE",ULK,pts,10.5,1.83,1.83,0.461,0.5,-0.039,0.039,0.093,,UNLISTED,,21.1,10.39,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014786   ,Stoiximan,injury,"NOWELL, JAYLEN",BES,pts,8.5,1.83,1.83,0.523,0.5,0.023,-0.023,0.093,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.8,9.48,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,pts,12.5,1.83,1.83,0.365,0.5,-0.135,0.135,0.093,UNDER,AVAILABLE,,19.7,11.05,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,pra,10.5,1.83,1.83,0.566,0.5,0.066,-0.066,0.093,OVER,UNLISTED,,18.1,12.2,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,ast,1.5,1.85,1.83,0.507,0.497,0.009,-0.009,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,1.73,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,"BLAKENEY, ANTONIO",HTA,pts,12.5,1.85,1.83,0.5,0.497,0.003,-0.003,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,12.99,
-,,,,,,,,"Mills, Patty",,pts,14.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Clyburn, William",,pr,15.5,,,,,,,,,,,,,player not found
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,pr,11.5,1.85,1.83,0.573,0.497,0.076,-0.076,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,13.77,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,pra,24.5,1.83,1.85,0.466,0.503,-0.037,0.037,0.087,,UNLISTED,,28.3,24.16,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,"JOSEPH, CORY",OLY,pa,10.5,1.83,1.85,0.595,0.503,0.092,-0.092,0.087,OVER,UNLISTED,,24.0,12.79,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game","BRIZUELA, DARIO",BAR,pa,9.5,1.85,1.83,0.555,0.497,0.057,-0.057,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,11.29,
-,,,,,,,,"Moore Jr., Wendell",,pts,14.5,,,,,,,,,,,,,player not found
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,pr,14.5,1.83,1.85,0.397,0.503,-0.106,0.106,0.087,UNDER,AVAILABLE,,19.7,12.99,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009733   ,Stoiximan,"injury,after_cold_game","JEKIRI, TONYE",PAR,pr,11.5,1.85,1.82,0.405,0.496,-0.091,0.091,0.09,UNDER,UNLISTED,,14.2,10.14,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,pra,21.5,1.82,1.85,0.566,0.504,0.062,-0.062,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,23.78,
-,,,,,,,,"Micic, Vasilije",,pts,12.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Klintman, Bobi",,pts,5.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,"SATORANSKY, TOMAS",HTA,ast,4.5,1.82,1.85,0.503,0.504,-0.002,0.002,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,4.64,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013250   ,Stoiximan,injury,"DEJULIUS, DAVID",BES,ast,3.5,1.85,1.82,0.429,0.496,-0.066,0.066,0.09,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,3.53,
-,,,,,,,,"Clyburn, William",,reb,4.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,reb,2.5,1.85,1.82,0.476,0.496,-0.02,0.02,0.09,,UNLISTED,,28.3,2.78,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,ast,5.5,1.82,1.85,0.429,0.504,-0.075,0.075,0.09,UNDER,UNLISTED,,28.1,5.61,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,pr,13.5,1.82,1.85,0.472,0.504,-0.032,0.032,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,13.93,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,"SATORANSKY, TOMAS",HTA,pa,8.5,1.85,1.82,0.612,0.496,0.116,-0.116,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,10.76,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,pra,12.5,1.85,1.82,0.507,0.496,0.011,-0.011,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,13.49,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,pts,6.5,1.85,1.82,0.525,0.496,0.029,-0.029,0.09,,UNLISTED,,18.1,7.53,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,pa,16.5,1.85,1.82,0.555,0.496,0.059,-0.059,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,18.23,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,pa,14.5,1.85,1.82,0.484,0.496,-0.012,0.012,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,14.65,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,pra,13.5,1.85,1.82,0.566,0.496,0.07,-0.07,0.09,OVER,UNLISTED,,22.0,15.8,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,pa,18.5,1.85,1.82,0.45,0.496,-0.046,0.046,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,17.95,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,ra,7.5,1.82,1.85,0.428,0.504,-0.076,0.076,0.09,UNDER,UNLISTED,,28.0,7.33,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,"LARKIN, SHANE",ULK,pa,12.5,1.82,1.85,0.485,0.504,-0.019,0.019,0.09,,UNLISTED,,21.1,13.09,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,pa,7.5,1.82,1.85,0.555,0.504,0.051,-0.051,0.09,OVER,UNLISTED,,18.1,8.48,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,pra,13.5,1.85,1.82,0.617,0.496,0.121,-0.121,0.09,OVER,UNLISTED,,25.4,15.95,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,pr,9.5,1.85,1.82,0.573,0.496,0.077,-0.077,0.09,OVER,UNLISTED,,18.1,11.24,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,pa,10.5,1.85,1.82,0.485,0.496,-0.011,0.011,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,11.15,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,ast,3.5,1.85,1.82,0.579,0.496,0.083,-0.083,0.09,OVER,UNLISTED,,28.3,4.2,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,ra,3.5,1.85,1.82,0.507,0.496,0.011,-0.011,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,4.07,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,pra,24.5,1.82,1.85,0.242,0.504,-0.262,0.262,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,19.91,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,pra,18.5,1.82,1.85,0.404,0.504,-0.1,0.1,0.09,UNDER,AVAILABLE,,19.7,17.19,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,"FRAZIER, TRENT",VIR,pa,13.5,1.85,1.82,0.484,0.496,-0.012,0.012,0.09,,UNLISTED,,21.2,13.36,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pra,14.5,1.85,1.82,0.44,0.496,-0.056,0.056,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,13.68,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,pa,20.5,1.82,1.85,0.484,0.504,-0.02,0.02,0.09,,UNLISTED,,28.0,20.46,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,pra,18.5,1.85,1.82,0.533,0.496,0.037,-0.037,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,20.09,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009035   ,Stoiximan,injury,"BOLOMBOY, JOEL",ASV,pr,10.5,1.82,1.85,0.656,0.504,0.152,-0.152,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.5,14.56,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game","JOKUBAITIS, ROKAS",MUN,pts,6.5,1.82,1.85,0.567,0.504,0.063,-0.063,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,7.98,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,"EDWARDS, KESSLER",VIR,pts,5.5,1.82,1.85,0.461,0.504,-0.043,0.043,0.09,,UNLISTED,,18.1,5.33,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,pr,19.5,1.87,1.8,0.438,0.49,-0.053,0.053,0.09,UNDER,UNLISTED,,28.1,18.34,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,pa,17.5,1.8,1.87,0.555,0.51,0.045,-0.045,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,19.2,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,pa,16.5,1.87,1.8,0.418,0.49,-0.072,0.072,0.09,UNDER,AVAILABLE,,19.7,15.25,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,"STEVENS, LAMAR",PAR,pts,8.5,1.8,1.87,0.567,0.51,0.058,-0.058,0.09,OVER,UNLISTED,,21.3,10.13,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,"THOMPSON, ETHAN",PAR,pts,6.5,1.87,1.8,0.599,0.49,0.108,-0.108,0.09,OVER,UNLISTED,,19.2,8.92,
-,,,,,,,,"Oturu, Daniel",,pr,17.5,,,,,,,,,,,,,player not found
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,"BROWN, ANTHONY",BES,pr,9.5,1.87,1.8,0.472,0.49,-0.019,0.019,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,9.83,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game","PUNTER, KEVIN",BAR,pts,13.5,1.87,1.8,0.48,0.49,-0.01,0.01,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,13.45,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,pra,16.5,1.87,1.8,0.543,0.49,0.052,-0.052,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,17.97,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,pr,11.5,1.8,1.87,0.573,0.51,0.064,-0.064,0.09,OVER,UNLISTED,,25.4,13.21,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,pr,12.5,1.87,1.8,0.573,0.49,0.083,-0.083,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,14.46,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,pa,21.5,1.87,1.8,0.282,0.49,-0.208,0.208,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,17.21,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,pts,8.5,1.8,1.87,0.574,0.51,0.064,-0.064,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,10.75,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P010390   ,Stoiximan,injury,"HAYES, KEVARRIUS",PAR,reb,4.5,1.8,1.87,0.398,0.51,-0.112,0.112,0.09,UNDER,UNLISTED,,18.9,4.24,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,"THOMPSON, ETHAN",PAR,pa,7.5,1.8,1.87,0.612,0.51,0.102,-0.102,0.09,OVER,UNLISTED,,19.2,10.49,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,"CAMPAZZO, FACUNDO",MAD,pa,12.5,1.8,1.87,0.555,0.51,0.045,-0.045,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,13.62,
-,,,,,,,,"Micic, Vasilije",,pr,15.5,,,,,,,,,,,,,player not found
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,pts,8.5,1.87,1.8,0.567,0.49,0.077,-0.077,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,10.17,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,pa,10.5,1.87,1.8,0.595,0.49,0.105,-0.105,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,12.79,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pts,9.5,1.87,1.8,0.419,0.49,-0.071,0.071,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,8.61,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,"LEDAY, ZACH",HTA,pts,9.5,1.87,1.8,0.5,0.49,0.01,-0.01,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,10.02,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,"LEDAY, ZACH",HTA,reb,4.5,1.87,1.8,0.398,0.49,-0.093,0.093,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,4.28,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011981   ,Stoiximan,injury,"JONES, TYRIQUE",OLY,pr,10.5,1.87,1.8,0.573,0.49,0.083,-0.083,0.09,OVER,UNLISTED,,16.9,12.43,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013278   ,Stoiximan,injury,"WILEY, AUSTIN",MUN,pr,12.5,1.8,1.87,0.405,0.51,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,11.19,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013250   ,Stoiximan,injury,"DEJULIUS, DAVID",BES,pts,8.5,1.87,1.8,0.5,0.49,0.01,-0.01,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,9.17,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007201   ,Stoiximan,injury,"VOIGTMANN, JOHANNES",MUN,fg3m,0.5,1.8,1.87,0.568,0.51,0.058,-0.058,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,0.86,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,"PAJOLA, ALESSANDRO",PAR,pts,4.5,1.8,1.88,0.525,0.511,0.014,-0.014,0.087,,UNLISTED,,18.6,5.32,
-,,,,,,,,"Wilbekin, Scott",,fg3m,2.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Wilbekin, Scott",,ra,4.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Micic, Vasilije",,fg3m,1.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,"BLAKENEY, ANTONIO",HTA,pa,13.5,1.8,1.88,0.523,0.511,0.012,-0.012,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,14.5,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,pr,20.5,1.8,1.88,0.447,0.511,-0.064,0.064,0.087,UNDER,UNLISTED,,28.3,19.96,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003941   ,Stoiximan,injury,"MILUTINOV, NIKOLA",OLY,reb,5.5,1.8,1.88,0.398,0.511,-0.113,0.113,0.087,UNDER,UNLISTED,,16.0,5.25,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,pa,13.5,1.88,1.8,0.555,0.489,0.066,-0.066,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,14.81,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,pts,12.5,1.8,1.88,0.525,0.511,0.014,-0.014,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,14.05,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015140   ,Stoiximan,injury,"NKAMHOUA, OLIVIER",BAR,pr,10.5,1.88,1.8,0.472,0.489,-0.017,0.017,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.9,10.84,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,"BROWN, ANTHONY",BES,pts,5.5,1.8,1.88,0.525,0.511,0.014,-0.014,0.087,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,6.64,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,pr,16.5,1.88,1.8,0.491,0.489,0.002,-0.002,0.087,,UNLISTED,,22.0,17.53,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,ra,7.5,1.78,1.88,0.474,0.514,-0.04,0.04,0.094,,UNLISTED,,22.0,7.74,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,pts,17.5,1.88,1.78,0.203,0.486,-0.283,0.283,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,13.29,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,pra,27.5,1.88,1.78,0.44,0.486,-0.046,0.046,0.094,,UNLISTED,,28.0,26.17,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,pr,18.5,1.78,1.88,0.405,0.514,-0.109,0.109,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,16.88,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,ra,5.5,1.78,1.88,0.602,0.514,0.089,-0.089,0.094,OVER,UNLISTED,,25.4,6.72,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,ast,1.5,1.88,1.78,0.606,0.486,0.12,-0.12,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,2.16,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,pr,13.5,1.88,1.78,0.447,0.486,-0.039,0.039,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,12.94,
-,,,,,,,,"Clyburn, William",,pts,10.5,,,,,,,,,,,,,player not found
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,ra,5.5,1.88,1.78,0.588,0.486,0.102,-0.102,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,6.61,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,pra,21.5,1.78,1.88,0.404,0.514,-0.11,0.11,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,19.85,
-,,,,,,,,"Wilbekin, Scott",,pra,18.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Oturu, Daniel",,reb,6.5,,,,,,,,,,,,,player not found
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,"JEFFRIES, DAQUAN",BES,pr,12.5,1.88,1.78,0.339,0.486,-0.147,0.147,0.094,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,10.61,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P001288   ,Stoiximan,injury,"LUCIC, VLADIMIR",MUN,ra,4.5,1.78,1.88,0.474,0.514,-0.04,0.04,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.7,4.55,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013278   ,Stoiximan,injury,"WILEY, AUSTIN",MUN,pts,6.5,1.88,1.78,0.487,0.486,0.0,-0.0,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,6.86,
-,,,,,,,,"Sestina, Nate",,reb,2.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,pts,16.5,1.9,1.78,0.419,0.484,-0.065,0.065,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,14.99,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P015405   ,Stoiximan,injury,"POWELL, DWIGHT",ULK,reb,5.5,1.9,1.78,0.375,0.484,-0.108,0.108,0.088,UNDER,UNLISTED,,19.2,4.75,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,pts,12.5,1.9,1.78,0.525,0.484,0.041,-0.041,0.088,,UNLISTED,,22.0,14.04,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,"BELLO, RASHEED",VIR,pa,10.5,1.78,1.9,0.485,0.516,-0.031,0.031,0.088,,UNLISTED,,16.9,10.94,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,pa,21.5,1.78,1.9,0.484,0.516,-0.032,0.032,0.088,,UNLISTED,,28.3,21.38,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pa,10.5,1.9,1.78,0.45,0.484,-0.034,0.034,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,9.92,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,ra,4.5,1.9,1.78,0.509,0.484,0.025,-0.025,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,5.06,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P001288   ,Stoiximan,injury,"LUCIC, VLADIMIR",MUN,ast,1.5,1.9,1.78,0.429,0.484,-0.054,0.054,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.7,1.59,
-,,,,,,,,"Oturu, Daniel",,pts,11.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,"SATORANSKY, TOMAS",HTA,pra,11.5,1.78,1.9,0.688,0.516,0.172,-0.172,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,14.54,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,reb,2.5,1.78,1.9,0.332,0.516,-0.184,0.184,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,1.89,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,pra,25.5,1.9,1.78,0.44,0.484,-0.044,0.044,0.088,,UNLISTED,,28.1,23.95,
-,,,,,,,,"Wilbekin, Scott",,pr,15.5,,,,,,,,,,,,,player not found
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014108   ,Stoiximan,plain,"DIARRA, ALIOU",VIR,pts,12.5,1.9,1.78,0.312,0.484,-0.172,0.172,0.088,UNDER,UNLISTED,,18.6,10.22,
-,,,,,,,,"Moore Jr., Wendell",,pr,17.5,,,,,,,,,,,,,player not found
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game","SHIELDS, SHAVON",ULK,pts,13.5,1.78,1.9,0.48,0.516,-0.036,0.036,0.088,,UNLISTED,,26.5,13.47,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game","SHIELDS, SHAVON",ULK,pr,17.5,1.9,1.78,0.447,0.484,-0.036,0.036,0.088,,UNLISTED,,26.5,17.26,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,fg3m,1.5,1.9,1.78,0.418,0.484,-0.066,0.066,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,1.46,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,"BALDWIN IV, WADE",ULK,pr,15.5,1.9,1.78,0.472,0.484,-0.012,0.012,0.088,,UNLISTED,,23.3,15.37,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,pr,14.5,1.78,1.91,0.472,0.518,-0.046,0.046,0.085,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,14.52,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,"PAJOLA, ALESSANDRO",PAR,pa,7.5,1.78,1.91,0.555,0.518,0.037,-0.037,0.085,,UNLISTED,,18.6,8.75,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011244   ,Stoiximan,injury,"DA SILVA, OSCAR",MUN,pr,7.5,1.91,1.78,0.644,0.482,0.161,-0.161,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.4,10.42,
-,,,,,,,,"Sestina, Nate",,pts,5.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,pr,26.5,1.91,1.78,0.405,0.482,-0.077,0.077,0.085,UNDER,UNLISTED,,28.0,24.55,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,reb,3.5,1.91,1.78,0.476,0.482,-0.006,0.006,0.085,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,3.76,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,pa,20.5,1.78,1.91,0.484,0.518,-0.034,0.034,0.085,,UNLISTED,,28.1,20.35,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,"EDWARDS, KESSLER",VIR,pa,6.5,1.91,1.78,0.45,0.482,-0.032,0.032,0.085,,UNLISTED,,18.1,6.29,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,"SATORANSKY, TOMAS",HTA,ra,7.5,1.91,1.78,0.549,0.482,0.066,-0.066,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,8.42,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,"MORGAN, CONOR",BES,pr,9.5,1.91,1.78,0.548,0.482,0.066,-0.066,0.085,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,10.67,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,pra,18.5,1.78,1.91,0.507,0.518,-0.011,0.011,0.085,,UNLISTED,,22.0,20.09,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,"OKEKE, CHUMA",MAD,pts,8.5,1.78,1.91,0.203,0.518,-0.314,0.314,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,6.07,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,pr,17.5,1.78,1.91,0.573,0.518,0.055,-0.055,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,19.61,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,pts,15.5,1.91,1.78,0.461,0.482,-0.021,0.021,0.085,,UNLISTED,,28.1,14.74,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,reb,6.5,1.91,1.78,0.375,0.482,-0.107,0.107,0.085,UNDER,UNLISTED,,28.0,5.71,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,fg3m,2.5,1.91,1.78,0.375,0.482,-0.108,0.108,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,2.03,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,"JEFFRIES, DAQUAN",BES,pts,10.5,1.91,1.78,0.295,0.482,-0.188,0.188,0.085,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,8.26,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,pts,18.5,1.91,1.78,0.419,0.482,-0.063,0.063,0.085,UNDER,UNLISTED,,28.3,17.18,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,pts,5.5,1.78,1.91,0.599,0.518,0.081,-0.081,0.085,OVER,UNLISTED,,22.0,8.06,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game","FELIZ, ANDRES",MAD,pts,11.5,1.91,1.75,0.487,0.478,0.009,-0.009,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,11.81,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,"BALDWIN IV, WADE",ULK,pa,16.5,1.91,1.75,0.484,0.478,0.006,-0.006,0.095,,UNLISTED,,23.3,16.48,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P015550   ,Stoiximan,injury,"SISSOKO, MADY",BES,reb,5.5,1.91,1.75,0.225,0.478,-0.253,0.253,0.095,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,13.6,3.5,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,pts,10.5,1.91,1.75,0.461,0.478,-0.017,0.017,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,10.22,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,"LEDAY, ZACH",HTA,pr,14.5,1.75,1.91,0.458,0.522,-0.064,0.064,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,14.3,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014108   ,Stoiximan,plain,"DIARRA, ALIOU",VIR,pr,18.5,1.75,1.91,0.32,0.522,-0.202,0.202,0.095,UNDER,UNLISTED,,18.6,15.69,
-,,,,,,,,"Wilbekin, Scott",,pa,16.5,,,,,,,,,,,,,player not found
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,"BALDWIN IV, WADE",ULK,pra,20.5,1.75,1.91,0.44,0.522,-0.082,0.082,0.095,UNDER,UNLISTED,,23.3,19.41,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game","PUNTER, KEVIN",BAR,fg3m,1.5,1.91,1.75,0.489,0.478,0.011,-0.011,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,1.84,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,ra,4.5,1.91,1.75,0.505,0.478,0.026,-0.026,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,4.87,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,pts,13.5,1.91,1.75,0.525,0.478,0.046,-0.046,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,15.03,
-,,,,,,,,"Allman Jr., Kyle",,pts,8.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,pts,7.5,1.91,1.75,0.574,0.478,0.095,-0.095,0.095,OVER,UNLISTED,,25.4,9.23,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,pts,10.5,1.75,1.91,0.523,0.522,0.001,-0.001,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,11.36,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012613   ,Stoiximan,injury,"JANTUNEN, MIKAEL",MAD,pts,7.5,1.93,1.75,0.365,0.476,-0.111,0.111,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.6,6.44,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,pr,12.5,1.93,1.75,0.472,0.476,-0.004,0.004,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,12.37,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013278   ,Stoiximan,injury,"WILEY, AUSTIN",MUN,reb,5.5,1.75,1.93,0.332,0.524,-0.192,0.192,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,4.33,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,"WATERS, TREMONT",ASV,pa,12.5,1.93,1.75,0.612,0.476,0.136,-0.136,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,16.49,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,pra,15.5,1.93,1.75,0.466,0.476,-0.01,0.01,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,15.09,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014786   ,Stoiximan,injury,"NOWELL, JAYLEN",BES,ast,1.5,1.75,1.93,0.507,0.524,-0.018,0.018,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.8,1.87,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,reb,3.5,1.75,1.93,0.431,0.524,-0.093,0.093,0.09,UNDER,UNLISTED,,22.0,3.49,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,"BALDWIN IV, WADE",ULK,pts,11.5,1.93,1.75,0.523,0.476,0.048,-0.048,0.09,,UNLISTED,,23.3,12.44,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,"FRAZIER, TRENT",VIR,pts,9.5,1.75,1.93,0.5,0.524,-0.024,0.024,0.09,,UNLISTED,,21.2,10.15,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011244   ,Stoiximan,injury,"DA SILVA, OSCAR",MUN,pts,4.5,1.93,1.75,0.599,0.476,0.123,-0.123,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.4,6.78,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,pa,11.5,1.93,1.75,0.555,0.476,0.079,-0.079,0.09,OVER,UNLISTED,,22.0,13.06,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,pts,12.5,1.75,1.93,0.461,0.524,-0.063,0.063,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,11.94,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013250   ,Stoiximan,injury,"DEJULIUS, DAVID",BES,pa,12.5,1.93,1.75,0.484,0.476,0.008,-0.008,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,12.69,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,"EDWARDS, KESSLER",VIR,pr,9.5,1.75,1.93,0.472,0.524,-0.053,0.053,0.09,UNDER,UNLISTED,,18.1,9.44,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P010390   ,Stoiximan,injury,"HAYES, KEVARRIUS",PAR,pts,10.5,1.93,1.75,0.295,0.476,-0.181,0.181,0.09,UNDER,UNLISTED,,18.9,8.3,model P above 70% runs overconfident; treat as ~65%
-,,,,,,,,"Micic, Vasilije",,pa,17.5,,,,,,,,,,,,,player not found
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game","FELIZ, ANDRES",MAD,pa,15.5,1.93,1.75,0.45,0.476,-0.026,0.026,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,14.63,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,"BELLO, RASHEED",VIR,pts,6.5,1.75,1.93,0.525,0.524,0.0,-0.0,0.09,,UNLISTED,,16.9,7.81,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,"OMORUYI, EUGENE",BES,pa,8.5,1.93,1.75,0.612,0.476,0.136,-0.136,0.09,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,11.29,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,pa,15.5,1.93,1.75,0.5,0.476,0.024,-0.024,0.09,,UNLISTED,,22.0,16.6,
-,,,,,,,,"Wilbekin, Scott",,pts,13.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P010390   ,Stoiximan,injury,"HAYES, KEVARRIUS",PAR,pr,14.5,1.93,1.75,0.374,0.476,-0.101,0.101,0.09,UNDER,UNLISTED,,18.9,12.53,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,pra,16.5,1.75,1.93,0.502,0.524,-0.022,0.022,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,16.64,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,pr,14.5,1.75,1.93,0.548,0.524,0.024,-0.024,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,15.91,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,"WATERS, TREMONT",ASV,pts,8.5,1.93,1.75,0.599,0.476,0.123,-0.123,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,11.97,
-,,,,,,,,"Micic, Vasilije",,pra,20.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Allman Jr., Kyle",,pa,11.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,pts,8.5,1.75,1.93,0.523,0.524,-0.001,0.001,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,9.43,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,reb,3.5,1.93,1.75,0.545,0.476,0.07,-0.07,0.09,OVER,UNLISTED,,25.4,3.98,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,pa,11.5,1.75,1.93,0.523,0.524,-0.002,0.002,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,12.38,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,pr,10.5,1.93,1.75,0.548,0.476,0.073,-0.073,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,11.77,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,pa,9.5,1.75,1.93,0.612,0.524,0.087,-0.087,0.09,OVER,UNLISTED,,25.4,11.97,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game","JOKUBAITIS, ROKAS",MUN,pa,11.5,1.95,1.72,0.484,0.469,0.015,-0.015,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,11.7,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game","JOKUBAITIS, ROKAS",MUN,fg3m,0.5,1.95,1.72,0.489,0.469,0.021,-0.021,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,0.82,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,"WATERS, TREMONT",ASV,ast,3.5,1.95,1.72,0.606,0.469,0.138,-0.138,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,4.52,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,"OKEKE, CHUMA",MAD,pr,12.5,1.72,1.95,0.228,0.531,-0.304,0.304,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,9.16,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014786   ,Stoiximan,injury,"NOWELL, JAYLEN",BES,pa,10.5,1.72,1.95,0.5,0.531,-0.031,0.031,0.094,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.8,11.35,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013367   ,Stoiximan,injury,"FORREST, TRENT",ULK,pa,6.5,1.95,1.72,0.595,0.469,0.127,-0.127,0.094,OVER,UNLISTED,,17.1,8.56,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P001288   ,Stoiximan,injury,"LUCIC, VLADIMIR",MUN,reb,2.5,1.95,1.72,0.517,0.469,0.048,-0.048,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.7,2.96,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011981   ,Stoiximan,injury,"JONES, TYRIQUE",OLY,pts,6.5,1.95,1.72,0.525,0.469,0.056,-0.056,0.094,OVER,UNLISTED,,16.9,7.78,
-,,,,,,,,"Allman Jr., Kyle",,pra,14.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009733   ,Stoiximan,"injury,after_cold_game","JEKIRI, TONYE",PAR,pts,7.5,1.95,1.72,0.419,0.469,-0.05,0.05,0.094,,UNLISTED,,14.2,6.69,
-,,,,,,,,"Allman Jr., Kyle",,pr,10.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Wainright, Ishmail",,fg3m,1.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,ra,9.5,1.95,1.72,0.428,0.469,-0.04,0.04,0.094,,UNLISTED,,28.1,9.21,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,pr,8.5,1.95,1.72,0.6,0.469,0.131,-0.131,0.094,OVER,UNLISTED,,22.0,10.81,
-,,,,,,,,"Sestina, Nate",,pr,7.5,,,,,,,,,,,,,player not found
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,reb,1.5,1.72,1.95,0.517,0.531,-0.015,0.015,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,1.86,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game","BRIZUELA, DARIO",BAR,pts,6.5,1.72,1.95,0.599,0.531,0.068,-0.068,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,9.14,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013367   ,Stoiximan,injury,"FORREST, TRENT",ULK,pts,4.5,1.98,1.72,0.574,0.465,0.109,-0.109,0.086,OVER,UNLISTED,,17.1,6.24,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,"MORGAN, CONOR",BES,pts,6.5,1.98,1.72,0.525,0.465,0.06,-0.06,0.086,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,7.48,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P003733   ,Stoiximan,injury,"ABALDE, ALBERTO",MAD,pts,6.5,1.98,1.72,0.419,0.465,-0.046,0.046,0.086,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.5,5.81,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,"JEFFRIES, DAQUAN",BES,reb,2.5,1.72,1.98,0.398,0.535,-0.137,0.137,0.086,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,2.34,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,"JOSEPH, CORY",OLY,pts,7.5,1.98,1.72,0.574,0.465,0.109,-0.109,0.086,OVER,UNLISTED,,24.0,9.53,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,"STEVENS, LAMAR",PAR,reb,3.5,1.72,1.98,0.505,0.535,-0.03,0.03,0.086,,UNLISTED,,21.3,3.92,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,"OMORUYI, EUGENE",BES,pts,5.5,1.72,1.98,0.599,0.535,0.064,-0.064,0.086,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,9.0,
-,,,,,,,,"Micic, Vasilije",,ra,7.5,,,,,,,,,,,,,player not found
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015140   ,Stoiximan,injury,"NKAMHOUA, OLIVIER",BAR,pts,6.5,1.98,1.72,0.5,0.465,0.035,-0.035,0.086,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.9,6.95,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015140   ,Stoiximan,injury,"NKAMHOUA, OLIVIER",BAR,reb,4.5,1.72,1.98,0.375,0.535,-0.16,0.16,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.9,3.89,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,"JOSEPH, CORY",OLY,ast,2.5,1.98,1.72,0.606,0.465,0.141,-0.141,0.086,OVER,UNLISTED,,24.0,3.26,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,fg3m,1.5,1.98,1.72,0.418,0.465,-0.047,0.047,0.086,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,1.45,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,"EDWARDS, KESSLER",VIR,pra,10.5,1.72,1.98,0.502,0.535,-0.033,0.033,0.086,,UNLISTED,,18.1,10.41,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,ra,6.5,1.98,1.72,0.507,0.465,0.042,-0.042,0.086,,UNLISTED,,28.3,6.98,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,reb,2.5,1.98,1.72,0.568,0.465,0.103,-0.103,0.086,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,3.02,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,fg3m,2.5,1.98,1.72,0.375,0.465,-0.09,0.09,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,2.04,
-,,,,,,,,"Moore Jr., Wendell",,fg3m,1.5,,,,,,,,,,,,,player not found
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P010393   ,Stoiximan,injury,"PRADILLA, JAIME",MAD,reb,3.5,1.7,1.98,0.476,0.538,-0.062,0.062,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.6,3.7,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P010393   ,Stoiximan,injury,"PRADILLA, JAIME",MAD,ra,5.5,1.98,1.7,0.428,0.462,-0.034,0.034,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.6,5.2,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,fg3m,1.5,2.0,1.7,0.375,0.459,-0.085,0.085,0.088,UNDER,AVAILABLE,,19.7,1.18,
-,,,,,,,,"Wilbekin, Scott",,ast,2.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Clyburn, William",,fg3m,1.5,,,,,,,,,,,,,player not found
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game","SHIELDS, SHAVON",ULK,fg3m,1.5,1.7,2.0,0.467,0.541,-0.073,0.073,0.088,UNDER,UNLISTED,,26.5,1.58,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game","JOKUBAITIS, ROKAS",MUN,ast,4.5,1.7,2.0,0.363,0.541,-0.177,0.177,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,3.73,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,ast,2.5,2.0,1.7,0.606,0.459,0.147,-0.147,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,3.45,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,ra,3.5,2.0,1.7,0.692,0.459,0.233,-0.233,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,4.7,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,ra,5.5,2.0,1.7,0.507,0.459,0.047,-0.047,0.088,,UNLISTED,,22.0,6.05,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game","BRIZUELA, DARIO",BAR,ast,2.5,2.0,1.7,0.363,0.459,-0.096,0.096,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,2.15,
-,,,,,,,,"Moore Jr., Wendell",,reb,3.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,"SATORANSKY, TOMAS",HTA,pr,7.5,1.7,2.0,0.644,0.541,0.103,-0.103,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,9.89,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,"BALDWIN IV, WADE",ULK,ast,4.5,2.0,1.7,0.363,0.459,-0.096,0.096,0.088,UNDER,UNLISTED,,23.3,4.04,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009733   ,Stoiximan,"injury,after_cold_game","JEKIRI, TONYE",PAR,reb,3.5,1.7,2.0,0.403,0.541,-0.138,0.138,0.088,UNDER,UNLISTED,,14.2,3.46,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,ra,4.5,2.0,1.7,0.507,0.459,0.047,-0.047,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,5.07,
-,,,,,,,,"Diouf, Mouhamet Rassoul",,reb,3.5,,,,,,,,,,,,,player not found
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,"FRAZIER, TRENT",VIR,ast,3.5,1.67,2.02,0.371,0.547,-0.177,0.177,0.094,UNDER,UNLISTED,,21.2,3.22,
-,,,,,,,,"Micic, Vasilije",,ast,4.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,ra,4.5,2.02,1.67,0.505,0.453,0.052,-0.052,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,4.86,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014108   ,Stoiximan,plain,"DIARRA, ALIOU",VIR,reb,5.5,1.67,2.02,0.431,0.547,-0.116,0.116,0.094,UNDER,UNLISTED,,18.6,5.47,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,ra,7.5,1.67,2.02,0.378,0.547,-0.17,0.17,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,6.62,
-,,,,,,,,"Wilbekin, Scott",,reb,1.5,,,,,,,,,,,,,player not found
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014733   ,Stoiximan,injury,"JUZANG, JOHNNY",ULK,pts,4.5,1.67,2.02,0.525,0.547,-0.023,0.023,0.094,,UNLISTED,,13.0,5.48,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,ra,8.5,1.67,2.02,0.505,0.547,-0.043,0.043,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,8.75,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,"BALDWIN IV, WADE",ULK,ra,8.5,1.67,2.05,0.365,0.551,-0.186,0.186,0.087,UNDER,UNLISTED,,23.3,6.97,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,reb,2.5,2.05,1.67,0.68,0.449,0.231,-0.231,0.087,OVER,UNLISTED,,18.1,3.72,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,ast,2.5,2.05,1.67,0.507,0.449,0.058,-0.058,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,2.71,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009035   ,Stoiximan,injury,"BOLOMBOY, JOEL",ASV,reb,4.5,1.67,2.05,0.68,0.551,0.129,-0.129,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.5,5.95,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,fg3m,1.5,2.05,1.67,0.375,0.449,-0.074,0.074,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,1.18,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,ra,3.5,2.05,1.67,0.602,0.449,0.153,-0.153,0.087,OVER,UNLISTED,,18.1,4.67,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,"OBST, ANDREAS",MUN,reb,1.5,2.05,1.65,0.568,0.446,0.122,-0.122,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,1.99,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,"EDWARDS, KESSLER",VIR,ra,5.5,1.65,2.05,0.403,0.554,-0.151,0.151,0.094,UNDER,UNLISTED,,18.1,5.08,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,ra,5.5,2.05,1.65,0.507,0.446,0.061,-0.061,0.094,OVER,AVAILABLE,,19.7,6.14,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,ra,5.5,2.05,1.65,0.507,0.446,0.061,-0.061,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,6.03,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,"OMORUYI, EUGENE",BES,ast,2.5,1.65,2.07,0.363,0.556,-0.193,0.193,0.089,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,2.28,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014786   ,Stoiximan,injury,"NOWELL, JAYLEN",BES,fg3m,0.5,1.65,2.07,0.604,0.556,0.048,-0.048,0.089,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.8,1.08,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,"FRAZIER, TRENT",VIR,fg3m,2.5,1.65,2.07,0.375,0.556,-0.182,0.182,0.089,UNDER,UNLISTED,,21.2,2.07,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009035   ,Stoiximan,injury,"BOLOMBOY, JOEL",ASV,pts,6.5,2.07,1.65,0.574,0.444,0.13,-0.13,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.5,8.61,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,ast,5.5,2.07,1.65,0.363,0.444,-0.08,0.08,0.089,UNDER,UNLISTED,,22.0,4.99,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,reb,3.5,1.65,2.07,0.66,0.556,0.104,-0.104,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,4.58,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,"FOURNIER, EVAN",OLY,fg3m,2.5,2.07,1.65,0.467,0.444,0.024,-0.024,0.089,,UNLISTED,,28.3,2.59,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,"STEVENS, LAMAR",PAR,fg3m,0.5,1.65,2.07,0.568,0.556,0.012,-0.012,0.089,,UNLISTED,,21.3,0.83,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,"WASHINGTON, DUANE",MUN,ast,2.5,2.07,1.65,0.507,0.444,0.063,-0.063,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,2.97,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,"CAMPAZZO, FACUNDO",MAD,ast,4.5,2.07,1.65,0.429,0.444,-0.014,0.014,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,4.45,
-,,,,,,,,"Wainright, Ishmail",,pts,6.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011981   ,Stoiximan,injury,"JONES, TYRIQUE",OLY,reb,4.5,1.62,2.1,0.476,0.565,-0.088,0.088,0.093,UNDER,UNLISTED,,16.9,4.65,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,reb,1.5,1.62,2.1,0.557,0.565,-0.008,0.008,0.093,,AVAILABLE,,19.7,1.94,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,"GACH, BOTH",ASV,ast,1.5,2.1,1.62,0.606,0.435,0.171,-0.171,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,2.04,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,fg3m,1.5,1.62,2.1,0.578,0.565,0.014,-0.014,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,2.09,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,"BELLO, RASHEED",VIR,ast,3.5,1.62,2.1,0.363,0.565,-0.201,0.201,0.093,UNDER,UNLISTED,,16.9,3.12,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,reb,3.5,2.1,1.62,0.375,0.435,-0.06,0.06,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,3.16,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013367   ,Stoiximan,injury,"FORREST, TRENT",ULK,ast,2.5,2.1,1.62,0.371,0.435,-0.065,0.065,0.093,UNDER,UNLISTED,,17.1,2.33,
-,,,,,,,,"Allman Jr., Kyle",,ast,2.5,,,,,,,,,,,,,player not found
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,ast,3.5,2.12,1.62,0.507,0.433,0.074,-0.074,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,3.92,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game","ROBINSON, JUSTIN",BAR,ast,4.5,1.62,2.12,0.371,0.567,-0.196,0.196,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,4.17,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game","SHIELDS, SHAVON",ULK,reb,3.5,1.62,2.12,0.476,0.567,-0.091,0.091,0.089,UNDER,UNLISTED,,26.5,3.8,
-,,,,,,,,"Micic, Vasilije",,reb,2.5,,,,,,,,,,,,,player not found
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game","FELIZ, ANDRES",MAD,ast,3.5,1.6,2.15,0.327,0.573,-0.246,0.246,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,2.82,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game","FELIZ, ANDRES",MAD,fg3m,1.5,2.15,1.6,0.375,0.427,-0.052,0.052,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,1.3,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,fg3m,1.5,2.15,1.6,0.375,0.427,-0.052,0.052,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,1.26,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,"WASHINGTON JR, TYTY",ASV,fg3m,1.5,2.15,1.6,0.375,0.427,-0.052,0.052,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,1.33,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,"BALDWIN IV, WADE",ULK,reb,3.5,2.15,1.6,0.375,0.427,-0.051,0.051,0.09,UNDER,UNLISTED,,23.3,2.93,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014134   ,Stoiximan,injury,"NORRIS, MILES",MUN,fg3m,0.5,2.15,1.6,0.418,0.427,-0.009,0.009,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,13.1,0.63,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,fg3m,0.5,1.6,2.15,0.604,0.573,0.031,-0.031,0.09,,UNLISTED,,22.0,1.13,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015103   ,Stoiximan,injury,"JONES, DAMIAN",MAD,reb,2.5,2.15,1.6,0.398,0.427,-0.029,0.029,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,11.1,2.32,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,"EDWARDS, KESSLER",VIR,reb,4.5,1.6,2.15,0.398,0.573,-0.176,0.176,0.09,UNDER,UNLISTED,,18.1,4.11,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011244   ,Stoiximan,injury,"DA SILVA, OSCAR",MUN,reb,2.5,2.15,1.6,0.66,0.427,0.233,-0.233,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.4,3.64,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,reb,3.5,2.15,1.6,0.332,0.427,-0.094,0.094,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,2.7,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,ast,4.5,1.6,2.15,0.371,0.573,-0.202,0.202,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,4.17,
-,,,,,,,,"Allman Jr., Kyle",,ra,4.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,reb,4.5,1.6,2.15,0.332,0.573,-0.241,0.241,0.09,UNDER,UNLISTED,,28.1,3.6,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,"MARTIN, TYRESE",BAR,reb,4.5,1.6,2.15,0.398,0.573,-0.176,0.176,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,4.3,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,"OKEKE, CHUMA",MAD,reb,3.5,2.2,1.57,0.375,0.416,-0.041,0.041,0.091,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,3.09,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,"JESSUP, JUSTINIAN",MUN,reb,1.5,1.57,2.2,0.66,0.584,0.077,-0.077,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,2.34,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,fg3m,1.5,1.57,2.2,0.569,0.584,-0.015,0.015,0.091,,UNLISTED,,28.0,2.07,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,"BESSON, HUGO",ASV,reb,2.5,2.2,1.57,0.476,0.416,0.06,-0.06,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,2.71,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,"WATERS, TREMONT",ASV,fg3m,1.5,2.2,1.57,0.568,0.416,0.152,-0.152,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,1.94,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,"CARR, MARCUS",VIR,ast,3.5,2.2,1.57,0.507,0.416,0.09,-0.09,0.091,OVER,AVAILABLE,,19.7,4.2,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,"PAJOLA, ALESSANDRO",PAR,ast,3.5,1.57,2.22,0.429,0.586,-0.156,0.156,0.087,UNDER,UNLISTED,,18.6,3.43,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,reb,2.5,1.57,2.22,0.476,0.586,-0.109,0.109,0.087,UNDER,UNLISTED,,22.0,2.74,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,"MORGAN, CONOR",BES,reb,2.5,2.22,1.57,0.568,0.414,0.153,-0.153,0.087,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,3.19,
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,"PARRA, JOEL",BAR,ast,1.5,1.57,2.22,0.363,0.586,-0.222,0.222,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,1.31,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,"SATORANSKY, TOMAS",HTA,reb,3.5,2.22,1.57,0.476,0.414,0.062,-0.062,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,3.78,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,"LARKIN, SHANE",ULK,fg3m,1.5,1.57,2.22,0.489,0.586,-0.096,0.096,0.087,UNDER,UNLISTED,,21.1,1.77,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,"BROWN, ANTHONY",BES,fg3m,1.5,2.25,1.55,0.375,0.408,-0.033,0.033,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,1.24,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,ast,1.5,2.25,1.55,0.822,0.408,0.414,-0.414,0.09,OVER,UNLISTED,,25.4,2.74,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P010393   ,Stoiximan,injury,"PRADILLA, JAIME",MAD,ast,1.5,2.27,1.53,0.429,0.403,0.027,-0.027,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.6,1.5,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,"BRYANT, ELIJAH",HTA,fg3m,0.5,1.53,2.27,0.857,0.597,0.26,-0.26,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,1.38,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,"LARKIN, SHANE",ULK,ast,1.5,2.32,1.52,0.708,0.396,0.313,-0.313,0.089,OVER,UNLISTED,,21.1,2.69,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,"BLAKENEY, ANTONIO",HTA,fg3m,2.5,1.52,2.32,0.375,0.604,-0.229,0.229,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,2.01,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,"WARD, TYSON",OLY,fg3m,0.5,1.52,2.32,0.578,0.604,-0.026,0.026,0.089,,UNLISTED,,25.4,1.0,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,"MORGAN, CONOR",BES,fg3m,0.5,1.5,2.35,0.604,0.61,-0.006,0.006,0.092,,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,1.11,
-,,,,,,,,"Allman Jr., Kyle",,reb,1.5,,,,,,,,,,,,,player not found
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game","PUNTER, KEVIN",BAR,ast,1.5,2.35,1.5,0.677,0.39,0.287,-0.287,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,2.53,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,"OKEKE, CHUMA",MAD,fg3m,2.5,1.5,2.37,0.127,0.612,-0.485,0.485,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,1.21,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,"JEFFRIES, DAQUAN",BES,fg3m,1.5,2.37,1.5,0.375,0.388,-0.013,0.013,0.089,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,1.25,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,"MALEDON, THEO",MAD,fg3m,0.5,1.5,2.37,0.568,0.612,-0.044,0.044,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,0.93,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,"PAJOLA, ALESSANDRO",PAR,fg3m,0.5,1.5,2.37,0.568,0.612,-0.044,0.044,0.089,,UNLISTED,,18.6,0.91,
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game","HORTON TUCKER, TALEN",ULK,ast,2.5,2.37,1.5,0.429,0.388,0.042,-0.042,0.089,,UNLISTED,,22.0,2.56,
-,,,,,,,,"Allman Jr., Kyle",,fg3m,1.5,,,,,,,,,,,,,player not found
-,,,,,,,,"Klintman, Bobi",,fg3m,0.5,,,,,,,,,,,,,player not found
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,fg3m,0.5,2.42,1.47,0.418,0.378,0.04,-0.04,0.093,,UNLISTED,,18.1,0.54,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012613   ,Stoiximan,injury,"JANTUNEN, MIKAEL",MAD,fg3m,0.5,1.47,2.42,0.568,0.622,-0.054,0.054,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.6,0.84,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,"JOSEPH, CORY",OLY,fg3m,1.5,2.47,1.45,0.375,0.37,0.005,-0.005,0.095,,UNLISTED,,24.0,1.21,
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,"CAMPAZZO, FACUNDO",MAD,fg3m,1.5,2.47,1.45,0.467,0.37,0.098,-0.098,0.095,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,1.62,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,"JONES, CARLIK",PAR,fg3m,0.5,1.45,2.5,0.74,0.633,0.107,-0.107,0.09,OVER,UNLISTED,,28.1,1.18,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,"NDIAYE, MBAYE",OLY,ast,0.5,1.45,2.5,0.606,0.633,-0.027,0.027,0.09,,UNLISTED,,18.1,0.95,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,"THOMPSON, ETHAN",PAR,fg3m,0.5,1.42,2.57,0.857,0.644,0.213,-0.213,0.093,OVER,UNLISTED,,19.2,1.47,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game","BRIZUELA, DARIO",BAR,fg3m,0.5,1.42,2.6,0.857,0.647,0.21,-0.21,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,1.48,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,"EDWARDS, KESSLER",VIR,ast,0.5,1.42,2.6,0.606,0.647,-0.04,0.04,0.089,,UNLISTED,,18.1,0.97,
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,"THOMPSON, ETHAN",PAR,ast,1.5,1.42,2.6,0.429,0.647,-0.217,0.217,0.089,UNDER,UNLISTED,,19.2,1.57,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,"VEZENKOV, SASHA",OLY,ast,0.5,1.42,2.6,0.822,0.647,0.175,-0.175,0.089,OVER,UNLISTED,,28.0,1.62,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014733   ,Stoiximan,injury,"JUZANG, JOHNNY",ULK,fg3m,1.5,2.62,1.42,0.246,0.351,-0.106,0.106,0.086,UNDER,UNLISTED,,13.0,0.92,model P above 70% runs overconfident; treat as ~65%
-2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,"BELLO, RASHEED",VIR,fg3m,1.5,2.62,1.42,0.375,0.351,0.023,-0.023,0.086,,UNLISTED,,16.9,1.16,
-2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,"MILLER-MCINTYRE, CODI",OLY,fg3m,0.5,1.42,2.62,0.74,0.649,0.091,-0.091,0.086,OVER,UNLISTED,,22.0,1.21,model P above 70% runs overconfident; treat as ~65%
-,,,,,,,,"Sestina, Nate",,fg3m,1.5,,,,,,,,,,,,,player not found
-2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,"BLAKENEY, ANTONIO",HTA,ast,0.5,1.4,2.67,0.822,0.656,0.166,-0.166,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,1.51,model P above 70% runs overconfident; treat as ~65%
+player,stat,line,note,season,round,gamecode,game,tipoff,player_id,book,tags,team,over_odds,under_odds,model_P_over,book_P_over_novig,edge_over,edge_under,bookmaker_margin,flag,status,caution,expected_minutes,model_mean
+"Wilbekin, Scott",pa,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"CARR, MARCUS",pr,14.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,1.83,1.83,0.397,0.5,-0.103,0.103,0.093,UNDER,AVAILABLE,,19.7,12.99
+"JESSUP, JUSTINIAN",pa,10.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.83,1.83,0.485,0.5,-0.015,0.015,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,11.15
+"DEJULIUS, DAVID",pa,11.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.83,1.83,0.555,0.5,0.055,-0.055,0.093,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,12.69
+"BROWN, ANTHONY",pr,9.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,BES,1.83,1.83,0.472,0.5,-0.028,0.028,0.093,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,9.83
+"FOURNIER, EVAN",reb,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,1.83,1.83,0.476,0.5,-0.024,0.024,0.093,,UNLISTED,,28.3,2.78
+"BRYANT, ELIJAH",pr,17.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,1.83,1.83,0.573,0.5,0.073,-0.073,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,19.61
+"JESSUP, JUSTINIAN",pra,12.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.83,1.83,0.507,0.5,0.007,-0.007,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,13.49
+"LEDAY, ZACH",fg3m,0.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,HTA,1.83,1.83,0.569,0.5,0.069,-0.069,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,0.93
+"MARTIN, TYRESE",pts,8.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,BAR,1.83,1.83,0.567,0.5,0.067,-0.067,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,10.17
+"BRYANT, ELIJAH",pa,17.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,1.83,1.83,0.555,0.5,0.055,-0.055,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,19.2
+"BESSON, HUGO",pra,14.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,1.83,1.83,0.502,0.5,0.002,-0.002,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,15.09
+"BESSON, HUGO",ra,4.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,1.83,1.83,0.505,0.5,0.005,-0.005,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,4.87
+"Klintman, Bobi",pts,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"BRIZUELA, DARIO",pa,9.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game",BAR,1.83,1.85,0.555,0.503,0.052,-0.052,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,11.29
+"FOURNIER, EVAN",ra,6.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,1.85,1.83,0.507,0.497,0.01,-0.01,0.087,,UNLISTED,,28.3,6.98
+"WASHINGTON, DUANE",pa,18.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,1.83,1.85,0.45,0.503,-0.053,0.053,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,17.95
+"JESSUP, JUSTINIAN",ast,1.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.83,1.85,0.507,0.503,0.004,-0.004,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,1.73
+"CARR, MARCUS",pts,12.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,1.85,1.83,0.365,0.497,-0.133,0.133,0.087,UNDER,AVAILABLE,,19.7,11.05
+"JESSUP, JUSTINIAN",ra,3.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.85,1.83,0.507,0.497,0.01,-0.01,0.087,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,4.07
+"JONES, CARLIK",ast,5.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.82,1.85,0.429,0.504,-0.075,0.075,0.09,UNDER,UNLISTED,,28.1,5.61
+"NKAMHOUA, OLIVIER",pts,6.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015140   ,Stoiximan,injury,BAR,1.85,1.82,0.5,0.496,0.004,-0.004,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.9,6.95
+"VEZENKOV, SASHA",pts,19.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.85,1.82,0.461,0.496,-0.035,0.035,0.09,,UNLISTED,,28.0,18.84
+"PUNTER, KEVIN",pts,13.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game",BAR,1.85,1.82,0.48,0.496,-0.016,0.016,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,13.45
+"WARD, TYSON",pr,11.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,1.82,1.85,0.573,0.504,0.069,-0.069,0.09,OVER,UNLISTED,,25.4,13.21
+"OBST, ANDREAS",reb,1.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,1.82,1.85,0.568,0.504,0.064,-0.064,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,1.99
+"BRYANT, ELIJAH",pra,21.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,1.85,1.82,0.566,0.496,0.07,-0.07,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,23.78
+"OBST, ANDREAS",pa,14.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,1.85,1.82,0.484,0.496,-0.012,0.012,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,14.65
+"MILLER-MCINTYRE, CODI",pra,13.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,1.85,1.82,0.566,0.496,0.07,-0.07,0.09,OVER,UNLISTED,,22.0,15.8
+"WARD, TYSON",pra,13.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,1.82,1.85,0.617,0.504,0.113,-0.113,0.09,OVER,UNLISTED,,25.4,15.95
+"Oturu, Daniel",reb,6.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"JONES, TYRIQUE",pr,10.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011981   ,Stoiximan,injury,OLY,1.85,1.82,0.573,0.496,0.077,-0.077,0.09,OVER,UNLISTED,,16.9,12.43
+"STEVENS, LAMAR",pr,12.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,PAR,1.85,1.82,0.573,0.496,0.077,-0.077,0.09,OVER,UNLISTED,,21.3,14.05
+"LEDAY, ZACH",pr,13.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,HTA,1.85,1.82,0.491,0.496,-0.005,0.005,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,14.3
+"WASHINGTON, DUANE",pr,18.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,1.82,1.85,0.405,0.504,-0.099,0.099,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,16.88
+"BOLOMBOY, JOEL",pr,10.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009035   ,Stoiximan,injury,ASV,1.82,1.85,0.656,0.504,0.152,-0.152,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.5,14.56
+"ROBINSON, JUSTIN",pts,12.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,1.82,1.85,0.525,0.504,0.021,-0.021,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,14.05
+"WASHINGTON JR, TYTY",pra,16.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,1.85,1.82,0.543,0.496,0.047,-0.047,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,17.97
+"WASHINGTON JR, TYTY",pa,13.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,1.85,1.82,0.555,0.496,0.059,-0.059,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,14.81
+"ROBINSON, JUSTIN",pa,16.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,1.85,1.82,0.555,0.496,0.059,-0.059,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,18.23
+"Mills, Patty",pts,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"GACH, BOTH",pra,13.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,1.82,1.85,0.566,0.504,0.062,-0.062,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,15.81
+"Diouf, Mouhamet Rassoul",reb,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"MALEDON, THEO",ra,7.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,1.82,1.85,0.378,0.504,-0.126,0.126,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,6.62
+"ROBINSON, JUSTIN",pra,18.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,1.85,1.82,0.533,0.496,0.037,-0.037,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,20.09
+"DEJULIUS, DAVID",ast,3.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.82,1.85,0.429,0.504,-0.075,0.075,0.09,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,3.53
+"BESSON, HUGO",pa,11.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,1.8,1.87,0.523,0.51,0.013,-0.013,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,12.38
+"SATORANSKY, TOMAS",ra,7.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,HTA,1.87,1.8,0.549,0.49,0.058,-0.058,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,8.42
+"SATORANSKY, TOMAS",pa,8.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,HTA,1.8,1.87,0.612,0.51,0.102,-0.102,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,10.76
+"WILEY, AUSTIN",pr,12.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013278   ,Stoiximan,injury,MUN,1.8,1.87,0.405,0.51,-0.105,0.105,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,11.19
+"OBST, ANDREAS",pra,16.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,1.8,1.87,0.502,0.51,-0.007,0.007,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,16.64
+"Wilbekin, Scott",pts,13.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"BRYANT, ELIJAH",pts,13.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,1.87,1.8,0.525,0.49,0.034,-0.034,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,15.03
+"WARD, TYSON",ra,5.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,1.8,1.87,0.602,0.51,0.093,-0.093,0.09,OVER,UNLISTED,,25.4,6.72
+"NDIAYE, MBAYE",ra,3.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,OLY,1.87,1.8,0.602,0.49,0.112,-0.112,0.09,OVER,UNLISTED,,18.1,4.67
+"Micic, Vasilije",pr,15.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"MALEDON, THEO",pa,21.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,1.8,1.87,0.282,0.51,-0.227,0.227,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,17.21
+"VOIGTMANN, JOHANNES",fg3m,0.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007201   ,Stoiximan,injury,MUN,1.8,1.87,0.568,0.51,0.058,-0.058,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,0.86
+"VEZENKOV, SASHA",pa,20.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.8,1.87,0.484,0.51,-0.026,0.026,0.09,,UNLISTED,,28.0,20.46
+"MILLER-MCINTYRE, CODI",ra,7.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,1.8,1.87,0.474,0.51,-0.036,0.036,0.09,,UNLISTED,,22.0,7.74
+"GACH, BOTH",pr,11.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,1.87,1.8,0.573,0.49,0.083,-0.083,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,13.77
+"Micic, Vasilije",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"Oturu, Daniel",pts,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"Micic, Vasilije",pts,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"PUNTER, KEVIN",fg3m,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game",BAR,1.87,1.8,0.489,0.49,-0.001,0.001,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,1.84
+"MALEDON, THEO",pr,20.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,1.8,1.87,0.228,0.51,-0.282,0.282,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,15.99
+"Moore Jr., Wendell",pts,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"MALEDON, THEO",pts,17.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,1.87,1.8,0.203,0.49,-0.287,0.287,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,13.29
+"PARRA, JOEL",pra,14.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.8,1.87,0.44,0.51,-0.069,0.069,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,13.68
+"GACH, BOTH",fg3m,0.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,1.8,1.87,0.604,0.51,0.095,-0.095,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,1.07
+"GACH, BOTH",pa,10.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,1.87,1.8,0.595,0.49,0.105,-0.105,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,12.79
+"PUNTER, KEVIN",pa,15.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game",BAR,1.8,1.87,0.484,0.51,-0.026,0.026,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,15.97
+"VEZENKOV, SASHA",pr,25.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.88,1.8,0.438,0.489,-0.052,0.052,0.087,UNDER,UNLISTED,,28.0,24.55
+"JONES, CARLIK",ra,9.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.88,1.8,0.428,0.489,-0.061,0.061,0.087,UNDER,UNLISTED,,28.1,9.21
+"BELLO, RASHEED",pa,10.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,VIR,1.8,1.88,0.485,0.511,-0.026,0.026,0.087,,UNLISTED,,16.9,10.94
+"HAYES, KEVARRIUS",pr,14.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P010390   ,Stoiximan,injury,PAR,1.8,1.88,0.374,0.511,-0.137,0.137,0.087,UNDER,UNLISTED,,18.9,12.53
+"SATORANSKY, TOMAS",pra,11.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,HTA,1.8,1.88,0.688,0.511,0.177,-0.177,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,14.54
+"LUCIC, VLADIMIR",ast,1.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P001288   ,Stoiximan,injury,MUN,1.88,1.8,0.429,0.489,-0.06,0.06,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.7,1.59
+"PARRA, JOEL",pts,9.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.8,1.88,0.419,0.511,-0.092,0.092,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,8.61
+"WASHINGTON JR, TYTY",ra,5.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,1.8,1.88,0.588,0.511,0.077,-0.077,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,6.61
+"CARR, MARCUS",pra,18.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,1.8,1.88,0.404,0.511,-0.107,0.107,0.087,UNDER,AVAILABLE,,19.7,17.19
+"EDWARDS, KESSLER",pts,5.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,VIR,1.8,1.88,0.461,0.511,-0.05,0.05,0.087,,UNLISTED,,18.1,5.33
+"FOURNIER, EVAN",pr,20.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,1.78,1.88,0.447,0.514,-0.066,0.066,0.094,UNDER,UNLISTED,,28.3,19.96
+"FOURNIER, EVAN",pa,22.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,1.78,1.88,0.45,0.514,-0.064,0.064,0.094,UNDER,UNLISTED,,28.3,21.38
+"MARTIN, TYRESE",pr,12.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,BAR,1.88,1.78,0.573,0.486,0.087,-0.087,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,14.46
+"BESSON, HUGO",pr,12.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,1.88,1.78,0.472,0.486,-0.015,0.015,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,12.94
+"JOKUBAITIS, ROKAS",pa,11.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game",MUN,1.88,1.78,0.484,0.486,-0.002,0.002,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,11.7
+"WASHINGTON, DUANE",fg3m,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,1.88,1.78,0.375,0.486,-0.112,0.112,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,2.03
+"BALDWIN IV, WADE",pa,16.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,ULK,1.88,1.78,0.484,0.486,-0.002,0.002,0.094,,UNLISTED,,23.3,16.48
+"HORTON TUCKER, TALEN",pr,16.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,1.88,1.78,0.491,0.486,0.005,-0.005,0.094,,UNLISTED,,22.0,17.53
+"LEDAY, ZACH",pts,9.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,HTA,1.88,1.78,0.5,0.486,0.014,-0.014,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,10.02
+"GACH, BOTH",pts,8.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,1.78,1.88,0.574,0.514,0.06,-0.06,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,10.75
+"STEVENS, LAMAR",pts,8.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,PAR,1.78,1.88,0.567,0.514,0.053,-0.053,0.094,OVER,UNLISTED,,21.3,10.13
+"JONES, CARLIK",pr,19.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.9,1.78,0.438,0.484,-0.046,0.046,0.088,,UNLISTED,,28.1,18.34
+"JEFFRIES, DAQUAN",pts,9.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,BES,1.78,1.9,0.364,0.516,-0.153,0.153,0.088,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,8.26
+"JESSUP, JUSTINIAN",pts,8.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.78,1.9,0.523,0.516,0.007,-0.007,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,9.43
+"PARRA, JOEL",pr,13.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.9,1.78,0.433,0.484,-0.051,0.051,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,12.37
+"VEZENKOV, SASHA",pra,26.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.78,1.9,0.466,0.516,-0.051,0.051,0.088,UNDER,UNLISTED,,28.0,26.17
+"MILLER-MCINTYRE, CODI",pts,5.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,1.78,1.9,0.599,0.516,0.083,-0.083,0.088,OVER,UNLISTED,,22.0,8.06
+"ROBINSON, JUSTIN",pr,14.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,1.78,1.9,0.548,0.516,0.032,-0.032,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,15.91
+"Oturu, Daniel",pr,18.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"MORGAN, CONOR",pr,8.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,BES,1.78,1.9,0.6,0.516,0.084,-0.084,0.088,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,10.67
+"Sestina, Nate",pts,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"SHIELDS, SHAVON",pts,13.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game",ULK,1.78,1.9,0.48,0.516,-0.036,0.036,0.088,,UNLISTED,,26.5,13.47
+"LUCIC, VLADIMIR",ra,4.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P001288   ,Stoiximan,injury,MUN,1.9,1.78,0.474,0.484,-0.01,0.01,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.7,4.55
+"FOURNIER, EVAN",pts,18.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,1.9,1.78,0.419,0.484,-0.065,0.065,0.088,UNDER,UNLISTED,,28.3,17.18
+"BROWN, ANTHONY",reb,3.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,BES,1.78,1.9,0.398,0.516,-0.119,0.119,0.088,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,3.19
+"FOURNIER, EVAN",pra,24.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,1.78,1.9,0.466,0.516,-0.051,0.051,0.088,UNDER,UNLISTED,,28.3,24.16
+"CARR, MARCUS",pa,16.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,1.9,1.78,0.418,0.484,-0.065,0.065,0.088,UNDER,AVAILABLE,,19.7,15.25
+"WASHINGTON, DUANE",pra,21.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,1.78,1.9,0.404,0.516,-0.113,0.113,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,19.85
+"SHIELDS, SHAVON",pr,17.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game",ULK,1.91,1.78,0.447,0.482,-0.035,0.035,0.085,,UNLISTED,,26.5,17.26
+"MORGAN, CONOR",pts,5.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,BES,1.78,1.91,0.574,0.518,0.056,-0.056,0.085,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,7.48
+"WATERS, TREMONT",pa,12.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,ASV,1.91,1.78,0.612,0.482,0.13,-0.13,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,16.49
+"JONES, CARLIK",pa,20.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.78,1.91,0.484,0.518,-0.034,0.034,0.085,,UNLISTED,,28.1,20.35
+"Clyburn, William",pts,10.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"FELIZ, ANDRES",pts,11.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game",MAD,1.91,1.78,0.487,0.482,0.004,-0.004,0.085,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,11.81
+"OMORUYI, EUGENE",pr,9.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,BES,1.91,1.78,0.6,0.482,0.118,-0.118,0.085,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,12.34
+"WATERS, TREMONT",pts,8.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,ASV,1.91,1.78,0.599,0.482,0.117,-0.117,0.085,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,11.97
+"OBST, ANDREAS",pts,12.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,1.75,1.91,0.461,0.522,-0.061,0.061,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,11.94
+"DEJULIUS, DAVID",pts,7.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.91,1.75,0.567,0.478,0.089,-0.089,0.095,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,9.17
+"DA SILVA, OSCAR",pr,7.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011244   ,Stoiximan,injury,MUN,1.91,1.75,0.644,0.478,0.165,-0.165,0.095,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.4,10.42
+"WASHINGTON, DUANE",reb,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,1.75,1.91,0.332,0.522,-0.19,0.19,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,1.89
+"HORTON TUCKER, TALEN",pra,18.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,1.75,1.91,0.507,0.522,-0.015,0.015,0.095,,UNLISTED,,22.0,20.09
+"OBST, ANDREAS",pr,13.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,1.75,1.91,0.472,0.522,-0.05,0.05,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,13.93
+"FRAZIER, TRENT",pa,13.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,VIR,1.91,1.75,0.484,0.478,0.006,-0.006,0.095,,UNLISTED,,21.2,13.36
+"WILEY, AUSTIN",pts,6.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013278   ,Stoiximan,injury,MUN,1.91,1.75,0.487,0.478,0.009,-0.009,0.095,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,6.86
+"MALEDON, THEO",pra,25.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,1.91,1.75,0.202,0.478,-0.276,0.276,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,19.91
+"DA SILVA, OSCAR",pts,4.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011244   ,Stoiximan,injury,MUN,1.91,1.75,0.599,0.478,0.121,-0.121,0.095,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.4,6.78
+"Sestina, Nate",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"JONES, CARLIK",pra,24.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.75,1.91,0.466,0.522,-0.056,0.056,0.095,UNDER,UNLISTED,,28.1,23.95
+"JONES, CARLIK",pts,15.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.91,1.75,0.461,0.478,-0.017,0.017,0.095,,UNLISTED,,28.1,14.74
+"JESSUP, JUSTINIAN",fg3m,1.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.91,1.75,0.418,0.478,-0.06,0.06,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,1.46
+"Allman Jr., Kyle",pra,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"Wainright, Ishmail",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"JESSUP, JUSTINIAN",pr,10.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.91,1.75,0.548,0.478,0.07,-0.07,0.095,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,11.77
+"WASHINGTON, DUANE",pts,16.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,1.91,1.75,0.419,0.478,-0.059,0.059,0.095,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,14.99
+"JOSEPH, CORY",pa,10.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,OLY,1.91,1.75,0.595,0.478,0.117,-0.117,0.095,OVER,UNLISTED,,24.0,12.79
+"WARD, TYSON",reb,3.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,1.91,1.75,0.545,0.478,0.067,-0.067,0.095,OVER,UNLISTED,,25.4,3.98
+"BALDWIN IV, WADE",pr,15.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,ULK,1.91,1.75,0.472,0.478,-0.006,0.006,0.095,,UNLISTED,,23.3,15.37
+"DIARRA, ALIOU",pts,12.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014108   ,Stoiximan,plain,VIR,1.91,1.75,0.312,0.478,-0.166,0.166,0.095,UNDER,UNLISTED,,18.6,10.22
+"ABALDE, ALBERTO",pts,6.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P003733   ,Stoiximan,injury,MAD,1.93,1.75,0.419,0.476,-0.057,0.057,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.5,5.81
+"EDWARDS, KESSLER",pa,6.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,VIR,1.93,1.75,0.45,0.476,-0.026,0.026,0.09,,UNLISTED,,18.1,6.29
+"JANTUNEN, MIKAEL",pts,7.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012613   ,Stoiximan,injury,MAD,1.93,1.75,0.365,0.476,-0.111,0.111,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.6,6.44
+"CAMPAZZO, FACUNDO",pts,7.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,MAD,1.93,1.75,0.574,0.476,0.098,-0.098,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,9.17
+"SHIELDS, SHAVON",fg3m,1.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game",ULK,1.75,1.93,0.467,0.524,-0.057,0.057,0.09,UNDER,UNLISTED,,26.5,1.58
+"BALDWIN IV, WADE",pts,11.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,ULK,1.93,1.75,0.523,0.476,0.048,-0.048,0.09,,UNLISTED,,23.3,12.44
+"MARTIN, TYRESE",fg3m,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,BAR,1.93,1.75,0.418,0.476,-0.058,0.058,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,1.45
+"WASHINGTON JR, TYTY",pts,10.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,1.75,1.93,0.523,0.524,-0.001,0.001,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,11.36
+"BESSON, HUGO",ast,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,1.93,1.75,0.606,0.476,0.131,-0.131,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,2.16
+"GACH, BOTH",ra,4.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,1.93,1.75,0.509,0.476,0.033,-0.033,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,5.06
+"PARRA, JOEL",reb,3.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.93,1.75,0.476,0.476,0.001,-0.001,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,3.76
+"BESSON, HUGO",pts,9.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,1.75,1.93,0.5,0.524,-0.024,0.024,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,10.22
+"PARRA, JOEL",pa,11.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.93,1.75,0.369,0.476,-0.106,0.106,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,9.92
+"WASHINGTON JR, TYTY",pr,14.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,1.75,1.93,0.472,0.524,-0.053,0.053,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,14.52
+"THOMPSON, ETHAN",pts,6.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,PAR,1.75,1.93,0.599,0.524,0.074,-0.074,0.09,OVER,UNLISTED,,19.2,8.92
+"BLAKENEY, ANTONIO",pa,13.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,HTA,1.93,1.75,0.523,0.476,0.047,-0.047,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,14.5
+"SATORANSKY, TOMAS",ast,4.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,HTA,1.75,1.93,0.503,0.524,-0.022,0.022,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,4.64
+"PAJOLA, ALESSANDRO",pts,4.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,PAR,1.75,1.93,0.525,0.524,0.0,-0.0,0.09,,UNLISTED,,18.6,5.32
+"Micic, Vasilije",pa,16.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"MILLER-MCINTYRE, CODI",pa,11.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,1.93,1.75,0.555,0.476,0.079,-0.079,0.09,OVER,UNLISTED,,22.0,13.06
+"WARD, TYSON",pa,9.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,1.75,1.93,0.612,0.524,0.087,-0.087,0.09,OVER,UNLISTED,,25.4,11.97
+"JOSEPH, CORY",pts,7.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,OLY,1.93,1.75,0.574,0.476,0.098,-0.098,0.09,OVER,UNLISTED,,24.0,9.53
+"Micic, Vasilije",pra,20.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"WARD, TYSON",pts,7.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,1.93,1.75,0.574,0.476,0.098,-0.098,0.09,OVER,UNLISTED,,25.4,9.23
+"BLAKENEY, ANTONIO",pts,11.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,HTA,1.93,1.75,0.525,0.476,0.049,-0.049,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,12.99
+"Allman Jr., Kyle",pa,12.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"THOMPSON, ETHAN",pa,8.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,PAR,1.75,1.93,0.562,0.524,0.038,-0.038,0.09,,UNLISTED,,19.2,10.49
+"WILEY, AUSTIN",reb,5.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013278   ,Stoiximan,injury,MUN,1.75,1.93,0.332,0.524,-0.192,0.192,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,14.1,4.33
+"JEKIRI, TONYE",pts,6.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009733   ,Stoiximan,"injury,after_cold_game",PAR,1.75,1.93,0.48,0.524,-0.044,0.044,0.09,,UNLISTED,,14.2,6.69
+"LARKIN, SHANE",pa,12.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,ULK,1.93,1.75,0.485,0.476,0.01,-0.01,0.09,,UNLISTED,,21.1,13.09
+"HORTON TUCKER, TALEN",reb,3.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,1.75,1.93,0.431,0.524,-0.093,0.093,0.09,UNDER,UNLISTED,,22.0,3.49
+"FORREST, TRENT",pts,4.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013367   ,Stoiximan,injury,ULK,1.93,1.75,0.574,0.476,0.098,-0.098,0.09,OVER,UNLISTED,,17.1,6.24
+"Clyburn, William",pr,14.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"BALDWIN IV, WADE",pra,20.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,ULK,1.75,1.93,0.44,0.524,-0.084,0.084,0.09,UNDER,UNLISTED,,23.3,19.41
+"FELIZ, ANDRES",pa,14.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game",MAD,1.93,1.75,0.484,0.476,0.008,-0.008,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,14.63
+"BALDWIN IV, WADE",ast,4.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,ULK,1.93,1.75,0.363,0.476,-0.112,0.112,0.09,UNDER,UNLISTED,,23.3,4.04
+"JOKUBAITIS, ROKAS",pts,6.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game",MUN,1.75,1.93,0.567,0.524,0.043,-0.043,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,7.98
+"FRAZIER, TRENT",pts,10.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,VIR,1.93,1.75,0.461,0.476,-0.014,0.014,0.09,,UNLISTED,,21.2,10.15
+"CAMPAZZO, FACUNDO",pa,12.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,MAD,1.75,1.93,0.555,0.524,0.03,-0.03,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,13.62
+"Wilbekin, Scott",fg3m,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"BROWN, ANTHONY",pts,5.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,BES,1.75,1.93,0.525,0.524,0.0,-0.0,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,6.64
+"HORTON TUCKER, TALEN",pa,15.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,1.93,1.75,0.5,0.476,0.024,-0.024,0.09,,UNLISTED,,22.0,16.6
+"JEFFRIES, DAQUAN",pr,12.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,BES,1.75,1.93,0.339,0.524,-0.185,0.185,0.09,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,10.61
+"NDIAYE, MBAYE",reb,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,OLY,1.93,1.75,0.68,0.476,0.204,-0.204,0.09,OVER,UNLISTED,,18.1,3.72
+"HORTON TUCKER, TALEN",pts,12.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,1.93,1.75,0.525,0.476,0.049,-0.049,0.09,,UNLISTED,,22.0,14.04
+"DIARRA, ALIOU",pr,18.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014108   ,Stoiximan,plain,VIR,1.75,1.93,0.32,0.524,-0.204,0.204,0.09,UNDER,UNLISTED,,18.6,15.69
+"Moore Jr., Wendell",pr,18.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"FORREST, TRENT",ast,2.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013367   ,Stoiximan,injury,ULK,1.93,1.75,0.371,0.476,-0.105,0.105,0.09,UNDER,UNLISTED,,17.1,2.33
+"OMORUYI, EUGENE",pra,12.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,BES,1.75,1.93,0.566,0.524,0.041,-0.041,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,14.62
+"HAYES, KEVARRIUS",reb,4.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P010390   ,Stoiximan,injury,PAR,1.72,1.95,0.398,0.531,-0.134,0.134,0.094,UNDER,UNLISTED,,18.9,4.24
+"Allman Jr., Kyle",pts,8.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"Allman Jr., Kyle",pr,11.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"NKAMHOUA, OLIVIER",pr,11.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015140   ,Stoiximan,injury,BAR,1.72,1.95,0.438,0.531,-0.094,0.094,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.9,10.84
+"ROBINSON, JUSTIN",reb,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,1.72,1.95,0.517,0.531,-0.015,0.015,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,1.86
+"HAYES, KEVARRIUS",pts,9.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P010390   ,Stoiximan,injury,PAR,1.72,1.95,0.364,0.531,-0.168,0.168,0.094,UNDER,UNLISTED,,18.9,8.3
+"JEKIRI, TONYE",pr,10.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009733   ,Stoiximan,"injury,after_cold_game",PAR,1.95,1.72,0.447,0.469,-0.021,0.021,0.094,,UNLISTED,,14.2,10.14
+"MILLER-MCINTYRE, CODI",pr,8.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,1.95,1.72,0.6,0.469,0.131,-0.131,0.094,OVER,UNLISTED,,22.0,10.81
+"NDIAYE, MBAYE",pr,8.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,OLY,1.72,1.95,0.6,0.531,0.069,-0.069,0.094,OVER,UNLISTED,,18.1,11.24
+"NOWELL, JAYLEN",pts,7.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014786   ,Stoiximan,injury,BES,1.95,1.72,0.574,0.469,0.105,-0.105,0.094,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.8,9.48
+"JONES, TYRIQUE",pts,6.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011981   ,Stoiximan,injury,OLY,1.95,1.72,0.525,0.469,0.056,-0.056,0.094,OVER,UNLISTED,,16.9,7.78
+"PAJOLA, ALESSANDRO",pa,7.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,PAR,1.72,1.95,0.555,0.531,0.023,-0.023,0.094,,UNLISTED,,18.6,8.75
+"ROBINSON, JUSTIN",ra,5.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,1.95,1.72,0.507,0.469,0.038,-0.038,0.094,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,6.03
+"BELLO, RASHEED",pts,6.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,VIR,1.72,1.95,0.525,0.531,-0.007,0.007,0.094,,UNLISTED,,16.9,7.81
+"OKEKE, CHUMA",pts,7.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,MAD,1.95,1.72,0.312,0.469,-0.157,0.157,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,6.07
+"JUZANG, JOHNNY",pts,4.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014733   ,Stoiximan,injury,ULK,1.72,1.95,0.525,0.531,-0.007,0.007,0.094,,UNLISTED,,13.0,5.48
+"STEVENS, LAMAR",reb,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,PAR,1.72,1.95,0.505,0.531,-0.026,0.026,0.094,,UNLISTED,,21.3,3.92
+"HORTON TUCKER, TALEN",ra,5.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,1.95,1.72,0.507,0.469,0.038,-0.038,0.094,,UNLISTED,,22.0,6.05
+"EDWARDS, KESSLER",pra,11.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,VIR,1.95,1.72,0.404,0.469,-0.065,0.065,0.094,UNDER,UNLISTED,,18.1,10.41
+"LARKIN, SHANE",pts,10.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,ULK,1.95,1.72,0.461,0.469,-0.007,0.007,0.094,,UNLISTED,,21.1,10.39
+"OKEKE, CHUMA",pr,10.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,MAD,1.95,1.72,0.374,0.469,-0.094,0.094,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,9.16
+"EDWARDS, KESSLER",pr,9.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,VIR,1.72,1.95,0.472,0.531,-0.06,0.06,0.094,UNDER,UNLISTED,,18.1,9.44
+"NOWELL, JAYLEN",pr,10.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014786   ,Stoiximan,injury,BES,1.72,1.98,0.548,0.535,0.013,-0.013,0.086,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.8,11.79
+"BRIZUELA, DARIO",ast,2.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game",BAR,1.98,1.72,0.363,0.465,-0.102,0.102,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,2.15
+"PRADILLA, JAIME",reb,3.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P010393   ,Stoiximan,injury,MAD,1.72,1.98,0.476,0.535,-0.059,0.059,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.6,3.7
+"JOKUBAITIS, ROKAS",fg3m,0.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game",MUN,1.98,1.72,0.489,0.465,0.024,-0.024,0.086,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,0.82
+"OBST, ANDREAS",fg3m,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,1.98,1.72,0.375,0.465,-0.09,0.09,0.086,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,2.04
+"OMORUYI, EUGENE",pa,9.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,BES,1.98,1.72,0.555,0.465,0.09,-0.09,0.086,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,11.29
+"OMORUYI, EUGENE",ast,2.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,BES,1.72,1.98,0.363,0.535,-0.172,0.172,0.086,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,2.28
+"Sestina, Nate",pr,7.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"WASHINGTON JR, TYTY",ast,2.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,1.98,1.72,0.606,0.465,0.141,-0.141,0.086,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,3.45
+"OMORUYI, EUGENE",ra,5.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,BES,1.98,1.7,0.474,0.462,0.012,-0.012,0.093,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,5.62
+"PARRA, JOEL",ra,4.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.98,1.7,0.507,0.462,0.045,-0.045,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,5.07
+"JEKIRI, TONYE",reb,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009733   ,Stoiximan,"injury,after_cold_game",PAR,1.7,1.98,0.403,0.538,-0.135,0.135,0.093,UNDER,UNLISTED,,14.2,3.46
+"PARRA, JOEL",fg3m,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.98,1.7,0.375,0.462,-0.087,0.087,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,1.18
+"OMORUYI, EUGENE",pts,6.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,BES,1.98,1.7,0.599,0.462,0.137,-0.137,0.093,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,9.0
+"DIARRA, ALIOU",reb,5.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014108   ,Stoiximan,plain,VIR,1.7,1.98,0.431,0.538,-0.107,0.107,0.093,UNDER,UNLISTED,,18.6,5.47
+"BRIZUELA, DARIO",pts,7.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game",BAR,1.7,1.98,0.567,0.538,0.029,-0.029,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,9.14
+"Micic, Vasilije",ra,7.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"Moore Jr., Wendell",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"Clyburn, William",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"NDIAYE, MBAYE",pts,6.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,OLY,1.98,1.7,0.525,0.462,0.063,-0.063,0.093,OVER,UNLISTED,,18.1,7.53
+"NKAMHOUA, OLIVIER",reb,4.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015140   ,Stoiximan,injury,BAR,1.7,2.0,0.375,0.541,-0.165,0.165,0.088,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.9,3.89
+"CARR, MARCUS",fg3m,1.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,2.0,1.7,0.375,0.459,-0.085,0.085,0.088,UNDER,AVAILABLE,,19.7,1.18
+"NDIAYE, MBAYE",pa,7.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,OLY,2.0,1.7,0.555,0.459,0.095,-0.095,0.088,OVER,UNLISTED,,18.1,8.48
+"SATORANSKY, TOMAS",pr,7.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,HTA,1.7,2.0,0.644,0.541,0.103,-0.103,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,9.89
+"FORREST, TRENT",pa,7.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013367   ,Stoiximan,injury,ULK,2.0,1.7,0.555,0.459,0.095,-0.095,0.088,OVER,UNLISTED,,17.1,8.56
+"BESSON, HUGO",reb,2.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,2.0,1.7,0.476,0.459,0.017,-0.017,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,2.71
+"WATERS, TREMONT",ast,3.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,ASV,2.0,1.7,0.606,0.459,0.147,-0.147,0.088,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,4.52
+"WASHINGTON, DUANE",ra,4.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,2.0,1.7,0.505,0.459,0.045,-0.045,0.088,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,4.86
+"STEVENS, LAMAR",fg3m,0.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014009   ,Stoiximan,injury,PAR,1.67,2.02,0.568,0.547,0.021,-0.021,0.094,,UNLISTED,,21.3,0.83
+"JOSEPH, CORY",ast,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,OLY,1.67,2.02,0.606,0.547,0.059,-0.059,0.094,OVER,UNLISTED,,24.0,3.26
+"JOKUBAITIS, ROKAS",ast,4.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P007519   ,Stoiximan,"injury,after_cold_game",MUN,1.67,2.02,0.363,0.547,-0.184,0.184,0.094,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.4,3.73
+"MILUTINOV, NIKOLA",reb,5.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003941   ,Stoiximan,injury,OLY,1.67,2.02,0.398,0.547,-0.15,0.15,0.094,UNDER,UNLISTED,,16.0,5.25
+"BALDWIN IV, WADE",ra,7.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,ULK,2.02,1.67,0.403,0.453,-0.049,0.049,0.094,,UNLISTED,,23.3,6.97
+"VEZENKOV, SASHA",ra,7.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.67,2.02,0.428,0.547,-0.119,0.119,0.094,UNDER,UNLISTED,,28.0,7.33
+"PRADILLA, JAIME",ra,4.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P010393   ,Stoiximan,injury,MAD,2.02,1.67,0.528,0.453,0.075,-0.075,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.6,5.2
+"MORGAN, CONOR",reb,2.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,BES,2.05,1.67,0.568,0.449,0.119,-0.119,0.087,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,3.19
+"Micic, Vasilije",ast,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"GACH, BOTH",reb,2.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,2.05,1.67,0.568,0.449,0.119,-0.119,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,3.02
+"Moore Jr., Wendell",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"FRAZIER, TRENT",fg3m,2.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,VIR,1.67,2.05,0.375,0.551,-0.176,0.176,0.087,UNDER,UNLISTED,,21.2,2.07
+"OBST, ANDREAS",ast,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,2.05,1.65,0.507,0.446,0.061,-0.061,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,2.71
+"BOLOMBOY, JOEL",pts,6.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009035   ,Stoiximan,injury,ASV,2.05,1.65,0.574,0.446,0.128,-0.128,0.094,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.5,8.61
+"MILLER-MCINTYRE, CODI",ast,5.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,2.07,1.65,0.363,0.444,-0.08,0.08,0.089,UNDER,UNLISTED,,22.0,4.99
+"CARR, MARCUS",ra,5.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,2.07,1.65,0.507,0.444,0.063,-0.063,0.089,OVER,AVAILABLE,,19.7,6.14
+"POWELL, DWIGHT",reb,5.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P015405   ,Stoiximan,injury,ULK,2.07,1.65,0.375,0.444,-0.068,0.068,0.089,UNDER,UNLISTED,,19.2,4.75
+"MALEDON, THEO",reb,3.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,2.07,1.65,0.332,0.444,-0.111,0.111,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,2.7
+"EDWARDS, KESSLER",ra,5.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,VIR,1.65,2.07,0.403,0.556,-0.153,0.153,0.089,UNDER,UNLISTED,,18.1,5.08
+"SHIELDS, SHAVON",reb,3.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007831   ,Stoiximan,"injury,after_hot_game",ULK,1.65,2.07,0.476,0.556,-0.08,0.08,0.089,UNDER,UNLISTED,,26.5,3.8
+"CAMPAZZO, FACUNDO",ast,4.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,MAD,2.07,1.65,0.429,0.444,-0.014,0.014,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,4.45
+"Wainright, Ishmail",pts,5.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"LEDAY, ZACH",reb,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P008987   ,Stoiximan,plain,HTA,1.65,2.07,0.568,0.556,0.011,-0.011,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,4.28
+"BELLO, RASHEED",ast,3.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,VIR,1.65,2.07,0.363,0.556,-0.193,0.193,0.089,UNDER,UNLISTED,,16.9,3.12
+"FOURNIER, EVAN",ast,3.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,2.07,1.65,0.579,0.444,0.135,-0.135,0.089,OVER,UNLISTED,,28.3,4.2
+"FOURNIER, EVAN",fg3m,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013380   ,Stoiximan,injury,OLY,2.07,1.65,0.467,0.444,0.024,-0.024,0.089,,UNLISTED,,28.3,2.59
+"BRYANT, ELIJAH",ra,7.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,2.07,1.65,0.588,0.444,0.144,-0.144,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,8.75
+"BOLOMBOY, JOEL",reb,4.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009035   ,Stoiximan,injury,ASV,1.65,2.07,0.68,0.556,0.124,-0.124,0.089,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.5,5.95
+"WASHINGTON, DUANE",ast,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013370   ,Stoiximan,injury,MUN,2.1,1.62,0.507,0.435,0.071,-0.071,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.4,2.97
+"JONES, DAMIAN",reb,2.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015103   ,Stoiximan,injury,MAD,2.1,1.62,0.398,0.435,-0.038,0.038,0.093,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,11.1,2.32
+"OKEKE, CHUMA",fg3m,1.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,MAD,1.62,2.1,0.375,0.565,-0.19,0.19,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,1.21
+"CARR, MARCUS",reb,1.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,1.62,2.1,0.557,0.565,-0.008,0.008,0.093,,AVAILABLE,,19.7,1.94
+"MALEDON, THEO",ast,4.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,1.62,2.1,0.363,0.565,-0.201,0.201,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,3.92
+"BROWN, ANTHONY",fg3m,1.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009025   ,Stoiximan,injury,BES,2.1,1.62,0.375,0.435,-0.061,0.061,0.093,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.5,1.24
+"BRYANT, ELIJAH",reb,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,1.62,2.1,0.66,0.565,0.096,-0.096,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,4.58
+"GACH, BOTH",ast,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P013900   ,Stoiximan,injury,ASV,2.1,1.62,0.606,0.435,0.171,-0.171,0.093,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,2.04
+"JONES, TYRIQUE",reb,4.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011981   ,Stoiximan,injury,OLY,1.62,2.1,0.476,0.565,-0.088,0.088,0.093,UNDER,UNLISTED,,16.9,4.65
+"VEZENKOV, SASHA",reb,5.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.62,2.1,0.476,0.565,-0.088,0.088,0.093,UNDER,UNLISTED,,28.0,5.71
+"WASHINGTON JR, TYTY",fg3m,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,2.12,1.62,0.375,0.433,-0.058,0.058,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,1.33
+"Micic, Vasilije",reb,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"Allman Jr., Kyle",ra,4.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"BESSON, HUGO",fg3m,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015164   ,Stoiximan,injury,ASV,2.12,1.62,0.375,0.433,-0.058,0.058,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.7,1.26
+"Clyburn, William",reb,3.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"JEFFRIES, DAQUAN",reb,2.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,BES,1.62,2.12,0.398,0.567,-0.169,0.169,0.089,UNDER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,2.34
+"JONES, CARLIK",reb,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.62,2.12,0.476,0.567,-0.091,0.091,0.089,UNDER,UNLISTED,,28.1,3.6
+"FELIZ, ANDRES",fg3m,1.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game",MAD,2.12,1.62,0.375,0.433,-0.058,0.058,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,1.3
+"ROBINSON, JUSTIN",ast,3.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,2.15,1.6,0.571,0.427,0.145,-0.145,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,4.17
+"LARKIN, SHANE",fg3m,1.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,ULK,1.6,2.15,0.489,0.573,-0.084,0.084,0.09,UNDER,UNLISTED,,21.1,1.77
+"HORTON TUCKER, TALEN",fg3m,0.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,1.6,2.15,0.604,0.573,0.031,-0.031,0.09,,UNLISTED,,22.0,1.13
+"BRYANT, ELIJAH",ast,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,2.15,1.6,0.571,0.427,0.145,-0.145,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,4.17
+"WATERS, TREMONT",fg3m,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015165   ,Stoiximan,injury,ASV,2.15,1.6,0.568,0.427,0.141,-0.141,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.6,1.94
+"ROBINSON, JUSTIN",fg3m,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P014008   ,Stoiximan,"injury,after_cold_game",BAR,1.6,2.15,0.578,0.573,0.005,-0.005,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.1,2.09
+"PARRA, JOEL",ast,1.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P007464   ,Stoiximan,injury,BAR,1.6,2.15,0.363,0.573,-0.21,0.21,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.4,1.31
+"CARR, MARCUS",ast,4.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012707   ,Stoiximan,after_hot_game,VIR,1.6,2.15,0.371,0.573,-0.202,0.202,0.09,UNDER,AVAILABLE,,19.7,4.2
+"EDWARDS, KESSLER",reb,3.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,VIR,1.6,2.15,0.568,0.573,-0.006,0.006,0.09,,UNLISTED,,18.1,4.11
+"BALDWIN IV, WADE",reb,3.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009863   ,Stoiximan,injury,ULK,2.15,1.6,0.375,0.427,-0.051,0.051,0.09,UNDER,UNLISTED,,23.3,2.93
+"LUCIC, VLADIMIR",reb,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P001288   ,Stoiximan,injury,MUN,2.15,1.6,0.517,0.427,0.09,-0.09,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,18.7,2.96
+"DA SILVA, OSCAR",reb,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P011244   ,Stoiximan,injury,MUN,2.15,1.6,0.66,0.427,0.233,-0.233,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.4,3.64
+"MARTIN, TYRESE",reb,4.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015138   ,Stoiximan,injury,BAR,1.6,2.15,0.398,0.573,-0.176,0.176,0.09,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,21.4,4.3
+"WASHINGTON JR, TYTY",reb,2.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P015162   ,Stoiximan,injury,ASV,2.15,1.6,0.568,0.427,0.141,-0.141,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,24.2,3.16
+"NORRIS, MILES",fg3m,0.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014134   ,Stoiximan,injury,MUN,2.15,1.6,0.418,0.427,-0.009,0.009,0.09,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,13.1,0.63
+"CAMPAZZO, FACUNDO",fg3m,1.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P005928   ,Stoiximan,injury,MAD,2.2,1.57,0.467,0.416,0.051,-0.051,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,19.5,1.62
+"OMORUYI, EUGENE",reb,2.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014207   ,Stoiximan,injury,BES,2.2,1.57,0.568,0.416,0.151,-0.151,0.091,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.2,3.33
+"JEFFRIES, DAQUAN",fg3m,1.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014785   ,Stoiximan,injury,BES,2.2,1.57,0.375,0.416,-0.042,0.042,0.091,,UNLISTED,a teammate's status is uncertain - minutes may shift,19.1,1.25
+"OBST, ANDREAS",ra,3.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P004508   ,Stoiximan,injury,MUN,2.2,1.57,0.692,0.416,0.276,-0.276,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.4,4.7
+"NDIAYE, MBAYE",ast,0.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,OLY,1.57,2.2,0.606,0.584,0.023,-0.023,0.091,,UNLISTED,,18.1,0.95
+"FRAZIER, TRENT",ast,2.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P015029   ,Stoiximan,plain,VIR,1.57,2.2,0.606,0.584,0.023,-0.023,0.091,,UNLISTED,,21.2,3.22
+"JESSUP, JUSTINIAN",reb,1.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P013290   ,Stoiximan,injury,MUN,1.57,2.2,0.66,0.584,0.077,-0.077,0.091,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.0,2.34
+"MILLER-MCINTYRE, CODI",reb,2.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,1.57,2.2,0.476,0.584,-0.107,0.107,0.091,UNDER,UNLISTED,,22.0,2.74
+"VEZENKOV, SASHA",fg3m,1.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.57,2.2,0.569,0.584,-0.015,0.015,0.091,,UNLISTED,,28.0,2.07
+"SATORANSKY, TOMAS",reb,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P002939   ,Stoiximan,plain,HTA,2.22,1.57,0.476,0.414,0.062,-0.062,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,25.8,3.78
+"FELIZ, ANDRES",ast,2.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P011247   ,Stoiximan,"injury,after_hot_game",MAD,1.57,2.22,0.507,0.586,-0.079,0.079,0.087,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.9,2.82
+"Allman Jr., Kyle",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"PAJOLA, ALESSANDRO",ast,3.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,PAR,1.57,2.22,0.429,0.586,-0.156,0.156,0.087,UNDER,UNLISTED,,18.6,3.43
+"DEJULIUS, DAVID",fg3m,0.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P013250   ,Stoiximan,injury,BES,1.55,2.25,0.604,0.592,0.012,-0.012,0.09,,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,1.13
+"Wilbekin, Scott",ast,2.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"OKEKE, CHUMA",reb,2.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014006   ,Stoiximan,injury,MAD,2.25,1.55,0.568,0.408,0.16,-0.16,0.09,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.8,3.09
+"NOWELL, JAYLEN",reb,1.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014786   ,Stoiximan,injury,BES,1.55,2.25,0.66,0.592,0.068,-0.068,0.09,OVER,UNLISTED,a teammate's status is uncertain - minutes may shift,19.8,2.31
+"LARKIN, SHANE",ast,1.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P007200   ,Stoiximan,injury,ULK,2.27,1.55,0.708,0.406,0.303,-0.303,0.086,OVER,UNLISTED,,21.1,2.69
+"Allman Jr., Kyle",reb,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"WARD, TYSON",ast,1.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,2.27,1.55,0.822,0.406,0.416,-0.416,0.086,OVER,UNLISTED,,25.4,2.74
+"THOMPSON, ETHAN",ast,1.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,PAR,1.53,2.27,0.429,0.597,-0.168,0.168,0.094,UNDER,UNLISTED,,19.2,1.57
+"BLAKENEY, ANTONIO",fg3m,2.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,HTA,1.5,2.35,0.375,0.61,-0.236,0.236,0.092,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,2.01
+"HORTON TUCKER, TALEN",ast,1.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014124   ,Stoiximan,"injury,after_hot_game",ULK,2.35,1.5,0.677,0.39,0.287,-0.287,0.092,OVER,UNLISTED,,22.0,2.56
+"PUNTER, KEVIN",ast,2.5,,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009862   ,Stoiximan,"injury,after_cold_game",BAR,2.37,1.5,0.429,0.388,0.042,-0.042,0.089,,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,23.3,2.53
+"Allman Jr., Kyle",fg3m,1.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"WARD, TYSON",fg3m,0.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012610   ,Stoiximan,injury,OLY,1.47,2.42,0.578,0.622,-0.044,0.044,0.093,,UNLISTED,,25.4,1.0
+"Klintman, Bobi",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"MALEDON, THEO",fg3m,0.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P007027   ,Stoiximan,injury,MAD,1.47,2.42,0.568,0.622,-0.054,0.054,0.093,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,20.2,0.93
+"NDIAYE, MBAYE",fg3m,0.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P012731   ,Stoiximan,injury,OLY,2.42,1.47,0.418,0.378,0.04,-0.04,0.093,,UNLISTED,,18.1,0.54
+"JANTUNEN, MIKAEL",fg3m,0.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P012613   ,Stoiximan,injury,MAD,1.47,2.47,0.568,0.627,-0.059,0.059,0.085,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.6,0.84
+"PAJOLA, ALESSANDRO",fg3m,0.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P006739   ,Stoiximan,injury,PAR,1.47,2.47,0.568,0.627,-0.059,0.059,0.085,UNDER,UNLISTED,,18.6,0.91
+"JOSEPH, CORY",fg3m,1.5,,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P014316   ,Stoiximan,injury,OLY,2.5,1.45,0.375,0.367,0.008,-0.008,0.09,,UNLISTED,,24.0,1.21
+"JONES, CARLIK",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013369   ,Stoiximan,injury,PAR,1.45,2.5,0.74,0.633,0.107,-0.107,0.09,OVER,UNLISTED,,28.1,1.18
+"MORGAN, CONOR",fg3m,0.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P009680   ,Stoiximan,injury,BES,1.44,2.52,0.604,0.636,-0.032,0.032,0.091,,UNLISTED,a teammate's status is uncertain - minutes may shift,20.8,1.11
+"BRYANT, ELIJAH",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P009846   ,Stoiximan,after_hot_game,HTA,1.44,2.55,0.857,0.639,0.218,-0.218,0.087,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,29.6,1.38
+"BELLO, RASHEED",fg3m,1.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014802   ,Stoiximan,plain,VIR,2.57,1.42,0.375,0.356,0.019,-0.019,0.093,,UNLISTED,,16.9,1.16
+"JUZANG, JOHNNY",fg3m,0.5,,2026.0,19.0,181.0,BES vs ULK,"Dec 22, 2026 18:00",P014733   ,Stoiximan,injury,ULK,1.42,2.57,0.568,0.644,-0.076,0.076,0.093,UNDER,UNLISTED,,13.0,0.92
+"THOMPSON, ETHAN",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P014742   ,Stoiximan,injury,PAR,1.42,2.57,0.857,0.644,0.213,-0.213,0.093,OVER,UNLISTED,,19.2,1.47
+"MILLER-MCINTYRE, CODI",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P009048   ,Stoiximan,injury,OLY,1.42,2.6,0.74,0.647,0.093,-0.093,0.089,OVER,UNLISTED,,22.0,1.21
+"BRIZUELA, DARIO",fg3m,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,183.0,ASV vs BAR,"Dec 22, 2026 20:00",P009992   ,Stoiximan,"injury,after_cold_game",BAR,1.4,2.65,0.857,0.654,0.203,-0.203,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,17.7,1.48
+"PRADILLA, JAIME",ast,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P010393   ,Stoiximan,injury,MAD,1.4,2.65,0.822,0.654,0.168,-0.168,0.092,OVER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,16.6,1.5
+"EDWARDS, KESSLER",ast,0.5,,2026.0,19.0,185.0,VIR vs MAD,"Dec 22, 2026 20:30",P014416   ,Stoiximan,plain,VIR,1.4,2.65,0.606,0.654,-0.048,0.048,0.092,,UNLISTED,,18.1,0.97
+"Sestina, Nate",fg3m,0.5,player not found,,,,,,,,,,,,,,,,,,,,,
+"BLAKENEY, ANTONIO",ast,1.5,,2026.0,19.0,182.0,HTA vs PAR,"Dec 22, 2026 19:45",P013402   ,Stoiximan,after_hot_game,HTA,1.4,2.67,0.429,0.656,-0.227,0.227,0.089,UNDER,NO_REPORT,team injury report not filed yet - re-run closer to tip-off,22.9,1.51
+"VEZENKOV, SASHA",ast,0.5,model P above 70% runs overconfident; treat as ~65%,2026.0,19.0,184.0,MUN vs OLY,"Dec 22, 2026 20:00",P003469   ,Stoiximan,injury,OLY,1.34,2.92,0.822,0.685,0.137,-0.137,0.089,OVER,UNLISTED,,28.0,1.62
