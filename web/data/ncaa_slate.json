@@ -36,12 +36,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 578,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 11.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -95,20 +101,13 @@
        "opp": "NIU",
        "value": 4.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 0.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 4.9 rebounds + assists against a line of 8.5 (-3.6).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: under 8.5 in 4 of his last 5 and 8 of his last 10 games (average 5.0).",
-      "Per-minute production is up lately: 9.6 per 30 minutes over the last 5 games, against 7.7 for the season.",
-      "Matchup: Butler Bulldogs allow 42.3 rebounds + assists per game to opponents, rank 578 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 7 of his last 10 games (average 6.1).",
+      "Matchup: Butler Bulldogs allow 43.0 rebounds + assists per game to opponents, rank 550 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 66%. Gap +19 points, expected return +29% per bet at 1.95."
      ]
     },
@@ -138,8 +137,14 @@
      "n_l5": 5,
      "hit_l10": 9,
      "n_l10": 10,
-     "opp_rank": 551,
+     "opp_rank": 532,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 5.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -193,20 +198,13 @@
        "opp": "NIU",
        "value": 2.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 0.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 2.4 assists against a line of 5.5 (-3.1).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: under 5.5 in 4 of his last 5 and 9 of his last 10 games (average 2.8).",
-      "Per-minute production is up lately: 6.3 per 30 minutes over the last 5 games, against 4.4 for the season.",
-      "Matchup: Butler Bulldogs allow 12.7 assists per game to opponents, rank 551 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: under 5.5 in 4 of his last 5 and 9 of his last 10 games (average 3.3).",
+      "Matchup: Butler Bulldogs allow 12.9 assists per game to opponents, rank 532 of 708 (about average).",
       "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 71%. Gap +15 points, expected return +17% per bet at 1.65."
      ]
     },
@@ -232,12 +230,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 545,
+     "opp_rank": 526,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 36.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -291,20 +295,14 @@
        "opp": "NIU",
        "value": 10.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 6.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 13.2 points + rebounds + assists against a line of 19.5 (-6.2).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: under 19.5 in 3 of his last 5 and 8 of his last 10 games (average 12.9).",
-      "Per-minute production is up lately: 24.7 per 30 minutes over the last 5 games, against 20.4 for the season.",
-      "Matchup: Butler Bulldogs allow 114.7 points + rebounds + assists per game to opponents, rank 545 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: under 19.5 in 2 of his last 5 and 7 of his last 10 games (average 15.9).",
+      "Per-minute production is up lately: 27.2 per 30 minutes over the last 5 games, against 21.8 for the season.",
+      "Matchup: Butler Bulldogs allow 115.9 points + rebounds + assists per game to opponents, rank 526 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 59%. Gap +12 points, expected return +13% per bet at 1.91."
      ]
     },
@@ -334,8 +332,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 551,
+     "opp_rank": 532,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 3.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -389,19 +393,13 @@
        "opp": "NIU",
        "value": 0.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 3.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 2.0 assists against a line of 3.5 (-1.5).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
       "Recent form: under 3.5 in 4 of his last 5 and 8 of his last 10 games (average 2.0).",
-      "Matchup: Butler Bulldogs allow 12.7 assists per game to opponents, rank 551 of 708 (about average).",
+      "Matchup: Butler Bulldogs allow 12.9 assists per game to opponents, rank 532 of 708 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 65%. Gap +12 points, expected return +13% per bet at 1.75."
      ]
     },
@@ -431,8 +429,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 574,
+     "opp_rank": 551,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 4.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -486,20 +490,14 @@
        "opp": "NIU",
        "value": 1.0,
        "min": 15.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 1.0,
-       "min": 13.0
       }
      ],
      "reasons": [
       "The model expects 3.7 rebounds against a line of 4.5 (-0.8).",
-      "Expected minutes: about 21 (normal range 14\u201329), against 16.3 per game this season and 19.0 over his last 5.",
-      "Recent form: under 4.5 in 3 of his last 5 and 8 of his last 10 games (average 3.5).",
-      "Per-minute production is up lately: 8.3 per 30 minutes over the last 5 games, against 6.0 for the season.",
-      "Matchup: Butler Bulldogs allow 29.6 rebounds per game to opponents, rank 574 of 708 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201329), against 16.9 per game this season and 20.6 over his last 5.",
+      "Recent form: under 4.5 in 3 of his last 5 and 8 of his last 10 games (average 3.8).",
+      "Per-minute production is up lately: 8.2 per 30 minutes over the last 5 games, against 6.3 for the season.",
+      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 551 of 708 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 54%. Gap +11 points, expected return +16% per bet at 2.15."
      ]
     },
@@ -525,12 +523,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 9,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 578,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 8.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -584,20 +588,14 @@
        "opp": "NIU",
        "value": 5.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 5.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 7.5 (-2.2).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
-      "Recent form: under 7.5 in 4 of his last 5 and 9 of his last 10 games (average 5.5).",
-      "Per-minute production is up lately: 7.0 per 30 minutes over the last 5 games, against 6.0 for the season.",
-      "Matchup: Butler Bulldogs allow 42.3 rebounds + assists per game to opponents, rank 578 of 708 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 8 of his last 10 games (average 5.8).",
+      "Per-minute production is up lately: 7.3 per 30 minutes over the last 5 games, against 6.3 for the season.",
+      "Matchup: Butler Bulldogs allow 43.0 rebounds + assists per game to opponents, rank 550 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 61%. Gap +11 points, expected return +12% per bet at 1.85."
      ]
     },
@@ -623,12 +621,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 525,
+     "opp_rank": 511,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 30.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -682,20 +686,14 @@
        "opp": "NIU",
        "value": 8.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 6.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 10.7 points + assists against a line of 15.5 (-4.8).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 8 of his last 10 games (average 10.7).",
-      "Per-minute production is up lately: 21.3 per 30 minutes over the last 5 games, against 17.2 for the season.",
-      "Matchup: Butler Bulldogs allow 85.1 points + assists per game to opponents, rank 525 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 7 of his last 10 games (average 13.1).",
+      "Per-minute production is up lately: 23.2 per 30 minutes over the last 5 games, against 18.0 for the season.",
+      "Matchup: Butler Bulldogs allow 85.9 points + assists per game to opponents, rank 511 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 58%. Gap +11 points, expected return +13% per bet at 1.93."
      ]
     },
@@ -721,12 +719,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 601,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 2.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -780,20 +784,14 @@
        "opp": "NIU",
        "value": 1.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 0.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 0.8 threes against a line of 1.5 (-0.7).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 8 of his last 10 games (average 1.1).",
-      "Per-minute production is up lately: 2.2 per 30 minutes over the last 5 games, against 1.6 for the season.",
-      "Matchup: Butler Bulldogs allow 6.7 threes per game to opponents, rank 596 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 7 of his last 10 games (average 1.3).",
+      "Per-minute production is up lately: 2.5 per 30 minutes over the last 5 games, against 1.8 for the season.",
+      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 601 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 61%. Gap +10 points, expected return +12% per bet at 1.82."
      ]
     },
@@ -819,12 +817,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 545,
+     "opp_rank": 526,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 25.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -878,19 +882,13 @@
        "opp": "NIU",
        "value": 19.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 13.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 16.5 points + rebounds + assists against a line of 21.5 (-5.0).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 7 of his last 10 games (average 16.6).",
-      "Matchup: Butler Bulldogs allow 114.7 points + rebounds + assists per game to opponents, rank 545 of 708 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
+      "Recent form: under 21.5 in 2 of his last 5 and 6 of his last 10 games (average 17.8).",
+      "Matchup: Butler Bulldogs allow 115.9 points + rebounds + assists per game to opponents, rank 526 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 60%. Gap +9 points, expected return +8% per bet at 1.80."
      ]
     },
@@ -916,12 +914,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 536,
+     "opp_rank": 515,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 31.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -975,20 +979,14 @@
        "opp": "NIU",
        "value": 8.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 6.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 10.9 points + rebounds against a line of 13.5 (-2.6).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 7 of his last 10 games (average 10.1).",
-      "Per-minute production is up lately: 18.4 per 30 minutes over the last 5 games, against 16.0 for the season.",
-      "Matchup: Butler Bulldogs allow 102.0 points + rebounds per game to opponents, rank 536 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 6 of his last 10 games (average 12.6).",
+      "Per-minute production is up lately: 21.8 per 30 minutes over the last 5 games, against 16.9 for the season.",
+      "Matchup: Butler Bulldogs allow 103.0 points + rebounds per game to opponents, rank 515 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 57%. Gap +8 points, expected return +8% per bet at 1.90."
      ]
     },
@@ -1018,8 +1016,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 536,
+     "opp_rank": 515,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 10.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1073,19 +1077,13 @@
        "opp": "NIU",
        "value": 10.0,
        "min": 15.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 6.0,
-       "min": 13.0
       }
      ],
      "reasons": [
       "The model expects 10.1 points + rebounds against a line of 12.5 (-2.4).",
-      "Expected minutes: about 21 (normal range 14\u201329), against 16.3 per game this season and 19.0 over his last 5.",
-      "Recent form: under 12.5 in 3 of his last 5 and 8 of his last 10 games (average 8.9).",
-      "Matchup: Butler Bulldogs allow 102.0 points + rebounds per game to opponents, rank 536 of 708 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201329), against 16.9 per game this season and 20.6 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 8 of his last 10 games (average 9.3).",
+      "Matchup: Butler Bulldogs allow 103.0 points + rebounds per game to opponents, rank 515 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 57%. Gap +8 points, expected return +7% per bet at 1.88."
      ]
     },
@@ -1111,12 +1109,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 525,
+     "opp_rank": 511,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 20.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1170,19 +1174,13 @@
        "opp": "NIU",
        "value": 14.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 11.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 13.2 points + assists against a line of 17.5 (-4.3).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 7 of his last 10 games (average 13.1).",
-      "Matchup: Butler Bulldogs allow 85.1 points + assists per game to opponents, rank 525 of 708 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
+      "Recent form: under 17.5 in 2 of his last 5 and 6 of his last 10 games (average 14.0).",
+      "Matchup: Butler Bulldogs allow 85.9 points + assists per game to opponents, rank 511 of 708 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 60%. Gap +7 points, expected return +5% per bet at 1.75."
      ]
     },
@@ -1208,12 +1206,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 515,
+     "opp_rank": 500,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 25.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1267,20 +1271,14 @@
        "opp": "NIU",
        "value": 6.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 6.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 8.4 points against a line of 10.5 (-2.1).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: under 10.5 in 2 of his last 5 and 7 of his last 10 games (average 7.9).",
-      "Per-minute production is up lately: 15.0 per 30 minutes over the last 5 games, against 12.7 for the season.",
-      "Matchup: Butler Bulldogs allow 72.4 points per game to opponents, rank 515 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: under 10.5 in 1 of his last 5 and 6 of his last 10 games (average 9.8).",
+      "Per-minute production is up lately: 17.7 per 30 minutes over the last 5 games, against 13.2 for the season.",
+      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 500 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 56%. Gap +7 points, expected return +6% per bet at 1.87."
      ]
     },
@@ -1310,8 +1308,14 @@
      "n_l5": 5,
      "hit_l10": 9,
      "n_l10": 10,
-     "opp_rank": 551,
+     "opp_rank": 532,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 1.0,
+       "min": 23.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1365,19 +1369,13 @@
        "opp": "NIU",
        "value": 0.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 2.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 1.6 assists against a line of 2.5 (-0.9).",
-      "Expected minutes: about 27 (normal range 19\u201333), against 24.3 per game this season and 23.8 over his last 5.",
-      "Recent form: under 2.5 in 5 of his last 5 and 9 of his last 10 games (average 1.8).",
-      "Matchup: Butler Bulldogs allow 12.7 assists per game to opponents, rank 551 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 19\u201333), against 24.2 per game this season and 23.4 over his last 5.",
+      "Recent form: under 2.5 in 5 of his last 5 and 9 of his last 10 games (average 1.7).",
+      "Matchup: Butler Bulldogs allow 12.9 assists per game to opponents, rank 532 of 708 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 62%. Gap +7 points, expected return +5% per bet at 1.70."
      ]
     },
@@ -1403,12 +1401,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 536,
+     "opp_rank": 515,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 22.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1462,19 +1466,13 @@
        "opp": "NIU",
        "value": 19.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 10.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 14.5 points + rebounds against a line of 17.5 (-3.0).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 6 of his last 10 games (average 14.6).",
-      "Matchup: Butler Bulldogs allow 102.0 points + rebounds per game to opponents, rank 536 of 708 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
+      "Recent form: under 17.5 in 2 of his last 5 and 5 of his last 10 games (average 15.8).",
+      "Matchup: Butler Bulldogs allow 103.0 points + rebounds per game to opponents, rank 515 of 708 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 58%. Gap +6 points, expected return +3% per bet at 1.78."
      ]
     },
@@ -1500,12 +1498,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 574,
+     "opp_rank": 551,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 5.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1559,20 +1563,14 @@
        "opp": "NIU",
        "value": 5.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 2.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 3.3 rebounds against a line of 3.5 (-0.2).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
-      "Recent form: under 3.5 in 3 of his last 5 and 7 of his last 10 games (average 3.5).",
-      "Per-minute production is up lately: 4.8 per 30 minutes over the last 5 games, against 3.9 for the season.",
-      "Matchup: Butler Bulldogs allow 29.6 rebounds per game to opponents, rank 574 of 708 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 6 of his last 10 games (average 3.8).",
+      "Per-minute production is up lately: 4.8 per 30 minutes over the last 5 games, against 4.1 for the season.",
+      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 551 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +5% per bet at 1.93."
      ]
     },
@@ -1598,12 +1596,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 515,
+     "opp_rank": 500,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 17.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1657,19 +1661,13 @@
        "opp": "NIU",
        "value": 14.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 8.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 11.2 points against a line of 14.5 (-3.3).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
-      "Recent form: under 14.5 in 4 of his last 5 and 8 of his last 10 games (average 11.1).",
-      "Matchup: Butler Bulldogs allow 72.4 points per game to opponents, rank 515 of 708 (about average).",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
+      "Recent form: under 14.5 in 3 of his last 5 and 7 of his last 10 games (average 12.0).",
+      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 500 of 708 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 59%. Gap +6 points, expected return +3% per bet at 1.75."
      ]
     },
@@ -1695,12 +1693,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 485,
+     "opp_rank": 445,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 3.0,
+       "min": 39.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -1754,20 +1758,14 @@
        "opp": "WCU",
        "value": 2.0,
        "min": 28.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 2.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 1.9 threes against a line of 1.5 (+0.4).",
-      "Expected minutes: about 33 (normal range 26\u201337), against 30.3 per game this season and 32.0 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 10 games (average 1.9).",
-      "Per-minute production is down lately: 1.2 per 30 minutes over the last 5 games, against 2.0 for the season.",
-      "Matchup: Marquette Golden Eagles allow 7.5 threes per game to opponents, rank 485 of 708 (about average).",
+      "Expected minutes: about 33 (normal range 26\u201337), against 30.9 per game this season and 33.8 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 2.0).",
+      "Per-minute production is down lately: 1.4 per 30 minutes over the last 5 games, against 2.0 for the season.",
+      "Matchup: Marquette Golden Eagles allow 7.8 threes per game to opponents, rank 445 of 708 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 48%. Gap +6 points, expected return +5% per bet at 2.18."
      ]
     },
@@ -1793,12 +1791,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 515,
+     "opp_rank": 500,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 12.0,
+       "min": 38.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1852,19 +1856,13 @@
        "opp": "NIU",
        "value": 16.0,
        "min": 29.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 9.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 13.8 points against a line of 14.5 (-0.8).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 28.8 per game this season and 29.0 over his last 5.",
-      "Recent form: under 14.5 in 3 of his last 5 and 6 of his last 10 games (average 13.3).",
-      "Matchup: Butler Bulldogs allow 72.4 points per game to opponents, rank 515 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 29.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 14.5 in 4 of his last 5 and 6 of his last 10 games (average 13.6).",
+      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 500 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.88."
      ]
     },
@@ -1890,12 +1888,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 601,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 1.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -1949,19 +1953,13 @@
        "opp": "NIU",
        "value": 1.0,
        "min": 15.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 0.0,
-       "min": 13.0
       }
      ],
      "reasons": [
       "The model expects 0.8 threes against a line of 0.5 (+0.2).",
-      "Expected minutes: about 21 (normal range 14\u201329), against 16.3 per game this season and 19.0 over his last 5.",
-      "Recent form: under 0.5 in 2 of his last 5 and 5 of his last 10 games (average 0.5).",
-      "Matchup: Butler Bulldogs allow 6.7 threes per game to opponents, rank 596 of 708 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201329), against 16.9 per game this season and 20.6 over his last 5.",
+      "Recent form: under 0.5 in 1 of his last 5 and 4 of his last 10 games (average 0.6).",
+      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 601 of 708 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +3% per bet at 2.12."
      ]
     },
@@ -1987,12 +1985,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 707,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 26.0,
+       "min": 39.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -2046,19 +2050,14 @@
        "opp": "WCU",
        "value": 11.0,
        "min": 28.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 16.0,
-       "min": 31.0
       }
      ],
      "reasons": [
       "The model expects 12.3 points against a line of 13.5 (-1.2).",
-      "Expected minutes: about 33 (normal range 26\u201337), against 30.3 per game this season and 32.0 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 12.3).",
-      "Matchup: Marquette Golden Eagles allow 57.6 points per game to opponents, rank 707 of 708 (one of the stingiest).",
+      "Expected minutes: about 33 (normal range 26\u201337), against 30.9 per game this season and 33.8 over his last 5.",
+      "Recent form: under 13.5 in 1 of his last 5 and 4 of his last 10 games (average 13.3).",
+      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 12.6 for the season.",
+      "Matchup: Marquette Golden Eagles allow 59.0 points per game to opponents, rank 706 of 708 (one of the stingiest).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +1% per bet at 1.80."
      ]
     },
@@ -2084,12 +2083,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 705,
+     "opp_rank": 704,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 10.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -2143,19 +2148,13 @@
        "opp": "WCU",
        "value": 16.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 2.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 11.8 points + rebounds against a line of 11.5 (+0.3).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 5 of his last 10 games (average 10.9).",
-      "Matchup: Marquette Golden Eagles allow 86.5 points + rebounds per game to opponents, rank 705 of 708 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 5 of his last 10 games (average 11.7).",
+      "Matchup: Marquette Golden Eagles allow 87.5 points + rebounds per game to opponents, rank 704 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 51%. Gap +4 points, expected return +0% per bet at 1.95."
      ]
     },
@@ -2185,8 +2184,14 @@
      "n_l5": 5,
      "hit_l10": 9,
      "n_l10": 10,
-     "opp_rank": 515,
+     "opp_rank": 500,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 6.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -2240,20 +2245,13 @@
        "opp": "NIU",
        "value": 9.0,
        "min": 15.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 5.0,
-       "min": 13.0
       }
      ],
      "reasons": [
       "The model expects 6.4 points against a line of 8.5 (-2.1).",
-      "Expected minutes: about 21 (normal range 14\u201329), against 16.3 per game this season and 19.0 over his last 5.",
-      "Recent form: under 8.5 in 5 of his last 5 and 9 of his last 10 games (average 5.4).",
-      "Per-minute production is down lately: 7.4 per 30 minutes over the last 5 games, against 9.9 for the season.",
-      "Matchup: Butler Bulldogs allow 72.4 points per game to opponents, rank 515 of 708 (about average).",
+      "Expected minutes: about 21 (normal range 14\u201329), against 16.9 per game this season and 20.6 over his last 5.",
+      "Recent form: under 8.5 in 5 of his last 5 and 9 of his last 10 games (average 5.5).",
+      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 500 of 708 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 58%. Gap +4 points, expected return -0% per bet at 1.72."
      ]
     },
@@ -2279,12 +2277,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 707,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 0.0,
+       "min": 17.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -2338,19 +2342,13 @@
        "opp": "WCU",
        "value": 4.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 4.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 6.7 points against a line of 4.5 (+2.2).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.0 per game this season and 26.6 over his last 5.",
-      "Recent form: over 4.5 in 3 of his last 5 and 5 of his last 10 games (average 5.5).",
-      "Matchup: Marquette Golden Eagles allow 57.6 points per game to opponents, rank 707 of 708 (one of the stingiest).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 23.5 per game this season and 23.2 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 5 of his last 10 games (average 5.1).",
+      "Matchup: Marquette Golden Eagles allow 59.0 points per game to opponents, rank 706 of 708 (one of the stingiest).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return +0% per bet at 1.93."
      ]
     },
@@ -2380,8 +2378,14 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 601,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 0.0,
+       "min": 23.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -2435,20 +2439,14 @@
        "opp": "NIU",
        "value": 0.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 0.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 0.3 threes against a line of 0.5 (-0.2).",
-      "Expected minutes: about 27 (normal range 19\u201333), against 24.3 per game this season and 23.8 over his last 5.",
+      "Expected minutes: about 27 (normal range 19\u201333), against 24.2 per game this season and 23.4 over his last 5.",
       "Recent form: over 0.5 in 2 of his last 5 and 2 of his last 10 games (average 0.2).",
       "Per-minute production is up lately: 0.6 per 30 minutes over the last 5 games, against 0.3 for the season.",
-      "Matchup: Butler Bulldogs allow 6.7 threes per game to opponents, rank 596 of 708 (about average).",
+      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 601 of 708 (about average).",
       "Market: Stoiximan's odds imply 32% for this side (margin removed); the model says 35%. Gap +4 points, expected return +3% per bet at 2.92."
      ]
     },
@@ -2474,12 +2472,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 566,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 2.0,
+       "min": 17.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -2533,20 +2537,13 @@
        "opp": "WCU",
        "value": 2.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 0.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 1.8 assists against a line of 1.5 (+0.3).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.0 per game this season and 26.6 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 10 games (average 1.6).",
-      "Per-minute production is down lately: 1.4 per 30 minutes over the last 5 games, against 1.9 for the season.",
-      "Matchup: Marquette Golden Eagles allow 12.5 assists per game to opponents, rank 566 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 23.5 per game this season and 23.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 10 games (average 1.8).",
+      "Matchup: Marquette Golden Eagles allow 12.9 assists per game to opponents, rank 537 of 708 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 49%. Gap +4 points, expected return -1% per bet at 2.02."
      ]
     },
@@ -2576,8 +2573,14 @@
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 536,
+     "opp_rank": 515,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 20.0,
+       "min": 38.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -2631,19 +2634,13 @@
        "opp": "NIU",
        "value": 18.0,
        "min": 29.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 18.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 20.1 points + rebounds against a line of 21.5 (-1.4).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 28.8 per game this season and 29.0 over his last 5.",
-      "Recent form: under 21.5 in 2 of his last 5 and 7 of his last 10 games (average 20.1).",
-      "Matchup: Butler Bulldogs allow 102.0 points + rebounds per game to opponents, rank 536 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 29.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 21.5 in 2 of his last 5 and 7 of his last 10 games (average 20.3).",
+      "Matchup: Butler Bulldogs allow 103.0 points + rebounds per game to opponents, rank 515 of 708 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +3 points, expected return -2% per bet at 1.78."
      ]
     },
@@ -2673,8 +2670,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 601,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 2.0,
+       "min": 36.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -2728,19 +2731,13 @@
        "opp": "NIU",
        "value": 2.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 2.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 2.2 threes against a line of 2.5 (-0.3).",
-      "Expected minutes: about 30 (normal range 21\u201335), against 26.8 per game this season and 24.2 over his last 5.",
+      "Expected minutes: about 30 (normal range 21\u201335), against 27.4 per game this season and 26.8 over his last 5.",
       "Recent form: under 2.5 in 2 of his last 5 and 6 of his last 10 games (average 2.7).",
-      "Matchup: Butler Bulldogs allow 6.7 threes per game to opponents, rank 596 of 708 (about average).",
+      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 601 of 708 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 57%. Gap +3 points, expected return -2% per bet at 1.72."
      ]
     },
@@ -2768,10 +2765,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 485,
+     "opp_rank": 445,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 1.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -2825,20 +2828,14 @@
        "opp": "WCU",
        "value": 3.0,
        "min": 26.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 2.0,
-       "min": 29.0
       }
      ],
      "reasons": [
       "The model expects 2.4 threes against a line of 1.5 (+0.9).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 4 of his last 10 games (average 2.6).",
-      "Per-minute production is down lately: 1.3 per 30 minutes over the last 5 games, against 2.6 for the season.",
-      "Matchup: Marquette Golden Eagles allow 7.5 threes per game to opponents, rank 485 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 5 of his last 10 games (average 2.5).",
+      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.5 for the season.",
+      "Matchup: Marquette Golden Eagles allow 7.8 threes per game to opponents, rank 445 of 708 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 44%. Gap +3 points, expected return +0% per bet at 2.27."
      ]
     },
@@ -2868,8 +2865,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 707,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 7.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -2923,20 +2926,14 @@
        "opp": "WCU",
        "value": 17.0,
        "min": 26.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 11.0,
-       "min": 29.0
       }
      ],
      "reasons": [
       "The model expects 13.9 points against a line of 13.5 (+0.4).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 13.5 in 4 of his last 5 and 5 of his last 10 games (average 15.2).",
-      "Per-minute production is down lately: 10.0 per 30 minutes over the last 5 games, against 15.4 for the season.",
-      "Matchup: Marquette Golden Eagles allow 57.6 points per game to opponents, rank 707 of 708 (one of the stingiest).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.4 over his last 5.",
+      "Recent form: under 13.5 in 4 of his last 5 and 5 of his last 10 games (average 14.8).",
+      "Per-minute production is down lately: 9.9 per 30 minutes over the last 5 games, against 15.0 for the season.",
+      "Matchup: Marquette Golden Eagles allow 59.0 points per game to opponents, rank 706 of 708 (one of the stingiest).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +3 points, expected return -2% per bet at 1.87."
      ]
     },
@@ -2966,8 +2963,14 @@
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 566,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 1.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3021,19 +3024,13 @@
        "opp": "WCU",
        "value": 2.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 2.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 2.8 assists against a line of 2.5 (+0.2).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 2.5 in 4 of his last 5 and 7 of his last 10 games (average 2.5).",
-      "Matchup: Marquette Golden Eagles allow 12.5 assists per game to opponents, rank 566 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 2.5 in 4 of his last 5 and 7 of his last 10 games (average 2.4).",
+      "Matchup: Marquette Golden Eagles allow 12.9 assists per game to opponents, rank 537 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.88."
      ]
     },
@@ -3059,12 +3056,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 704,
+     "opp_rank": 702,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 9.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3118,19 +3121,13 @@
        "opp": "WCU",
        "value": 15.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 2.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 11.1 points + assists against a line of 10.5 (+0.6).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 3 of his last 10 games (average 9.7).",
-      "Matchup: Marquette Golden Eagles allow 70.2 points + assists per game to opponents, rank 704 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 3 of his last 10 games (average 10.4).",
+      "Matchup: Marquette Golden Eagles allow 71.9 points + assists per game to opponents, rank 702 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.90."
      ]
     },
@@ -3156,12 +3153,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 699,
+     "opp_rank": 695,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 11.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3215,19 +3218,13 @@
        "opp": "WCU",
        "value": 18.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 4.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 14.5 points + rebounds + assists against a line of 13.5 (+1.0).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 13.4).",
-      "Matchup: Marquette Golden Eagles allow 99.1 points + rebounds + assists per game to opponents, rank 699 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 10 games (average 14.1).",
+      "Matchup: Marquette Golden Eagles allow 100.4 points + rebounds + assists per game to opponents, rank 695 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -3% per bet at 1.90."
      ]
     },
@@ -3255,10 +3252,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 707,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 8.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3312,19 +3315,13 @@
        "opp": "WCU",
        "value": 13.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 0.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 8.3 points against a line of 7.5 (+0.8).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 7.2).",
-      "Matchup: Marquette Golden Eagles allow 57.6 points per game to opponents, rank 707 of 708 (one of the stingiest).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 3 of his last 10 games (average 8.0).",
+      "Matchup: Marquette Golden Eagles allow 59.0 points per game to opponents, rank 706 of 708 (one of the stingiest).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -3% per bet at 1.85."
      ]
     },
@@ -3350,12 +3347,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 574,
+     "opp_rank": 551,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 6.0,
+       "min": 34.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -3409,19 +3412,13 @@
        "opp": "NIU",
        "value": 2.0,
        "min": 18.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 0.0,
-       "min": 10.0
       }
      ],
      "reasons": [
       "The model expects 2.5 rebounds against a line of 2.5 (+0.0).",
-      "Expected minutes: about 20 (normal range 13\u201328), against 18.5 per game this season and 20.0 over his last 5.",
-      "Recent form: over 2.5 in 2 of his last 5 and 3 of his last 10 games (average 2.2).",
-      "Matchup: Butler Bulldogs allow 29.6 rebounds per game to opponents, rank 574 of 708 (about average).",
+      "Expected minutes: about 20 (normal range 13\u201328), against 19.6 per game this season and 24.0 over his last 5.",
+      "Recent form: over 2.5 in 3 of his last 5 and 4 of his last 10 games (average 2.8).",
+      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 551 of 708 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 43%. Gap +2 points, expected return -3% per bet at 2.25."
      ]
     },
@@ -3451,8 +3448,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 578,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 6.0,
+       "min": 23.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -3506,19 +3509,13 @@
        "opp": "NIU",
        "value": 12.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 4.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 8.5 rebounds + assists against a line of 8.5 (+0.0).",
-      "Expected minutes: about 27 (normal range 19\u201333), against 24.3 per game this season and 23.8 over his last 5.",
-      "Recent form: under 8.5 in 4 of his last 5 and 6 of his last 10 games (average 8.5).",
-      "Matchup: Butler Bulldogs allow 42.3 rebounds + assists per game to opponents, rank 578 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 19\u201333), against 24.2 per game this season and 23.4 over his last 5.",
+      "Recent form: under 8.5 in 4 of his last 5 and 6 of his last 10 games (average 8.7).",
+      "Matchup: Butler Bulldogs allow 43.0 rebounds + assists per game to opponents, rank 550 of 708 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -5% per bet at 1.75."
      ]
     },
@@ -3544,12 +3541,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 574,
+     "opp_rank": 551,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 8.0,
+       "min": 38.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -3603,20 +3606,14 @@
        "opp": "NIU",
        "value": 2.0,
        "min": 29.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 9.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 6.4 rebounds against a line of 6.5 (-0.1).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 28.8 per game this season and 29.0 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 4 of his last 10 games (average 6.8).",
-      "Per-minute production is up lately: 7.8 per 30 minutes over the last 5 games, against 6.5 for the season.",
-      "Matchup: Butler Bulldogs allow 29.6 rebounds per game to opponents, rank 574 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 29.4 per game this season and 31.4 over his last 5.",
+      "Recent form: under 6.5 in 1 of his last 5 and 4 of his last 10 games (average 6.7).",
+      "Per-minute production is up lately: 8.6 per 30 minutes over the last 5 games, against 6.4 for the season.",
+      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 551 of 708 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 55%. Gap +2 points, expected return -4% per bet at 1.75."
      ]
     },
@@ -3642,12 +3639,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 705,
+     "opp_rank": 704,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 4.0,
+       "min": 17.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3701,19 +3704,13 @@
        "opp": "WCU",
        "value": 12.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 7.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 13.7 points + rebounds against a line of 10.5 (+3.2).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.0 per game this season and 26.6 over his last 5.",
-      "Recent form: over 10.5 in 3 of his last 5 and 7 of his last 10 games (average 12.9).",
-      "Matchup: Marquette Golden Eagles allow 86.5 points + rebounds per game to opponents, rank 705 of 708 (one of the stingiest).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 23.5 per game this season and 23.2 over his last 5.",
+      "Recent form: over 10.5 in 2 of his last 5 and 7 of his last 10 games (average 12.6).",
+      "Matchup: Marquette Golden Eagles allow 87.5 points + rebounds per game to opponents, rank 704 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -5% per bet at 1.83."
      ]
     },
@@ -3739,12 +3736,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 699,
+     "opp_rank": 695,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 6.0,
+       "min": 17.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3798,19 +3801,13 @@
        "opp": "WCU",
        "value": 14.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 7.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 15.6 points + rebounds + assists against a line of 12.5 (+3.1).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.0 per game this season and 26.6 over his last 5.",
-      "Recent form: under 12.5 in 2 of his last 5 and 4 of his last 10 games (average 14.5).",
-      "Matchup: Marquette Golden Eagles allow 99.1 points + rebounds + assists per game to opponents, rank 699 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 23.5 per game this season and 23.2 over his last 5.",
+      "Recent form: under 12.5 in 3 of his last 5 and 4 of his last 10 games (average 14.4).",
+      "Matchup: Marquette Golden Eagles allow 100.4 points + rebounds + assists per game to opponents, rank 695 of 708 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 48%. Gap +1 points, expected return -5% per bet at 1.98."
      ]
     },
@@ -3840,8 +3837,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 704,
+     "opp_rank": 702,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 11.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3895,20 +3898,14 @@
        "opp": "WCU",
        "value": 20.0,
        "min": 26.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 12.0,
-       "min": 29.0
       }
      ],
      "reasons": [
       "The model expects 16.0 points + assists against a line of 15.5 (+0.5).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.2 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 10 games (average 16.9).",
-      "Per-minute production is down lately: 11.6 per 30 minutes over the last 5 games, against 17.1 for the season.",
-      "Matchup: Marquette Golden Eagles allow 70.2 points + assists per game to opponents, rank 704 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.4 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 10 games (average 16.8).",
+      "Per-minute production is down lately: 11.9 per 30 minutes over the last 5 games, against 17.1 for the season.",
+      "Matchup: Marquette Golden Eagles allow 71.9 points + assists per game to opponents, rank 702 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +1 points, expected return -5% per bet at 1.80."
      ]
     },
@@ -3934,12 +3931,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 602,
+     "opp_rank": 622,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 4.0,
+       "min": 17.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -3993,19 +3996,14 @@
        "opp": "WCU",
        "value": 8.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 3.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 7.0 rebounds against a line of 5.5 (+1.5).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.0 per game this season and 26.6 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 3 of his last 10 games (average 7.4).",
-      "Matchup: Marquette Golden Eagles allow 28.9 rebounds per game to opponents, rank 602 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 23.5 per game this season and 23.2 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 3 of his last 10 games (average 7.5).",
+      "Per-minute production is down lately: 7.5 per 30 minutes over the last 5 games, against 9.0 for the season.",
+      "Matchup: Marquette Golden Eagles allow 28.5 rebounds per game to opponents, rank 622 of 708 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -5% per bet at 2.02."
      ]
     },
@@ -4031,12 +4029,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 602,
+     "opp_rank": 622,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 2.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -4090,20 +4094,13 @@
        "opp": "WCU",
        "value": 3.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 2.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 3.5 rebounds against a line of 3.5 (-0.0).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 6 of his last 10 games (average 3.7).",
-      "Per-minute production is up lately: 6.7 per 30 minutes over the last 5 games, against 5.5 for the season.",
-      "Matchup: Marquette Golden Eagles allow 28.9 rebounds per game to opponents, rank 602 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 6 of his last 10 games (average 3.7).",
+      "Matchup: Marquette Golden Eagles allow 28.5 rebounds per game to opponents, rank 622 of 708 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 55%. Gap +1 points, expected return -5% per bet at 1.72."
      ]
     },
@@ -4129,12 +4126,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 704,
+     "opp_rank": 702,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 2.0,
+       "min": 17.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -4188,19 +4191,13 @@
        "opp": "WCU",
        "value": 6.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 4.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 8.6 points + assists against a line of 6.5 (+2.1).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.0 per game this season and 26.6 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 7.1).",
-      "Matchup: Marquette Golden Eagles allow 70.2 points + assists per game to opponents, rank 704 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 23.5 per game this season and 23.2 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 5 of his last 10 games (average 6.9).",
+      "Matchup: Marquette Golden Eagles allow 71.9 points + assists per game to opponents, rank 702 of 708 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 47%. Gap +1 points, expected return -6% per bet at 2.00."
      ]
     },
@@ -4226,12 +4223,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 601,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 0.0,
+       "min": 38.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -4285,20 +4288,14 @@
        "opp": "NIU",
        "value": 1.0,
        "min": 29.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 0.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 1.2 threes against a line of 1.5 (-0.3).",
-      "Expected minutes: about 32 (normal range 24\u201337), against 28.8 per game this season and 29.0 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 3 of his last 10 games (average 1.2).",
-      "Per-minute production is up lately: 1.5 per 30 minutes over the last 5 games, against 1.3 for the season.",
-      "Matchup: Butler Bulldogs allow 6.7 threes per game to opponents, rank 596 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 24\u201337), against 29.4 per game this season and 31.4 over his last 5.",
+      "Recent form: over 1.5 in 1 of his last 5 and 3 of his last 10 games (average 1.2).",
+      "Per-minute production is down lately: 0.9 per 30 minutes over the last 5 games, against 1.3 for the season.",
+      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 601 of 708 (about average).",
       "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 38%. Gap +1 points, expected return -5% per bet at 2.50."
      ]
     },
@@ -4328,8 +4325,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 574,
+     "opp_rank": 551,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "BTLR",
+       "value": 5.0,
+       "min": 23.0
+      },
       {
        "date": "19 Dec",
        "opp": "XAV",
@@ -4383,19 +4386,13 @@
        "opp": "NIU",
        "value": 12.0,
        "min": 30.0
-      },
-      {
-       "date": "15 Nov",
-       "opp": "MIZ",
-       "value": 2.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 7.0 rebounds against a line of 6.5 (+0.5).",
-      "Expected minutes: about 27 (normal range 19\u201333), against 24.3 per game this season and 23.8 over his last 5.",
-      "Recent form: under 6.5 in 4 of his last 5 and 6 of his last 10 games (average 6.7).",
-      "Matchup: Butler Bulldogs allow 29.6 rebounds per game to opponents, rank 574 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 19\u201333), against 24.2 per game this season and 23.4 over his last 5.",
+      "Recent form: under 6.5 in 4 of his last 5 and 6 of his last 10 games (average 7.0).",
+      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 551 of 708 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -6% per bet at 1.78."
      ]
     },
@@ -4421,12 +4418,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 605,
+     "opp_rank": 608,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 3.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -4480,19 +4483,13 @@
        "opp": "WCU",
        "value": 5.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 4.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 6.2 rebounds + assists against a line of 6.5 (-0.3).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 6 of his last 10 games (average 6.2).",
-      "Matchup: Marquette Golden Eagles allow 41.5 rebounds + assists per game to opponents, rank 605 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 6 of his last 10 games (average 6.1).",
+      "Matchup: Marquette Golden Eagles allow 41.4 rebounds + assists per game to opponents, rank 608 of 708 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 57%. Gap +0 points, expected return -8% per bet at 1.62."
      ]
     },
@@ -4518,12 +4515,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 5,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 485,
+     "opp_rank": 445,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 2.0,
+       "min": 18.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -4577,20 +4580,14 @@
        "opp": "WCU",
        "value": 2.0,
        "min": 22.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 0.0,
-       "min": 12.0
       }
      ],
      "reasons": [
       "The model expects 0.9 threes against a line of 1.5 (-0.6).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 19.3 per game this season and 22.6 over his last 5.",
-      "Recent form: under 1.5 in 5 of his last 5 and 7 of his last 10 games (average 0.8).",
-      "Per-minute production is down lately: 0.6 per 30 minutes over the last 5 games, against 1.3 for the season.",
-      "Matchup: Marquette Golden Eagles allow 7.5 threes per game to opponents, rank 485 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 19.2 per game this season and 21.4 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 6 of his last 10 games (average 1.0).",
+      "Per-minute production is down lately: 1.0 per 30 minutes over the last 5 games, against 1.6 for the season.",
+      "Matchup: Marquette Golden Eagles allow 7.8 threes per game to opponents, rank 445 of 708 (about average).",
       "Market: Stoiximan's odds imply 63% for this side (margin removed); the model says 63%. Gap +0 points, expected return -7% per bet at 1.47."
      ]
     },
@@ -4616,12 +4613,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 605,
+     "opp_rank": 608,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 6.0,
+       "min": 17.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -4675,19 +4678,14 @@
        "opp": "WCU",
        "value": 10.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 3.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 8.8 rebounds + assists against a line of 7.5 (+1.3).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.0 per game this season and 26.6 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 9.0).",
-      "Matchup: Marquette Golden Eagles allow 41.5 rebounds + assists per game to opponents, rank 605 of 708 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 23.5 per game this season and 23.2 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 4 of his last 10 games (average 9.3).",
+      "Per-minute production is down lately: 9.5 per 30 minutes over the last 5 games, against 11.2 for the season.",
+      "Matchup: Marquette Golden Eagles allow 41.4 rebounds + assists per game to opponents, rank 608 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -8% per bet at 1.91."
      ]
     },
@@ -4715,10 +4713,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 566,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "MARQ",
+       "value": 4.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "GT",
@@ -4772,19 +4776,13 @@
        "opp": "WCU",
        "value": 3.0,
        "min": 26.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 1.0,
-       "min": 29.0
       }
      ],
      "reasons": [
       "The model expects 2.1 assists against a line of 1.5 (+0.6).",
-      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.2 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 5 of his last 10 games (average 1.7).",
-      "Matchup: Marquette Golden Eagles allow 12.5 assists per game to opponents, rank 566 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 22\u201336), against 27.9 per game this season and 29.4 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 6 of his last 10 games (average 2.0).",
+      "Matchup: Marquette Golden Eagles allow 12.9 assists per game to opponents, rank 537 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +0 points, expected return -7% per bet at 1.83."
      ]
     }
@@ -4830,8 +4828,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 616,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 1.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -4885,20 +4889,14 @@
        "opp": "SIE",
        "value": 2.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 1.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 1.5 (-0.1).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
       "Recent form: under 1.5 in 3 of his last 5 and 5 of his last 10 games (average 1.5).",
       "Per-minute production is down lately: 1.3 per 30 minutes over the last 5 games, against 1.7 for the season.",
-      "Matchup: Seton Hall Pirates allow 12.0 assists per game to opponents, rank 606 of 708 (about average).",
+      "Matchup: Seton Hall Pirates allow 11.9 assists per game to opponents, rank 616 of 708 (about average).",
       "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 49%. Gap +14 points, expected return +29% per bet at 2.65."
      ]
     },
@@ -4924,12 +4922,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 639,
+     "opp_rank": 641,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 4.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -4983,20 +4987,14 @@
        "opp": "SIE",
        "value": 2.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 1.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 1.6 threes against a line of 1.5 (+0.1).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.7).",
-      "Per-minute production is up lately: 2.0 per 30 minutes over the last 5 games, against 1.6 for the season.",
-      "Matchup: Seton Hall Pirates allow 6.2 threes per game to opponents, rank 639 of 708 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 5 of his last 10 games (average 2.0).",
+      "Per-minute production is up lately: 2.3 per 30 minutes over the last 5 games, against 1.8 for the season.",
+      "Matchup: Seton Hall Pirates allow 6.1 threes per game to opponents, rank 641 of 708 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 51%. Gap +9 points, expected return +13% per bet at 2.20."
      ]
     },
@@ -5026,8 +5024,14 @@
      "n_l5": 5,
      "hit_l10": 0,
      "n_l10": 10,
-     "opp_rank": 447,
+     "opp_rank": 470,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -5081,19 +5085,13 @@
        "opp": "ALA",
        "value": 0.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 0.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 0.2 threes against a line of 0.5 (-0.3).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
       "Recent form: over 0.5 in 0 of his last 5 and 0 of his last 10 games (average 0.0).",
-      "Matchup: St. John's Red Storm allow 7.8 threes per game to opponents, rank 447 of 708 (about average).",
+      "Matchup: St. John's Red Storm allow 7.6 threes per game to opponents, rank 470 of 708 (about average).",
       "Market: Stoiximan's odds imply 17% for this side (margin removed); the model says 25%. Gap +8 points, expected return +36% per bet at 5.50."
      ]
     },
@@ -5123,8 +5121,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 546,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 6.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -5178,19 +5182,14 @@
        "opp": "WIS",
        "value": 3.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 5.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 5.0 rebounds + assists against a line of 3.5 (+1.5).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
-      "Recent form: over 3.5 in 2 of his last 5 and 6 of his last 10 games (average 4.4).",
-      "Matchup: St. John's Red Storm allow 43.2 rebounds + assists per game to opponents, rank 546 of 708 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
+      "Recent form: over 3.5 in 2 of his last 5 and 6 of his last 10 games (average 4.5).",
+      "Per-minute production is down lately: 4.5 per 30 minutes over the last 5 games, against 5.4 for the season.",
+      "Matchup: St. John's Red Storm allow 43.0 rebounds + assists per game to opponents, rank 550 of 708 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 51%. Gap +8 points, expected return +8% per bet at 2.12."
      ]
     },
@@ -5216,12 +5215,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 9,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 616,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 1.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -5275,20 +5280,14 @@
        "opp": "SIE",
        "value": 5.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 5.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 2.4 assists against a line of 1.5 (+0.9).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: over 1.5 in 4 of his last 5 and 9 of his last 10 games (average 3.1).",
-      "Per-minute production is down lately: 2.4 per 30 minutes over the last 5 games, against 3.1 for the season.",
-      "Matchup: Seton Hall Pirates allow 12.0 assists per game to opponents, rank 606 of 708 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: over 1.5 in 3 of his last 5 and 8 of his last 10 games (average 2.7).",
+      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.8 for the season.",
+      "Matchup: Seton Hall Pirates allow 11.9 assists per game to opponents, rank 616 of 708 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 50%. Gap +7 points, expected return +8% per bet at 2.15."
      ]
     },
@@ -5314,12 +5313,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 701,
+     "opp_rank": 698,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 39.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -5373,19 +5378,13 @@
        "opp": "SIE",
        "value": 20.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 18.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 18.2 points against a line of 19.5 (-1.3).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 6 of his last 10 games (average 19.9).",
-      "Matchup: Seton Hall Pirates allow 61.0 points per game to opponents, rank 701 of 708 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: under 19.5 in 1 of his last 5 and 5 of his last 10 games (average 22.0).",
+      "Matchup: Seton Hall Pirates allow 62.0 points per game to opponents, rank 698 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +6% per bet at 1.93."
      ]
     },
@@ -5415,8 +5414,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 569,
+     "opp_rank": 546,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 6.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -5470,19 +5475,14 @@
        "opp": "WIS",
        "value": 3.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 5.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 3.7 rebounds against a line of 2.5 (+1.2).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
-      "Recent form: over 2.5 in 2 of his last 5 and 6 of his last 10 games (average 3.3).",
-      "Matchup: St. John's Red Storm allow 29.8 rebounds per game to opponents, rank 569 of 708 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 6 of his last 10 games (average 3.4).",
+      "Per-minute production is down lately: 3.2 per 30 minutes over the last 5 games, against 3.9 for the season.",
+      "Matchup: St. John's Red Storm allow 30.1 rebounds per game to opponents, rank 546 of 708 (about average).",
       "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 49%. Gap +6 points, expected return +5% per bet at 2.15."
      ]
     },
@@ -5508,12 +5508,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 0,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
      "opp_rank": 591,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 16.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -5567,18 +5573,12 @@
        "opp": "SIE",
        "value": 15.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 8.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 11.3 rebounds + assists against a line of 11.5 (-0.2).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
-      "Recent form: under 11.5 in 1 of his last 5 and 4 of his last 10 games (average 11.9).",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
+      "Recent form: under 11.5 in 0 of his last 5 and 3 of his last 10 games (average 12.7).",
       "Matchup: Seton Hall Pirates allow 41.9 rebounds + assists per game to opponents, rank 591 of 708 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 52%. Gap +6 points, expected return +3% per bet at 1.98."
      ]
@@ -5605,12 +5605,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 616,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 8.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -5664,19 +5670,13 @@
        "opp": "SIE",
        "value": 10.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 6.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 6.2 assists against a line of 6.5 (-0.2).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 6 of his last 10 games (average 6.7).",
-      "Matchup: Seton Hall Pirates allow 12.0 assists per game to opponents, rank 606 of 708 (about average).",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 6.9).",
+      "Matchup: Seton Hall Pirates allow 11.9 assists per game to opponents, rank 616 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +3% per bet at 1.93."
      ]
     },
@@ -5706,8 +5706,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 701,
+     "opp_rank": 698,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 7.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -5761,19 +5767,14 @@
        "opp": "SIE",
        "value": 14.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 10.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 9.7 points against a line of 10.5 (-0.8).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
-      "Recent form: under 10.5 in 4 of his last 5 and 6 of his last 10 games (average 11.0).",
-      "Matchup: Seton Hall Pirates allow 61.0 points per game to opponents, rank 701 of 708 (about average).",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 6 of his last 10 games (average 10.7).",
+      "Per-minute production is down lately: 8.1 per 30 minutes over the last 5 games, against 9.9 for the season.",
+      "Matchup: Seton Hall Pirates allow 62.0 points per game to opponents, rank 698 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +2% per bet at 1.83."
      ]
     },
@@ -5803,8 +5804,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 697,
+     "opp_rank": 691,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 15.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -5858,19 +5865,13 @@
        "opp": "SIE",
        "value": 24.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 16.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 16.0 points + assists against a line of 17.5 (-1.5).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
-      "Recent form: under 17.5 in 4 of his last 5 and 6 of his last 10 games (average 17.7).",
-      "Matchup: Seton Hall Pirates allow 73.0 points + assists per game to opponents, rank 697 of 708 (about average).",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
+      "Recent form: under 17.5 in 4 of his last 5 and 6 of his last 10 games (average 17.6).",
+      "Matchup: Seton Hall Pirates allow 73.9 points + assists per game to opponents, rank 691 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +1% per bet at 1.85."
      ]
     },
@@ -5896,12 +5897,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 679,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 23.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -5955,19 +5962,13 @@
        "opp": "SIE",
        "value": 29.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 18.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 21.0 points + rebounds + assists against a line of 22.5 (-1.5).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
-      "Recent form: under 22.5 in 3 of his last 5 and 5 of his last 10 games (average 22.9).",
-      "Matchup: Seton Hall Pirates allow 102.9 points + rebounds + assists per game to opponents, rank 679 of 708 (about average).",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
+      "Recent form: under 22.5 in 2 of his last 5 and 4 of his last 10 games (average 23.4).",
+      "Matchup: Seton Hall Pirates allow 103.9 points + rebounds + assists per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 55%. Gap +5 points, expected return +1% per bet at 1.85."
      ]
     },
@@ -5993,12 +5994,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": true,
-     "hit_l5": 5,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 10,
+     "hit_l10": 9,
      "n_l10": 10,
-     "opp_rank": 546,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 4.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -6052,19 +6059,13 @@
        "opp": "WIS",
        "value": 7.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 6.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 6.0 rebounds + assists against a line of 4.5 (+1.5).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
-      "Recent form: over 4.5 in 5 of his last 5 and 10 of his last 10 games (average 6.2).",
-      "Matchup: St. John's Red Storm allow 43.2 rebounds + assists per game to opponents, rank 546 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
+      "Recent form: over 4.5 in 4 of his last 5 and 9 of his last 10 games (average 6.0).",
+      "Matchup: St. John's Red Storm allow 43.0 rebounds + assists per game to opponents, rank 550 of 708 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 49%. Gap +5 points, expected return +2% per bet at 2.07."
      ]
     },
@@ -6090,12 +6091,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 500,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -6149,20 +6156,13 @@
        "opp": "WIS",
        "value": 0.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 0.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 0.5 (+0.9).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
-      "Recent form: under 0.5 in 1 of his last 5 and 3 of his last 10 games (average 1.1).",
-      "Per-minute production is up lately: 2.0 per 30 minutes over the last 5 games, against 1.5 for the season.",
-      "Matchup: St. John's Red Storm allow 13.4 assists per game to opponents, rank 500 of 708 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 3 of his last 10 games (average 1.1).",
+      "Matchup: St. John's Red Storm allow 12.9 assists per game to opponents, rank 537 of 708 (about average).",
       "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 41%. Gap +5 points, expected return +4% per bet at 2.55."
      ]
     },
@@ -6192,8 +6192,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 683,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 15.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -6247,19 +6253,13 @@
        "opp": "SIE",
        "value": 19.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 12.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 14.8 points + rebounds against a line of 15.5 (-0.7).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
-      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 10 games (average 16.2).",
-      "Matchup: Seton Hall Pirates allow 90.9 points + rebounds per game to opponents, rank 683 of 708 (about average).",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
+      "Recent form: under 15.5 in 2 of his last 5 and 4 of his last 10 games (average 16.5).",
+      "Matchup: Seton Hall Pirates allow 92.0 points + rebounds per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.87."
      ]
     },
@@ -6289,8 +6289,14 @@
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 561,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 10.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -6344,19 +6350,13 @@
        "opp": "SIE",
        "value": 5.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 7.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 6.7 rebounds against a line of 6.5 (+0.2).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 6.6).",
-      "Matchup: Seton Hall Pirates allow 29.9 rebounds per game to opponents, rank 561 of 708 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 6.9).",
+      "Matchup: Seton Hall Pirates allow 30.0 rebounds per game to opponents, rank 553 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 51%. Gap +4 points, expected return +1% per bet at 1.98."
      ]
     },
@@ -6386,8 +6386,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 679,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 50.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -6441,19 +6447,13 @@
        "opp": "SIE",
        "value": 30.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 30.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 27.3 points + rebounds + assists against a line of 27.5 (-0.2).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: under 27.5 in 1 of his last 5 and 3 of his last 10 games (average 29.6).",
-      "Matchup: Seton Hall Pirates allow 102.9 points + rebounds + assists per game to opponents, rank 679 of 708 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: under 27.5 in 1 of his last 5 and 3 of his last 10 games (average 31.6).",
+      "Matchup: Seton Hall Pirates allow 103.9 points + rebounds + assists per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +4 points, expected return +0% per bet at 1.91."
      ]
     },
@@ -6481,10 +6481,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 701,
+     "opp_rank": 698,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 12.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -6538,20 +6544,14 @@
        "opp": "SIE",
        "value": 12.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 19.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 13.7 points against a line of 14.5 (-0.8).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
-      "Recent form: under 14.5 in 4 of his last 5 and 7 of his last 10 games (average 12.7).",
-      "Per-minute production is down lately: 11.3 per 30 minutes over the last 5 games, against 15.0 for the season.",
-      "Matchup: Seton Hall Pirates allow 61.0 points per game to opponents, rank 701 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
+      "Recent form: under 14.5 in 4 of his last 5 and 8 of his last 10 games (average 12.0).",
+      "Per-minute production is down lately: 10.7 per 30 minutes over the last 5 games, against 14.6 for the season.",
+      "Matchup: Seton Hall Pirates allow 62.0 points per game to opponents, rank 698 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.80."
      ]
     },
@@ -6577,12 +6577,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 592,
+     "opp_rank": 599,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -6636,19 +6642,13 @@
        "opp": "ALA",
        "value": 10.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 20.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 7.7 points + assists against a line of 6.5 (+1.2).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
-      "Recent form: under 6.5 in 1 of his last 5 and 4 of his last 10 games (average 7.4).",
-      "Matchup: St. John's Red Storm allow 82.1 points + assists per game to opponents, rank 592 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 5.4).",
+      "Matchup: St. John's Red Storm allow 81.5 points + assists per game to opponents, rank 599 of 708 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 49%. Gap +4 points, expected return -1% per bet at 2.02."
      ]
     },
@@ -6674,12 +6674,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 697,
+     "opp_rank": 691,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 40.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -6733,19 +6739,13 @@
        "opp": "SIE",
        "value": 25.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 23.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 20.6 points + assists against a line of 21.5 (-0.9).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: under 21.5 in 2 of his last 5 and 5 of his last 10 games (average 23.0).",
-      "Matchup: Seton Hall Pirates allow 73.0 points + assists per game to opponents, rank 697 of 708 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: under 21.5 in 1 of his last 5 and 5 of his last 10 games (average 24.7).",
+      "Matchup: Seton Hall Pirates allow 73.9 points + assists per game to opponents, rank 691 of 708 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.78."
      ]
     },
@@ -6771,12 +6771,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 683,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 49.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -6830,19 +6836,13 @@
        "opp": "SIE",
        "value": 25.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 25.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 24.9 points + rebounds against a line of 26.5 (-1.6).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: under 26.5 in 3 of his last 5 and 7 of his last 10 games (average 26.5).",
-      "Matchup: Seton Hall Pirates allow 90.9 points + rebounds per game to opponents, rank 683 of 708 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: under 26.5 in 2 of his last 5 and 6 of his last 10 games (average 28.9).",
+      "Matchup: Seton Hall Pirates allow 92.0 points + rebounds per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -2% per bet at 1.78."
      ]
     },
@@ -6868,12 +6868,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 616,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 0.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -6927,19 +6933,14 @@
        "opp": "SIE",
        "value": 3.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 2.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 2.2 assists against a line of 1.5 (+0.7).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
-      "Recent form: over 1.5 in 3 of his last 5 and 7 of his last 10 games (average 2.4).",
-      "Matchup: Seton Hall Pirates allow 12.0 assists per game to opponents, rank 606 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 6 of his last 10 games (average 2.2).",
+      "Per-minute production is down lately: 2.1 per 30 minutes over the last 5 games, against 2.5 for the season.",
+      "Matchup: Seton Hall Pirates allow 11.9 assists per game to opponents, rank 616 of 708 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +3 points, expected return -1% per bet at 2.00."
      ]
     },
@@ -6969,8 +6970,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 605,
+     "opp_rank": 600,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 20.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -7024,19 +7031,13 @@
        "opp": "WIS",
        "value": 13.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 19.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 13.8 points + rebounds against a line of 10.5 (+3.3).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
-      "Recent form: over 10.5 in 2 of his last 5 and 6 of his last 10 games (average 14.0).",
-      "Matchup: St. John's Red Storm allow 98.5 points + rebounds per game to opponents, rank 605 of 708 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
+      "Recent form: over 10.5 in 2 of his last 5 and 6 of his last 10 games (average 14.1).",
+      "Matchup: St. John's Red Storm allow 98.8 points + rebounds per game to opponents, rank 600 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -2% per bet at 1.93."
      ]
     },
@@ -7064,10 +7065,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 697,
+     "opp_rank": 691,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 13.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -7121,20 +7128,14 @@
        "opp": "SIE",
        "value": 14.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 20.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 15.0 points + assists against a line of 15.5 (-0.5).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 14.2).",
-      "Per-minute production is down lately: 12.6 per 30 minutes over the last 5 games, against 16.7 for the season.",
-      "Matchup: Seton Hall Pirates allow 73.0 points + assists per game to opponents, rank 697 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 6 of his last 10 games (average 13.5).",
+      "Per-minute production is down lately: 12.0 per 30 minutes over the last 5 games, against 16.3 for the season.",
+      "Matchup: Seton Hall Pirates allow 73.9 points + assists per game to opponents, rank 691 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.82."
      ]
     },
@@ -7164,8 +7165,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 592,
+     "opp_rank": 599,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 14.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -7219,19 +7226,13 @@
        "opp": "WIS",
        "value": 10.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 14.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 11.5 points + assists against a line of 8.5 (+3.0).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
       "Recent form: over 8.5 in 3 of his last 5 and 8 of his last 10 games (average 11.8).",
-      "Matchup: St. John's Red Storm allow 82.1 points + assists per game to opponents, rank 592 of 708 (about average).",
+      "Matchup: St. John's Red Storm allow 81.5 points + assists per game to opponents, rank 599 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +3 points, expected return -3% per bet at 1.93."
      ]
     },
@@ -7257,12 +7258,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 561,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 1.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -7316,19 +7323,13 @@
        "opp": "SIE",
        "value": 6.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 6.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 6.1 rebounds against a line of 5.5 (+0.6).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 5.5).",
-      "Matchup: Seton Hall Pirates allow 29.9 rebounds per game to opponents, rank 561 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 10 games (average 5.0).",
+      "Matchup: Seton Hall Pirates allow 30.0 rebounds per game to opponents, rank 553 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 50%. Gap +3 points, expected return -2% per bet at 1.95."
      ]
     },
@@ -7356,10 +7357,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 683,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 15.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -7413,20 +7420,14 @@
        "opp": "SIE",
        "value": 19.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 33.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 19.4 points + rebounds against a line of 19.5 (-0.1).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
-      "Recent form: under 19.5 in 4 of his last 5 and 6 of his last 10 games (average 18.7).",
-      "Per-minute production is down lately: 16.9 per 30 minutes over the last 5 games, against 21.9 for the season.",
-      "Matchup: Seton Hall Pirates allow 90.9 points + rebounds per game to opponents, rank 683 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
+      "Recent form: under 19.5 in 4 of his last 5 and 7 of his last 10 games (average 16.9).",
+      "Per-minute production is down lately: 15.8 per 30 minutes over the last 5 games, against 20.7 for the season.",
+      "Matchup: Seton Hall Pirates allow 92.0 points + rebounds per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +3 points, expected return -3% per bet at 1.85."
      ]
     },
@@ -7454,10 +7455,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 561,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 3.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -7511,20 +7518,14 @@
        "opp": "SIE",
        "value": 7.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 14.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 5.8 rebounds against a line of 5.5 (+0.3).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 4 of his last 10 games (average 6.0).",
-      "Per-minute production is down lately: 5.6 per 30 minutes over the last 5 games, against 6.9 for the season.",
-      "Matchup: Seton Hall Pirates allow 29.9 rebounds per game to opponents, rank 561 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 5 of his last 10 games (average 4.9).",
+      "Per-minute production is down lately: 5.1 per 30 minutes over the last 5 games, against 6.1 for the season.",
+      "Matchup: Seton Hall Pirates allow 30.0 rebounds per game to opponents, rank 553 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
      ]
     },
@@ -7550,12 +7551,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 447,
+     "opp_rank": 470,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -7609,20 +7616,14 @@
        "opp": "WIS",
        "value": 2.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 2.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 0.6 threes against a line of 0.5 (+0.1).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
-      "Recent form: under 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.7).",
-      "Per-minute production is down lately: 0.7 per 30 minutes over the last 5 games, against 0.9 for the season.",
-      "Matchup: St. John's Red Storm allow 7.8 threes per game to opponents, rank 447 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
+      "Recent form: under 0.5 in 4 of his last 5 and 7 of his last 10 games (average 0.5).",
+      "Per-minute production is down lately: 0.3 per 30 minutes over the last 5 games, against 0.6 for the season.",
+      "Matchup: St. John's Red Storm allow 7.6 threes per game to opponents, rank 470 of 708 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 56%. Gap +2 points, expected return -3% per bet at 1.72."
      ]
     },
@@ -7648,12 +7649,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 546,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 4.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -7707,20 +7714,14 @@
        "opp": "ALA",
        "value": 7.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 7.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 6.2 rebounds + assists against a line of 5.5 (+0.7).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 6 of his last 10 games (average 5.4).",
-      "Per-minute production is up lately: 10.6 per 30 minutes over the last 5 games, against 8.5 for the season.",
-      "Matchup: St. John's Red Storm allow 43.2 rebounds + assists per game to opponents, rank 546 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
+      "Recent form: under 5.5 in 4 of his last 5 and 7 of his last 10 games (average 5.1).",
+      "Per-minute production is up lately: 10.8 per 30 minutes over the last 5 games, against 8.4 for the season.",
+      "Matchup: St. John's Red Storm allow 43.0 rebounds + assists per game to opponents, rank 550 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
@@ -7746,12 +7747,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 605,
+     "opp_rank": 600,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 4.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -7805,20 +7812,14 @@
        "opp": "ALA",
        "value": 17.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 19.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 11.9 points + rebounds against a line of 10.5 (+1.4).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 4 of his last 10 games (average 11.4).",
-      "Per-minute production is up lately: 19.7 per 30 minutes over the last 5 games, against 17.1 for the season.",
-      "Matchup: St. John's Red Storm allow 98.5 points + rebounds per game to opponents, rank 605 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 5 of his last 10 games (average 9.9).",
+      "Per-minute production is up lately: 18.3 per 30 minutes over the last 5 games, against 15.4 for the season.",
+      "Matchup: St. John's Red Storm allow 98.8 points + rebounds per game to opponents, rank 600 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.95."
      ]
     },
@@ -7848,8 +7849,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 639,
+     "opp_rank": 641,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 0.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -7903,20 +7910,14 @@
        "opp": "SIE",
        "value": 2.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 0.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 0.3 threes against a line of 0.5 (-0.2).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
       "Recent form: under 0.5 in 4 of his last 5 and 8 of his last 10 games (average 0.3).",
       "Per-minute production is down lately: 0.2 per 30 minutes over the last 5 games, against 0.4 for the season.",
-      "Matchup: Seton Hall Pirates allow 6.2 threes per game to opponents, rank 639 of 708 (about average).",
+      "Matchup: Seton Hall Pirates allow 6.1 threes per game to opponents, rank 641 of 708 (about average).",
       "Market: Stoiximan's odds imply 60% for this side (margin removed); the model says 61%. Gap +2 points, expected return -5% per bet at 1.55."
      ]
     },
@@ -7944,10 +7945,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 679,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 16.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -8001,20 +8008,14 @@
        "opp": "SIE",
        "value": 21.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 34.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 20.8 points + rebounds + assists against a line of 20.5 (+0.3).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
-      "Recent form: under 20.5 in 4 of his last 5 and 5 of his last 10 games (average 20.2).",
-      "Per-minute production is down lately: 18.2 per 30 minutes over the last 5 games, against 23.7 for the season.",
-      "Matchup: Seton Hall Pirates allow 102.9 points + rebounds + assists per game to opponents, rank 679 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
+      "Recent form: under 20.5 in 4 of his last 5 and 6 of his last 10 games (average 18.4).",
+      "Per-minute production is down lately: 17.1 per 30 minutes over the last 5 games, against 22.4 for the season.",
+      "Matchup: Seton Hall Pirates allow 103.9 points + rebounds + assists per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -6% per bet at 1.78."
      ]
     },
@@ -8044,8 +8045,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 608,
+     "opp_rank": 609,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 14.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -8099,19 +8106,13 @@
        "opp": "WIS",
        "value": 10.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 14.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 10.1 points against a line of 7.5 (+2.6).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
       "Recent form: over 7.5 in 4 of his last 5 and 8 of his last 10 games (average 10.7).",
-      "Matchup: St. John's Red Storm allow 68.7 points per game to opponents, rank 608 of 708 (about average).",
+      "Matchup: St. John's Red Storm allow 68.6 points per game to opponents, rank 609 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +2 points, expected return -4% per bet at 1.93."
      ]
     },
@@ -8139,10 +8140,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
      "opp_rank": 591,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 4.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -8196,19 +8203,13 @@
        "opp": "SIE",
        "value": 9.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 15.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 7.2 rebounds + assists against a line of 6.5 (+0.7).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
-      "Recent form: over 6.5 in 2 of his last 5 and 6 of his last 10 games (average 7.5).",
-      "Per-minute production is down lately: 7.0 per 30 minutes over the last 5 games, against 8.7 for the season.",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
+      "Recent form: over 6.5 in 2 of his last 5 and 5 of his last 10 games (average 6.4).",
+      "Per-minute production is down lately: 6.3 per 30 minutes over the last 5 games, against 7.9 for the season.",
       "Matchup: Seton Hall Pirates allow 41.9 rebounds + assists per game to opponents, rank 591 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.91."
      ]
@@ -8235,12 +8236,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 598,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 10.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -8294,19 +8301,14 @@
        "opp": "WIS",
        "value": 28.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 18.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 13.1 points + rebounds + assists against a line of 10.5 (+2.6).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
-      "Recent form: under 10.5 in 3 of his last 5 and 3 of his last 10 games (average 15.0).",
-      "Matchup: St. John's Red Storm allow 111.8 points + rebounds + assists per game to opponents, rank 596 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
+      "Recent form: under 10.5 in 4 of his last 5 and 4 of his last 10 games (average 14.2).",
+      "Per-minute production is down lately: 14.7 per 30 minutes over the last 5 games, against 18.5 for the season.",
+      "Matchup: St. John's Red Storm allow 111.6 points + rebounds + assists per game to opponents, rank 598 of 708 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 48%. Gap +1 points, expected return -5% per bet at 1.98."
      ]
     },
@@ -8332,12 +8334,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 592,
+     "opp_rank": 599,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 7.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -8391,20 +8399,14 @@
        "opp": "WIS",
        "value": 23.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 15.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 9.7 points + assists against a line of 8.5 (+1.2).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
-      "Recent form: under 8.5 in 3 of his last 5 and 4 of his last 10 games (average 11.6).",
-      "Per-minute production is down lately: 12.0 per 30 minutes over the last 5 games, against 14.9 for the season.",
-      "Matchup: St. John's Red Storm allow 82.1 points + assists per game to opponents, rank 592 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
+      "Recent form: under 8.5 in 4 of his last 5 and 5 of his last 10 games (average 10.8).",
+      "Per-minute production is down lately: 10.5 per 30 minutes over the last 5 games, against 13.9 for the season.",
+      "Matchup: St. John's Red Storm allow 81.5 points + assists per game to opponents, rank 599 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
@@ -8434,8 +8436,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 608,
+     "opp_rank": 609,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 6.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -8489,20 +8497,14 @@
        "opp": "WIS",
        "value": 21.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 12.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 7.1 points against a line of 5.5 (+1.6).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 3 of his last 10 games (average 8.8).",
-      "Per-minute production is down lately: 8.4 per 30 minutes over the last 5 games, against 11.3 for the season.",
-      "Matchup: St. John's Red Storm allow 68.7 points per game to opponents, rank 608 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 3 of his last 10 games (average 8.2).",
+      "Per-minute production is down lately: 7.1 per 30 minutes over the last 5 games, against 10.5 for the season.",
+      "Matchup: St. John's Red Storm allow 68.6 points per game to opponents, rank 609 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +1 points, expected return -5% per bet at 1.95."
      ]
     },
@@ -8528,12 +8530,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 5,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 639,
+     "opp_rank": 641,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 0.0,
+       "min": 33.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -8587,20 +8595,14 @@
        "opp": "SIE",
        "value": 3.0,
        "min": 15.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 1.0,
-       "min": 38.0
       }
      ],
      "reasons": [
       "The model expects 1.6 threes against a line of 1.5 (+0.1).",
-      "Expected minutes: about 31 (normal range 23\u201336), against 25.4 per game this season and 27.0 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 10 games (average 1.4).",
-      "Per-minute production is down lately: 1.4 per 30 minutes over the last 5 games, against 1.8 for the season.",
-      "Matchup: Seton Hall Pirates allow 6.2 threes per game to opponents, rank 639 of 708 (about average).",
+      "Expected minutes: about 31 (normal range 23\u201336), against 25.9 per game this season and 29.2 over his last 5.",
+      "Recent form: under 1.5 in 5 of his last 5 and 7 of his last 10 games (average 1.3).",
+      "Per-minute production is down lately: 0.9 per 30 minutes over the last 5 games, against 1.8 for the season.",
+      "Matchup: Seton Hall Pirates allow 6.1 threes per game to opponents, rank 641 of 708 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 57%. Gap +1 points, expected return -5% per bet at 1.67."
      ]
     },
@@ -8626,12 +8628,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 683,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 8.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -8685,19 +8693,13 @@
        "opp": "SIE",
        "value": 6.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 17.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 15.7 points + rebounds against a line of 13.5 (+2.2).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 12.9).",
-      "Matchup: Seton Hall Pirates allow 90.9 points + rebounds per game to opponents, rank 683 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 12.0).",
+      "Matchup: Seton Hall Pirates allow 92.0 points + rebounds per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
      ]
     },
@@ -8727,8 +8729,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 605,
+     "opp_rank": 600,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 9.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -8782,20 +8790,14 @@
        "opp": "WIS",
        "value": 26.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 15.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 10.6 points + rebounds against a line of 8.5 (+2.1).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
-      "Recent form: over 8.5 in 2 of his last 5 and 6 of his last 10 games (average 12.2).",
-      "Per-minute production is down lately: 13.2 per 30 minutes over the last 5 games, against 15.9 for the season.",
-      "Matchup: St. John's Red Storm allow 98.5 points + rebounds per game to opponents, rank 605 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
+      "Recent form: over 8.5 in 2 of his last 5 and 6 of his last 10 games (average 11.6).",
+      "Per-minute production is down lately: 11.3 per 30 minutes over the last 5 games, against 15.1 for the season.",
+      "Matchup: St. John's Red Storm allow 98.8 points + rebounds per game to opponents, rank 600 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
@@ -8821,12 +8823,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 598,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 4.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -8880,19 +8888,14 @@
        "opp": "ALA",
        "value": 17.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 23.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 12.9 points + rebounds + assists against a line of 10.5 (+2.4).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
-      "Recent form: under 10.5 in 1 of his last 5 and 4 of his last 10 games (average 12.1).",
-      "Matchup: St. John's Red Storm allow 111.8 points + rebounds + assists per game to opponents, rank 596 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
+      "Recent form: under 10.5 in 2 of his last 5 and 5 of his last 10 games (average 10.2).",
+      "Per-minute production is up lately: 18.8 per 30 minutes over the last 5 games, against 16.0 for the season.",
+      "Matchup: St. John's Red Storm allow 111.6 points + rebounds + assists per game to opponents, rank 598 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +1 points, expected return -7% per bet at 1.93."
      ]
     },
@@ -8922,8 +8925,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 596,
+     "opp_rank": 598,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 20.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -8977,19 +8986,13 @@
        "opp": "WIS",
        "value": 13.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 19.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 15.1 points + rebounds + assists against a line of 11.5 (+3.6).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
-      "Recent form: under 11.5 in 3 of his last 5 and 4 of his last 10 games (average 15.1).",
-      "Matchup: St. John's Red Storm allow 111.8 points + rebounds + assists per game to opponents, rank 596 of 708 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 4 of his last 10 games (average 15.2).",
+      "Matchup: St. John's Red Storm allow 111.6 points + rebounds + assists per game to opponents, rank 598 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +1 points, expected return -7% per bet at 1.93."
      ]
     },
@@ -9017,10 +9020,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 500,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 1.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -9074,19 +9083,13 @@
        "opp": "WIS",
        "value": 2.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 3.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 2.6 assists against a line of 2.5 (+0.1).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 4 of his last 10 games (average 2.8).",
-      "Matchup: St. John's Red Storm allow 13.4 assists per game to opponents, rank 500 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 5 of his last 10 games (average 2.6).",
+      "Matchup: St. John's Red Storm allow 12.9 assists per game to opponents, rank 537 of 708 (about average).",
       "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 55%. Gap +1 points, expected return -6% per bet at 1.72."
      ]
     },
@@ -9116,8 +9119,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 639,
+     "opp_rank": 641,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 1.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -9171,19 +9180,13 @@
        "opp": "SIE",
        "value": 0.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 1.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 0.8 threes against a line of 0.5 (+0.3).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
       "Recent form: under 0.5 in 3 of his last 5 and 6 of his last 10 games (average 0.4).",
-      "Matchup: Seton Hall Pirates allow 6.2 threes per game to opponents, rank 639 of 708 (about average).",
+      "Matchup: Seton Hall Pirates allow 6.1 threes per game to opponents, rank 641 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.83."
      ]
     },
@@ -9209,12 +9212,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 561,
+     "opp_rank": 553,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 8.0,
+       "min": 35.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -9268,20 +9277,13 @@
        "opp": "SIE",
        "value": 5.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 2.0,
-       "min": 39.0
       }
      ],
      "reasons": [
       "The model expects 5.0 rebounds against a line of 5.5 (-0.5).",
-      "Expected minutes: about 36 (normal range 30\u201340), against 33.1 per game this season and 33.6 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 6 of his last 10 games (average 5.2).",
-      "Per-minute production is up lately: 5.7 per 30 minutes over the last 5 games, against 4.8 for the season.",
-      "Matchup: Seton Hall Pirates allow 29.9 rebounds per game to opponents, rank 561 of 708 (about average).",
+      "Expected minutes: about 36 (normal range 30\u201340), against 33.2 per game this season and 35.0 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 5 of his last 10 games (average 5.8).",
+      "Matchup: Seton Hall Pirates allow 30.0 rebounds per game to opponents, rank 553 of 708 (about average).",
       "Market: Stoiximan's odds imply 57% for this side (margin removed); the model says 58%. Gap +1 points, expected return -7% per bet at 1.62."
      ]
     },
@@ -9307,12 +9309,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 697,
+     "opp_rank": 691,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 7.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -9366,19 +9374,13 @@
        "opp": "SIE",
        "value": 3.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 13.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 11.7 points + assists against a line of 9.5 (+2.2).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 5 of his last 10 games (average 9.8).",
-      "Matchup: Seton Hall Pirates allow 73.0 points + assists per game to opponents, rank 697 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
+      "Recent form: under 9.5 in 4 of his last 5 and 6 of his last 10 games (average 9.2).",
+      "Matchup: Seton Hall Pirates allow 73.9 points + assists per game to opponents, rank 691 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 47%. Gap +1 points, expected return -8% per bet at 1.95."
      ]
     },
@@ -9404,12 +9406,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 701,
+     "opp_rank": 698,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 7.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -9463,19 +9471,13 @@
        "opp": "SIE",
        "value": 0.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 11.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 9.6 points against a line of 8.5 (+1.1).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
-      "Recent form: over 8.5 in 2 of his last 5 and 5 of his last 10 games (average 7.4).",
-      "Matchup: Seton Hall Pirates allow 61.0 points per game to opponents, rank 701 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
+      "Recent form: over 8.5 in 1 of his last 5 and 4 of his last 10 games (average 7.0).",
+      "Matchup: Seton Hall Pirates allow 62.0 points per game to opponents, rank 698 of 708 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 47%. Gap +0 points, expected return -6% per bet at 1.98."
      ]
     },
@@ -9503,10 +9505,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 500,
+     "opp_rank": 537,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -9560,20 +9568,13 @@
        "opp": "ALA",
        "value": 0.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 4.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 1.0 assists against a line of 0.5 (+0.5).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
-      "Recent form: under 0.5 in 4 of his last 5 and 7 of his last 10 games (average 0.7).",
-      "Per-minute production is down lately: 0.5 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: St. John's Red Storm allow 13.4 assists per game to opponents, rank 500 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
+      "Recent form: under 0.5 in 4 of his last 5 and 8 of his last 10 games (average 0.3).",
+      "Matchup: St. John's Red Storm allow 12.9 assists per game to opponents, rank 537 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -7% per bet at 1.90."
      ]
     },
@@ -9603,8 +9604,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 569,
+     "opp_rank": 546,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 3.0,
+       "min": 24.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -9658,19 +9665,13 @@
        "opp": "WIS",
        "value": 5.0,
        "min": 23.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 3.0,
-       "min": 24.0
       }
      ],
      "reasons": [
       "The model expects 3.4 rebounds against a line of 2.5 (+0.9).",
-      "Expected minutes: about 22 (normal range 15\u201330), against 21.8 per game this season and 22.8 over his last 5.",
+      "Expected minutes: about 22 (normal range 15\u201330), against 21.9 per game this season and 22.4 over his last 5.",
       "Recent form: under 2.5 in 2 of his last 5 and 4 of his last 10 games (average 3.4).",
-      "Matchup: St. John's Red Storm allow 29.8 rebounds per game to opponents, rank 569 of 708 (about average).",
+      "Matchup: St. John's Red Storm allow 30.1 rebounds per game to opponents, rank 546 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.93."
      ]
     },
@@ -9702,6 +9703,12 @@
      "n_l10": 10,
      "opp_rank": 591,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 11.0,
+       "min": 40.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -9755,18 +9762,13 @@
        "opp": "SIE",
        "value": 10.0,
        "min": 22.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 12.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 9.1 rebounds + assists against a line of 8.5 (+0.6).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.5 per game this season and 31.6 over his last 5.",
-      "Recent form: over 8.5 in 3 of his last 5 and 6 of his last 10 games (average 9.7).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.1 per game this season and 34.2 over his last 5.",
+      "Recent form: over 8.5 in 3 of his last 5 and 6 of his last 10 games (average 9.6).",
+      "Per-minute production is down lately: 7.9 per 30 minutes over the last 5 games, against 9.3 for the season.",
       "Matchup: Seton Hall Pirates allow 41.9 rebounds + assists per game to opponents, rank 591 of 708 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -8% per bet at 1.91."
      ]
@@ -9793,12 +9795,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 447,
+     "opp_rank": 470,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 22.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -9852,19 +9860,14 @@
        "opp": "WIS",
        "value": 2.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "ALA",
-       "value": 1.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 0.6 threes against a line of 0.5 (+0.1).",
-      "Expected minutes: about 26 (normal range 17\u201333), against 26.1 per game this season and 21.0 over his last 5.",
-      "Recent form: over 0.5 in 2 of his last 5 and 6 of his last 10 games (average 0.8).",
-      "Matchup: St. John's Red Storm allow 7.8 threes per game to opponents, rank 447 of 708 (about average).",
+      "Expected minutes: about 26 (normal range 17\u201333), against 25.8 per game this season and 19.6 over his last 5.",
+      "Recent form: over 0.5 in 1 of his last 5 and 5 of his last 10 games (average 0.7).",
+      "Per-minute production is down lately: 0.7 per 30 minutes over the last 5 games, against 0.8 for the season.",
+      "Matchup: St. John's Red Storm allow 7.6 threes per game to opponents, rank 470 of 708 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 42%. Gap +0 points, expected return -7% per bet at 2.18."
      ]
     },
@@ -9890,12 +9893,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
      "opp_rank": 591,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 1.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -9949,18 +9958,12 @@
        "opp": "SIE",
        "value": 9.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 8.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 8.3 rebounds + assists against a line of 7.5 (+0.8).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
-      "Recent form: under 7.5 in 1 of his last 5 and 3 of his last 10 games (average 7.9).",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 7.2).",
       "Matchup: Seton Hall Pirates allow 41.9 rebounds + assists per game to opponents, rank 591 of 708 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +0 points, expected return -8% per bet at 1.85."
      ]
@@ -9987,12 +9990,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 679,
+     "opp_rank": 672,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "HALL",
+       "value": 8.0,
+       "min": 19.0
+      },
       {
        "date": "20 Dec",
        "opp": "DEP",
@@ -10046,19 +10055,13 @@
        "opp": "SIE",
        "value": 9.0,
        "min": 16.0
-      },
-      {
-       "date": "16 Nov",
-       "opp": "SYR",
-       "value": 19.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 17.9 points + rebounds + assists against a line of 15.5 (+2.4).",
-      "Expected minutes: about 32 (normal range 22\u201337), against 25.9 per game this season and 28.0 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 15.3).",
-      "Matchup: Seton Hall Pirates allow 102.9 points + rebounds + assists per game to opponents, rank 679 of 708 (about average).",
+      "Expected minutes: about 32 (normal range 22\u201337), against 25.4 per game this season and 27.8 over his last 5.",
+      "Recent form: under 15.5 in 4 of his last 5 and 6 of his last 10 games (average 14.2).",
+      "Matchup: Seton Hall Pirates allow 103.9 points + rebounds + assists per game to opponents, rank 672 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -8% per bet at 1.88."
      ]
     },
@@ -10084,12 +10087,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 569,
+     "opp_rank": 546,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 4.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -10143,20 +10152,14 @@
        "opp": "ALA",
        "value": 7.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 3.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 5.2 rebounds against a line of 4.5 (+0.7).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
-      "Recent form: under 4.5 in 1 of his last 5 and 5 of his last 10 games (average 4.7).",
-      "Per-minute production is up lately: 10.1 per 30 minutes over the last 5 games, against 7.4 for the season.",
-      "Matchup: St. John's Red Storm allow 29.8 rebounds per game to opponents, rank 569 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
+      "Recent form: under 4.5 in 2 of his last 5 and 5 of his last 10 games (average 4.8).",
+      "Per-minute production is up lately: 10.3 per 30 minutes over the last 5 games, against 7.9 for the season.",
+      "Matchup: St. John's Red Storm allow 30.1 rebounds per game to opponents, rank 546 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +0 points, expected return -7% per bet at 1.82."
      ]
     },
@@ -10182,12 +10185,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 608,
+     "opp_rank": 609,
      "logs": [
+      {
+       "date": "24 Dec",
+       "opp": "SJU",
+       "value": 0.0,
+       "min": 14.0
+      },
       {
        "date": "19 Dec",
        "opp": "GTWN",
@@ -10241,19 +10250,13 @@
        "opp": "ALA",
        "value": 10.0,
        "min": 22.0
-      },
-      {
-       "date": "10 Nov",
-       "opp": "CLT",
-       "value": 16.0,
-       "min": 23.0
       }
      ],
      "reasons": [
       "The model expects 6.7 points against a line of 5.5 (+1.2).",
-      "Expected minutes: about 22 (normal range 13\u201331), against 20.7 per game this season and 21.0 over his last 5.",
-      "Recent form: over 5.5 in 4 of his last 5 and 7 of his last 10 games (average 6.7).",
-      "Matchup: St. John's Red Storm allow 68.7 points per game to opponents, rank 608 of 708 (about average).",
+      "Expected minutes: about 22 (normal range 13\u201331), against 20.2 per game this season and 16.8 over his last 5.",
+      "Recent form: over 5.5 in 3 of his last 5 and 6 of his last 10 games (average 5.1).",
+      "Matchup: St. John's Red Storm allow 68.6 points per game to opponents, rank 609 of 708 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -7% per bet at 1.90."
      ]
     }
