@@ -1,4 +1,4791 @@
 {
- "date": null,
- "games": []
+ "date": "20261227",
+ "games": [
+  {
+   "id": "peristeri-aris",
+   "league": "GBL",
+   "game": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson vs GBL:\u0391\u03a1\u0397\u03a3",
+   "home": "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson",
+   "away": "GBL:\u0391\u03a1\u0397\u03a3",
+   "home_name": "Peristeri",
+   "away_name": "Aris",
+   "tipoff": "2026-12-27T13:00:00+02:00",
+   "injuries": {
+    "GBL:\u03a0\u0395\u03a1\u0399\u03a3\u03a4\u0395\u03a1\u0399 Betsson": [],
+    "GBL:\u0391\u03a1\u0397\u03a3": []
+   },
+   "lines": [
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 8.5,
+     "side": "UNDER",
+     "odds": 2.0,
+     "over_odds": 1.7,
+     "under_odds": 2.0,
+     "model_p": 0.7685,
+     "book_p": 0.4595,
+     "edge": 0.30899999999999994,
+     "ev": 0.5369999999999999,
+     "tier": "Strong",
+     "model_mean": 6.83,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 42,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 11.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 8.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 8.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 5.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 8.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 6.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 8.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 8.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 6.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 10.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 6.8 rebounds + assists against a line of 8.5 (-1.7).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 8.5 in 4 of his last 5 and 8 of his last 10 games (average 7.8).",
+      "Matchup: Aris allow 47.2 rebounds + assists per game to opponents, rank 42 of 48 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 77%. Gap +31 points, expected return +54% per bet at 2.00."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 8.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.7756000000000001,
+     "book_p": 0.47550000000000003,
+     "edge": 0.30010000000000003,
+     "ev": 0.4969080000000001,
+     "tier": "Strong",
+     "model_mean": 6.34,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 30,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 13.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 1.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 12.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 2.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 8.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 9.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 6.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 12.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 12.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 6.3 rebounds + assists against a line of 8.5 (-2.2).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 5 of his last 10 games (average 8.2).",
+      "Matchup: Peristeri allow 49.6 rebounds + assists per game to opponents, rank 30 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 78%. Gap +30 points, expected return +50% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.88,
+     "under_odds": 1.8,
+     "model_p": 0.7726,
+     "book_p": 0.5109,
+     "edge": 0.26169999999999993,
+     "ev": 0.3906799999999999,
+     "tier": "Strong",
+     "model_mean": 3.94,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 9.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 0.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 7.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 5.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 5.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 4.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 8.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 7.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 3.9 assists against a line of 5.5 (-1.6).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 5.2).",
+      "Matchup: Peristeri allow 16.5 assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 77%. Gap +26 points, expected return +39% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 9.5,
+     "side": "UNDER",
+     "odds": 1.95,
+     "over_odds": 1.72,
+     "under_odds": 1.95,
+     "model_p": 0.7273000000000001,
+     "book_p": 0.4687,
+     "edge": 0.25860000000000005,
+     "ev": 0.41823500000000013,
+     "tier": "Strong",
+     "model_mean": 7.87,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 0,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 30,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 10.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 12.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 12.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 12.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 12.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 8.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 8.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 6.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 7.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 7.9 rebounds + assists against a line of 9.5 (-1.6).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: under 9.5 in 0 of his last 5 and 5 of his last 10 games (average 9.4).",
+      "Per-minute production is up lately: 13.0 per 30 minutes over the last 5 games, against 10.7 for the season.",
+      "Matchup: Peristeri allow 49.6 rebounds + assists per game to opponents, rank 30 of 48 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 73%. Gap +26 points, expected return +42% per bet at 1.95."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.98,
+     "over_odds": 1.7,
+     "under_odds": 1.98,
+     "model_p": 0.7168,
+     "book_p": 0.46199999999999997,
+     "edge": 0.2548,
+     "ev": 0.4192640000000001,
+     "tier": "Strong",
+     "model_mean": 6.12,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 22,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 7.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 9.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 9.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 8.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 11.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 8.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 6.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 3.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 6.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 6.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 6.1 rebounds against a line of 7.5 (-1.4).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: under 7.5 in 1 of his last 5 and 5 of his last 10 games (average 7.3).",
+      "Per-minute production is up lately: 9.7 per 30 minutes over the last 5 games, against 8.3 for the season.",
+      "Matchup: Peristeri allow 33.1 rebounds per game to opponents, rank 22 of 48 (about average).",
+      "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 72%. Gap +25 points, expected return +42% per bet at 1.98."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.91,
+     "under_odds": 1.75,
+     "model_p": 0.7726,
+     "book_p": 0.5219,
+     "edge": 0.2506999999999999,
+     "ev": 0.35205,
+     "tier": "Strong",
+     "model_mean": 4.28,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 6.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 5.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 6.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 4.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 5.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 4.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 5.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 5.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 3.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 6.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 4.3 assists against a line of 5.5 (-1.2).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 7 of his last 10 games (average 4.9).",
+      "Matchup: Aris allow 15.5 assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 77%. Gap +25 points, expected return +35% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 19.5,
+     "side": "UNDER",
+     "odds": 1.82,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.7090000000000001,
+     "book_p": 0.5041,
+     "edge": 0.20490000000000008,
+     "ev": 0.2903800000000001,
+     "tier": "Strong",
+     "model_mean": 16.18,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 24.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 6.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 30.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 8.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 27.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 34.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 20.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 21.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 17.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 15.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 16.2 points + rebounds + assists against a line of 19.5 (-3.3).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: under 19.5 in 2 of his last 5 and 4 of his last 10 games (average 20.2).",
+      "Matchup: Peristeri allow 131.9 points + rebounds + assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 71%. Gap +20 points, expected return +29% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 21.5,
+     "side": "UNDER",
+     "odds": 1.91,
+     "over_odds": 1.75,
+     "under_odds": 1.91,
+     "model_p": 0.6667000000000001,
+     "book_p": 0.47809999999999997,
+     "edge": 0.1886000000000001,
+     "ev": 0.2733970000000001,
+     "tier": "Strong",
+     "model_mean": 18.79,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 17.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 22.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 22.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 24.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 21.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 25.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 19.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 21.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 13.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 22.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 18.8 points + rebounds + assists against a line of 21.5 (-2.7).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: under 21.5 in 2 of his last 5 and 5 of his last 10 games (average 20.6).",
+      "Matchup: Peristeri allow 131.9 points + rebounds + assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 67%. Gap +19 points, expected return +27% per bet at 1.91."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 11.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.6503,
+     "book_p": 0.47550000000000003,
+     "edge": 0.17479999999999996,
+     "ev": 0.25507899999999983,
+     "tier": "Strong",
+     "model_mean": 9.85,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 37,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 11.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 5.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 18.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 6.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 19.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 25.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 14.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 14.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 5.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 3.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 9.8 points against a line of 11.5 (-1.7).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: under 11.5 in 3 of his last 5 and 5 of his last 10 games (average 12.0).",
+      "Matchup: Peristeri allow 82.3 points per game to opponents, rank 37 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 65%. Gap +17 points, expected return +26% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.6491,
+     "book_p": 0.47550000000000003,
+     "edge": 0.17359999999999998,
+     "ev": 0.25276300000000007,
+     "tier": "Strong",
+     "model_mean": 12.25,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 36,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 15.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 6.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 23.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 7.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 21.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 29.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 15.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 17.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 9.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 8.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 12.2 points + rebounds against a line of 13.5 (-1.2).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 15.0).",
+      "Matchup: Peristeri allow 115.4 points + rebounds per game to opponents, rank 36 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 65%. Gap +17 points, expected return +25% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 18.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.6491,
+     "book_p": 0.47550000000000003,
+     "edge": 0.17359999999999998,
+     "ev": 0.25276300000000007,
+     "tier": "Strong",
+     "model_mean": 17.04,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 36,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 14.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 19.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 19.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 20.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 20.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 25.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 17.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 18.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 12.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 21.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 17.0 points + rebounds against a line of 18.5 (-1.5).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: under 18.5 in 1 of his last 5 and 4 of his last 10 games (average 18.5).",
+      "Matchup: Peristeri allow 115.4 points + rebounds per game to opponents, rank 36 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 65%. Gap +17 points, expected return +25% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Noah Freidel",
+     "team": "Peristeri",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.15,
+     "over_odds": 1.6,
+     "under_odds": 2.15,
+     "model_p": 0.5987,
+     "book_p": 0.42669999999999997,
+     "edge": 0.17200000000000004,
+     "ev": 0.28720499999999993,
+     "tier": "Strong",
+     "model_mean": 1.48,
+     "expected_minutes": 20.5,
+     "min_low": 13.2,
+     "min_high": 26.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 0,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 10,
+     "opp_rank": 43,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 3.0,
+       "min": 19.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 2.0,
+       "min": 24.5
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 2.0,
+       "min": 19.2
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 3.0,
+       "min": 24.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 2.0,
+       "min": 18.6
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 0.0,
+       "min": 19.3
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 2.0,
+       "min": 19.4
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 19.8
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 3.0,
+       "min": 20.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 0.0,
+       "min": 27.2
+      }
+     ],
+     "reasons": [
+      "The model expects 1.5 threes against a line of 1.5 (-0.0).",
+      "Expected minutes: about 20 (normal range 13\u201326), against 21.2 per game this season and 21.3 over his last 5.",
+      "Recent form: under 1.5 in 0 of his last 5 and 2 of his last 10 games (average 1.9).",
+      "Per-minute production is up lately: 3.4 per 30 minutes over the last 5 games, against 2.8 for the season.",
+      "Matchup: Aris allow 8.0 threes per game to opponents, rank 43 of 48 (about average).",
+      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 60%. Gap +17 points, expected return +29% per bet at 2.15."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 25.5,
+     "side": "UNDER",
+     "odds": 1.85,
+     "over_odds": 1.82,
+     "under_odds": 1.85,
+     "model_p": 0.6667000000000001,
+     "book_p": 0.4959,
+     "edge": 0.17080000000000006,
+     "ev": 0.23339500000000024,
+     "tier": "Strong",
+     "model_mean": 22.23,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 46,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 36.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 27.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 17.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 24.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 25.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 17.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 24.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 13.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 39.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 31.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 22.2 points + rebounds + assists against a line of 25.5 (-3.3).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 25.5 in 3 of his last 5 and 6 of his last 10 games (average 25.3).",
+      "Matchup: Aris allow 122.0 points + rebounds + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 67%. Gap +17 points, expected return +23% per bet at 1.85."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 16.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.9,
+     "under_odds": 1.78,
+     "model_p": 0.6866,
+     "book_p": 0.5163,
+     "edge": 0.1703,
+     "ev": 0.222148,
+     "tier": "Strong",
+     "model_mean": 13.78,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 20.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 5.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 25.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 7.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 25.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 30.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 19.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 18.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 13.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 10.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 13.8 points + assists against a line of 16.5 (-2.7).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: under 16.5 in 2 of his last 5 and 4 of his last 10 games (average 17.2).",
+      "Matchup: Peristeri allow 98.8 points + assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 69%. Gap +17 points, expected return +22% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 22.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.88,
+     "under_odds": 1.78,
+     "model_p": 0.6667000000000001,
+     "book_p": 0.5137,
+     "edge": 0.15300000000000002,
+     "ev": 0.18672600000000017,
+     "tier": "Strong",
+     "model_mean": 19.68,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 31.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 24.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 15.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 23.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 22.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 15.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 21.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 10.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 36.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 27.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 19.7 points + assists against a line of 22.5 (-2.8).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 22.5 in 2 of his last 5 and 5 of his last 10 games (average 22.4).",
+      "Matchup: Aris allow 90.4 points + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 67%. Gap +15 points, expected return +19% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 17.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.88,
+     "under_odds": 1.78,
+     "model_p": 0.6491,
+     "book_p": 0.5137,
+     "edge": 0.13539999999999996,
+     "ev": 0.15539799999999993,
+     "tier": "Good",
+     "model_mean": 15.4,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 25.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 19.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 9.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 19.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 17.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 11.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 16.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 5.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 33.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 21.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 15.4 points against a line of 17.5 (-2.1).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 17.5 in 2 of his last 5 and 5 of his last 10 games (average 17.5).",
+      "Matchup: Aris allow 74.8 points per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 65%. Gap +14 points, expected return +16% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.6095999999999999,
+     "book_p": 0.47550000000000003,
+     "edge": 0.13409999999999989,
+     "ev": 0.1765279999999998,
+     "tier": "Good",
+     "model_mean": 1.43,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 0.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 0.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 4.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 3.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 3.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 1.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 0.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 1.4 assists against a line of 1.5 (-0.1).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 10 games (average 1.5).",
+      "Matchup: Aris allow 15.5 assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 61%. Gap +13 points, expected return +18% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 20.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.6535,
+     "book_p": 0.5245,
+     "edge": 0.129,
+     "ev": 0.1436249999999999,
+     "tier": "Good",
+     "model_mean": 17.95,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 44,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 30.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 22.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 11.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 20.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 20.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 13.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 19.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 8.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 36.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 25.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 17.9 points + rebounds against a line of 20.5 (-2.6).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 20.5 in 3 of his last 5 and 6 of his last 10 games (average 20.4).",
+      "Matchup: Aris allow 106.5 points + rebounds per game to opponents, rank 44 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 65%. Gap +13 points, expected return +14% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Noah Freidel",
+     "team": "Peristeri",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 9.5,
+     "side": "UNDER",
+     "odds": 1.93,
+     "over_odds": 1.75,
+     "under_odds": 1.93,
+     "model_p": 0.6036,
+     "book_p": 0.47550000000000003,
+     "edge": 0.1281,
+     "ev": 0.1649480000000001,
+     "tier": "Good",
+     "model_mean": 8.68,
+     "expected_minutes": 20.5,
+     "min_low": 13.2,
+     "min_high": 26.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 9.0,
+       "min": 19.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 14.0,
+       "min": 24.5
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 13.0,
+       "min": 19.2
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 13.0,
+       "min": 24.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 11.0,
+       "min": 18.6
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 6.0,
+       "min": 19.3
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 8.0,
+       "min": 19.4
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 6.0,
+       "min": 19.8
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 12.0,
+       "min": 20.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 7.0,
+       "min": 27.2
+      }
+     ],
+     "reasons": [
+      "The model expects 8.7 points against a line of 9.5 (-0.8).",
+      "Expected minutes: about 20 (normal range 13\u201326), against 21.2 per game this season and 21.3 over his last 5.",
+      "Recent form: under 9.5 in 1 of his last 5 and 5 of his last 10 games (average 9.9).",
+      "Per-minute production is up lately: 17.0 per 30 minutes over the last 5 games, against 14.1 for the season.",
+      "Matchup: Aris allow 74.8 points per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 60%. Gap +13 points, expected return +16% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Matt Morgan",
+     "team": "Aris",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.9,
+     "over_odds": 1.78,
+     "under_odds": 1.9,
+     "model_p": 0.6083000000000001,
+     "book_p": 0.4837,
+     "edge": 0.12460000000000004,
+     "ev": 0.15576999999999996,
+     "tier": "Good",
+     "model_mean": 12.19,
+     "expected_minutes": 21.3,
+     "min_low": 14.3,
+     "min_high": 26.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 37,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 12.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 17.0,
+       "min": 29.6
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 5.0,
+       "min": 19.5
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 17.0,
+       "min": 27.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 21.0,
+       "min": 23.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 21.0,
+       "min": 23.1
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 12.0,
+       "min": 26.2
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 22.0,
+       "min": 20.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 25.0,
+       "min": 21.7
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 7.0,
+       "min": 23.2
+      }
+     ],
+     "reasons": [
+      "The model expects 12.2 points against a line of 13.5 (-1.3).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 23.6 per game this season and 24.3 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 15.9).",
+      "Matchup: Peristeri allow 82.3 points per game to opponents, rank 37 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 61%. Gap +12 points, expected return +16% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Omar Payne",
+     "team": "Peristeri",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.8,
+     "under_odds": 1.88,
+     "model_p": 0.6036,
+     "book_p": 0.4891,
+     "edge": 0.11450000000000005,
+     "ev": 0.134768,
+     "tier": "Good",
+     "model_mean": 6.88,
+     "expected_minutes": 19.8,
+     "min_low": 12.7,
+     "min_high": 26.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 6.0,
+       "min": 23.6
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 7.0,
+       "min": 16.3
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 7.0,
+       "min": 20.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 8.0,
+       "min": 15.8
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 9.0,
+       "min": 19.1
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 4.0,
+       "min": 21.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 12.0,
+       "min": 29.3
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 8.0,
+       "min": 22.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 4.0,
+       "min": 19.2
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 9.0,
+       "min": 20.3
+      }
+     ],
+     "reasons": [
+      "The model expects 6.9 points against a line of 7.5 (-0.6).",
+      "Expected minutes: about 20 (normal range 13\u201326), against 20.8 per game this season and 19.1 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 5 of his last 10 games (average 7.4).",
+      "Matchup: Aris allow 74.8 points per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 60%. Gap +11 points, expected return +13% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Noah Freidel",
+     "team": "Peristeri",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 10.5,
+     "side": "UNDER",
+     "odds": 1.78,
+     "over_odds": 1.9,
+     "under_odds": 1.78,
+     "model_p": 0.63,
+     "book_p": 0.5163,
+     "edge": 0.11370000000000002,
+     "ev": 0.12139999999999995,
+     "tier": "Good",
+     "model_mean": 9.47,
+     "expected_minutes": 20.5,
+     "min_low": 13.2,
+     "min_high": 26.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 9.0,
+       "min": 19.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 15.0,
+       "min": 24.5
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 13.0,
+       "min": 19.2
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 13.0,
+       "min": 24.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 12.0,
+       "min": 18.6
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 7.0,
+       "min": 19.3
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 9.0,
+       "min": 19.4
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 6.0,
+       "min": 19.8
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 12.0,
+       "min": 20.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 8.0,
+       "min": 27.2
+      }
+     ],
+     "reasons": [
+      "The model expects 9.5 points + assists against a line of 10.5 (-1.0).",
+      "Expected minutes: about 20 (normal range 13\u201326), against 21.2 per game this season and 21.3 over his last 5.",
+      "Recent form: under 10.5 in 1 of his last 5 and 5 of his last 10 games (average 10.4).",
+      "Per-minute production is up lately: 17.6 per 30 minutes over the last 5 games, against 14.8 for the season.",
+      "Matchup: Aris allow 90.4 points + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 63%. Gap +11 points, expected return +12% per bet at 1.78."
+     ]
+    },
+    {
+     "player": "Omar Payne",
+     "team": "Peristeri",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 12.5,
+     "side": "UNDER",
+     "odds": 1.88,
+     "over_odds": 1.78,
+     "under_odds": 1.88,
+     "model_p": 0.5836,
+     "book_p": 0.48629999999999995,
+     "edge": 0.09730000000000005,
+     "ev": 0.09716799999999992,
+     "tier": "Lean",
+     "model_mean": 11.82,
+     "expected_minutes": 19.8,
+     "min_low": 12.7,
+     "min_high": 26.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 44,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 12.0,
+       "min": 23.6
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 9.0,
+       "min": 16.3
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 9.0,
+       "min": 20.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 9.0,
+       "min": 15.8
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 18.0,
+       "min": 19.1
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 10.0,
+       "min": 21.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 19.0,
+       "min": 29.3
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 20.0,
+       "min": 22.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 8.0,
+       "min": 19.2
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 15.0,
+       "min": 20.3
+      }
+     ],
+     "reasons": [
+      "The model expects 11.8 points + rebounds against a line of 12.5 (-0.7).",
+      "Expected minutes: about 20 (normal range 13\u201326), against 20.8 per game this season and 19.1 over his last 5.",
+      "Recent form: under 12.5 in 4 of his last 5 and 6 of his last 10 games (average 12.9).",
+      "Matchup: Aris allow 106.5 points + rebounds per game to opponents, rank 44 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 58%. Gap +10 points, expected return +10% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "E.J. Liddell",
+     "team": "Aris",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.82,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.5907,
+     "book_p": 0.5041,
+     "edge": 0.08660000000000001,
+     "ev": 0.07507400000000009,
+     "tier": "Lean",
+     "model_mean": 5.18,
+     "expected_minutes": 19.5,
+     "min_low": 12.0,
+     "min_high": 24.8,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 22,
+     "logs": [
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 6.0,
+       "min": 20.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 10.0,
+       "min": 16.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 5.0,
+       "min": 26.3
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 21.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 8.0,
+       "min": 23.0
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 4.0,
+       "min": 19.4
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 6.0,
+       "min": 24.9
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 25.3
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 4.0,
+       "min": 16.4
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 3.0,
+       "min": 20.2
+      }
+     ],
+     "reasons": [
+      "The model expects 5.2 rebounds against a line of 5.5 (-0.3).",
+      "Expected minutes: about 20 (normal range 12\u201325), against 21.4 per game this season and 21.5 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 4 of his last 10 games (average 5.9).",
+      "Per-minute production is up lately: 10.4 per 30 minutes over the last 5 games, against 8.5 for the season.",
+      "Matchup: Peristeri allow 33.1 rebounds per game to opponents, rank 22 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 59%. Gap +9 points, expected return +8% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.22,
+     "over_odds": 2.22,
+     "under_odds": 1.57,
+     "model_p": 0.4981,
+     "book_p": 0.4142,
+     "edge": 0.08389999999999997,
+     "ev": 0.10578200000000004,
+     "tier": "Lean",
+     "model_mean": 1.75,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 3.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 3.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 3.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 4.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 0.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 2.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 3.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 1.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 1.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 1.8 assists against a line of 1.5 (+0.2).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: over 1.5 in 4 of his last 5 and 6 of his last 10 games (average 2.1).",
+      "Per-minute production is up lately: 3.2 per 30 minutes over the last 5 games, against 2.4 for the season.",
+      "Matchup: Peristeri allow 16.5 assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 50%. Gap +8 points, expected return +11% per bet at 2.22."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5719000000000001,
+     "book_p": 0.49050000000000005,
+     "edge": 0.08140000000000003,
+     "ev": 0.06945300000000021,
+     "tier": "Lean",
+     "model_mean": 12.67,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 10.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 13.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 13.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 16.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 10.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 17.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 13.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 18.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 16.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 12.7 points + assists against a line of 13.5 (-0.8).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: under 13.5 in 4 of his last 5 and 6 of his last 10 games (average 13.3).",
+      "Matchup: Peristeri allow 98.8 points + assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 57%. Gap +8 points, expected return +7% per bet at 1.87."
+     ]
+    },
+    {
+     "player": "Will Carius",
+     "team": "Peristeri",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 6.5,
+     "side": "UNDER",
+     "odds": 1.87,
+     "over_odds": 1.8,
+     "under_odds": 1.87,
+     "model_p": 0.5680000000000001,
+     "book_p": 0.49050000000000005,
+     "edge": 0.07750000000000001,
+     "ev": 0.062160000000000215,
+     "tier": "Lean",
+     "model_mean": 6.38,
+     "expected_minutes": 18.7,
+     "min_low": 11.7,
+     "min_high": 24.3,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 6.0,
+       "min": 17.7
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 8.0,
+       "min": 23.6
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 6.0,
+       "min": 16.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 11.0,
+       "min": 19.1
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 3.0,
+       "min": 18.1
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 14.0,
+       "min": 21.6
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 3.0,
+       "min": 17.1
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 16.0,
+       "min": 22.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 0.0,
+       "min": 22.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 7.0,
+       "min": 12.8
+      }
+     ],
+     "reasons": [
+      "The model expects 6.4 points against a line of 6.5 (-0.1).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 19.1 per game this season and 19.0 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 5 of his last 10 games (average 7.4).",
+      "Matchup: Aris allow 74.8 points per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 57%. Gap +8 points, expected return +6% per bet at 1.87."
+     ]
+    },
+    {
+     "player": "Vassilis Toliopoulos",
+     "team": "Aris",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 10.5,
+     "side": "OVER",
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.5463,
+     "book_p": 0.4755,
+     "edge": 0.07080000000000003,
+     "ev": 0.054359000000000046,
+     "tier": "Lean",
+     "model_mean": 11.86,
+     "expected_minutes": 18.3,
+     "min_low": 12.0,
+     "min_high": 23.3,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": true,
+     "hit_l5": 5,
+     "n_l5": 5,
+     "hit_l10": 8,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 17.0,
+       "min": 19.8
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 11.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 13.0,
+       "min": 22.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 18.0,
+       "min": 21.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 12.0,
+       "min": 17.5
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 9.0,
+       "min": 16.2
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 17.0,
+       "min": 19.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 18.0,
+       "min": 24.3
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 9.0,
+       "min": 21.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 11.0,
+       "min": 20.2
+      }
+     ],
+     "reasons": [
+      "The model expects 11.9 points + assists against a line of 10.5 (+1.4).",
+      "Expected minutes: about 18 (normal range 12\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: over 10.5 in 5 of his last 5 and 8 of his last 10 games (average 13.5).",
+      "Matchup: Peristeri allow 98.8 points + assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +7 points, expected return +5% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.65,
+     "over_odds": 2.07,
+     "under_odds": 1.65,
+     "model_p": 0.6268,
+     "book_p": 0.5565,
+     "edge": 0.07030000000000003,
+     "ev": 0.03421999999999992,
+     "tier": "Lean",
+     "model_mean": 5.05,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 35,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 7.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 3.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 8.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 5.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 6.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 3.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 6.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 10.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 2.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 5.0 rebounds against a line of 5.5 (-0.5).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 5 of his last 10 games (average 5.2).",
+      "Matchup: Aris allow 31.6 rebounds per game to opponents, rank 35 of 48 (about average).",
+      "Market: Stoiximan's odds imply 56% for this side (margin removed); the model says 63%. Gap +7 points, expected return +3% per bet at 1.65."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 11.5,
+     "side": "UNDER",
+     "odds": 1.82,
+     "over_odds": 1.85,
+     "under_odds": 1.82,
+     "model_p": 0.5680000000000001,
+     "book_p": 0.5041,
+     "edge": 0.06390000000000007,
+     "ev": 0.033760000000000234,
+     "tier": "Lean",
+     "model_mean": 10.92,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 37,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 7.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 10.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 10.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 12.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 9.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 17.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 11.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 15.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 6.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 15.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 10.9 points against a line of 11.5 (-0.6).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: under 11.5 in 4 of his last 5 and 6 of his last 10 games (average 11.2).",
+      "Per-minute production is down lately: 10.6 per 30 minutes over the last 5 games, against 12.6 for the season.",
+      "Matchup: Peristeri allow 82.3 points per game to opponents, rank 37 of 48 (about average).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 57%. Gap +6 points, expected return +3% per bet at 1.82."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "ra",
+     "stat_label": "Reb+Ast",
+     "line": 6.5,
+     "side": "UNDER",
+     "odds": 1.9,
+     "over_odds": 1.78,
+     "under_odds": 1.9,
+     "model_p": 0.5464,
+     "book_p": 0.4837,
+     "edge": 0.06269999999999998,
+     "ev": 0.03815999999999997,
+     "tier": "Lean",
+     "model_mean": 6.48,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 42,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 7.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 3.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 12.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 6.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 9.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 4.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 4.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 9.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 11.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 2.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 6.5 rebounds + assists against a line of 6.5 (-0.0).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: under 6.5 in 2 of his last 5 and 5 of his last 10 games (average 6.7).",
+      "Matchup: Aris allow 47.2 rebounds + assists per game to opponents, rank 42 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 55%. Gap +6 points, expected return +4% per bet at 1.90."
+     ]
+    },
+    {
+     "player": "Omar Payne",
+     "team": "Peristeri",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 4.5,
+     "side": "OVER",
+     "odds": 2.07,
+     "over_odds": 2.07,
+     "under_odds": 1.65,
+     "model_p": 0.5032,
+     "book_p": 0.4435,
+     "edge": 0.059699999999999975,
+     "ev": 0.04162399999999988,
+     "tier": "Lean",
+     "model_mean": 4.94,
+     "expected_minutes": 19.8,
+     "min_low": 12.7,
+     "min_high": 26.0,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 35,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 6.0,
+       "min": 23.6
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 2.0,
+       "min": 16.3
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 2.0,
+       "min": 20.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 1.0,
+       "min": 15.8
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 9.0,
+       "min": 19.1
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 21.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 29.3
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 12.0,
+       "min": 22.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 4.0,
+       "min": 19.2
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 6.0,
+       "min": 20.3
+      }
+     ],
+     "reasons": [
+      "The model expects 4.9 rebounds against a line of 4.5 (+0.4).",
+      "Expected minutes: about 20 (normal range 13\u201326), against 20.8 per game this season and 19.1 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 6 of his last 10 games (average 5.5).",
+      "Per-minute production is down lately: 6.1 per 30 minutes over the last 5 games, against 7.7 for the season.",
+      "Matchup: Aris allow 31.6 rebounds per game to opponents, rank 35 of 48 (about average).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 50%. Gap +6 points, expected return +4% per bet at 2.07."
+     ]
+    },
+    {
+     "player": "Vassilis Toliopoulos",
+     "team": "Aris",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 2.5,
+     "side": "UNDER",
+     "odds": 1.7,
+     "over_odds": 1.98,
+     "under_odds": 1.7,
+     "model_p": 0.5947,
+     "book_p": 0.538,
+     "edge": 0.05669999999999997,
+     "ev": 0.010990000000000055,
+     "tier": "Lean",
+     "model_mean": 2.45,
+     "expected_minutes": 18.3,
+     "min_low": 12.0,
+     "min_high": 23.3,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 38,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 1.0,
+       "min": 19.8
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 1.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 4.0,
+       "min": 22.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 2.0,
+       "min": 21.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 17.5
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 4.0,
+       "min": 16.2
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 3.0,
+       "min": 19.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 4.0,
+       "min": 24.3
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 21.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 2.0,
+       "min": 20.2
+      }
+     ],
+     "reasons": [
+      "The model expects 2.5 assists against a line of 2.5 (-0.0).",
+      "Expected minutes: about 18 (normal range 12\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 5 of his last 10 games (average 2.9).",
+      "Matchup: Peristeri allow 16.5 assists per game to opponents, rank 38 of 48 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 59%. Gap +6 points, expected return +1% per bet at 1.70."
+     ]
+    },
+    {
+     "player": "Matt Morgan",
+     "team": "Aris",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.02,
+     "over_odds": 1.67,
+     "under_odds": 2.02,
+     "model_p": 0.5087999999999999,
+     "book_p": 0.4526,
+     "edge": 0.05619999999999992,
+     "ev": 0.0277759999999998,
+     "tier": "Lean",
+     "model_mean": 1.73,
+     "expected_minutes": 21.3,
+     "min_low": 14.3,
+     "min_high": 26.5,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 47,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 2.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 2.0,
+       "min": 29.6
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 1.0,
+       "min": 19.5
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 2.0,
+       "min": 27.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 2.0,
+       "min": 23.7
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 3.0,
+       "min": 23.1
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 1.0,
+       "min": 26.2
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 4.0,
+       "min": 20.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 6.0,
+       "min": 21.7
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 1.0,
+       "min": 23.2
+      }
+     ],
+     "reasons": [
+      "The model expects 1.7 threes against a line of 1.5 (+0.2).",
+      "Expected minutes: about 21 (normal range 14\u201326), against 23.6 per game this season and 24.3 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 10 games (average 2.4).",
+      "Per-minute production is down lately: 2.2 per 30 minutes over the last 5 games, against 3.2 for the season.",
+      "Matchup: Peristeri allow 7.6 threes per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 51%. Gap +6 points, expected return +3% per bet at 2.02."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 2.5,
+     "side": "UNDER",
+     "odds": 1.72,
+     "over_odds": 1.98,
+     "under_odds": 1.72,
+     "model_p": 0.5907,
+     "book_p": 0.5351,
+     "edge": 0.05559999999999998,
+     "ev": 0.016003999999999907,
+     "tier": "Lean",
+     "model_mean": 2.4,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 22,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 4.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 1.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 5.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 1.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 2.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 4.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 1.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 3.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 4.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 5.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 2.4 rebounds against a line of 2.5 (-0.1).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 4 of his last 10 games (average 3.0).",
+      "Matchup: Peristeri allow 33.1 rebounds per game to opponents, rank 22 of 48 (about average).",
+      "Market: Stoiximan's odds imply 54% for this side (margin removed); the model says 59%. Gap +6 points, expected return +2% per bet at 1.72."
+     ]
+    },
+    {
+     "player": "Will Carius",
+     "team": "Peristeri",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 1.42,
+     "over_odds": 2.57,
+     "under_odds": 1.42,
+     "model_p": 0.6973,
+     "book_p": 0.6441,
+     "edge": 0.053200000000000025,
+     "ev": -0.00983400000000001,
+     "tier": "Lean",
+     "model_mean": 1.17,
+     "expected_minutes": 18.7,
+     "min_low": 11.7,
+     "min_high": 24.3,
+     "status": "AVAILABLE",
+     "pick": true,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 43,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 1.0,
+       "min": 17.7
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 0.0,
+       "min": 23.6
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 0.0,
+       "min": 16.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 2.0,
+       "min": 19.1
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 1.0,
+       "min": 18.1
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 3.0,
+       "min": 21.6
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 17.1
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 5.0,
+       "min": 22.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 0.0,
+       "min": 22.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 1.0,
+       "min": 12.8
+      }
+     ],
+     "reasons": [
+      "The model expects 1.2 threes against a line of 1.5 (-0.3).",
+      "Expected minutes: about 19 (normal range 12\u201324), against 19.1 per game this season and 19.0 over his last 5.",
+      "Recent form: under 1.5 in 4 of his last 5 and 7 of his last 10 games (average 1.4).",
+      "Per-minute production is down lately: 1.3 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: Aris allow 8.0 threes per game to opponents, rank 43 of 48 (about average).",
+      "Market: Stoiximan's odds imply 64% for this side (margin removed); the model says 70%. Gap +5 points, expected return -1% per bet at 1.42."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "UNDER",
+     "odds": 2.27,
+     "over_odds": 1.53,
+     "under_odds": 2.27,
+     "model_p": 0.4465,
+     "book_p": 0.40259999999999996,
+     "edge": 0.04390000000000005,
+     "ev": 0.013554999999999984,
+     "tier": "",
+     "model_mean": 1.86,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 43,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 2.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 2.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 0.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 3.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 4.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 1.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 0.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 3.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 3.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 1.9 threes against a line of 1.5 (+0.4).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 10 games (average 2.0).",
+      "Matchup: Aris allow 8.0 threes per game to opponents, rank 43 of 48 (about average).",
+      "Market: Stoiximan's odds imply 40% for this side (margin removed); the model says 45%. Gap +4 points, expected return +1% per bet at 2.27."
+     ]
+    },
+    {
+     "player": "Noah Freidel",
+     "team": "Peristeri",
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 0.5,
+     "side": "UNDER",
+     "odds": 2.1,
+     "over_odds": 1.62,
+     "under_odds": 2.1,
+     "model_p": 0.478,
+     "book_p": 0.4355,
+     "edge": 0.04249999999999998,
+     "ev": 0.0038000000000000256,
+     "tier": "",
+     "model_mean": 0.79,
+     "expected_minutes": 20.5,
+     "min_low": 13.2,
+     "min_high": 26.0,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 3,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 0.0,
+       "min": 19.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 1.0,
+       "min": 24.5
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 0.0,
+       "min": 19.2
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 0.0,
+       "min": 24.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 1.0,
+       "min": 18.6
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 1.0,
+       "min": 19.3
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 19.4
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 0.0,
+       "min": 19.8
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 0.0,
+       "min": 20.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 1.0,
+       "min": 27.2
+      }
+     ],
+     "reasons": [
+      "The model expects 0.8 assists against a line of 0.5 (+0.3).",
+      "Expected minutes: about 20 (normal range 13\u201326), against 21.2 per game this season and 21.3 over his last 5.",
+      "Recent form: under 0.5 in 3 of his last 5 and 5 of his last 10 games (average 0.5).",
+      "Per-minute production is down lately: 0.6 per 30 minutes over the last 5 games, against 0.7 for the season.",
+      "Matchup: Aris allow 15.5 assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 48%. Gap +4 points, expected return +0% per bet at 2.10."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 12.5,
+     "side": "OVER",
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.515,
+     "book_p": 0.4755,
+     "edge": 0.039500000000000035,
+     "ev": -0.00605,
+     "tier": "",
+     "model_mean": 12.99,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 44,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 17.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 3.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 15.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 14.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 15.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 8.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 9.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 11.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 24.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 10.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 13.0 points + rebounds against a line of 12.5 (+0.5).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: over 12.5 in 4 of his last 5 and 5 of his last 10 games (average 12.6).",
+      "Matchup: Aris allow 106.5 points + rebounds per game to opponents, rank 44 of 48 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return -1% per bet at 1.93."
+     ]
+    },
+    {
+     "player": "Ty Nichols",
+     "team": "Peristeri",
+     "stat": "reb",
+     "stat_label": "Rebounds",
+     "line": 2.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.91,
+     "under_odds": 1.75,
+     "model_p": 0.5602,
+     "book_p": 0.5219,
+     "edge": 0.0383,
+     "ev": -0.019649999999999945,
+     "tier": "",
+     "model_mean": 2.55,
+     "expected_minutes": 26.3,
+     "min_low": 20.1,
+     "min_high": 31.1,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 35,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 5.0,
+       "min": 28.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 3.0,
+       "min": 28.7
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 2.0,
+       "min": 26.9
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 27.8
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 3.0,
+       "min": 25.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 2.0,
+       "min": 25.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 3.0,
+       "min": 24.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 3.0,
+       "min": 24.9
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 3.0,
+       "min": 35.1
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 4.0,
+       "min": 30.3
+      }
+     ],
+     "reasons": [
+      "The model expects 2.5 rebounds against a line of 2.5 (+0.0).",
+      "Expected minutes: about 26 (normal range 20\u201331), against 27.8 per game this season and 27.5 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 3 of his last 10 games (average 2.9).",
+      "Matchup: Aris allow 31.6 rebounds per game to opponents, rank 35 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 56%. Gap +4 points, expected return -2% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Jeremiah Robinson-Earl",
+     "team": "Aris",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 0.5,
+     "side": "UNDER",
+     "odds": 2.37,
+     "over_odds": 1.5,
+     "under_odds": 2.37,
+     "model_p": 0.42579999999999996,
+     "book_p": 0.38759999999999994,
+     "edge": 0.03820000000000001,
+     "ev": 0.009145999999999876,
+     "tier": "",
+     "model_mean": 0.96,
+     "expected_minutes": 23.9,
+     "min_low": 16.3,
+     "min_high": 29.5,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 2,
+     "n_l10": 10,
+     "opp_rank": 47,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 1.0,
+       "min": 20.9
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 0.0,
+       "min": 29.9
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 1.0,
+       "min": 22.7
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 0.0,
+       "min": 30.2
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 1.0,
+       "min": 33.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 27.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 2.0,
+       "min": 27.8
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 3.0,
+       "min": 29.1
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 1.0,
+       "min": 21.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 1.0,
+       "min": 23.9
+      }
+     ],
+     "reasons": [
+      "The model expects 1.0 threes against a line of 0.5 (+0.5).",
+      "Expected minutes: about 24 (normal range 16\u201330), against 26.9 per game this season and 27.5 over his last 5.",
+      "Recent form: under 0.5 in 2 of his last 5 and 2 of his last 10 games (average 1.1).",
+      "Per-minute production is down lately: 0.7 per 30 minutes over the last 5 games, against 1.3 for the season.",
+      "Matchup: Peristeri allow 7.6 threes per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 39% for this side (margin removed); the model says 43%. Gap +4 points, expected return +1% per bet at 2.37."
+     ]
+    },
+    {
+     "player": "Vassilis Toliopoulos",
+     "team": "Aris",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.2,
+     "over_odds": 2.2,
+     "under_odds": 1.57,
+     "model_p": 0.4522,
+     "book_p": 0.4164,
+     "edge": 0.0358,
+     "ev": -0.005159999999999942,
+     "tier": "",
+     "model_mean": 1.62,
+     "expected_minutes": 18.3,
+     "min_low": 12.0,
+     "min_high": 23.3,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 47,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 3.0,
+       "min": 19.8
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 2.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 1.0,
+       "min": 22.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 3.0,
+       "min": 21.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 2.0,
+       "min": 17.5
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 1.0,
+       "min": 16.2
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 3.0,
+       "min": 19.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 2.0,
+       "min": 24.3
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 1.0,
+       "min": 21.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 1.0,
+       "min": 20.2
+      }
+     ],
+     "reasons": [
+      "The model expects 1.6 threes against a line of 1.5 (+0.1).",
+      "Expected minutes: about 18 (normal range 12\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: over 1.5 in 4 of his last 5 and 6 of his last 10 games (average 1.9).",
+      "Per-minute production is up lately: 3.4 per 30 minutes over the last 5 games, against 2.9 for the season.",
+      "Matchup: Peristeri allow 7.6 threes per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 45%. Gap +4 points, expected return -1% per bet at 2.20."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 0.5,
+     "side": "UNDER",
+     "odds": 1.47,
+     "over_odds": 2.42,
+     "under_odds": 1.47,
+     "model_p": 0.654,
+     "book_p": 0.6221,
+     "edge": 0.03190000000000004,
+     "ev": -0.03861999999999999,
+     "tier": "",
+     "model_mean": 0.46,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 43,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 0.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 0.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 0.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 0.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 1.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 0.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 0.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 0.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 1.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 2.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 0.5 threes against a line of 0.5 (-0.0).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: under 0.5 in 4 of his last 5 and 7 of his last 10 games (average 0.4).",
+      "Per-minute production is down lately: 0.2 per 30 minutes over the last 5 games, against 0.5 for the season.",
+      "Matchup: Aris allow 8.0 threes per game to opponents, rank 43 of 48 (about average).",
+      "Market: Stoiximan's odds imply 62% for this side (margin removed); the model says 65%. Gap +3 points, expected return -4% per bet at 1.47."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "pra",
+     "stat_label": "Pts+Reb+Ast",
+     "line": 14.5,
+     "side": "UNDER",
+     "odds": 1.83,
+     "over_odds": 1.83,
+     "under_odds": 1.83,
+     "model_p": 0.5286,
+     "book_p": 0.5,
+     "edge": 0.02859999999999996,
+     "ev": -0.03266200000000008,
+     "tier": "",
+     "model_mean": 14.42,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 46,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 17.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 3.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 19.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 15.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 18.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 9.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 11.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 14.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 25.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 10.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 14.4 points + rebounds + assists against a line of 14.5 (-0.1).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: under 14.5 in 1 of his last 5 and 5 of his last 10 games (average 14.1).",
+      "Matchup: Aris allow 122.0 points + rebounds + assists per game to opponents, rank 46 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.83."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 7.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5327,
+     "book_p": 0.5095000000000001,
+     "edge": 0.023199999999999887,
+     "ev": -0.041140000000000065,
+     "tier": "",
+     "model_mean": 7.94,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 10.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 0.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 7.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 9.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 9.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 5.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 5.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 14.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 8.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 7.9 points against a line of 7.5 (+0.4).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: under 7.5 in 2 of his last 5 and 5 of his last 10 games (average 7.4).",
+      "Matchup: Aris allow 74.8 points per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Vassilis Toliopoulos",
+     "team": "Aris",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 8.5,
+     "side": "OVER",
+     "odds": 1.88,
+     "over_odds": 1.88,
+     "under_odds": 1.8,
+     "model_p": 0.5057,
+     "book_p": 0.4891,
+     "edge": 0.01660000000000006,
+     "ev": -0.049283999999999994,
+     "tier": "",
+     "model_mean": 9.41,
+     "expected_minutes": 18.3,
+     "min_low": 12.0,
+     "min_high": 23.3,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 7,
+     "n_l10": 10,
+     "opp_rank": 37,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 16.0,
+       "min": 19.8
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 10.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 9.0,
+       "min": 22.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 16.0,
+       "min": 21.6
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 17.5
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 5.0,
+       "min": 16.2
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 14.0,
+       "min": 19.9
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 14.0,
+       "min": 24.3
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 7.0,
+       "min": 21.2
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 9.0,
+       "min": 20.2
+      }
+     ],
+     "reasons": [
+      "The model expects 9.4 points against a line of 8.5 (+0.9).",
+      "Expected minutes: about 18 (normal range 12\u201323), against 20.1 per game this season and 19.8 over his last 5.",
+      "Recent form: over 8.5 in 4 of his last 5 and 7 of his last 10 games (average 10.6).",
+      "Matchup: Peristeri allow 82.3 points per game to opponents, rank 37 of 48 (about average).",
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -5% per bet at 1.88."
+     ]
+    },
+    {
+     "player": "Khem Birch",
+     "team": "Aris",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 5.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.5327,
+     "book_p": 0.5245,
+     "edge": 0.008199999999999985,
+     "ev": -0.06777500000000014,
+     "tier": "",
+     "model_mean": 5.73,
+     "expected_minutes": 17.7,
+     "min_low": 10.2,
+     "min_high": 23.7,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 4,
+     "n_l5": 5,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 37,
+     "logs": [
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 4.0,
+       "min": 27.8
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 4.0,
+       "min": 12.6
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 5.0,
+       "min": 17.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 14.0,
+       "min": 20.2
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 2.0,
+       "min": 19.1
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 8.0,
+       "min": 20.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 4.0,
+       "min": 13.8
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 10.0,
+       "min": 16.7
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 3.0,
+       "min": 15.3
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 6.0,
+       "min": 15.2
+      }
+     ],
+     "reasons": [
+      "The model expects 5.7 points against a line of 5.5 (+0.2).",
+      "Expected minutes: about 18 (normal range 10\u201324), against 17.8 per game this season and 19.4 over his last 5.",
+      "Recent form: under 5.5 in 4 of his last 5 and 6 of his last 10 games (average 6.0).",
+      "Matchup: Peristeri allow 82.3 points per game to opponents, rank 37 of 48 (about average).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -7% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Tytan Anderson",
+     "team": "Peristeri",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 9.5,
+     "side": "UNDER",
+     "odds": 1.75,
+     "over_odds": 1.91,
+     "under_odds": 1.75,
+     "model_p": 0.5227999999999999,
+     "book_p": 0.5219,
+     "edge": 0.0008999999999999009,
+     "ev": -0.08510000000000018,
+     "tier": "",
+     "model_mean": 9.37,
+     "expected_minutes": 22.7,
+     "min_low": 15.4,
+     "min_high": 27.6,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 5,
+     "n_l10": 10,
+     "opp_rank": 45,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 10.0,
+       "min": 23.5
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 0.0,
+       "min": 20.2
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 11.0,
+       "min": 25.1
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 10.0,
+       "min": 25.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039c\u03a5\u039a\u039f\u039d\u039f\u03a3 Betsson BC",
+       "value": 12.0,
+       "min": 25.5
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 6.0,
+       "min": 17.0
+      },
+      {
+       "date": "24 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 9.0,
+       "min": 22.6
+      },
+      {
+       "date": "18 Oct",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 8.0,
+       "min": 27.6
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0397\u03a1\u0391\u039a\u039b\u0397\u03a3",
+       "value": 15.0,
+       "min": 29.0
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 8.0,
+       "min": 19.4
+      }
+     ],
+     "reasons": [
+      "The model expects 9.4 points + assists against a line of 9.5 (-0.1).",
+      "Expected minutes: about 23 (normal range 15\u201328), against 23.5 per game this season and 24.0 over his last 5.",
+      "Recent form: under 9.5 in 1 of his last 5 and 5 of his last 10 games (average 8.9).",
+      "Matchup: Aris allow 90.4 points + assists per game to opponents, rank 45 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +0 points, expected return -9% per bet at 1.75."
+     ]
+    },
+    {
+     "player": "Nenad Dimitrijevic",
+     "team": "Aris",
+     "stat": "fg3m",
+     "stat_label": "Threes",
+     "line": 1.5,
+     "side": "OVER",
+     "odds": 2.65,
+     "over_odds": 2.65,
+     "under_odds": 1.4,
+     "model_p": 0.346,
+     "book_p": 0.3457,
+     "edge": 0.00029999999999996696,
+     "ev": -0.08310000000000006,
+     "tier": "",
+     "model_mean": 1.26,
+     "expected_minutes": 20.2,
+     "min_low": 13.2,
+     "min_high": 25.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 47,
+     "logs": [
+      {
+       "date": "19 Dec",
+       "opp": "GBL:\u03a0\u03a1\u039f\u039c\u0397\u0398\u0395\u0391\u03a3 \u03a0\u0391\u03a4\u03a1\u0391\u03a3 \u0392\u0399\u039a\u039f\u03a3 COLA",
+       "value": 1.0,
+       "min": 21.4
+      },
+      {
+       "date": "12 Dec",
+       "opp": "GBL:\u039a\u039f\u039b\u039f\u03a3\u03a3\u039f\u03a3 H HOTELS COLLECTION",
+       "value": 0.0,
+       "min": 18.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "GBL:VIKOS \u03a6ALCONS",
+       "value": 2.0,
+       "min": 22.4
+      },
+      {
+       "date": "21 Nov",
+       "opp": "GBL:\u03a0\u0391\u039f\u039a",
+       "value": 0.0,
+       "min": 23.4
+      },
+      {
+       "date": "15 Nov",
+       "opp": "GBL:\u039f\u039b\u03a5\u039c\u03a0\u0399\u0391\u039a\u039f\u03a3",
+       "value": 3.0,
+       "min": 27.7
+      },
+      {
+       "date": "07 Nov",
+       "opp": "GBL:\u0394\u039f\u039e\u0391 \u039b\u0395\u03a5\u039a\u0391\u0394\u0391\u03a3 ELABET",
+       "value": 6.0,
+       "min": 23.8
+      },
+      {
+       "date": "01 Nov",
+       "opp": "GBL:\u03a0\u0391\u039d\u0391\u0398\u0397\u039d\u0391\u03aa\u039a\u039f\u03a3 AKTOR",
+       "value": 1.0,
+       "min": 24.6
+      },
+      {
+       "date": "17 Oct",
+       "opp": "GBL:\u039c\u0391\u03a1\u039f\u03a5\u03a3\u0399",
+       "value": 2.0,
+       "min": 17.4
+      },
+      {
+       "date": "10 Oct",
+       "opp": "GBL:\u0391\u0395\u039a",
+       "value": 0.0,
+       "min": 19.8
+      },
+      {
+       "date": "03 Oct",
+       "opp": "GBL:\u039a\u0391\u03a1\u0394\u0399\u03a4\u03a3\u0391 \u0399\u0391\u03a0\u03a9\u039d\u0399\u039a\u0397",
+       "value": 1.0,
+       "min": 26.9
+      }
+     ],
+     "reasons": [
+      "The model expects 1.3 threes against a line of 1.5 (-0.2).",
+      "Expected minutes: about 20 (normal range 13\u201325), against 22.5 per game this season and 22.6 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.6).",
+      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.1 for the season.",
+      "Matchup: Peristeri allow 7.6 threes per game to opponents, rank 47 of 48 (one of the stingiest).",
+      "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 35%. Gap +0 points, expected return -8% per bet at 2.65."
+     ]
+    }
+   ],
+   "n_teams": 48
+  }
+ ]
 }
