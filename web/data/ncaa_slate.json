@@ -1,5 +1,5 @@
 {
- "date": "20261228",
+ "date": "20261229",
  "games": [
   {
    "id": "uk-gweb",
@@ -21,13 +21,13 @@
      "stat_label": "Rebounds",
      "line": 4.5,
      "side": "UNDER",
-     "odds": 2.18,
-     "over_odds": 1.62,
-     "under_odds": 2.18,
-     "model_p": 0.5436000000000001,
-     "book_p": 0.4263,
-     "edge": 0.11730000000000007,
-     "ev": 0.18504800000000032,
+     "odds": 2.12,
+     "over_odds": 1.65,
+     "under_odds": 2.12,
+     "model_p": 0.548,
+     "book_p": 0.4377,
+     "edge": 0.11030000000000006,
+     "ev": 0.16176000000000013,
      "tier": "Good",
      "model_mean": 3.56,
      "expected_minutes": 34.4,
@@ -108,7 +108,7 @@
       "Expected minutes: about 34 (normal range 28\u201338), against 34.2 per game this season and 33.2 over his last 5.",
       "Recent form: under 4.5 in 3 of his last 5 and 5 of his last 10 games (average 3.9).",
       "Matchup: Gardner-Webb Runnin' Bulldogs allow 27.6 rebounds per game to opponents, rank 656 of 708 (about average).",
-      "Market: Stoiximan's odds imply 43% for this side (margin removed); the model says 54%. Gap +12 points, expected return +19% per bet at 2.18."
+      "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 55%. Gap +11 points, expected return +16% per bet at 2.12."
      ]
     },
     {
@@ -118,13 +118,13 @@
      "stat_label": "Rebounds",
      "line": 9.5,
      "side": "UNDER",
-     "odds": 2.25,
+     "odds": 2.27,
      "over_odds": 1.57,
-     "under_odds": 2.25,
-     "model_p": 0.5149,
-     "book_p": 0.41100000000000003,
-     "edge": 0.10389999999999999,
-     "ev": 0.15852500000000003,
+     "under_odds": 2.27,
+     "model_p": 0.5141,
+     "book_p": 0.40890000000000004,
+     "edge": 0.10519999999999996,
+     "ev": 0.1670069999999999,
      "tier": "Good",
      "model_mean": 8.93,
      "expected_minutes": 30.0,
@@ -206,7 +206,7 @@
       "Recent form: under 9.5 in 1 of his last 5 and 4 of his last 10 games (average 10.1).",
       "Per-minute production is up lately: 11.8 per 30 minutes over the last 5 games, against 10.1 for the season.",
       "Matchup: Gardner-Webb Runnin' Bulldogs allow 27.6 rebounds per game to opponents, rank 656 of 708 (about average).",
-      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 51%. Gap +10 points, expected return +16% per bet at 2.25."
+      "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 51%. Gap +11 points, expected return +17% per bet at 2.27."
      ]
     },
     {
@@ -216,13 +216,13 @@
      "stat_label": "Assists",
      "line": 3.5,
      "side": "UNDER",
-     "odds": 1.83,
-     "over_odds": 1.87,
-     "under_odds": 1.83,
-     "model_p": 0.5441,
-     "book_p": 0.5054000000000001,
-     "edge": 0.03869999999999996,
-     "ev": -0.004296999999999884,
+     "odds": 1.85,
+     "over_odds": 1.85,
+     "under_odds": 1.85,
+     "model_p": 0.542,
+     "book_p": 0.5,
+     "edge": 0.04200000000000004,
+     "ev": 0.0027000000000001467,
      "tier": "",
      "model_mean": 3.39,
      "expected_minutes": 30.0,
@@ -303,104 +303,7 @@
       "Expected minutes: about 30 (normal range 23\u201335), against 29.4 per game this season and 30.4 over his last 5.",
       "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.5).",
       "Matchup: Gardner-Webb Runnin' Bulldogs allow 14.1 assists per game to opponents, rank 440 of 708 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +4 points, expected return -0% per bet at 1.83."
-     ]
-    },
-    {
-     "player": "Milan Momcilovic",
-     "team": "UK",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 12.5,
-     "side": "OVER",
-     "odds": 1.9,
-     "over_odds": 1.9,
-     "under_odds": 1.8,
-     "model_p": 0.5211,
-     "book_p": 0.4865,
-     "edge": 0.03460000000000002,
-     "ev": -0.009910000000000085,
-     "tier": "",
-     "model_mean": 16.73,
-     "expected_minutes": 34.4,
-     "min_low": 28.0,
-     "min_high": 38.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 366,
-     "logs": [
-      {
-       "date": "22 Dec",
-       "opp": "SHU",
-       "value": 15.0,
-       "min": 37.0
-      },
-      {
-       "date": "19 Dec",
-       "opp": "UNC",
-       "value": 11.0,
-       "min": 34.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "LOU",
-       "value": 18.0,
-       "min": 36.0
-      },
-      {
-       "date": "09 Dec",
-       "opp": "BRY",
-       "value": 12.0,
-       "min": 27.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "APP",
-       "value": 8.0,
-       "min": 32.0
-      },
-      {
-       "date": "03 Dec",
-       "opp": "UVA",
-       "value": 26.0,
-       "min": 38.0
-      },
-      {
-       "date": "28 Nov",
-       "opp": "WICH",
-       "value": 12.0,
-       "min": 39.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "IU",
-       "value": 28.0,
-       "min": 39.0
-      },
-      {
-       "date": "17 Nov",
-       "opp": "GRAM",
-       "value": 12.0,
-       "min": 30.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "NAU",
-       "value": 14.0,
-       "min": 35.0
-      }
-     ],
-     "reasons": [
-      "The model expects 16.7 points against a line of 12.5 (+4.2).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 34.2 per game this season and 33.2 over his last 5.",
-      "Recent form: over 12.5 in 2 of his last 5 and 5 of his last 10 games (average 15.6).",
-      "Matchup: Gardner-Webb Runnin' Bulldogs allow 78.7 points per game to opponents, rank 366 of 708 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -1% per bet at 1.90."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return +0% per bet at 1.85."
      ]
     },
     {
@@ -411,12 +314,12 @@
      "line": 29.5,
      "side": "UNDER",
      "odds": 1.83,
-     "over_odds": 1.85,
+     "over_odds": 1.83,
      "under_odds": 1.83,
-     "model_p": 0.5357000000000001,
-     "book_p": 0.5026999999999999,
-     "edge": 0.03300000000000014,
-     "ev": -0.019668999999999826,
+     "model_p": 0.5347,
+     "book_p": 0.5,
+     "edge": 0.03469999999999995,
+     "ev": -0.021499000000000046,
      "tier": "",
      "model_mean": 28.72,
      "expected_minutes": 30.0,
@@ -497,7 +400,7 @@
       "Expected minutes: about 30 (normal range 23\u201335), against 29.4 per game this season and 30.4 over his last 5.",
       "Recent form: under 29.5 in 1 of his last 5 and 4 of his last 10 games (average 31.6).",
       "Matchup: Gardner-Webb Runnin' Bulldogs allow 120.4 points + rebounds + assists per game to opponents, rank 463 of 708 (about average).",
-      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.83."
+      "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -2% per bet at 1.83."
      ]
     },
     {
@@ -598,101 +501,197 @@
      ]
     },
     {
-     "player": "Malachi Moreno",
+     "player": "Zoom Diallo",
      "team": "UK",
-     "stat": "pts",
-     "stat_label": "Points",
-     "line": 16.5,
-     "side": "UNDER",
-     "odds": 1.82,
-     "over_odds": 1.88,
-     "under_odds": 1.82,
-     "model_p": 0.5389999999999999,
-     "book_p": 0.5081,
-     "edge": 0.030899999999999928,
-     "ev": -0.019020000000000148,
+     "stat": "ast",
+     "stat_label": "Assists",
+     "line": 3.5,
+     "side": "OVER",
+     "odds": 1.98,
+     "over_odds": 1.98,
+     "under_odds": 1.75,
+     "model_p": 0.4994,
+     "book_p": 0.4692,
+     "edge": 0.030200000000000005,
+     "ev": -0.011187999999999976,
      "tier": "",
-     "model_mean": 16.4,
-     "expected_minutes": 30.0,
-     "min_low": 22.7,
-     "min_high": 35.4,
+     "model_mean": 4.61,
+     "expected_minutes": 29.0,
+     "min_low": 22.5,
+     "min_high": 34.5,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 6,
+     "n_l10": 10,
+     "opp_rank": 440,
+     "logs": [
+      {
+       "date": "22 Dec",
+       "opp": "SHU",
+       "value": 7.0,
+       "min": 30.0
+      },
+      {
+       "date": "19 Dec",
+       "opp": "UNC",
+       "value": 4.0,
+       "min": 27.0
+      },
+      {
+       "date": "12 Dec",
+       "opp": "LOU",
+       "value": 4.0,
+       "min": 34.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "BRY",
+       "value": 2.0,
+       "min": 24.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "APP",
+       "value": 6.0,
+       "min": 33.0
+      },
+      {
+       "date": "03 Dec",
+       "opp": "UVA",
+       "value": 1.0,
+       "min": 16.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "WICH",
+       "value": 0.0,
+       "min": 19.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "IU",
+       "value": 4.0,
+       "min": 31.0
+      },
+      {
+       "date": "17 Nov",
+       "opp": "GRAM",
+       "value": 9.0,
+       "min": 32.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "NAU",
+       "value": 3.0,
+       "min": 22.0
+      }
+     ],
+     "reasons": [
+      "The model expects 4.6 assists against a line of 3.5 (+1.1).",
+      "Expected minutes: about 29 (normal range 22\u201334), against 27.0 per game this season and 29.6 over his last 5.",
+      "Recent form: over 3.5 in 4 of his last 5 and 6 of his last 10 games (average 4.0).",
+      "Matchup: Gardner-Webb Runnin' Bulldogs allow 14.1 assists per game to opponents, rank 440 of 708 (about average).",
+      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 50%. Gap +3 points, expected return -1% per bet at 1.98."
+     ]
+    },
+    {
+     "player": "Milan Momcilovic",
+     "team": "UK",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 12.5,
+     "side": "OVER",
+     "odds": 1.87,
+     "over_odds": 1.87,
+     "under_odds": 1.83,
+     "model_p": 0.5242,
+     "book_p": 0.4946,
+     "edge": 0.029600000000000015,
+     "ev": -0.01974599999999993,
+     "tier": "",
+     "model_mean": 16.73,
+     "expected_minutes": 34.4,
+     "min_low": 28.0,
+     "min_high": 38.3,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 5,
      "n_l10": 10,
      "opp_rank": 366,
      "logs": [
       {
        "date": "22 Dec",
        "opp": "SHU",
-       "value": 22.0,
-       "min": 29.0
+       "value": 15.0,
+       "min": 37.0
       },
       {
        "date": "19 Dec",
        "opp": "UNC",
-       "value": 31.0,
-       "min": 27.0
+       "value": 11.0,
+       "min": 34.0
       },
       {
        "date": "12 Dec",
        "opp": "LOU",
-       "value": 12.0,
-       "min": 33.0
+       "value": 18.0,
+       "min": 36.0
       },
       {
        "date": "09 Dec",
        "opp": "BRY",
-       "value": 19.0,
-       "min": 25.0
+       "value": 12.0,
+       "min": 27.0
       },
       {
        "date": "05 Dec",
        "opp": "APP",
-       "value": 19.0,
-       "min": 38.0
+       "value": 8.0,
+       "min": 32.0
       },
       {
        "date": "03 Dec",
        "opp": "UVA",
-       "value": 10.0,
-       "min": 34.0
+       "value": 26.0,
+       "min": 38.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "WICH",
+       "value": 12.0,
+       "min": 39.0
       },
       {
        "date": "21 Nov",
        "opp": "IU",
-       "value": 12.0,
-       "min": 33.0
+       "value": 28.0,
+       "min": 39.0
       },
       {
        "date": "17 Nov",
        "opp": "GRAM",
-       "value": 22.0,
-       "min": 31.0
+       "value": 12.0,
+       "min": 30.0
       },
       {
        "date": "14 Nov",
        "opp": "NAU",
        "value": 14.0,
-       "min": 34.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "KU",
-       "value": 19.0,
-       "min": 27.0
+       "min": 35.0
       }
      ],
      "reasons": [
-      "The model expects 16.4 points against a line of 16.5 (-0.1).",
-      "Expected minutes: about 30 (normal range 23\u201335), against 29.4 per game this season and 30.4 over his last 5.",
-      "Recent form: under 16.5 in 1 of his last 5 and 4 of his last 10 games (average 18.0).",
-      "Per-minute production is up lately: 21.2 per 30 minutes over the last 5 games, against 18.0 for the season.",
+      "The model expects 16.7 points against a line of 12.5 (+4.2).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 34.2 per game this season and 33.2 over his last 5.",
+      "Recent form: over 12.5 in 2 of his last 5 and 5 of his last 10 games (average 15.6).",
       "Matchup: Gardner-Webb Runnin' Bulldogs allow 78.7 points per game to opponents, rank 366 of 708 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -2% per bet at 1.82."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
      ]
     },
     {
@@ -794,6 +793,201 @@
      ]
     },
     {
+     "player": "Malachi Moreno",
+     "team": "UK",
+     "stat": "pts",
+     "stat_label": "Points",
+     "line": 16.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.9,
+     "under_odds": 1.8,
+     "model_p": 0.5409999999999999,
+     "book_p": 0.5135000000000001,
+     "edge": 0.027499999999999858,
+     "ev": -0.026200000000000112,
+     "tier": "",
+     "model_mean": 16.4,
+     "expected_minutes": 30.0,
+     "min_low": 22.7,
+     "min_high": 35.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 366,
+     "logs": [
+      {
+       "date": "22 Dec",
+       "opp": "SHU",
+       "value": 22.0,
+       "min": 29.0
+      },
+      {
+       "date": "19 Dec",
+       "opp": "UNC",
+       "value": 31.0,
+       "min": 27.0
+      },
+      {
+       "date": "12 Dec",
+       "opp": "LOU",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "BRY",
+       "value": 19.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "APP",
+       "value": 19.0,
+       "min": 38.0
+      },
+      {
+       "date": "03 Dec",
+       "opp": "UVA",
+       "value": 10.0,
+       "min": 34.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "IU",
+       "value": 12.0,
+       "min": 33.0
+      },
+      {
+       "date": "17 Nov",
+       "opp": "GRAM",
+       "value": 22.0,
+       "min": 31.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "NAU",
+       "value": 14.0,
+       "min": 34.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "KU",
+       "value": 19.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 16.4 points against a line of 16.5 (-0.1).",
+      "Expected minutes: about 30 (normal range 23\u201335), against 29.4 per game this season and 30.4 over his last 5.",
+      "Recent form: under 16.5 in 1 of his last 5 and 4 of his last 10 games (average 18.0).",
+      "Per-minute production is up lately: 21.2 per 30 minutes over the last 5 games, against 18.0 for the season.",
+      "Matchup: Gardner-Webb Runnin' Bulldogs allow 78.7 points per game to opponents, rank 366 of 708 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 54%. Gap +3 points, expected return -3% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Malachi Moreno",
+     "team": "UK",
+     "stat": "pa",
+     "stat_label": "Pts+Ast",
+     "line": 19.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.88,
+     "under_odds": 1.8,
+     "model_p": 0.5307,
+     "book_p": 0.5109,
+     "edge": 0.01979999999999993,
+     "ev": -0.04474000000000011,
+     "tier": "",
+     "model_mean": 19.79,
+     "expected_minutes": 30.0,
+     "min_low": 22.7,
+     "min_high": 35.4,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 1,
+     "n_l5": 5,
+     "hit_l10": 3,
+     "n_l10": 10,
+     "opp_rank": 386,
+     "logs": [
+      {
+       "date": "22 Dec",
+       "opp": "SHU",
+       "value": 22.0,
+       "min": 29.0
+      },
+      {
+       "date": "19 Dec",
+       "opp": "UNC",
+       "value": 35.0,
+       "min": 27.0
+      },
+      {
+       "date": "12 Dec",
+       "opp": "LOU",
+       "value": 16.0,
+       "min": 33.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "BRY",
+       "value": 22.0,
+       "min": 25.0
+      },
+      {
+       "date": "05 Dec",
+       "opp": "APP",
+       "value": 23.0,
+       "min": 38.0
+      },
+      {
+       "date": "03 Dec",
+       "opp": "UVA",
+       "value": 16.0,
+       "min": 34.0
+      },
+      {
+       "date": "21 Nov",
+       "opp": "IU",
+       "value": 14.0,
+       "min": 33.0
+      },
+      {
+       "date": "17 Nov",
+       "opp": "GRAM",
+       "value": 23.0,
+       "min": 31.0
+      },
+      {
+       "date": "14 Nov",
+       "opp": "NAU",
+       "value": 20.0,
+       "min": 34.0
+      },
+      {
+       "date": "11 Nov",
+       "opp": "KU",
+       "value": 24.0,
+       "min": 27.0
+      }
+     ],
+     "reasons": [
+      "The model expects 19.8 points + assists against a line of 19.5 (+0.3).",
+      "Expected minutes: about 30 (normal range 23\u201335), against 29.4 per game this season and 30.4 over his last 5.",
+      "Recent form: under 19.5 in 1 of his last 5 and 3 of his last 10 games (average 21.5).",
+      "Matchup: Gardner-Webb Runnin' Bulldogs allow 92.9 points + assists per game to opponents, rank 386 of 708 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
+     ]
+    },
+    {
      "player": "Zoom Diallo",
      "team": "UK",
      "stat": "ra",
@@ -801,12 +995,12 @@
      "line": 6.5,
      "side": "UNDER",
      "odds": 2.05,
-     "over_odds": 1.65,
+     "over_odds": 1.67,
      "under_odds": 2.05,
-     "model_p": 0.46719999999999995,
-     "book_p": 0.44589999999999996,
-     "edge": 0.021299999999999986,
-     "ev": -0.042240000000000166,
+     "model_p": 0.46840000000000004,
+     "book_p": 0.44889999999999997,
+     "edge": 0.019500000000000073,
+     "ev": -0.03978000000000004,
      "tier": "",
      "model_mean": 8.21,
      "expected_minutes": 29.0,
@@ -988,100 +1182,100 @@
      ]
     },
     {
-     "player": "Malachi Moreno",
+     "player": "Milan Momcilovic",
      "team": "UK",
-     "stat": "pa",
-     "stat_label": "Pts+Ast",
-     "line": 19.5,
-     "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.9,
-     "under_odds": 1.78,
-     "model_p": 0.5327,
-     "book_p": 0.5163,
-     "edge": 0.01639999999999997,
-     "ev": -0.05179400000000012,
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 16.5,
+     "side": "OVER",
+     "odds": 1.93,
+     "over_odds": 1.93,
+     "under_odds": 1.75,
+     "model_p": 0.4948,
+     "book_p": 0.4755,
+     "edge": 0.01930000000000004,
+     "ev": -0.045035999999999965,
      "tier": "",
-     "model_mean": 19.79,
-     "expected_minutes": 30.0,
-     "min_low": 22.7,
-     "min_high": 35.4,
+     "model_mean": 20.3,
+     "expected_minutes": 34.4,
+     "min_low": 28.0,
+     "min_high": 38.3,
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 386,
+     "opp_rank": 468,
      "logs": [
       {
        "date": "22 Dec",
        "opp": "SHU",
-       "value": 22.0,
-       "min": 29.0
+       "value": 18.0,
+       "min": 37.0
       },
       {
        "date": "19 Dec",
        "opp": "UNC",
-       "value": 35.0,
-       "min": 27.0
+       "value": 17.0,
+       "min": 34.0
       },
       {
        "date": "12 Dec",
        "opp": "LOU",
-       "value": 16.0,
-       "min": 33.0
+       "value": 21.0,
+       "min": 36.0
       },
       {
        "date": "09 Dec",
        "opp": "BRY",
-       "value": 22.0,
-       "min": 25.0
+       "value": 17.0,
+       "min": 27.0
       },
       {
        "date": "05 Dec",
        "opp": "APP",
-       "value": 23.0,
-       "min": 38.0
+       "value": 10.0,
+       "min": 32.0
       },
       {
        "date": "03 Dec",
        "opp": "UVA",
-       "value": 16.0,
-       "min": 34.0
+       "value": 31.0,
+       "min": 38.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "WICH",
+       "value": 18.0,
+       "min": 39.0
       },
       {
        "date": "21 Nov",
        "opp": "IU",
-       "value": 14.0,
-       "min": 33.0
+       "value": 32.0,
+       "min": 39.0
       },
       {
        "date": "17 Nov",
        "opp": "GRAM",
-       "value": 23.0,
-       "min": 31.0
+       "value": 17.0,
+       "min": 30.0
       },
       {
        "date": "14 Nov",
        "opp": "NAU",
-       "value": 20.0,
-       "min": 34.0
-      },
-      {
-       "date": "11 Nov",
-       "opp": "KU",
-       "value": 24.0,
-       "min": 27.0
+       "value": 14.0,
+       "min": 35.0
       }
      ],
      "reasons": [
-      "The model expects 19.8 points + assists against a line of 19.5 (+0.3).",
-      "Expected minutes: about 30 (normal range 23\u201335), against 29.4 per game this season and 30.4 over his last 5.",
-      "Recent form: under 19.5 in 1 of his last 5 and 3 of his last 10 games (average 21.5).",
-      "Matchup: Gardner-Webb Runnin' Bulldogs allow 92.9 points + assists per game to opponents, rank 386 of 708 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +2 points, expected return -5% per bet at 1.78."
+      "The model expects 20.3 points + rebounds against a line of 16.5 (+3.8).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 34.2 per game this season and 33.2 over his last 5.",
+      "Recent form: over 16.5 in 4 of his last 5 and 8 of his last 10 games (average 19.5).",
+      "Matchup: Gardner-Webb Runnin' Bulldogs allow 106.3 points + rebounds per game to opponents, rank 468 of 708 (about average).",
+      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +2 points, expected return -5% per bet at 1.93."
      ]
     },
     {
@@ -1091,13 +1285,13 @@
      "stat_label": "Rebounds",
      "line": 3.5,
      "side": "UNDER",
-     "odds": 1.78,
-     "over_odds": 1.93,
-     "under_odds": 1.78,
-     "model_p": 0.5351,
-     "book_p": 0.5202,
-     "edge": 0.014900000000000024,
-     "ev": -0.04752199999999995,
+     "odds": 1.8,
+     "over_odds": 1.91,
+     "under_odds": 1.8,
+     "model_p": 0.5331,
+     "book_p": 0.5147999999999999,
+     "edge": 0.018300000000000094,
+     "ev": -0.0404199999999999,
      "tier": "",
      "model_mean": 3.6,
      "expected_minutes": 29.0,
@@ -1179,7 +1373,7 @@
       "Recent form: under 3.5 in 1 of his last 5 and 5 of his last 10 games (average 3.6).",
       "Per-minute production is up lately: 4.3 per 30 minutes over the last 5 games, against 3.7 for the season.",
       "Matchup: Gardner-Webb Runnin' Bulldogs allow 27.6 rebounds per game to opponents, rank 656 of 708 (about average).",
-      "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +1 points, expected return -5% per bet at 1.78."
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
      ]
     },
     {
@@ -1190,12 +1384,12 @@
      "line": 12.5,
      "side": "UNDER",
      "odds": 1.7,
-     "over_odds": 1.98,
+     "over_odds": 2.0,
      "under_odds": 1.7,
-     "model_p": 0.5501,
-     "book_p": 0.538,
-     "edge": 0.0121,
-     "ev": -0.06482999999999994,
+     "model_p": 0.5510999999999999,
+     "book_p": 0.5405,
+     "edge": 0.010599999999999943,
+     "ev": -0.06313000000000013,
      "tier": "",
      "model_mean": 12.32,
      "expected_minutes": 30.0,
@@ -1280,103 +1474,6 @@
      ]
     },
     {
-     "player": "Milan Momcilovic",
-     "team": "UK",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 17.5,
-     "side": "UNDER",
-     "odds": 1.93,
-     "over_odds": 1.75,
-     "under_odds": 1.93,
-     "model_p": 0.48640000000000005,
-     "book_p": 0.47550000000000003,
-     "edge": 0.01090000000000002,
-     "ev": -0.06124799999999997,
-     "tier": "",
-     "model_mean": 20.3,
-     "expected_minutes": 34.4,
-     "min_low": 28.0,
-     "min_high": 38.3,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 3,
-     "n_l5": 5,
-     "hit_l10": 5,
-     "n_l10": 10,
-     "opp_rank": 468,
-     "logs": [
-      {
-       "date": "22 Dec",
-       "opp": "SHU",
-       "value": 18.0,
-       "min": 37.0
-      },
-      {
-       "date": "19 Dec",
-       "opp": "UNC",
-       "value": 17.0,
-       "min": 34.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "LOU",
-       "value": 21.0,
-       "min": 36.0
-      },
-      {
-       "date": "09 Dec",
-       "opp": "BRY",
-       "value": 17.0,
-       "min": 27.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "APP",
-       "value": 10.0,
-       "min": 32.0
-      },
-      {
-       "date": "03 Dec",
-       "opp": "UVA",
-       "value": 31.0,
-       "min": 38.0
-      },
-      {
-       "date": "28 Nov",
-       "opp": "WICH",
-       "value": 18.0,
-       "min": 39.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "IU",
-       "value": 32.0,
-       "min": 39.0
-      },
-      {
-       "date": "17 Nov",
-       "opp": "GRAM",
-       "value": 17.0,
-       "min": 30.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "NAU",
-       "value": 14.0,
-       "min": 35.0
-      }
-     ],
-     "reasons": [
-      "The model expects 20.3 points + rebounds against a line of 17.5 (+2.8).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 34.2 per game this season and 33.2 over his last 5.",
-      "Recent form: under 17.5 in 3 of his last 5 and 5 of his last 10 games (average 19.5).",
-      "Matchup: Gardner-Webb Runnin' Bulldogs allow 106.3 points + rebounds per game to opponents, rank 468 of 708 (about average).",
-      "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -6% per bet at 1.93."
-     ]
-    },
-    {
      "player": "Zoom Diallo",
      "team": "UK",
      "stat": "pra",
@@ -1385,11 +1482,11 @@
      "side": "OVER",
      "odds": 1.85,
      "over_odds": 1.85,
-     "under_odds": 1.82,
-     "model_p": 0.5056,
-     "book_p": 0.4959,
-     "edge": 0.009700000000000042,
-     "ev": -0.06463999999999981,
+     "under_odds": 1.83,
+     "model_p": 0.5061,
+     "book_p": 0.4973,
+     "edge": 0.008799999999999975,
+     "ev": -0.06371499999999997,
      "tier": "",
      "model_mean": 22.82,
      "expected_minutes": 29.0,
@@ -1476,114 +1573,17 @@
     {
      "player": "Zoom Diallo",
      "team": "UK",
-     "stat": "ast",
-     "stat_label": "Assists",
-     "line": 3.5,
-     "side": "UNDER",
-     "odds": 1.98,
-     "over_odds": 1.75,
-     "under_odds": 1.98,
-     "model_p": 0.4769,
-     "book_p": 0.46919999999999995,
-     "edge": 0.00770000000000004,
-     "ev": -0.055738000000000065,
-     "tier": "",
-     "model_mean": 4.61,
-     "expected_minutes": 29.0,
-     "min_low": 22.5,
-     "min_high": 34.5,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 1,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 10,
-     "opp_rank": 440,
-     "logs": [
-      {
-       "date": "22 Dec",
-       "opp": "SHU",
-       "value": 7.0,
-       "min": 30.0
-      },
-      {
-       "date": "19 Dec",
-       "opp": "UNC",
-       "value": 4.0,
-       "min": 27.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "LOU",
-       "value": 4.0,
-       "min": 34.0
-      },
-      {
-       "date": "09 Dec",
-       "opp": "BRY",
-       "value": 2.0,
-       "min": 24.0
-      },
-      {
-       "date": "05 Dec",
-       "opp": "APP",
-       "value": 6.0,
-       "min": 33.0
-      },
-      {
-       "date": "03 Dec",
-       "opp": "UVA",
-       "value": 1.0,
-       "min": 16.0
-      },
-      {
-       "date": "28 Nov",
-       "opp": "WICH",
-       "value": 0.0,
-       "min": 19.0
-      },
-      {
-       "date": "21 Nov",
-       "opp": "IU",
-       "value": 4.0,
-       "min": 31.0
-      },
-      {
-       "date": "17 Nov",
-       "opp": "GRAM",
-       "value": 9.0,
-       "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "NAU",
-       "value": 3.0,
-       "min": 22.0
-      }
-     ],
-     "reasons": [
-      "The model expects 4.6 assists against a line of 3.5 (+1.1).",
-      "Expected minutes: about 29 (normal range 22\u201334), against 27.0 per game this season and 29.6 over his last 5.",
-      "Recent form: under 3.5 in 1 of his last 5 and 4 of his last 10 games (average 4.0).",
-      "Matchup: Gardner-Webb Runnin' Bulldogs allow 14.1 assists per game to opponents, rank 440 of 708 (about average).",
-      "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 48%. Gap +1 points, expected return -6% per bet at 1.98."
-     ]
-    },
-    {
-     "player": "Zoom Diallo",
-     "team": "UK",
      "stat": "pts",
      "stat_label": "Points",
      "line": 11.5,
      "side": "UNDER",
-     "odds": 1.87,
-     "over_odds": 1.83,
-     "under_odds": 1.87,
-     "model_p": 0.4952,
-     "book_p": 0.49460000000000004,
-     "edge": 0.0005999999999999339,
-     "ev": -0.07397600000000004,
+     "odds": 1.88,
+     "over_odds": 1.82,
+     "under_odds": 1.88,
+     "model_p": 0.4942,
+     "book_p": 0.4919,
+     "edge": 0.0022999999999999687,
+     "ev": -0.07090400000000008,
      "tier": "",
      "model_mean": 14.62,
      "expected_minutes": 29.0,
@@ -1664,7 +1664,7 @@
       "Expected minutes: about 29 (normal range 22\u201334), against 27.0 per game this season and 29.6 over his last 5.",
       "Recent form: under 11.5 in 3 of his last 5 and 6 of his last 10 games (average 10.9).",
       "Matchup: Gardner-Webb Runnin' Bulldogs allow 78.7 points per game to opponents, rank 366 of 708 (about average).",
-      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +0 points, expected return -7% per bet at 1.87."
+      "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +0 points, expected return -7% per bet at 1.88."
      ]
     }
    ],
@@ -11026,103 +11026,6 @@
      ]
     },
     {
-     "player": "Jaylen Harrell",
-     "team": "WSU",
-     "stat": "pr",
-     "stat_label": "Pts+Reb",
-     "line": 13.5,
-     "side": "UNDER",
-     "odds": 1.8,
-     "over_odds": 1.87,
-     "under_odds": 1.8,
-     "model_p": 0.5337000000000001,
-     "book_p": 0.5095000000000001,
-     "edge": 0.0242,
-     "ev": -0.03933999999999982,
-     "tier": "",
-     "model_mean": 13.52,
-     "expected_minutes": 27.6,
-     "min_low": 18.8,
-     "min_high": 33.8,
-     "status": "AVAILABLE",
-     "pick": false,
-     "logged": false,
-     "hit_l5": 2,
-     "n_l5": 5,
-     "hit_l10": 4,
-     "n_l10": 10,
-     "opp_rank": 599,
-     "logs": [
-      {
-       "date": "23 Dec",
-       "opp": "EWU",
-       "value": 16.0,
-       "min": 29.0
-      },
-      {
-       "date": "20 Dec",
-       "opp": "SEA",
-       "value": 17.0,
-       "min": 26.0
-      },
-      {
-       "date": "12 Dec",
-       "opp": "UNLV",
-       "value": 9.0,
-       "min": 30.0
-      },
-      {
-       "date": "09 Dec",
-       "opp": "WEB",
-       "value": 12.0,
-       "min": 27.0
-      },
-      {
-       "date": "06 Dec",
-       "opp": "NDSU",
-       "value": 17.0,
-       "min": 23.0
-      },
-      {
-       "date": "04 Dec",
-       "opp": "SIU",
-       "value": 7.0,
-       "min": 21.0
-      },
-      {
-       "date": "01 Dec",
-       "opp": "MUR",
-       "value": 19.0,
-       "min": 30.0
-      },
-      {
-       "date": "28 Nov",
-       "opp": "IDHO",
-       "value": 6.0,
-       "min": 26.0
-      },
-      {
-       "date": "25 Nov",
-       "opp": "SHSU",
-       "value": 20.0,
-       "min": 30.0
-      },
-      {
-       "date": "22 Nov",
-       "opp": "DUKE",
-       "value": 19.0,
-       "min": 25.0
-      }
-     ],
-     "reasons": [
-      "The model expects 13.5 points + rebounds against a line of 13.5 (+0.0).",
-      "Expected minutes: about 28 (normal range 19\u201334), against 26.1 per game this season and 27.0 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 14.2).",
-      "Matchup: LSU Tigers allow 98.9 points + rebounds per game to opponents, rank 599 of 708 (about average).",
-      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
-     ]
-    },
-    {
      "player": "Lazerek Houston",
      "team": "WSU",
      "stat": "pr",
@@ -11215,6 +11118,103 @@
       "The model expects 13.4 points + rebounds against a line of 13.5 (-0.1).",
       "Expected minutes: about 30 (normal range 22\u201336), against 28.2 per game this season and 29.8 over his last 5.",
       "Recent form: under 13.5 in 5 of his last 5 and 8 of his last 10 games (average 10.3).",
+      "Matchup: LSU Tigers allow 98.9 points + rebounds per game to opponents, rank 599 of 708 (about average).",
+      "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
+     ]
+    },
+    {
+     "player": "Jaylen Harrell",
+     "team": "WSU",
+     "stat": "pr",
+     "stat_label": "Pts+Reb",
+     "line": 13.5,
+     "side": "UNDER",
+     "odds": 1.8,
+     "over_odds": 1.87,
+     "under_odds": 1.8,
+     "model_p": 0.5337000000000001,
+     "book_p": 0.5095000000000001,
+     "edge": 0.0242,
+     "ev": -0.03933999999999982,
+     "tier": "",
+     "model_mean": 13.52,
+     "expected_minutes": 27.6,
+     "min_low": 18.8,
+     "min_high": 33.8,
+     "status": "AVAILABLE",
+     "pick": false,
+     "logged": false,
+     "hit_l5": 2,
+     "n_l5": 5,
+     "hit_l10": 4,
+     "n_l10": 10,
+     "opp_rank": 599,
+     "logs": [
+      {
+       "date": "23 Dec",
+       "opp": "EWU",
+       "value": 16.0,
+       "min": 29.0
+      },
+      {
+       "date": "20 Dec",
+       "opp": "SEA",
+       "value": 17.0,
+       "min": 26.0
+      },
+      {
+       "date": "12 Dec",
+       "opp": "UNLV",
+       "value": 9.0,
+       "min": 30.0
+      },
+      {
+       "date": "09 Dec",
+       "opp": "WEB",
+       "value": 12.0,
+       "min": 27.0
+      },
+      {
+       "date": "06 Dec",
+       "opp": "NDSU",
+       "value": 17.0,
+       "min": 23.0
+      },
+      {
+       "date": "04 Dec",
+       "opp": "SIU",
+       "value": 7.0,
+       "min": 21.0
+      },
+      {
+       "date": "01 Dec",
+       "opp": "MUR",
+       "value": 19.0,
+       "min": 30.0
+      },
+      {
+       "date": "28 Nov",
+       "opp": "IDHO",
+       "value": 6.0,
+       "min": 26.0
+      },
+      {
+       "date": "25 Nov",
+       "opp": "SHSU",
+       "value": 20.0,
+       "min": 30.0
+      },
+      {
+       "date": "22 Nov",
+       "opp": "DUKE",
+       "value": 19.0,
+       "min": 25.0
+      }
+     ],
+     "reasons": [
+      "The model expects 13.5 points + rebounds against a line of 13.5 (+0.0).",
+      "Expected minutes: about 28 (normal range 19\u201334), against 26.1 per game this season and 27.0 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 4 of his last 10 games (average 14.2).",
       "Matchup: LSU Tigers allow 98.9 points + rebounds per game to opponents, rank 599 of 708 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
      ]
