@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:56+00:00",
+ "generated": "2026-12-28T05:48+00:00",
  "leagues": {
   "EuroLeague": {
    "since": "2026-11-24",
@@ -60,10 +60,10 @@
    "profit_eur": 785.6,
    "brier_model": 0.2438,
    "brier_book": 0.2543,
-   "clv_n": 172,
-   "clv_avg_pts": 0.09,
-   "clv_toward_pct": 35,
-   "clv_away_pct": 29
+   "clv_n": 174,
+   "clv_avg_pts": 0.08,
+   "clv_toward_pct": 34,
+   "clv_away_pct": 30
   }
  },
  "lines_priced": {
@@ -231,7 +231,7 @@
   "profit_eur": 9971.8,
   "roi_pct": 16.6,
   "priced_lines": 22294,
-  "clv_n": 2105,
+  "clv_n": 2107,
   "clv_avg_pts": 0.64,
   "clv_toward_pct": 49,
   "clv_away_pct": 34,
