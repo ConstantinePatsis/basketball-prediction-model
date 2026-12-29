@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-29T05:52+00:00",
+ "generated": "2026-12-29T08:11+00:00",
  "leagues": {
   "EuroLeague": {
    "since": "2026-11-24",
-   "priced_picks": 3515,
+   "priced_picks": 3540,
    "graded": 3176,
    "games": 63,
    "win_pct": 58.2,
@@ -67,7 +67,7 @@
   }
  },
  "lines_priced": {
-  "EuroLeague": 2176,
+  "EuroLeague": 2168,
   "NBA": 15214,
   "NCAA": 4517,
   "Domestic leagues": 1487
@@ -234,7 +234,7 @@
   "graded": 6098,
   "profit_eur": 10172.7,
   "roi_pct": 16.7,
-  "priced_lines": 23394,
+  "priced_lines": 23386,
   "clv_n": 2180,
   "clv_avg_pts": 0.67,
   "clv_toward_pct": 49,
