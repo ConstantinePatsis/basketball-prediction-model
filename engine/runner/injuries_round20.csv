@@ -1,13 +1,13 @@
 team,player_id,player,status,evidence
-IST,P012710   ,"OSMANI, ERCAN",LIKELY_OUT,Ercan Osmani has not played since Round 14.
-IST,P005985   ,"JAMES, MIKE",LIKELY_OUT,Mike James suffered an Achilles injury in Round 3 that will sideline him for seven to nine months.
+IST,P012710   ,"OSMANI, ERCAN",OUT,"Isaia Cordinier is available for the first time this season, Bruno Fernando and Collin Malcolm are game-time decisions, and Ercan Osmani and Mike James are ruled out for Efes ‘s game against Barcelona"
+IST,P005985   ,"JAMES, MIKE",OUT,"Isaia Cordinier is available for the first time this season, Bruno Fernando and Collin Malcolm are game-time decisions, and Ercan Osmani and Mike James are ruled out for Efes ‘s game against Barcelona"
 IST,P009754   ,"LOYD, JORDAN",NO_REPORT,
 IST,P005368   ,"YUSTA, SANTI",NO_REPORT,
 IST,P003112   ,"SARIC, DARIO",NO_REPORT,
 IST,P013943   ,"RUSSELL, DARON",NO_REPORT,
 IST,P012742   ,"DOZIER, PJ",NO_REPORT,
-IST,P012609   ,"MALCOLM, COLLIN",NO_REPORT,
-IST,P013667   ,"FERNANDO, BRUNO",NO_REPORT,
+IST,P012609   ,"MALCOLM, COLLIN",GTD,"Isaia Cordinier is available for the first time this season, Bruno Fernando and Collin Malcolm are game-time decisions, and Ercan Osmani and Mike James are ruled out for Efes ‘s game against Barcelona"
+IST,P013667   ,"FERNANDO, BRUNO",GTD,"Isaia Cordinier is available for the first time this season, Bruno Fernando and Collin Malcolm are game-time decisions, and Ercan Osmani and Mike James are ruled out for Efes ‘s game against Barcelona"
 IST,P008099   ,"STRAZEL, MATTHEW",NO_REPORT,
 IST,P006372   ,"YILMAZ, ERKAN",NO_REPORT,
 IST,P014102   ,"JONES, KAI",NO_REPORT,
@@ -16,15 +16,15 @@ IST,P008176   ,"MUTAF, DAVID",NO_REPORT,
 IST,P005844   ,"PAPAGIANNIS, GEORGIOS",NO_REPORT,
 IST,P013431   ,"KARUTASU, DARIUS",NO_REPORT,
 IST,P013422   ,"FENEMEN, RUZGAR",NO_REPORT,
-MIL,P004004   ,"GUDURIC, MARKO",LIKELY_OUT,"Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks, Milan announced on December 13."
+MIL,P004004   ,"GUDURIC, MARKO",OUT,"Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan’s game at Virtus on Wednesday, the club has confirmed."
 MIL,P011816   ,"AKELE, NICOLA",LIKELY_OUT,"Nicola Akele last played in Round 11 but has been featuring in the Italian League, including over the weekend."
 MIL,P005670   ,"FLACCADORI, DIEGO",LIKELY_OUT,"Diego Flaccadori last played in Round 1 but has been featuring in the Italian League, including over the weekend."
-MIL,P007056   ,"BOOKER, DEVIN",LIKELY_OUT,Devin Booker suffered a torn tendon in his right thigh in Round 9 and has been out ever since.
+MIL,P007056   ,"BOOKER, DEVIN",OUT,"Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan’s game at Virtus on Wednesday, the club has confirmed."
 MIL,P014782   ,"BURNELL, JASON",NO_REPORT,
 MIL,P013929   ,"COLE, RJ",NO_REPORT,
 MIL,P012878   ,"WRIGHT, MOSES",NO_REPORT,
 MIL,P006509   ,"TONUT, STEFANO",NO_REPORT,
-MIL,P008985   ,"BOLMARO, LEANDRO",NO_REPORT,
+MIL,P008985   ,"BOLMARO, LEANDRO",OUT,"Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan’s game at Virtus on Wednesday, the club has confirmed."
 MIL,P011078   ,"THOMPSON, DARIUS",NO_REPORT,
 MIL,P001518   ,"RICCI, GIAMPAOLO",NO_REPORT,
 MIL,P011205   ,"HALL, DEVON",NO_REPORT,
@@ -50,9 +50,9 @@ ASV,P014597   ,"SANZ, LORENZ",NO_REPORT,
 ASV,P000229   ,"JACKSON, EDWIN",NO_REPORT,
 ASV,P014277   ,"BASSOUMBA, YOHAN",NO_REPORT,
 BAR,P010106   ,"NUNEZ, JUAN",LIKELY_OUT,Juan Nunez has not played in the EuroLeague since Round 15.
-BAR,P015142   ,"MINAYA, JUSTIN",OUT,"Justin Minaya is dealing with a calf injury and will be out for three weeks, Barcelona announced on December 13."
-BAR,P011199   ,"NEBO, JOSH",OUT,"Josh Nebo is out for three to four months with a knee injury, Barcelona announced on November 22."
-BAR,P011935   ,"MAKOUNDOU, YOAN",LIKELY_OUT,"Yoan Makoundou (left knee) has yet to play this season and has stepped away from group training to rebuild strength, with no return date set."
+BAR,P015142   ,"MINAYA, JUSTIN",OUT,"Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game at Efes on Wednesday, the club has confirmed."
+BAR,P011199   ,"NEBO, JOSH",OUT,"Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game at Efes on Wednesday, the club has confirmed."
+BAR,P011935   ,"MAKOUNDOU, YOAN",OUT,"Justin Minaya, Josh Nebo and Yoan Makoundou are ruled out for Barcelona’s game at Efes on Wednesday, the club has confirmed."
 BAR,P009862   ,"PUNTER, KEVIN",NO_REPORT,
 BAR,P013855   ,"GIBSON, UMOJA",NO_REPORT,
 BAR,P015138   ,"MARTIN, TYRESE",NO_REPORT,
@@ -82,15 +82,15 @@ MUN,P013278   ,"WILEY, AUSTIN",NO_REPORT,
 MUN,P013370   ,"WASHINGTON, DUANE",NO_REPORT,
 MUN,P001557   ,"GIFFEY, NIELS",NO_REPORT,
 MUN,P012597   ,"BALDWIN, KAMAR",NO_REPORT,
-BES,P003091   ,"BIRSEN, METECAN",LIKELY_OUT,Metecan Birsen suffered a head injury in Round 15.
-BES,P013383   ,"GABRIEL, WENYEN",LIKELY_OUT,Wenyen Gabriel suffered a season-ending ACL injury in Round 13.
-BES,P013285   ,"DOTSON, DEVON",NO_REPORT,
+BES,P003091   ,"BIRSEN, METECAN",OUT,"Metecan Birsen and Wenyen Gabriel are ruled out for Besiktas’s game at Bayern on Wednesday, the club has confirmed."
+BES,P013383   ,"GABRIEL, WENYEN",OUT,"Metecan Birsen and Wenyen Gabriel are ruled out for Besiktas’s game at Bayern on Wednesday, the club has confirmed."
+BES,P013285   ,"DOTSON, DEVON",AVAILABLE,"Devon Dotson and Eugene Omoruyi did not play in the Turkish League over the weekend, but both are available for Round 20."
 BES,P014785   ,"JEFFRIES, DAQUAN",NO_REPORT,
 BES,P013250   ,"DEJULIUS, DAVID",NO_REPORT,
 BES,P003783   ,"UGURLU, BERK",NO_REPORT,
 BES,P009680   ,"MORGAN, CONOR",NO_REPORT,
 BES,P006661   ,"WILBEKIN, SCOTTIE",NO_REPORT,
-BES,P014207   ,"OMORUYI, EUGENE",NO_REPORT,
+BES,P014207   ,"OMORUYI, EUGENE",AVAILABLE,"Devon Dotson and Eugene Omoruyi did not play in the Turkish League over the weekend, but both are available for Round 20."
 BES,P009025   ,"BROWN, ANTHONY",NO_REPORT,
 BES,P014786   ,"NOWELL, JAYLEN",NO_REPORT,
 BES,P004554   ,"ZIZIC, ANTE",NO_REPORT,
@@ -116,9 +116,9 @@ RED,P007960   ,"DAVIDOVAC, DEJAN",NO_REPORT,
 RED,P014728   ,"BALDWIN, PATRICK",NO_REPORT,
 RED,P015396   ,"KOLOKO, CHRISTIAN",NO_REPORT,
 RED,P012806   ,"BJELIC, ANDREJ",NO_REPORT,
-OLY,P001255   ,"PAPANIKOLAOU, KOSTAS",LIKELY_OUT,Kostas Papanikolaou has not played since Round 17.
-OLY,P010042   ,"MONTERO, JEAN",OUT,"Jean Montero is out for six months after knee surgery, the club announced on October 30."
-OLY,P009849   ,"DORSEY, TYLER",LIKELY_OUT,Tyler Dorsey has not played since Round 5 after being suspended by the club.
+OLY,P001255   ,"PAPANIKOLAOU, KOSTAS",OUT,"Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos ’s game at ASVEL on Wednesday, the club has confirmed."
+OLY,P010042   ,"MONTERO, JEAN",OUT,"Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos ’s game at ASVEL on Wednesday, the club has confirmed."
+OLY,P009849   ,"DORSEY, TYLER",OUT,"Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos ’s game at ASVEL on Wednesday, the club has confirmed."
 OLY,P009048   ,"MILLER-MCINTYRE, CODI",NO_REPORT,
 OLY,P012610   ,"WARD, TYSON",NO_REPORT,
 OLY,P003469   ,"VEZENKOV, SASHA",NO_REPORT,
