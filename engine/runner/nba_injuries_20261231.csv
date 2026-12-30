@@ -4,8 +4,8 @@ event_id,team,athlete_id,player,status,detail
 401910220,DET,4433621,Jalen Duren,OUT,Out
 401910220,DET,3908845,John Collins,OUT,Out
 401910220,DET,2990962,Taurean Prince,OUT,Out
+401910220,NO,4278104,Michael Porter Jr.,OUT,Out
 401910220,NO,4397136,Saddiq Bey,OUT,Out
-401910220,NO,4278104,Michael Porter Jr.,GTD,Day-To-Day
 401910221,TOR,4432586,Nate Bittle,GTD,Day-To-Day
 401910221,TOR,4395724,Immanuel Quickley,GTD,Day-To-Day
 401910221,TOR,4433134,Scottie Barnes,OUT,Out
@@ -23,7 +23,8 @@ event_id,team,athlete_id,player,status,detail
 401910223,PHX,3155526,Dillon Brooks,OUT,Out
 401910223,PHX,5041953,Koa Peat,OUT,Out
 401910223,PHX,4701232,Mark Williams,OUT,Out
-401910223,PHI,3917376,Jaylen Brown,GTD,Day-To-Day
+401910223,PHI,3059318,Joel Embiid,OUT,Out
+401910223,PHI,1966,LeBron James,OUT,Out
 401910223,PHI,4871141,Ariel Hukporti,OUT,Out
 401910224,UTAH,4397077,Jaxson Hayes,GTD,Day-To-Day
 401910224,UTAH,3102530,Jusuf Nurkic,OUT,Out
@@ -32,10 +33,13 @@ event_id,team,athlete_id,player,status,detail
 401910224,NY,4431823,Miles McBride,OUT,Out
 401910224,NY,4838721,Tyler Nickel,GTD,Day-To-Day
 401910224,NY,5289900,Mohamed Diawara,OUT,Out
+401910225,GS,3134903,Gary Payton II,GTD,Day-To-Day
 401910225,GS,4897262,Will Richard,GTD,Day-To-Day
 401910225,GS,4066436,De'Anthony Melton,OUT,Out
 401910225,GS,3975,Stephen Curry,OUT,Out
 401910225,GS,6583,Anthony Davis,OUT,Out
-401910225,GS,6430,Jimmy Butler III,OUT,Out
-401910225,HOU,5105553,Julian Phillips,GTD,Day-To-Day
 401910225,HOU,4433192,Tari Eason,GTD,Day-To-Day
+401910225,HOU,2991230,Fred VanVleet,OUT,Out
+401910225,HOU,4871144,Alperen Sengun,GTD,Day-To-Day
+401910225,HOU,3202,Kevin Durant,OUT,Out
+401910225,HOU,5105553,Julian Phillips,GTD,Day-To-Day
