@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T05:52+00:00",
+ "generated": "2026-12-30T08:11+00:00",
  "leagues": {
   "EuroLeague": {
    "since": "2026-11-24",
-   "priced_picks": 3792,
+   "priced_picks": 3808,
    "graded": 3426,
    "games": 68,
    "win_pct": 58.6,
@@ -51,9 +51,9 @@
   },
   "Domestic leagues": {
    "since": "2026-12-05",
-   "priced_picks": 509,
+   "priced_picks": 525,
    "graded": 485,
-   "games": 73,
+   "games": 76,
    "win_pct": 60.0,
    "breakeven_pct": 51.8,
    "roi_pct": 16.2,
@@ -67,10 +67,10 @@
   }
  },
  "lines_priced": {
-  "EuroLeague": 2526,
+  "EuroLeague": 2171,
   "NBA": 16169,
   "NCAA": 4792,
-  "Domestic leagues": 1487
+  "Domestic leagues": 1613
  },
  "backtests": {
   "NBA": {
@@ -238,7 +238,7 @@
   "graded": 6400,
   "profit_eur": 10853.0,
   "roi_pct": 17.0,
-  "priced_lines": 24974,
+  "priced_lines": 24745,
   "clv_n": 2264,
   "clv_avg_pts": 0.65,
   "clv_toward_pct": 49,
