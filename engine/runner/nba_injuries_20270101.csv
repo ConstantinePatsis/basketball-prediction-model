@@ -4,10 +4,11 @@ event_id,team,athlete_id,player,status,detail
 401910235,WSH,3102531,Kristaps Porzingis,OUT,Out
 401910235,WSH,5144126,Will Riley,GTD,Day-To-Day
 401910235,WSH,5160992,Alex Sarr,GTD,Day-To-Day
-401910235,SA,5101845,Jayden Quaintance,OUT,Out
+401910235,SA,4592479,Julian Champagnie,OUT,Out
 401910235,SA,4395723,Keldon Johnson,OUT,Out
+401910235,SA,4845367,Stephon Castle,OUT,Out
+401910235,SA,5101845,Jayden Quaintance,OUT,Out
 401910235,SA,5105337,Maliq Brown,GTD,Day-To-Day
-401910235,SA,4066259,De'Aaron Fox,OUT,Out
 401910236,DET,5037878,Ugonna Onyenso,GTD,Day-To-Day
 401910236,DET,3908845,John Collins,OUT,Out
 401910236,DET,2990962,Taurean Prince,OUT,Out
@@ -22,7 +23,8 @@ event_id,team,athlete_id,player,status,detail
 401910237,TOR,4433134,Scottie Barnes,OUT,Out
 401910237,TOR,4431684,Trayce Jackson-Davis,OUT,Out
 401910237,TOR,6450,Kawhi Leonard,OUT,Out
-401910237,LAC,5075626,Baba Miller,GTD,Day-To-Day
+401910237,LAC,5075626,Baba Miller,OUT,Out
+401910237,LAC,4396907,Darius Garland,OUT,Out
 401910237,LAC,6580,Bradley Beal,OUT,Out
 401910237,LAC,4396818,Jordan Miller,OUT,Out
 401910238,MIL,4591725,Ryan Rollins,GTD,Day-To-Day
@@ -32,6 +34,7 @@ event_id,team,athlete_id,player,status,detail
 401910238,PHI,2581018,Kentavious Caldwell-Pope,GTD,Day-To-Day
 401910238,PHI,5124612,VJ Edgecombe,GTD,Day-To-Day
 401910238,PHI,4871141,Ariel Hukporti,OUT,Out
+401910239,HOU,2990992,Marcus Smart,GTD,Day-To-Day
 401910239,HOU,4433192,Tari Eason,GTD,Day-To-Day
 401910239,HOU,5105553,Julian Phillips,GTD,Day-To-Day
 401910239,DAL,5106040,Tobi Lawal,OUT,Out
