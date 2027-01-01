@@ -40,8 +40,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 709,
+     "opp_rank": 708,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 16.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -95,19 +101,14 @@
        "opp": "WCU",
        "value": 1.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 1.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 1.5 assists against a line of 1.5 (+0.0).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.8 per game this season and 26.4 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 10 games (average 1.3).",
-      "Matchup: UConn Huskies allow 10.6 assists per game to opponents, rank 709 of 735 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 24.2 per game this season and 24.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 10 games (average 1.2).",
+      "Per-minute production is down lately: 1.1 per 30 minutes over the last 5 games, against 1.3 for the season.",
+      "Matchup: UConn Huskies allow 10.9 assists per game to opponents, rank 708 of 740 (about average).",
       "Market: Stoiximan's odds imply 37% for this side (margin removed); the model says 49%. Gap +12 points, expected return +24% per bet at 2.52."
      ]
     },
@@ -135,10 +136,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 709,
+     "opp_rank": 708,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 3.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -192,20 +199,13 @@
        "opp": "NE",
        "value": 7.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 6.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 3.5 assists against a line of 3.5 (-0.0).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 3 of his last 10 games (average 3.9).",
-      "Per-minute production is down lately: 3.0 per 30 minutes over the last 5 games, against 3.7 for the season.",
-      "Matchup: UConn Huskies allow 10.6 assists per game to opponents, rank 709 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.6).",
+      "Matchup: UConn Huskies allow 10.9 assists per game to opponents, rank 708 of 740 (about average).",
       "Market: Stoiximan's odds imply 41% for this side (margin removed); the model says 50%. Gap +9 points, expected return +12% per bet at 2.25."
      ]
     },
@@ -231,12 +231,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 625,
+     "opp_rank": 644,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 1.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -290,19 +296,14 @@
        "opp": "ARIZ",
        "value": 2.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 1.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 1.6 threes against a line of 1.5 (+0.1).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 1.5 in 1 of his last 5 and 3 of his last 10 games (average 2.1).",
-      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 625 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 3 of his last 10 games (average 2.1).",
+      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.1 for the season.",
+      "Matchup: Butler Bulldogs allow 6.5 threes per game to opponents, rank 644 of 740 (about average).",
       "Market: Stoiximan's odds imply 42% for this side (margin removed); the model says 50%. Gap +8 points, expected return +10% per bet at 2.22."
      ]
     },
@@ -332,8 +333,14 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 607,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -387,20 +394,14 @@
        "opp": "NE",
        "value": 0.0,
        "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 0.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 0.2 threes against a line of 0.5 (-0.3).",
-      "Expected minutes: about 24 (normal range 15\u201332), against 23.5 per game this season and 23.2 over his last 5.",
+      "Expected minutes: about 24 (normal range 15\u201332), against 23.7 per game this season and 22.8 over his last 5.",
       "Recent form: over 0.5 in 2 of his last 5 and 2 of his last 10 games (average 0.3).",
       "Per-minute production is up lately: 0.6 per 30 minutes over the last 5 games, against 0.3 for the season.",
-      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 606 of 735 (about average).",
+      "Matchup: UConn Huskies allow 6.9 threes per game to opponents, rank 607 of 740 (about average).",
       "Market: Stoiximan's odds imply 18% for this side (margin removed); the model says 24%. Gap +6 points, expected return +25% per bet at 5.10."
      ]
     },
@@ -426,12 +427,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 544,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 16.0,
+       "min": 29.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -485,19 +492,13 @@
        "opp": "ARIZ",
        "value": 34.0,
        "min": 36.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 22.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 19.8 points + rebounds against a line of 21.5 (-1.7).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.4 over his last 5.",
-      "Recent form: under 21.5 in 3 of his last 5 and 6 of his last 10 games (average 20.4).",
-      "Matchup: Butler Bulldogs allow 103.0 points + rebounds per game to opponents, rank 544 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.6 over his last 5.",
+      "Recent form: under 21.5 in 4 of his last 5 and 7 of his last 10 games (average 19.8).",
+      "Matchup: Butler Bulldogs allow 103.1 points + rebounds per game to opponents, rank 550 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 54%. Gap +6 points, expected return +2% per bet at 1.90."
      ]
     },
@@ -525,10 +526,16 @@
      "logged": true,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 520,
+     "opp_rank": 524,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 13.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -582,19 +589,13 @@
        "opp": "ARIZ",
        "value": 9.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 8.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 11.1 points against a line of 11.5 (-0.4).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 6 of his last 10 games (average 11.8).",
-      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 520 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 5 of his last 10 games (average 12.3).",
+      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 524 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +3% per bet at 1.93."
      ]
     },
@@ -624,8 +625,14 @@
      "n_l5": 5,
      "hit_l10": 1,
      "n_l10": 10,
-     "opp_rank": 709,
+     "opp_rank": 708,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 1.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -679,19 +686,14 @@
        "opp": "NE",
        "value": 0.0,
        "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 2.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 0.5 (+0.9).",
-      "Expected minutes: about 24 (normal range 15\u201332), against 23.5 per game this season and 23.2 over his last 5.",
-      "Recent form: under 0.5 in 0 of his last 5 and 1 of his last 10 games (average 1.8).",
-      "Matchup: UConn Huskies allow 10.6 assists per game to opponents, rank 709 of 735 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201332), against 23.7 per game this season and 22.8 over his last 5.",
+      "Recent form: under 0.5 in 0 of his last 5 and 1 of his last 10 games (average 1.7).",
+      "Per-minute production is down lately: 1.8 per 30 minutes over the last 5 games, against 2.1 for the season.",
+      "Matchup: UConn Huskies allow 10.9 assists per game to opponents, rank 708 of 740 (about average).",
       "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 41%. Gap +5 points, expected return +6% per bet at 2.62."
      ]
     },
@@ -721,8 +723,14 @@
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 531,
+     "opp_rank": 527,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 15.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -776,19 +784,13 @@
        "opp": "ARIZ",
        "value": 14.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 12.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 15.8 points + assists against a line of 16.5 (-0.7).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 7 of his last 10 games (average 14.8).",
-      "Matchup: Butler Bulldogs allow 85.9 points + assists per game to opponents, rank 531 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 7 of his last 10 games (average 15.1).",
+      "Matchup: Butler Bulldogs allow 86.1 points + assists per game to opponents, rank 527 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +1% per bet at 1.88."
      ]
     },
@@ -814,12 +816,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 520,
+     "opp_rank": 524,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 11.0,
+       "min": 29.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -873,19 +881,13 @@
        "opp": "ARIZ",
        "value": 29.0,
        "min": 36.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 22.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 16.3 points against a line of 18.5 (-2.2).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.4 over his last 5.",
-      "Recent form: under 18.5 in 2 of his last 5 and 5 of his last 10 games (average 17.3).",
-      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 520 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.6 over his last 5.",
+      "Recent form: under 18.5 in 3 of his last 5 and 6 of his last 10 games (average 16.2).",
+      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 524 of 740 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 56%. Gap +5 points, expected return +1% per bet at 1.80."
      ]
     },
@@ -911,12 +913,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 558,
+     "opp_rank": 526,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 3.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -970,19 +978,13 @@
        "opp": "ARIZ",
        "value": 2.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 0.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 2.1 assists against a line of 2.5 (-0.4).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: under 2.5 in 3 of his last 5 and 7 of his last 10 games (average 2.1).",
-      "Matchup: Butler Bulldogs allow 12.9 assists per game to opponents, rank 558 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 6 of his last 10 games (average 2.4).",
+      "Matchup: Butler Bulldogs allow 13.3 assists per game to opponents, rank 526 of 740 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 58%. Gap +5 points, expected return +1% per bet at 1.75."
      ]
     },
@@ -1010,10 +1012,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 693,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 9.0,
+       "min": 30.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -1067,19 +1075,13 @@
        "opp": "PITT",
        "value": 8.0,
        "min": 33.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "BOIS",
-       "value": 19.0,
-       "min": 34.0
       }
      ],
      "reasons": [
       "The model expects 16.8 points against a line of 16.5 (+0.3).",
-      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 26.2 over his last 5.",
-      "Recent form: under 16.5 in 2 of his last 5 and 4 of his last 10 games (average 17.0).",
-      "Matchup: UConn Huskies allow 65.2 points per game to opponents, rank 693 of 735 (about average).",
+      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 27.2 over his last 5.",
+      "Recent form: under 16.5 in 2 of his last 5 and 5 of his last 10 games (average 16.0).",
+      "Matchup: UConn Huskies allow 64.8 points per game to opponents, rank 706 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +5 points, expected return +2% per bet at 1.93."
      ]
     },
@@ -1105,12 +1107,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 575,
+     "opp_rank": 570,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 9.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -1164,20 +1172,14 @@
        "opp": "ARIZ",
        "value": 2.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 1.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 5.2 rebounds + assists against a line of 5.5 (-0.3).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 7 of his last 10 games (average 4.7).",
-      "Per-minute production is up lately: 6.0 per 30 minutes over the last 5 games, against 4.7 for the season.",
-      "Matchup: Butler Bulldogs allow 43.0 rebounds + assists per game to opponents, rank 575 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 6 of his last 10 games (average 5.5).",
+      "Per-minute production is up lately: 6.5 per 30 minutes over the last 5 games, against 5.4 for the season.",
+      "Matchup: Butler Bulldogs allow 43.5 rebounds + assists per game to opponents, rank 570 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 54%. Gap +4 points, expected return -0% per bet at 1.83."
      ]
     },
@@ -1203,12 +1205,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 4,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 520,
+     "opp_rank": 524,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 12.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -1262,19 +1270,13 @@
        "opp": "ARIZ",
        "value": 12.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 12.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 13.6 points against a line of 13.5 (+0.1).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 7 of his last 10 games (average 12.7).",
-      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 520 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: under 13.5 in 4 of his last 5 and 7 of his last 10 games (average 12.7).",
+      "Matchup: Butler Bulldogs allow 72.9 points per game to opponents, rank 524 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return +1% per bet at 1.91."
      ]
     },
@@ -1300,12 +1302,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 548,
+     "opp_rank": 549,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 21.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -1359,19 +1367,13 @@
        "opp": "ARIZ",
        "value": 24.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 16.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 23.1 points + rebounds + assists against a line of 23.5 (-0.4).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: under 23.5 in 2 of his last 5 and 5 of his last 10 games (average 23.2).",
-      "Matchup: Butler Bulldogs allow 115.9 points + rebounds + assists per game to opponents, rank 548 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: under 23.5 in 3 of his last 5 and 5 of his last 10 games (average 23.7).",
+      "Matchup: Butler Bulldogs allow 116.3 points + rebounds + assists per game to opponents, rank 549 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 53%. Gap +4 points, expected return +0% per bet at 1.91."
      ]
     },
@@ -1397,12 +1399,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 709,
+     "opp_rank": 708,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -1456,19 +1464,14 @@
        "opp": "NE",
        "value": 2.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 3.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 1.8 assists against a line of 1.5 (+0.3).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: under 1.5 in 3 of his last 5 and 4 of his last 10 games (average 2.0).",
-      "Matchup: UConn Huskies allow 10.6 assists per game to opponents, rank 709 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.9).",
+      "Per-minute production is up lately: 2.2 per 30 minutes over the last 5 games, against 1.9 for the season.",
+      "Matchup: UConn Huskies allow 10.9 assists per game to opponents, rank 708 of 740 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 49%. Gap +4 points, expected return +1% per bet at 2.07."
      ]
     },
@@ -1494,12 +1497,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 722,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 4.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -1553,20 +1562,13 @@
        "opp": "NE",
        "value": 3.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 4.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 5.7 rebounds against a line of 4.5 (+1.2).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: over 4.5 in 4 of his last 5 and 6 of his last 10 games (average 5.5).",
-      "Per-minute production is up lately: 6.2 per 30 minutes over the last 5 games, against 5.3 for the season.",
-      "Matchup: UConn Huskies allow 25.6 rebounds per game to opponents, rank 722 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: over 4.5 in 3 of his last 5 and 6 of his last 10 games (average 5.5).",
+      "Matchup: UConn Huskies allow 25.7 rebounds per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +4 points, expected return +0% per bet at 2.02."
      ]
     },
@@ -1592,12 +1594,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 726,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -1651,19 +1659,13 @@
        "opp": "NE",
        "value": 12.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 11.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 6.2 rebounds + assists against a line of 5.5 (+0.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: under 5.5 in 1 of his last 5 and 3 of his last 10 games (average 7.2).",
-      "Matchup: UConn Huskies allow 36.2 rebounds + assists per game to opponents, rank 726 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 10 games (average 6.4).",
+      "Matchup: UConn Huskies allow 36.6 rebounds + assists per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 44% for this side (margin removed); the model says 47%. Gap +4 points, expected return -0% per bet at 2.10."
      ]
     },
@@ -1689,12 +1691,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 578,
+     "opp_rank": 571,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 6.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -1748,19 +1756,14 @@
        "opp": "ARIZ",
        "value": 10.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 4.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 7.3 rebounds against a line of 7.5 (-0.2).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: under 7.5 in 2 of his last 5 and 4 of his last 10 games (average 8.4).",
-      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 578 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: under 7.5 in 3 of his last 5 and 4 of his last 10 games (average 8.6).",
+      "Per-minute production is down lately: 6.6 per 30 minutes over the last 5 games, against 7.9 for the season.",
+      "Matchup: Butler Bulldogs allow 30.2 rebounds per game to opponents, rank 571 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +4 points, expected return -0% per bet at 1.88."
      ]
     },
@@ -1786,12 +1789,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 607,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 4.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -1845,20 +1854,13 @@
        "opp": "NE",
        "value": 0.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 2.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 1.8 threes against a line of 1.5 (+0.3).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 2.0).",
-      "Per-minute production is down lately: 1.4 per 30 minutes over the last 5 games, against 2.0 for the season.",
-      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 606 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 4 of his last 10 games (average 2.2).",
+      "Matchup: UConn Huskies allow 6.9 threes per game to opponents, rank 607 of 740 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 51%. Gap +4 points, expected return -0% per bet at 1.95."
      ]
     },
@@ -1886,10 +1888,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 531,
+     "opp_rank": 527,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 15.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -1943,19 +1951,13 @@
        "opp": "ARIZ",
        "value": 9.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 8.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 12.6 points + assists against a line of 13.5 (-0.9).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 13.5 in 2 of his last 5 and 6 of his last 10 games (average 13.3).",
-      "Matchup: Butler Bulldogs allow 85.9 points + assists per game to opponents, rank 531 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 13.5 in 2 of his last 5 and 5 of his last 10 games (average 14.0).",
+      "Matchup: Butler Bulldogs allow 86.1 points + assists per game to opponents, rank 527 of 740 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 55%. Gap +4 points, expected return -1% per bet at 1.78."
      ]
     },
@@ -1983,10 +1985,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 722,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 6.0,
+       "min": 30.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -2040,19 +2048,13 @@
        "opp": "PITT",
        "value": 2.0,
        "min": 33.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "BOIS",
-       "value": 2.0,
-       "min": 34.0
       }
      ],
      "reasons": [
       "The model expects 3.4 rebounds against a line of 2.5 (+0.9).",
-      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 26.2 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 6 of his last 10 games (average 2.8).",
-      "Matchup: UConn Huskies allow 25.6 rebounds per game to opponents, rank 722 of 735 (about average).",
+      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 27.2 over his last 5.",
+      "Recent form: over 2.5 in 3 of his last 5 and 7 of his last 10 games (average 3.2).",
+      "Matchup: UConn Huskies allow 25.7 rebounds per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +4 points, expected return -0% per bet at 2.00."
      ]
     },
@@ -2078,12 +2080,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 726,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 7.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -2137,19 +2145,13 @@
        "opp": "NE",
        "value": 10.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 10.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 9.2 rebounds + assists against a line of 8.5 (+0.7).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 5 and 3 of his last 10 games (average 9.4).",
-      "Matchup: UConn Huskies allow 36.2 rebounds + assists per game to opponents, rank 726 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: under 8.5 in 3 of his last 5 and 4 of his last 10 games (average 9.1).",
+      "Matchup: UConn Huskies allow 36.6 rebounds + assists per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 48%. Gap +4 points, expected return -1% per bet at 2.05."
      ]
     },
@@ -2175,12 +2177,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 607,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 30.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -2234,19 +2242,14 @@
        "opp": "PITT",
        "value": 1.0,
        "min": 33.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "BOIS",
-       "value": 1.0,
-       "min": 34.0
       }
      ],
      "reasons": [
       "The model expects 1.7 threes against a line of 1.5 (+0.2).",
-      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 26.2 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 6 of his last 10 games (average 1.5).",
-      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 606 of 735 (about average).",
+      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 27.2 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 6 of his last 10 games (average 1.4).",
+      "Per-minute production is down lately: 1.1 per 30 minutes over the last 5 games, against 1.4 for the season.",
+      "Matchup: UConn Huskies allow 6.9 threes per game to opponents, rank 607 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -1% per bet at 1.88."
      ]
     },
@@ -2274,10 +2277,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 714,
+     "opp_rank": 719,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 15.0,
+       "min": 30.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -2331,19 +2340,13 @@
        "opp": "PITT",
        "value": 10.0,
        "min": 33.0
-      },
-      {
-       "date": "08 Nov",
-       "opp": "BOIS",
-       "value": 21.0,
-       "min": 34.0
       }
      ],
      "reasons": [
       "The model expects 20.2 points + rebounds against a line of 19.5 (+0.7).",
-      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 26.2 over his last 5.",
-      "Recent form: under 19.5 in 2 of his last 5 and 3 of his last 10 games (average 19.8).",
-      "Matchup: UConn Huskies allow 90.8 points + rebounds per game to opponents, rank 714 of 735 (about average).",
+      "Expected minutes: about 33 (normal range 22\u201337), against 29.7 per game this season and 27.2 over his last 5.",
+      "Recent form: under 19.5 in 2 of his last 5 and 4 of his last 10 games (average 19.2).",
+      "Matchup: UConn Huskies allow 90.5 points + rebounds per game to opponents, rank 719 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.87."
      ]
     },
@@ -2371,10 +2374,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 693,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -2428,20 +2437,14 @@
        "opp": "NE",
        "value": 28.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 17.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 13.8 points against a line of 12.5 (+1.3).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: under 12.5 in 4 of his last 5 and 5 of his last 10 games (average 14.8).",
-      "Per-minute production is down lately: 9.9 per 30 minutes over the last 5 games, against 15.0 for the season.",
-      "Matchup: UConn Huskies allow 65.2 points per game to opponents, rank 693 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: under 12.5 in 4 of his last 5 and 6 of his last 10 games (average 13.3).",
+      "Per-minute production is down lately: 9.1 per 30 minutes over the last 5 games, against 13.3 for the season.",
+      "Matchup: UConn Huskies allow 64.8 points per game to opponents, rank 706 of 740 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 50%. Gap +3 points, expected return -2% per bet at 1.95."
      ]
     },
@@ -2467,12 +2470,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 544,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 18.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -2526,19 +2535,13 @@
        "opp": "ARIZ",
        "value": 22.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 16.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 20.9 points + rebounds against a line of 21.5 (-0.6).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: under 21.5 in 2 of his last 5 and 5 of his last 10 games (average 21.1).",
-      "Matchup: Butler Bulldogs allow 103.0 points + rebounds per game to opponents, rank 544 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: under 21.5 in 3 of his last 5 and 5 of his last 10 games (average 21.3).",
+      "Matchup: Butler Bulldogs allow 103.1 points + rebounds per game to opponents, rank 550 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 53%. Gap +3 points, expected return -3% per bet at 1.82."
      ]
     },
@@ -2564,12 +2567,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": true,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 3,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 625,
+     "opp_rank": 644,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 1.0,
+       "min": 29.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -2623,20 +2632,14 @@
        "opp": "ARIZ",
        "value": 6.0,
        "min": 36.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 5.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 2.5 threes against a line of 2.5 (-0.0).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.4 over his last 5.",
-      "Recent form: under 2.5 in 2 of his last 5 and 3 of his last 10 games (average 3.1).",
-      "Per-minute production is down lately: 2.4 per 30 minutes over the last 5 games, against 3.1 for the season.",
-      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 625 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.6 over his last 5.",
+      "Recent form: under 2.5 in 3 of his last 5 and 4 of his last 10 games (average 2.7).",
+      "Per-minute production is down lately: 1.8 per 30 minutes over the last 5 games, against 2.7 for the season.",
+      "Matchup: Butler Bulldogs allow 6.5 threes per game to opponents, rank 644 of 740 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 56%. Gap +3 points, expected return -2% per bet at 1.75."
      ]
     },
@@ -2664,10 +2667,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 703,
+     "opp_rank": 709,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 16.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -2721,19 +2730,13 @@
        "opp": "WCU",
        "value": 10.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 8.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 7.1 points + assists against a line of 5.5 (+1.6).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.8 per game this season and 26.4 over his last 5.",
-      "Recent form: over 5.5 in 4 of his last 5 and 8 of his last 10 games (average 7.2).",
-      "Matchup: UConn Huskies allow 75.8 points + assists per game to opponents, rank 703 of 735 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 24.2 per game this season and 24.2 over his last 5.",
+      "Recent form: over 5.5 in 4 of his last 5 and 7 of his last 10 games (average 6.4).",
+      "Matchup: UConn Huskies allow 75.6 points + assists per game to opponents, rank 709 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 51%. Gap +3 points, expected return -3% per bet at 1.91."
      ]
     },
@@ -2761,10 +2764,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 578,
+     "opp_rank": 571,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 7.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -2818,20 +2827,14 @@
        "opp": "ARIZ",
        "value": 2.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 1.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 3.8 rebounds against a line of 3.5 (+0.3).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 3.5 in 1 of his last 5 and 6 of his last 10 games (average 3.2).",
-      "Per-minute production is up lately: 4.1 per 30 minutes over the last 5 games, against 3.2 for the season.",
-      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 578 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 3.5 in 1 of his last 5 and 5 of his last 10 games (average 3.8).",
+      "Per-minute production is up lately: 4.4 per 30 minutes over the last 5 games, against 3.7 for the season.",
+      "Matchup: Butler Bulldogs allow 30.2 rebounds per game to opponents, rank 571 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 52%. Gap +3 points, expected return -2% per bet at 1.90."
      ]
     },
@@ -2857,12 +2860,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 5,
+     "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 726,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 16.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -2916,19 +2925,13 @@
        "opp": "WCU",
        "value": 3.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 5.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 4.8 rebounds + assists against a line of 3.5 (+1.2).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.8 per game this season and 26.4 over his last 5.",
-      "Recent form: over 3.5 in 5 of his last 5 and 8 of his last 10 games (average 4.1).",
-      "Matchup: UConn Huskies allow 36.2 rebounds + assists per game to opponents, rank 726 of 735 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 24.2 per game this season and 24.2 over his last 5.",
+      "Recent form: over 3.5 in 4 of his last 5 and 7 of his last 10 games (average 3.8).",
+      "Matchup: UConn Huskies allow 36.6 rebounds + assists per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +3 points, expected return -4% per bet at 1.91."
      ]
     },
@@ -2956,10 +2959,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 607,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -3013,20 +3022,14 @@
        "opp": "NE",
        "value": 5.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 3.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 2.1 threes against a line of 1.5 (+0.6).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: over 1.5 in 1 of his last 5 and 5 of his last 10 games (average 2.5).",
-      "Per-minute production is down lately: 1.5 per 30 minutes over the last 5 games, against 2.5 for the season.",
-      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 606 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: over 1.5 in 1 of his last 5 and 4 of his last 10 games (average 2.2).",
+      "Per-minute production is down lately: 1.3 per 30 minutes over the last 5 games, against 2.2 for the season.",
+      "Matchup: UConn Huskies allow 6.9 threes per game to opponents, rank 607 of 740 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -3% per bet at 1.98."
      ]
     },
@@ -3054,10 +3057,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 693,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 16.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -3111,19 +3120,13 @@
        "opp": "WCU",
        "value": 9.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 7.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 5.6 points against a line of 4.5 (+1.1).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.8 per game this season and 26.4 over his last 5.",
-      "Recent form: over 4.5 in 4 of his last 5 and 7 of his last 10 games (average 5.9).",
-      "Matchup: UConn Huskies allow 65.2 points per game to opponents, rank 693 of 735 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 24.2 per game this season and 24.2 over his last 5.",
+      "Recent form: over 4.5 in 4 of his last 5 and 6 of his last 10 games (average 5.2).",
+      "Matchup: UConn Huskies allow 64.8 points per game to opponents, rank 706 of 740 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 48%. Gap +2 points, expected return -3% per bet at 2.02."
      ]
     },
@@ -3151,10 +3154,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 578,
+     "opp_rank": 571,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 5.0,
+       "min": 29.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -3208,20 +3217,13 @@
        "opp": "ARIZ",
        "value": 5.0,
        "min": 36.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 0.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 3.6 rebounds against a line of 3.5 (+0.1).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.4 over his last 5.",
-      "Recent form: under 3.5 in 2 of his last 5 and 5 of his last 10 games (average 3.1).",
-      "Per-minute production is up lately: 3.8 per 30 minutes over the last 5 games, against 3.1 for the season.",
-      "Matchup: Butler Bulldogs allow 30.1 rebounds per game to opponents, rank 578 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 29.1 per game this season and 31.6 over his last 5.",
+      "Recent form: under 3.5 in 2 of his last 5 and 4 of his last 10 games (average 3.6).",
+      "Matchup: Butler Bulldogs allow 30.2 rebounds per game to opponents, rank 571 of 740 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
      ]
     },
@@ -3249,10 +3251,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 548,
+     "opp_rank": 549,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 22.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -3306,20 +3314,13 @@
        "opp": "ARIZ",
        "value": 11.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 9.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 16.4 points + rebounds + assists against a line of 16.5 (-0.1).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 16.5 in 2 of his last 5 and 6 of his last 10 games (average 16.5).",
-      "Per-minute production is up lately: 19.4 per 30 minutes over the last 5 games, against 16.7 for the season.",
-      "Matchup: Butler Bulldogs allow 115.9 points + rebounds + assists per game to opponents, rank 548 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 16.5 in 2 of his last 5 and 5 of his last 10 games (average 17.8).",
+      "Matchup: Butler Bulldogs allow 116.3 points + rebounds + assists per game to opponents, rank 549 of 740 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -5% per bet at 1.75."
      ]
     },
@@ -3349,8 +3350,14 @@
      "n_l5": 5,
      "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 718,
+     "opp_rank": 724,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 23.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -3404,19 +3411,13 @@
        "opp": "NE",
        "value": 11.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 21.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 23.1 points + rebounds + assists against a line of 20.5 (+2.6).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: over 20.5 in 5 of his last 5 and 8 of his last 10 games (average 22.7).",
-      "Matchup: UConn Huskies allow 101.4 points + rebounds + assists per game to opponents, rank 718 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: over 20.5 in 5 of his last 5 and 8 of his last 10 games (average 22.9).",
+      "Matchup: UConn Huskies allow 101.4 points + rebounds + assists per game to opponents, rank 724 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +2 points, expected return -6% per bet at 1.88."
      ]
     },
@@ -3444,10 +3445,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 718,
+     "opp_rank": 724,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 5.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -3501,20 +3508,14 @@
        "opp": "NE",
        "value": 40.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 28.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 20.1 points + rebounds + assists against a line of 17.5 (+2.6).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: over 17.5 in 2 of his last 5 and 6 of his last 10 games (average 22.0).",
-      "Per-minute production is down lately: 16.3 per 30 minutes over the last 5 games, against 22.3 for the season.",
-      "Matchup: UConn Huskies allow 101.4 points + rebounds + assists per game to opponents, rank 718 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: over 17.5 in 2 of his last 5 and 5 of his last 10 games (average 19.7).",
+      "Per-minute production is down lately: 15.0 per 30 minutes over the last 5 games, against 19.6 for the season.",
+      "Matchup: UConn Huskies allow 101.4 points + rebounds + assists per game to opponents, rank 724 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 50%. Gap +1 points, expected return -6% per bet at 1.87."
      ]
     },
@@ -3540,12 +3541,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 703,
+     "opp_rank": 709,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 15.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -3599,19 +3606,14 @@
        "opp": "NE",
        "value": 5.0,
        "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 6.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 7.2 points + assists against a line of 4.5 (+2.7).",
-      "Expected minutes: about 24 (normal range 15\u201332), against 23.5 per game this season and 23.2 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 7 of his last 10 games (average 6.9).",
-      "Matchup: UConn Huskies allow 75.8 points + assists per game to opponents, rank 703 of 735 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201332), against 23.7 per game this season and 22.8 over his last 5.",
+      "Recent form: over 4.5 in 3 of his last 5 and 7 of his last 10 games (average 7.8).",
+      "Per-minute production is up lately: 10.3 per 30 minutes over the last 5 games, against 8.8 for the season.",
+      "Matchup: UConn Huskies allow 75.6 points + assists per game to opponents, rank 709 of 740 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -6% per bet at 1.80."
      ]
     },
@@ -3639,10 +3641,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 6,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 544,
+     "opp_rank": 550,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 20.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -3696,20 +3704,13 @@
        "opp": "ARIZ",
        "value": 11.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 9.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 14.9 points + rebounds against a line of 14.5 (+0.4).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 14.5 in 2 of his last 5 and 6 of his last 10 games (average 15.0).",
-      "Per-minute production is up lately: 17.4 per 30 minutes over the last 5 games, against 15.1 for the season.",
-      "Matchup: Butler Bulldogs allow 103.0 points + rebounds per game to opponents, rank 544 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 14.5 in 2 of his last 5 and 5 of his last 10 games (average 16.1).",
+      "Matchup: Butler Bulldogs allow 103.1 points + rebounds per game to opponents, rank 550 of 740 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -6% per bet at 1.75."
      ]
     },
@@ -3739,8 +3740,14 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 10,
-     "opp_rank": 625,
+     "opp_rank": 644,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 0.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -3794,20 +3801,14 @@
        "opp": "ARIZ",
        "value": 0.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 1.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 1.1 threes against a line of 1.5 (-0.4).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: over 1.5 in 2 of his last 5 and 2 of his last 10 games (average 1.1).",
-      "Per-minute production is up lately: 1.3 per 30 minutes over the last 5 games, against 0.9 for the season.",
-      "Matchup: Butler Bulldogs allow 6.6 threes per game to opponents, rank 625 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: over 1.5 in 2 of his last 5 and 2 of his last 10 games (average 1.0).",
+      "Per-minute production is up lately: 1.1 per 30 minutes over the last 5 games, against 0.9 for the season.",
+      "Matchup: Butler Bulldogs allow 6.5 threes per game to opponents, rank 644 of 740 (about average).",
       "Market: Stoiximan's odds imply 36% for this side (margin removed); the model says 37%. Gap +1 points, expected return -5% per bet at 2.55."
      ]
     },
@@ -3837,8 +3838,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 726,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 8.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -3892,20 +3899,13 @@
        "opp": "NE",
        "value": 6.0,
        "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 10.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 7.1 rebounds + assists against a line of 6.5 (+0.6).",
-      "Expected minutes: about 24 (normal range 15\u201332), against 23.5 per game this season and 23.2 over his last 5.",
-      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 10 games (average 9.3).",
-      "Per-minute production is down lately: 9.5 per 30 minutes over the last 5 games, against 11.2 for the season.",
-      "Matchup: UConn Huskies allow 36.2 rebounds + assists per game to opponents, rank 726 of 735 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201332), against 23.7 per game this season and 22.8 over his last 5.",
+      "Recent form: under 6.5 in 3 of his last 5 and 4 of his last 10 games (average 9.1).",
+      "Matchup: UConn Huskies allow 36.6 rebounds + assists per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.80."
      ]
     },
@@ -3935,8 +3935,14 @@
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 722,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 7.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -3990,20 +3996,13 @@
        "opp": "NE",
        "value": 6.0,
        "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 8.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 5.7 rebounds against a line of 5.5 (+0.2).",
-      "Expected minutes: about 24 (normal range 15\u201332), against 23.5 per game this season and 23.2 over his last 5.",
-      "Recent form: under 5.5 in 3 of his last 5 and 3 of his last 10 games (average 7.5).",
-      "Per-minute production is down lately: 7.5 per 30 minutes over the last 5 games, against 9.0 for the season.",
-      "Matchup: UConn Huskies allow 25.6 rebounds per game to opponents, rank 722 of 735 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201332), against 23.7 per game this season and 22.8 over his last 5.",
+      "Recent form: under 5.5 in 3 of his last 5 and 3 of his last 10 games (average 7.4).",
+      "Matchup: UConn Huskies allow 25.7 rebounds per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 53% for this side (margin removed); the model says 54%. Gap +1 points, expected return -6% per bet at 1.75."
      ]
     },
@@ -4031,10 +4030,16 @@
      "logged": false,
      "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 693,
+     "opp_rank": 706,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 16.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4088,20 +4093,13 @@
        "opp": "NE",
        "value": 1.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 11.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 14.0 points against a line of 12.5 (+1.5).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: under 12.5 in 1 of his last 5 and 4 of his last 10 games (average 13.3).",
-      "Per-minute production is up lately: 14.7 per 30 minutes over the last 5 games, against 12.6 for the season.",
-      "Matchup: UConn Huskies allow 65.2 points per game to opponents, rank 693 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: under 12.5 in 1 of his last 5 and 3 of his last 10 games (average 13.8).",
+      "Matchup: UConn Huskies allow 64.8 points per game to opponents, rank 706 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.85."
      ]
     },
@@ -4129,10 +4127,16 @@
      "logged": false,
      "hit_l5": 4,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 714,
+     "opp_rank": 719,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 16.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4186,19 +4190,13 @@
        "opp": "WCU",
        "value": 11.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 11.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 8.8 points + rebounds against a line of 6.5 (+2.3).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.8 per game this season and 26.4 over his last 5.",
-      "Recent form: over 6.5 in 4 of his last 5 and 7 of his last 10 games (average 8.7).",
-      "Matchup: UConn Huskies allow 90.8 points + rebounds per game to opponents, rank 714 of 735 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 24.2 per game this season and 24.2 over his last 5.",
+      "Recent form: over 6.5 in 4 of his last 5 and 6 of his last 10 games (average 7.8).",
+      "Matchup: UConn Huskies allow 90.5 points + rebounds per game to opponents, rank 719 of 740 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 52%. Gap +1 points, expected return -7% per bet at 1.78."
      ]
     },
@@ -4228,8 +4226,14 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 10,
-     "opp_rank": 703,
+     "opp_rank": 709,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 19.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4283,19 +4287,13 @@
        "opp": "NE",
        "value": 8.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 17.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 17.5 points + assists against a line of 15.5 (+2.0).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: under 15.5 in 0 of his last 5 and 2 of his last 10 games (average 17.2).",
-      "Matchup: UConn Huskies allow 75.8 points + assists per game to opponents, rank 703 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: under 15.5 in 0 of his last 5 and 2 of his last 10 games (average 17.4).",
+      "Matchup: UConn Huskies allow 75.6 points + assists per game to opponents, rank 709 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 49%. Gap +1 points, expected return -7% per bet at 1.88."
      ]
     },
@@ -4323,10 +4321,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 714,
+     "opp_rank": 719,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 3.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4380,20 +4384,14 @@
        "opp": "NE",
        "value": 38.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 25.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 18.2 points + rebounds against a line of 15.5 (+2.7).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: under 15.5 in 3 of his last 5 and 4 of his last 10 games (average 20.0).",
-      "Per-minute production is down lately: 14.3 per 30 minutes over the last 5 games, against 20.2 for the season.",
-      "Matchup: UConn Huskies allow 90.8 points + rebounds per game to opponents, rank 714 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: under 15.5 in 3 of his last 5 and 5 of his last 10 games (average 17.8).",
+      "Per-minute production is down lately: 12.7 per 30 minutes over the last 5 games, against 17.7 for the season.",
+      "Matchup: UConn Huskies allow 90.5 points + rebounds per game to opponents, rank 719 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 49%. Gap +1 points, expected return -7% per bet at 1.90."
      ]
     },
@@ -4419,12 +4417,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 722,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 2.0,
+       "min": 16.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4478,19 +4482,14 @@
        "opp": "WCU",
        "value": 2.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 4.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 3.2 rebounds against a line of 2.5 (+0.8).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.8 per game this season and 26.4 over his last 5.",
-      "Recent form: under 2.5 in 1 of his last 5 and 4 of his last 10 games (average 2.8).",
-      "Matchup: UConn Huskies allow 25.6 rebounds per game to opponents, rank 722 of 735 (about average).",
+      "Expected minutes: about 27 (normal range 18\u201334), against 24.2 per game this season and 24.2 over his last 5.",
+      "Recent form: under 2.5 in 2 of his last 5 and 5 of his last 10 games (average 2.6).",
+      "Per-minute production is up lately: 3.8 per 30 minutes over the last 5 games, against 3.2 for the season.",
+      "Matchup: UConn Huskies allow 25.7 rebounds per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.93."
      ]
     },
@@ -4516,12 +4515,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": true,
-     "hit_l5": 1,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 3,
      "n_l10": 10,
-     "opp_rank": 575,
+     "opp_rank": 570,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 9.0,
+       "min": 27.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -4575,19 +4580,13 @@
        "opp": "ARIZ",
        "value": 12.0,
        "min": 37.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 4.0,
-       "min": 32.0
       }
      ],
      "reasons": [
       "The model expects 9.5 rebounds + assists against a line of 9.5 (-0.0).",
-      "Expected minutes: about 34 (normal range 28\u201338), against 30.8 per game this season and 33.6 over his last 5.",
-      "Recent form: under 9.5 in 1 of his last 5 and 3 of his last 10 games (average 10.5).",
-      "Matchup: Butler Bulldogs allow 43.0 rebounds + assists per game to opponents, rank 575 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 28\u201338), against 30.6 per game this season and 32.8 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 3 of his last 10 games (average 11.0).",
+      "Matchup: Butler Bulldogs allow 43.5 rebounds + assists per game to opponents, rank 570 of 740 (about average).",
       "Market: Stoiximan's odds imply 55% for this side (margin removed); the model says 56%. Gap +0 points, expected return -7% per bet at 1.67."
      ]
     },
@@ -4613,12 +4612,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 722,
+     "opp_rank": 729,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 1.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4672,20 +4677,14 @@
        "opp": "NE",
        "value": 10.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 8.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 4.4 rebounds against a line of 3.5 (+0.9).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: over 3.5 in 3 of his last 5 and 7 of his last 10 games (average 5.2).",
-      "Per-minute production is down lately: 4.4 per 30 minutes over the last 5 games, against 5.2 for the season.",
-      "Matchup: UConn Huskies allow 25.6 rebounds per game to opponents, rank 722 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: over 3.5 in 2 of his last 5 and 6 of his last 10 games (average 4.5).",
+      "Per-minute production is down lately: 3.6 per 30 minutes over the last 5 games, against 4.4 for the season.",
+      "Matchup: UConn Huskies allow 25.7 rebounds per game to opponents, rank 729 of 740 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 51%. Gap +0 points, expected return -7% per bet at 1.82."
      ]
     },
@@ -4715,8 +4714,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 606,
+     "opp_rank": 607,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 0.0,
+       "min": 16.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4770,20 +4775,14 @@
        "opp": "WCU",
        "value": 3.0,
        "min": 20.0
-      },
-      {
-       "date": "13 Nov",
-       "opp": "PITT",
-       "value": 0.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 0.8 threes against a line of 0.5 (+0.2).",
-      "Expected minutes: about 27 (normal range 18\u201334), against 24.8 per game this season and 26.4 over his last 5.",
+      "Expected minutes: about 27 (normal range 18\u201334), against 24.2 per game this season and 24.2 over his last 5.",
       "Recent form: over 0.5 in 2 of his last 5 and 4 of his last 10 games (average 0.8).",
       "Per-minute production is down lately: 0.8 per 30 minutes over the last 5 games, against 1.1 for the season.",
-      "Matchup: UConn Huskies allow 6.8 threes per game to opponents, rank 606 of 735 (about average).",
+      "Matchup: UConn Huskies allow 6.9 threes per game to opponents, rank 607 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 48%. Gap +0 points, expected return -7% per bet at 1.93."
      ]
     },
@@ -4813,8 +4812,14 @@
      "n_l5": 5,
      "hit_l10": 2,
      "n_l10": 10,
-     "opp_rank": 714,
+     "opp_rank": 719,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 21.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4868,19 +4873,13 @@
        "opp": "NE",
        "value": 11.0,
        "min": 26.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 12.0,
-       "min": 20.0
       }
      ],
      "reasons": [
       "The model expects 11.5 points + rebounds against a line of 8.5 (+3.0).",
-      "Expected minutes: about 24 (normal range 15\u201332), against 23.5 per game this season and 23.2 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 5 and 2 of his last 10 games (average 12.6).",
-      "Matchup: UConn Huskies allow 90.8 points + rebounds per game to opponents, rank 714 of 735 (about average).",
+      "Expected minutes: about 24 (normal range 15\u201332), against 23.7 per game this season and 22.8 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 2 of his last 10 games (average 13.5).",
+      "Matchup: UConn Huskies allow 90.5 points + rebounds per game to opponents, rank 719 of 740 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 47%. Gap +0 points, expected return -8% per bet at 1.95."
      ]
     },
@@ -4908,10 +4907,16 @@
      "logged": false,
      "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 4,
+     "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 703,
+     "opp_rank": 709,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 4.0,
+       "min": 26.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -4965,20 +4970,14 @@
        "opp": "NE",
        "value": 30.0,
        "min": 33.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 20.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 15.7 points + assists against a line of 13.5 (+2.2).",
-      "Expected minutes: about 30 (normal range 22\u201335), against 27.9 per game this season and 29.4 over his last 5.",
-      "Recent form: under 13.5 in 3 of his last 5 and 4 of his last 10 games (average 16.8).",
-      "Per-minute production is down lately: 11.9 per 30 minutes over the last 5 games, against 17.1 for the season.",
-      "Matchup: UConn Huskies allow 75.8 points + assists per game to opponents, rank 703 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201335), against 27.8 per game this season and 28.2 over his last 5.",
+      "Recent form: under 13.5 in 3 of his last 5 and 5 of his last 10 games (average 15.2).",
+      "Per-minute production is down lately: 11.3 per 30 minutes over the last 5 games, against 15.2 for the season.",
+      "Matchup: UConn Huskies allow 75.6 points + assists per game to opponents, rank 709 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +0 points, expected return -8% per bet at 1.85."
      ]
     },
@@ -5006,10 +5005,16 @@
      "logged": false,
      "hit_l5": 5,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 8,
      "n_l10": 10,
-     "opp_rank": 714,
+     "opp_rank": 719,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "CONN",
+       "value": 20.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "MARQ",
@@ -5063,20 +5068,13 @@
        "opp": "NE",
        "value": 4.0,
        "min": 36.0
-      },
-      {
-       "date": "18 Nov",
-       "opp": "WCU",
-       "value": 15.0,
-       "min": 28.0
       }
      ],
      "reasons": [
       "The model expects 19.6 points + rebounds against a line of 17.5 (+2.1).",
-      "Expected minutes: about 34 (normal range 27\u201338), against 30.9 per game this season and 33.8 over his last 5.",
-      "Recent form: over 17.5 in 5 of his last 5 and 7 of his last 10 games (average 18.8).",
-      "Per-minute production is up lately: 20.8 per 30 minutes over the last 5 games, against 17.9 for the season.",
-      "Matchup: UConn Huskies allow 90.8 points + rebounds per game to opponents, rank 714 of 735 (about average).",
+      "Expected minutes: about 34 (normal range 27\u201338), against 31.3 per game this season and 35.0 over his last 5.",
+      "Recent form: over 17.5 in 5 of his last 5 and 8 of his last 10 games (average 19.3).",
+      "Matchup: UConn Huskies allow 90.5 points + rebounds per game to opponents, rank 719 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 50%. Gap +0 points, expected return -8% per bet at 1.83."
      ]
     },
@@ -5102,12 +5100,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 558,
+     "opp_rank": 526,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "BTLR",
+       "value": 2.0,
+       "min": 36.0
+      },
       {
        "date": "23 Dec",
        "opp": "GTWN",
@@ -5161,25 +5165,19 @@
        "opp": "ARIZ",
        "value": 0.0,
        "min": 27.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "OSU",
-       "value": 0.0,
-       "min": 37.0
       }
      ],
      "reasons": [
       "The model expects 1.4 assists against a line of 1.5 (-0.1).",
-      "Expected minutes: about 32 (normal range 25\u201336), against 30.2 per game this season and 31.2 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 5 of his last 10 games (average 1.5).",
-      "Per-minute production is up lately: 2.0 per 30 minutes over the last 5 games, against 1.5 for the season.",
-      "Matchup: Butler Bulldogs allow 12.9 assists per game to opponents, rank 558 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201336), against 30.6 per game this season and 32.4 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 4 of his last 10 games (average 1.7).",
+      "Per-minute production is up lately: 2.1 per 30 minutes over the last 5 games, against 1.7 for the season.",
+      "Matchup: Butler Bulldogs allow 13.3 assists per game to opponents, rank 526 of 740 (about average).",
       "Market: Stoiximan's odds imply 58% for this side (margin removed); the model says 58%. Gap +0 points, expected return -8% per bet at 1.60."
      ]
     }
    ],
-   "n_teams": 735
+   "n_teams": 740
   },
   {
    "id": "gonz-cor",
@@ -5216,12 +5214,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 456,
+     "opp_rank": 425,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 4.0,
+       "min": 19.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5275,19 +5279,14 @@
        "opp": "LSU",
        "value": 0.0,
        "min": 32.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "NMSU",
-       "value": 0.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 1.5 assists against a line of 1.5 (+0.0).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 27.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 1.5 in 4 of his last 5 and 8 of his last 10 games (average 0.7).",
-      "Matchup: Cornell Big Red allow 14.2 assists per game to opponents, rank 456 of 735 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 27.0 per game this season and 27.6 over his last 5.",
+      "Recent form: under 1.5 in 3 of his last 5 and 7 of his last 10 games (average 1.1).",
+      "Per-minute production is up lately: 2.1 per 30 minutes over the last 5 games, against 1.5 for the season.",
+      "Matchup: Cornell Big Red allow 14.8 assists per game to opponents, rank 425 of 740 (about average).",
       "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 48%. Gap +13 points, expected return +28% per bet at 2.65."
      ]
     },
@@ -5313,12 +5312,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": true,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 456,
+     "opp_rank": 425,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 4.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5372,20 +5377,14 @@
        "opp": "MTST",
        "value": 2.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 6.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 3.3 assists against a line of 3.5 (-0.2).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: under 3.5 in 4 of his last 5 and 6 of his last 10 games (average 3.2).",
-      "Per-minute production is down lately: 2.6 per 30 minutes over the last 5 games, against 3.2 for the season.",
-      "Matchup: Cornell Big Red allow 14.2 assists per game to opponents, rank 456 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 6 of his last 10 games (average 3.0).",
+      "Per-minute production is down lately: 2.6 per 30 minutes over the last 5 games, against 3.1 for the season.",
+      "Matchup: Cornell Big Red allow 14.8 assists per game to opponents, rank 425 of 740 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 53%. Gap +8 points, expected return +9% per bet at 2.07."
      ]
     },
@@ -5411,12 +5410,18 @@
      "status": "AVAILABLE",
      "pick": true,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 704,
+     "opp_rank": 702,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 2.0,
+       "min": 19.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5470,19 +5475,14 @@
        "opp": "LSU",
        "value": 2.0,
        "min": 32.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "NMSU",
-       "value": 4.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 1.5 threes against a line of 1.5 (+0.0).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 27.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 1.5 in 2 of his last 5 and 4 of his last 10 games (average 1.7).",
-      "Matchup: Cornell Big Red allow 5.6 threes per game to opponents, rank 704 of 735 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 27.0 per game this season and 27.6 over his last 5.",
+      "Recent form: under 1.5 in 1 of his last 5 and 4 of his last 10 games (average 1.5).",
+      "Per-minute production is up lately: 2.2 per 30 minutes over the last 5 games, against 1.7 for the season.",
+      "Matchup: Cornell Big Red allow 5.8 threes per game to opponents, rank 702 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 54%. Gap +5 points, expected return +2% per bet at 1.87."
      ]
     },
@@ -5508,12 +5508,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 481,
+     "opp_rank": 449,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 11.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5567,19 +5573,13 @@
        "opp": "MTST",
        "value": 11.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 14.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 9.7 rebounds + assists against a line of 9.5 (+0.2).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: under 9.5 in 3 of his last 5 and 5 of his last 10 games (average 9.8).",
-      "Matchup: Cornell Big Red allow 46.0 rebounds + assists per game to opponents, rank 481 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: under 9.5 in 2 of his last 5 and 5 of his last 10 games (average 9.5).",
+      "Matchup: Cornell Big Red allow 47.6 rebounds + assists per game to opponents, rank 449 of 740 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 50%. Gap +4 points, expected return -0% per bet at 2.00."
      ]
     },
@@ -5605,12 +5605,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 475,
+     "opp_rank": 419,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 21.0,
+       "min": 26.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5664,19 +5670,13 @@
        "opp": "MTST",
        "value": 21.0,
        "min": 29.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 18.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 17.7 points against a line of 16.5 (+1.2).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 29.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 16.5 in 4 of his last 5 and 7 of his last 10 games (average 14.8).",
-      "Matchup: Cornell Big Red allow 74.8 points per game to opponents, rank 475 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 29.4 per game this season and 30.6 over his last 5.",
+      "Recent form: under 16.5 in 3 of his last 5 and 7 of his last 10 games (average 15.1).",
+      "Matchup: Cornell Big Red allow 77.3 points per game to opponents, rank 419 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 52%. Gap +4 points, expected return +0% per bet at 1.93."
      ]
     },
@@ -5702,12 +5702,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 475,
+     "opp_rank": 419,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 20.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5761,19 +5767,13 @@
        "opp": "MTST",
        "value": 16.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 15.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 17.2 points against a line of 16.5 (+0.8).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 7 of his last 10 games (average 13.6).",
-      "Matchup: Cornell Big Red allow 74.8 points per game to opponents, rank 475 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: under 16.5 in 2 of his last 5 and 6 of his last 10 games (average 14.1).",
+      "Matchup: Cornell Big Red allow 77.3 points per game to opponents, rank 419 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 53%. Gap +3 points, expected return -1% per bet at 1.88."
      ]
     },
@@ -5803,8 +5803,14 @@
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 481,
+     "opp_rank": 449,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 8.0,
+       "min": 19.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5858,19 +5864,13 @@
        "opp": "LSU",
        "value": 2.0,
        "min": 32.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "NMSU",
-       "value": 5.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 5.3 rebounds + assists against a line of 4.5 (+0.8).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 27.7 per game this season and 28.4 over his last 5.",
-      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 10 games (average 4.0).",
-      "Matchup: Cornell Big Red allow 46.0 rebounds + assists per game to opponents, rank 481 of 735 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 27.0 per game this season and 27.6 over his last 5.",
+      "Recent form: over 4.5 in 2 of his last 5 and 4 of his last 10 games (average 4.3).",
+      "Matchup: Cornell Big Red allow 47.6 rebounds + assists per game to opponents, rank 449 of 740 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -4% per bet at 1.95."
      ]
     },
@@ -5896,12 +5896,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 492,
+     "opp_rank": 452,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 7.0,
+       "min": 26.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -5955,19 +5961,13 @@
        "opp": "MTST",
        "value": 7.0,
        "min": 29.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 13.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 6.6 rebounds against a line of 5.5 (+1.1).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 29.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 10 games (average 6.2).",
-      "Matchup: Cornell Big Red allow 31.8 rebounds per game to opponents, rank 492 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 29.4 per game this season and 30.6 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 4 of his last 10 games (average 5.6).",
+      "Matchup: Cornell Big Red allow 32.8 rebounds per game to opponents, rank 452 of 740 (about average).",
       "Market: Stoiximan's odds imply 45% for this side (margin removed); the model says 47%. Gap +2 points, expected return -3% per bet at 2.07."
      ]
     },
@@ -5993,12 +5993,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 469,
+     "opp_rank": 422,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 24.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6052,19 +6058,13 @@
        "opp": "MTST",
        "value": 18.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 21.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 20.6 points + assists against a line of 20.5 (+0.1).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: under 20.5 in 4 of his last 5 and 7 of his last 10 games (average 16.8).",
-      "Matchup: Cornell Big Red allow 89.0 points + assists per game to opponents, rank 469 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: under 20.5 in 3 of his last 5 and 7 of his last 10 games (average 17.1).",
+      "Matchup: Cornell Big Red allow 92.1 points + assists per game to opponents, rank 422 of 740 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 54%. Gap +2 points, expected return -4% per bet at 1.78."
      ]
     },
@@ -6090,12 +6090,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
-     "hit_l10": 8,
+     "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 469,
+     "opp_rank": 422,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 22.0,
+       "min": 26.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6149,19 +6155,13 @@
        "opp": "MTST",
        "value": 21.0,
        "min": 29.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 19.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 20.4 points + assists against a line of 19.5 (+0.9).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 29.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 19.5 in 4 of his last 5 and 8 of his last 10 games (average 17.5).",
-      "Matchup: Cornell Big Red allow 89.0 points + assists per game to opponents, rank 469 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 29.4 per game this season and 30.6 over his last 5.",
+      "Recent form: under 19.5 in 3 of his last 5 and 7 of his last 10 games (average 17.8).",
+      "Matchup: Cornell Big Red allow 92.1 points + assists per game to opponents, rank 422 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -4% per bet at 1.85."
      ]
     },
@@ -6187,12 +6187,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 2,
+     "hit_l5": 1,
      "n_l5": 5,
      "hit_l10": 4,
      "n_l10": 10,
-     "opp_rank": 492,
+     "opp_rank": 452,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 7.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6246,19 +6252,13 @@
        "opp": "MTST",
        "value": 9.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 8.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 6.4 rebounds against a line of 5.5 (+0.9).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: under 5.5 in 2 of his last 5 and 4 of his last 10 games (average 6.6).",
-      "Matchup: Cornell Big Red allow 31.8 rebounds per game to opponents, rank 492 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: under 5.5 in 1 of his last 5 and 4 of his last 10 games (average 6.5).",
+      "Matchup: Cornell Big Red allow 32.8 rebounds per game to opponents, rank 452 of 740 (about average).",
       "Market: Stoiximan's odds imply 47% for this side (margin removed); the model says 49%. Gap +2 points, expected return -3% per bet at 1.98."
      ]
     },
@@ -6284,12 +6284,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 486,
+     "opp_rank": 430,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 27.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6343,19 +6349,13 @@
        "opp": "MTST",
        "value": 25.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 23.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 23.6 points + rebounds against a line of 22.5 (+1.1).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: under 22.5 in 3 of his last 5 and 5 of his last 10 games (average 20.2).",
-      "Matchup: Cornell Big Red allow 106.6 points + rebounds per game to opponents, rank 486 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: under 22.5 in 2 of his last 5 and 5 of his last 10 games (average 20.6).",
+      "Matchup: Cornell Big Red allow 110.1 points + rebounds per game to opponents, rank 430 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -5% per bet at 1.85."
      ]
     },
@@ -6385,8 +6385,14 @@
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 492,
+     "opp_rank": 452,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 4.0,
+       "min": 19.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6440,19 +6446,13 @@
        "opp": "LSU",
        "value": 2.0,
        "min": 32.0
-      },
-      {
-       "date": "07 Nov",
-       "opp": "NMSU",
-       "value": 5.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 3.8 rebounds against a line of 3.5 (+0.3).",
-      "Expected minutes: about 29 (normal range 20\u201335), against 27.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 3.5 in 3 of his last 5 and 6 of his last 10 games (average 3.3).",
-      "Matchup: Cornell Big Red allow 31.8 rebounds per game to opponents, rank 492 of 735 (about average).",
+      "Expected minutes: about 29 (normal range 20\u201335), against 27.0 per game this season and 27.6 over his last 5.",
+      "Recent form: under 3.5 in 3 of his last 5 and 6 of his last 10 games (average 3.2).",
+      "Matchup: Cornell Big Red allow 32.8 rebounds per game to opponents, rank 452 of 740 (about average).",
       "Market: Stoiximan's odds imply 49% for this side (margin removed); the model says 51%. Gap +2 points, expected return -4% per bet at 1.88."
      ]
     },
@@ -6478,12 +6478,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 487,
+     "opp_rank": 432,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 29.0,
+       "min": 26.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6537,19 +6543,13 @@
        "opp": "MTST",
        "value": 28.0,
        "min": 29.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 32.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 27.0 points + rebounds + assists against a line of 25.5 (+1.5).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 29.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 25.5 in 3 of his last 5 and 6 of his last 10 games (average 23.7).",
-      "Matchup: Cornell Big Red allow 120.8 points + rebounds + assists per game to opponents, rank 487 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 29.4 per game this season and 30.6 over his last 5.",
+      "Recent form: under 25.5 in 2 of his last 5 and 6 of his last 10 games (average 23.4).",
+      "Matchup: Cornell Big Red allow 124.9 points + rebounds + assists per game to opponents, rank 432 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 52%. Gap +2 points, expected return -5% per bet at 1.83."
      ]
     },
@@ -6577,10 +6577,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 481,
+     "opp_rank": 449,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 8.0,
+       "min": 26.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6634,19 +6640,13 @@
        "opp": "MTST",
        "value": 7.0,
        "min": 29.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 14.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 9.3 rebounds + assists against a line of 8.5 (+0.8).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 29.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 8.5 in 2 of his last 5 and 5 of his last 10 games (average 8.9).",
-      "Matchup: Cornell Big Red allow 46.0 rebounds + assists per game to opponents, rank 481 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 29.4 per game this season and 30.6 over his last 5.",
+      "Recent form: under 8.5 in 2 of his last 5 and 6 of his last 10 games (average 8.3).",
+      "Matchup: Cornell Big Red allow 47.6 rebounds + assists per game to opponents, rank 449 of 740 (about average).",
       "Market: Stoiximan's odds imply 48% for this side (margin removed); the model says 50%. Gap +1 points, expected return -5% per bet at 1.90."
      ]
     },
@@ -6672,12 +6672,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 487,
+     "opp_rank": 432,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 31.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6731,19 +6737,13 @@
        "opp": "MTST",
        "value": 27.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 29.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 26.9 points + rebounds + assists against a line of 26.5 (+0.4).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: under 26.5 in 4 of his last 5 and 6 of his last 10 games (average 23.4).",
-      "Matchup: Cornell Big Red allow 120.8 points + rebounds + assists per game to opponents, rank 487 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: under 26.5 in 3 of his last 5 and 6 of his last 10 games (average 23.6).",
+      "Matchup: Cornell Big Red allow 124.9 points + rebounds + assists per game to opponents, rank 432 of 740 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -7% per bet at 1.75."
      ]
     },
@@ -6769,12 +6769,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 0,
+     "hit_l5": 1,
      "n_l5": 5,
-     "hit_l10": 1,
+     "hit_l10": 2,
      "n_l10": 10,
-     "opp_rank": 704,
+     "opp_rank": 702,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 3.0,
+       "min": 28.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6828,20 +6834,13 @@
        "opp": "MTST",
        "value": 1.0,
        "min": 32.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 1.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 1.0 threes against a line of 1.5 (-0.5).",
-      "Expected minutes: about 32 (normal range 25\u201338), against 31.8 per game this season and 30.6 over his last 5.",
-      "Recent form: over 1.5 in 0 of his last 5 and 1 of his last 10 games (average 0.8).",
-      "Per-minute production is down lately: 0.3 per 30 minutes over the last 5 games, against 0.7 for the season.",
-      "Matchup: Cornell Big Red allow 5.6 threes per game to opponents, rank 704 of 735 (about average).",
+      "Expected minutes: about 32 (normal range 25\u201338), against 31.5 per game this season and 32.0 over his last 5.",
+      "Recent form: over 1.5 in 1 of his last 5 and 2 of his last 10 games (average 1.0).",
+      "Matchup: Cornell Big Red allow 5.8 threes per game to opponents, rank 702 of 740 (about average).",
       "Market: Stoiximan's odds imply 35% for this side (margin removed); the model says 36%. Gap +1 points, expected return -5% per bet at 2.65."
      ]
     },
@@ -6867,12 +6866,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 4,
+     "hit_l5": 3,
      "n_l5": 5,
      "hit_l10": 7,
      "n_l10": 10,
-     "opp_rank": 486,
+     "opp_rank": 430,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 28.0,
+       "min": 26.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -6926,19 +6931,13 @@
        "opp": "MTST",
        "value": 28.0,
        "min": 29.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 31.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 24.3 points + rebounds against a line of 23.5 (+0.8).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 29.7 per game this season and 28.4 over his last 5.",
-      "Recent form: under 23.5 in 4 of his last 5 and 7 of his last 10 games (average 21.0).",
-      "Matchup: Cornell Big Red allow 106.6 points + rebounds per game to opponents, rank 486 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 29.4 per game this season and 30.6 over his last 5.",
+      "Recent form: under 23.5 in 3 of his last 5 and 7 of his last 10 games (average 20.7).",
+      "Matchup: Cornell Big Red allow 110.1 points + rebounds per game to opponents, rank 430 of 740 (about average).",
       "Market: Stoiximan's odds imply 52% for this side (margin removed); the model says 53%. Gap +1 points, expected return -6% per bet at 1.75."
      ]
     },
@@ -6964,12 +6963,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
      "hit_l10": 5,
      "n_l10": 10,
-     "opp_rank": 456,
+     "opp_rank": 425,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "COR",
+       "value": 1.0,
+       "min": 26.0
+      },
       {
        "date": "19 Dec",
        "opp": "MSU",
@@ -7023,25 +7028,18 @@
        "opp": "MTST",
        "value": 0.0,
        "min": 29.0
-      },
-      {
-       "date": "14 Nov",
-       "opp": "LSU",
-       "value": 1.0,
-       "min": 36.0
       }
      ],
      "reasons": [
       "The model expects 2.7 assists against a line of 2.5 (+0.2).",
-      "Expected minutes: about 30 (normal range 22\u201336), against 29.7 per game this season and 28.4 over his last 5.",
-      "Recent form: over 2.5 in 3 of his last 5 and 5 of his last 10 games (average 2.7).",
-      "Per-minute production is up lately: 4.0 per 30 minutes over the last 5 games, against 3.1 for the season.",
-      "Matchup: Cornell Big Red allow 14.2 assists per game to opponents, rank 456 of 735 (about average).",
+      "Expected minutes: about 30 (normal range 22\u201336), against 29.4 per game this season and 30.6 over his last 5.",
+      "Recent form: over 2.5 in 2 of his last 5 and 5 of his last 10 games (average 2.7).",
+      "Matchup: Cornell Big Red allow 14.8 assists per game to opponents, rank 425 of 740 (about average).",
       "Market: Stoiximan's odds imply 46% for this side (margin removed); the model says 46%. Gap +0 points, expected return -8% per bet at 2.02."
      ]
     }
    ],
-   "n_teams": 735
+   "n_teams": 740
   },
   {
    "id": "wich-unt",
@@ -7080,10 +7078,16 @@
      "logged": false,
      "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 5,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 681,
+     "opp_rank": 668,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "UNT",
+       "value": 5.0,
+       "min": 23.0
+      },
       {
        "date": "22 Dec",
        "opp": "JXST",
@@ -7137,19 +7141,14 @@
        "opp": "UNM",
        "value": 10.0,
        "min": 30.0
-      },
-      {
-       "date": "19 Nov",
-       "opp": "LUC",
-       "value": 13.0,
-       "min": 26.0
       }
      ],
      "reasons": [
       "The model expects 12.3 points against a line of 11.5 (+0.8).",
-      "Expected minutes: about 28 (normal range 20\u201334), against 26.8 per game this season and 25.6 over his last 5.",
-      "Recent form: under 11.5 in 2 of his last 5 and 5 of his last 10 games (average 10.7).",
-      "Matchup: North Texas Mean Green allow 65.9 points per game to opponents, rank 681 of 735 (about average).",
+      "Expected minutes: about 28 (normal range 20\u201334), against 26.5 per game this season and 24.6 over his last 5.",
+      "Recent form: under 11.5 in 2 of his last 5 and 6 of his last 10 games (average 9.9).",
+      "Per-minute production is up lately: 14.4 per 30 minutes over the last 5 games, against 11.8 for the season.",
+      "Matchup: North Texas Mean Green allow 66.8 points per game to opponents, rank 668 of 740 (about average).",
       "Market: Stoiximan's odds imply 51% for this side (margin removed); the model says 53%. Gap +2 points, expected return -4% per bet at 1.80."
      ]
     },
@@ -7175,12 +7174,18 @@
      "status": "AVAILABLE",
      "pick": false,
      "logged": false,
-     "hit_l5": 3,
+     "hit_l5": 2,
      "n_l5": 5,
-     "hit_l10": 7,
+     "hit_l10": 6,
      "n_l10": 10,
-     "opp_rank": 585,
+     "opp_rank": 573,
      "logs": [
+      {
+       "date": "01 Jan",
+       "opp": "WICH",
+       "value": 32.0,
+       "min": 37.0
+      },
       {
        "date": "22 Dec",
        "opp": "USW",
@@ -7234,24 +7239,18 @@
        "opp": "BOIS",
        "value": 16.0,
        "min": 35.0
-      },
-      {
-       "date": "20 Nov",
-       "opp": "APP",
-       "value": 16.0,
-       "min": 30.0
       }
      ],
      "reasons": [
       "The model expects 18.8 points against a line of 16.5 (+2.3).",
-      "Expected minutes: about 35 (normal range 26\u201339), against 32.2 per game this season and 33.0 over his last 5.",
-      "Recent form: under 16.5 in 3 of his last 5 and 7 of his last 10 games (average 16.9).",
-      "Matchup: Wichita State Shockers allow 70.6 points per game to opponents, rank 585 of 735 (about average).",
+      "Expected minutes: about 35 (normal range 26\u201339), against 32.5 per game this season and 33.4 over his last 5.",
+      "Recent form: under 16.5 in 2 of his last 5 and 6 of his last 10 games (average 18.5).",
+      "Matchup: Wichita State Shockers allow 71.1 points per game to opponents, rank 573 of 740 (about average).",
       "Market: Stoiximan's odds imply 50% for this side (margin removed); the model says 51%. Gap +1 points, expected return -6% per bet at 1.85."
      ]
     }
    ],
-   "n_teams": 735
+   "n_teams": 740
   }
  ]
 }
